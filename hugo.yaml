@@ -43,8 +43,8 @@ languages:
       - name: Search
         pageRef: search/
         weight: 4
-      - name: Skills
-        pageRef: skills-page/
+      - name: OPC
+        pageRef: opc/
         weight: 5
       - name: VibeCoding
         pageRef: vibecoding/

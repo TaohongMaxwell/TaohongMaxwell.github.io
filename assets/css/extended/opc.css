@@ -1,0 +1,78 @@
+/* OPC 社区页：头图 + 二维码三卡 + 供需表 */
+
+.opc-hero {
+    margin: 0 0 1.5rem;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.opc-hero img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    object-position: center 45%;
+}
+
+@media (max-width: 720px) {
+    .opc-hero img {
+        height: 220px;
+        object-position: center 50%;
+    }
+}
+
+.opc-page .opc-join-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin: 1.5rem 0;
+}
+
+.opc-page .opc-qr-card {
+    padding: 1rem;
+    text-align: center;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.opc-page .opc-qr-card img {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    margin: 0 auto 0.75rem;
+}
+
+.opc-page .opc-qr-card h3 {
+    margin: 0.5rem 0 0.25rem;
+    font-size: 1rem;
+}
+
+.opc-page .opc-qr-card p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--secondary);
+}
+
+@media (max-width: 720px) {
+    .opc-page .opc-join-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .opc-page .opc-qr-card img {
+        max-width: 200px;
+    }
+}
+
+.opc-page table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.opc-page table th,
+.opc-page table td {
+    min-width: 88px;
+    vertical-align: top;
+    white-space: normal;
+}

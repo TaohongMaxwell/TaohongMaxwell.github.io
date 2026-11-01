@@ -1,0 +1,20 @@
+{{- define "main" }}
+
+<div class="opc-hero">
+  <img src="/opc/guangzhou-night.jpg" alt="广州夜景：广州塔与猎德大桥" width="1798" height="1200" loading="eager">
+</div>
+
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  {{- if .Description }}
+  <div class="post-description">
+    {{ .Description }}
+  </div>
+  {{- end }}
+</header>
+
+<div class="opc-page post-content">
+  {{ .Content }}
+</div>
+
+{{- end }}{{/* end main */}}

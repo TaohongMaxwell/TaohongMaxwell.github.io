@@ -1,144 +1,187 @@
 ---
 date: 2025-07-23
 draft: false
-title: "手持手机信号仿真？CST给你搭把『手』"
+title: "Simulating a Phone in Your Hand: CTIA Hand Phantoms in CST"
+cover:
+  image: "images/01.webp"
+  alt: "CTIA hand phantoms: static fold, posable PDA at 0/15/30 degrees, and a wide grip"
+  caption: ""
+  relative: true
+  hidden: false
 categories:
   - EM Simulation
 tags:
-  - CST仿真
-  - 手部模型
+  - CST
+  - Hand Phantom
   - CTIA
-  - 电磁仿真
   - 5G
-  - 射频
-summary: "本文介绍了CST Studio Suite软件中CTIA标准手部模型的导入方法与应用场景。文章详细说明了两种导入方式（Bio-Models对话框和宏脚本），区分了静态手部模型（五种握姿）与自动握持模型（姿态可调），并涵盖宽握式、窄握式等不同握姿在5G/毫米波设备认证中的实际用途。"
+  - Device Modeling
+summary: "A walkthrough of CTIA hand phantoms in CST Studio Suite 2025 and Bio Extension 4.5: the two import paths, the eight hand model options, the difference between static and posable models, and how the finger parameters drive the automatic grip on the Dummy Phone 72mm example."
 ---
-> 原文首发于我的微信公众号 **TaohongMaxwell**：[查看原文](https://mp.weixin.qq.com/s/DLegCHXZvKv-y1OtaPb3jQ)
 
-## 引言
+> Originally published in Chinese on my WeChat public account **TaohongMaxwell**:
+> [read the Chinese original](https://mp.weixin.qq.com/s?__biz=MzI4MTkwNzk4Mw==&mid=2247485773&idx=1&sn=20e3f3bafac44d8e672465d5dfc969c2)
 
-在移动通信设备的研发、测试和认证过程中，设备在实际使用场景中的射频性能表现至关重要。设备被用户手握持时会不可避免地对手持状态下的无线信号传输（特别是毫米波）和天线性能产生显著影响，这一人体遮挡效应是设备设计的重要考量因素之一。
+## Introduction
 
-鉴于此，CST Studio Suite® 等 CAE 软件提供了 CTIA 手部模型导入的功能模块，以满足对手握电子设备进行电磁仿真的需求。基于 CST Studio Suite 2025 和 Bio Extension 4.5，本文将介绍导入手部模型的方法，分析各种手部姿态的具体应用场景，介绍自动握持手机的操作方法，并通过一个具体的案例带领读者实操。
-## 一、CTIA 手部模型简介
+A phone is not used in free space. The user's hand blocks part of the radiation, detunes the antenna and changes the pattern. At mmWave frequencies the blockage is severe enough that a design which looks fine in simulation can fail in the lab. CTIA defined a set of standard hand phantoms for this case, and CST ships them with the Bio Extension.
 
-CTIA 手部模型由 The Wireless Association®（美国无线通信和互联网协会）开发的标准手部模型用于握持不同手机类型，以满足认证测试需求。为移动设备厂商、认证实验室提供符合 CTIA OTA 测试规范的标准化手部模型解决方案，覆盖电磁仿真（CST）、辐射性能测试（TRP/TIS）、人体遮挡评估等场景，助力 5G/毫米波设备认证。
+The examples below use CST Studio Suite 2025 and Bio Extension 4.5. The Dummy Phone 72mm project from the component library serves as the phone under test.
 
-## 导入方法1
+![Figure 1 — Static fold model, a posable left-hand PDA model at 0, 15 and 30 degrees, and the WCS orientation for a wide grip](images/01.webp)
 
-打开 Bio-Models 导入对话框
+## What the CTIA hand phantoms are
 
-依次选择CAD/VBA - Hand Phantoms
+The Wireless Association (CTIA) developed the models for holding different phone types, to support its OTA certification tests. Device makers and test labs use them in EM simulation, for TRP and TIS measurements, and for body-blockage studies. The same geometry covers 5G and mmWave certification work.
 
-在对话框中选择需要的选项
+### Method 1: the Bio Model dialog
 
-## 导入方法2
+Open Import/Export > Bio Models... in the Modeling tab. In the Import Bio Model dialog, choose CAD/VBA as the import option and Hand Phantom from the model list. Pick the hand type, the orientation and the alignment option, then click OK.
 
-运行宏：Macros -> Bio Extension 4.x -> Hand Phantom
+![Figure 2 — Import/Export > Bio Models... opens the Import Bio Model dialog](images/02.webp)
 
-在对话框中选择需要的选项
+![Figure 3 — CAD/VBA and Hand Phantom selected in the Import Bio Model dialog](images/03.webp)
 
-## 各选项含义及图示
+![Figure 4 — The Import Hand Phantom dialog with the hand type, posable option, orientation and WCS alignment](images/04.webp)
 
-表1：Import Hand Phantom 选项含义
+### Method 2: the macro
 
-注：
+Run Macros > Bio Extension 4.x > Hand Phantom. The same Import Hand Phantom dialog opens with the same options. This path is quicker when a phone model is already open in the project.
 
-1. 根据CTIA Test Plan v3.7.1要求，宽握式、窄握式为强制测试项，其余姿势根据设备形态选择适用项。5G时代窄握式测试权重显著提升（毫米波对遮挡极度敏感）。
+![Figure 5 — The Hand Phantom macro under Bio Extension 4.5](images/05.webp)
 
-2. 模型对齐方面，所有模型支持WCS对齐、手动移动对齐等方式，其中自动对齐指的是手指自适应手机模型并完美握持。
+![Figure 6 — The Import Hand Phantom dialog from the macro path](images/06.webp)
 
-3. "PDA"（个人数字助理）与"PAD"（平板电脑）是两种概念的电子设备，对于小型PAD而言，二者形状类似，因此在一定程度上可以将PDA与小型PAD进行类比。
+### The hand types
 
-## 二、静态手部模型
+Table 1 lists the eight options in the dialog. The examples in Figures 7 and 8 show each grip on a left hand.
 
-静态手部模型仅可用于导入，这些手部模型可直接作为子项目导入已打开的CST工程，材料属性将自动设置为标准值。
+Table 1: Import Hand Phantom options.
 
-静态手部模型无法修改手指弯曲的角度，且需要手动对齐手机模型。
+| Option | Affected area | Typical use | Positioning | Posable |
+|---|---|---|---|---|
+| Forearm | / | Used together with the hand models | WCS alignment | / |
+| Fold | Hinge area and fold edges | Cover state | Manual alignment | / |
+| Narrow | Frame and corner antennas | Phone in hand, in use | Manual alignment | / |
+| Monoblock | Middle frame and waist antenna | Phone in hand, in use | Positioned by WCS | Yes |
+| PDA | Bottom and lower back | PDA one-handed grip; half-open foldable state | Positioned by WCS | Yes |
+| Wide Grip | Sides and back | Held to the ear during a call | Positioned by WCS | Yes |
+| Landscape Grip | Top and/or bottom | Landscape grip (gaming) | Positioned by WCS | Yes |
+| Generic | Custom | All angle parameters defined by the user | Positioned by WCS | Yes |
 
-模型中用于辅助定位的对齐垫片（spacers）被设为真空（Vaccum）材料属性。
+![Figure 7 — The option table with examples for the Fold, Narrow, Monoblock, PDA and Wide Grip grips](images/07.webp)
 
-静态手部模型可提供五种握姿：
+![Figure 8 — The option table with left-hand examples for Landscape Grip and Generic](images/08.webp)
 
-- 宽握式（Wide Grip）
-- 平板式（PDA）
-- 直板式（Monoblock）
-- 折叠式（Fold）
-- 窄握式（Narrow）
+Three points from the test plan matter when you choose a grip:
 
-具体效果可以查看上面的 表1 。
+- CTIA Test Plan v3.7.1 makes Wide Grip and Narrow mandatory. The other grips are selected according to the device form factor. In 5G, Narrow carries significantly more weight because mmWave links are extremely sensitive to blockage.
+- Every model supports WCS alignment and manual move. The automatic option lets the fingers adapt to the phone model and close around it.
+- PDA (personal digital assistant) and PAD (tablet) are different device concepts. A small tablet and a PDA are close in shape, so a PDA grip is a reasonable stand-in for a small PAD.
 
-## 三、自动握持手部模型（姿态可调）
+## Static hand phantoms
 
-为便于手指贴合手机模型，CST提供适用于 宽握式（Wide Grip）、平板式（PDA）和直板式（Monoblock） 的VBA宏脚本（含左右手版本）。执行宏脚本会生成定义每根手指位置角度的参数（其中正角度表示张开手掌），手部自动闭合直至每根手指接触手机。
+Static models are import-only. CST adds them to the open project as a sub-project and assigns the standard material properties. The fingers cannot be re-angled, and the phone has to be aligned by hand. The alignment spacers carry a material with Epsilon 1 and Mu 1, so they behave like a vacuum.
 
-## 操作步骤
+![Figure 9 — The imported static hand model; the spacer part uses Epsilon 1 and Mu 1](images/09.webp)
 
-1. 放置局部工作坐标系（WCS）
+The five static grips are Wide Grip, PDA, Monoblock, Fold and Narrow. Table 1 above lists the affected area and typical use for each.
 
-    - 左手模型：置于手机 左下角
-    - 右手模型：置于手机 右下角
-    - u轴 指向手机右侧（双手通用，沿宽度方向）
-    - v轴 指向手机顶部
-    - w轴 指向手机 背面到正面的方向 （即朝向用户头部）
+## Posable hand phantoms
 
-2. 框选 手机中需接触的部件（通常为手机外边框、外壳等结构）
+Wide Grip, PDA and Monoblock also come as posable models. CST supplies a VBA macro for each, in left- and right-hand versions. The macro creates one parameter per finger. A positive angle opens the hand; the hand closes automatically until every finger touches the phone.
 
-3. 运行宏：Macros -> Bio Extension 4.x -> Hand Phantom
+### Place the WCS
 
-## 操作案例
+1. Put the local working coordinate system at the bottom corner of the phone. The left hand uses the lower-left corner; the right hand uses the lower-right corner.
+2. Point the u axis along the width of the phone, toward its right side. This is the same for both hands.
+3. Point the v axis toward the top of the phone.
+4. Point the w axis from the back of the phone to the front, toward the user's head.
+5. Select the phone parts the hand should touch. Usually this is the frame or the housing.
+6. Run Macros > Bio Extension 4.x > Hand Phantom.
 
-体验自动握持功能并学习 WCS 定位
+![Figure 10 — WCS orientation at the bottom-right corner of the phone: u to the right, v up, w toward the front](images/10.webp)
 
-1. 打开 File -> Component Library  搜索 dummy；
+### Try it on the Dummy Phone 72mm
 
-2. 打开 Dummy Phone 72mm 工程文件；
+1. Open File > Component Library and search for dummy.
+2. Open the Dummy Phone 72mm project.
+3. In the navigation tree, select Components > Phone.
+4. Run Macros > Bio Extension 4.x > Hand Phantom.
+5. Choose Wide Grip, tick Posable / auto grip, and select Left or Right. The hand loads and grips the phone.
+6. Open Parameter List to see and edit the finger angles.
 
-3. 在导航树中选择 Components -> Phone（该工程已经自动创建好WCS）；
+![Figure 11 — Searching for "dummy" in the component library](images/11.webp)
 
-4. 运行宏：Macros -> Bio Extension 4.x -> Hand Phantom；
+![Figure 12 — The Dummy Phone 72mm project already has a WCS; select Components > Phone](images/12.webp)
 
-5. 在对话框中选择宽握式（Wide Grip）、可调姿态（Posable），根据需要选择左手（Left）或右手（Right）， 手部模型将自动加载并握持示例手机。
+![Figure 13 — Running the Hand Phantom macro](images/13.webp)
 
-6. 点击 Parameter List 对话框，可以查看并修改手指弯曲的角度参数。
+![Figure 14 — Choosing Wide Grip, Posable / auto grip and the right hand](images/14.webp)
 
-## 手部参数调整说明
+![Figure 15 — The hand model after the automatic grip](images/15.webp)
 
-以左手宽握式（Wide Grip）握持手机为例说明下列参数的含义，右手同理，平板式（PDA）和直板式（Monoblock）握持亦同理。
+![Figure 16 — The Parameter List with one angle per finger](images/16.webp)
 
-表2：参数说明
+### The finger parameters
 
-说明
+Table 2 describes the parameters for a left-hand Wide Grip. The right hand follows the same pattern, and so do the PDA and Monoblock grips.
 
-1. 参数命名规则：<手指名称>_left/right（如 thumb_left 表示左手拇指）
+Table 2: Finger parameters.
 
-2. 角度方向定义：
+| Parameter | Description |
+|---|---|
+| `thumb_left` | Opening angle of the thumb joint. A positive value moves the thumb away from the phone surface. |
+| `index_finger_left` | Opening angle of the index finger. Use it to adjust the contact gap between the finger and the side or screen. |
+| `middle_finger_left` | Curl of the middle finger. A larger angle reduces the contact pressure on the back of the phone. |
+| `ring_finger_left` | Posture of the ring finger. It works with the index finger to keep the grip stable. |
+| `little_finger_left` | Support angle of the little finger. The little finger sits at the bottom of the grip, so its angle is usually the largest because it carries the weight. |
 
-a. 正值 = 手指张开（向远离手机方向移动）
+![Figure 17 — Finger parameter effects at -10 degrees and 30 degrees](images/17.webp)
 
-b. 负值 = 手指闭合（向贴近手机方向移动）
+Parameter names follow `<finger>_left` or `<finger>_right`, so `thumb_left` is the left thumb.
 
-3. 角度单位：度（°）。
+Angles are in degrees. A positive value opens the finger, moving it away from the phone. A negative value closes it, moving it toward the phone.
 
-4. 修改参数后，需要点击 Parametric Update（或按键盘快捷键F7）手动更新模型。
+After an edit, click Parametric Update or press F7. The model does not rebuild by itself.
 
-## 四、横屏握持（游戏模式）与通用可调手部模型
+![Figure 18 — The Parametric Update prompt after a parameter edit](images/18.webp)
 
-二者的图例可查阅 表1 中的 Generic 和 Landscape Grip 类别。
+![Figure 19 — With thumb_left at 30, the thumb lifts away from the phone](images/19.webp)
 
-通用可调手部模型（Generic）：
+## Landscape grip and the generic model
 
-- 可通过部件库或宏路径 Macros -> Bio Extension 4.x -> Hand Phantom 调用（适用于 Bio Extension 4.3+ 版本）。
-- 按 CTIA OTA 测试规范尺寸创建，可通过参数列表（Parameter List）调整。
+Both handle situations the fixed poses do not. Table 1 lists them under Landscape Grip and Generic.
 
-横屏握持手部模型（Landscape Grip）：
+Generic:
 
-- 在宏对话框中作为自动握持类型提供；
-- 左手横屏 WCS 定位示例见部件库中的 Dummy Phone 72mm 工程；
-- 右手横屏握持的 WCS 定位与纵向握持（portrait orientation）相同。双手握持可以通过镜像复制实现。
+- Available from the component library or from Macros > Bio Extension 4.x > Hand Phantom, in Bio Extension 4.3 and later.
+- Built to the CTIA OTA dimensions. Every angle is adjustable in Parameter List.
 
-## 总结
+Landscape Grip:
 
-- CTIA 手部模型可使用 Marco 脚本和 Bio-Model 导入向导两种方式添加，并支持多种实现效果。
-- 模型分为静态和自动握持两种类别，自动握持模型的姿态可以按需调整。
-- 可以通过CST案例库中的Dummy Phone 72mm工程文件进行实际操作，直观查看不同类别手部模型的区别。
+- Offered as an auto-grip type in the macro dialog.
+- The Dummy Phone 72mm project contains a left-hand landscape WCS example.
+- For the right hand in landscape, use the same WCS as the portrait orientation.
+
+A two-handed grip is a mirrored copy of the single-hand model.
+
+![Figure 20 — Running the Hand Phantom macro](images/20.webp)
+
+![Figure 21 — Choosing Landscape Grip and the left hand](images/21.webp)
+
+![Figure 22 — Left-hand landscape grip](images/22.webp)
+
+![Figure 23 — Right-hand landscape grip](images/23.webp)
+
+![Figure 24 — Two-handed landscape grip, produced by mirroring](images/24.webp)
+
+## Summary
+
+- CTIA hand phantoms can be added through the Bio Model import wizard or through the Bio Extension macro. Both reach the same Import Hand Phantom dialog.
+- Static models import with fixed fingers. Posable models expose one angle parameter per finger, which you can edit in Parameter List.
+- The Dummy Phone 72mm project is the quickest way to see the difference. It already has the WCS and a phone to grip.
+
+---
+
+{{< zsxq-cta bullets="Complete case walkthroughs with the model files I used|Step-by-step material and mesh setup for realistic biological models|The exact parameters that made the result converge|Ready-to-run project files, so you can skip the setup phase" >}}

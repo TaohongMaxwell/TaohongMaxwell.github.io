@@ -1,89 +1,126 @@
 ---
 date: 2025-07-30
 draft: false
-title: "CST生物电磁仿真：替换部分Voxel模型组织或器官"
+title: "Bio-EM Simulation in CST, Part 2: Replacing Organs or Tissues in a Voxel Model"
+cover:
+  image: "images/11.webp"
+  alt: "Organ-level view of a voxel human body model"
+  caption: ""
+  relative: true
+  hidden: false
 categories:
   - EM Simulation
 tags:
   - CST
-  - 生物电磁
-  - MRI
-  - 临床仿真
-  - Maxwell
-  - 工业仿真
-summary: CST 生物电磁仿真中定制 Voxel 人体模型的工程方法——介绍如何用自制体素模型替代官方加密模型，处理"局部组织/器官替换"这类常见临床仿真需求。
+  - Voxel Model
+  - Bio-EM
+  - Clinical Simulation
+  - Poser
+summary: "How to replace part of an encrypted CST human body model with a custom voxel model: Overwrite CAD shape and History List priorities make a lesion override the host tissue, and Cutting Plane and Transform put it in place."
 ---
-> 原文首发于我的微信公众号 **TaohongMaxwell**：[查看原文](https://mp.weixin.qq.com/s/j_xgAKlTpOmaosZ0JVZehg)
 
-## 前言
+> Originally published in Chinese on my WeChat public account **TaohongMaxwell**:
+> [read the Chinese original](https://mp.weixin.qq.com/s/j_xgAKlTpOmaosZ0JVZehg)
 
-CST Studio Suite® 包含多个高精度人体模型，且支持通过生物热方程中的动态参数（如血液灌注率、代谢率、热对流系数）调控人体温度分布，反映人体生理调节机制的动态过程，能够高效地完成人体模型相关的仿真工作。
+## Introduction
 
-在生命科学领域的仿真中，尤其是涉及人体局部组织或器官病变的仿真工程中，需要一种快速、便捷地修改人体模型参数的方法，以满足快速调整人体模型的需求。CST Studio Suite 中的绝大多数人体模型是达索系统和第三方组织授权使用的，模型为加密状态，相关知识产权受法律保护，无法直接修改。
+CST Studio Suite includes several high-resolution human body models. The bioheat equation adds dynamic parameters such as blood perfusion rate, metabolic rate and thermal convection coefficient, so the model can reproduce how the body regulates its temperature.
 
-为了实现定制人体模型的需求，同时避免潜在的侵权行为，用户可以使用自制的体素模型代替现有人体模型中的部分组织或器官，可通过手动引入病变区域，间接修改高精度人体模型部分区域的参数。
-## 方案简介
+Most of those body models are licensed from Dassault Systèmes and third parties. They are encrypted and protected by IP law, so you cannot edit the geometry directly. Clinical work often needs a small change: a lesion, a different fat fraction, a resized organ.
 
-## 操作思路
+A custom voxel model gives you a way around the lock without touching the licensed geometry. Import it over the region you want to change and use component priority to make it win.
 
-- 用户手动制作病变区域的体素模型（Voxel data）, 并导入到 CST 工作环境中，在 CST 内置的人体模型上覆盖部分区域。 手动制作体素模型的方法可以参考 这篇文章 。
+## Approach
 
-- 在CST中，优先级高的模型组件将覆盖优先级低的模型组件，因此可以通过重复导入体素模型，控制 Overwrite CAD shape 选项的勾选与否，修改重叠区域的优先级，实现病变区域体素模型覆盖原有的人体模型。
+### The idea
 
-## 实现效果
+A lesion model is a voxel model: a `.vox` info file, a material list and a material property file. Import it into the project and let it overlap the host body model.
 
-使用自制体素模型部分代替现有的人体模型，可以实现以下效果：
+Two CST rules make the replacement work:
 
-- 间接修改人体模型属性，如脂肪比例、内部器官大小等。
+- A component with higher priority overwrites a component with lower priority in the overlap.
+- The Import Bio Model dialog controls whether the imported voxel data overwrites the existing CAD shape.
 
-- 将现有的人体模型中的部分组织/器官替换为处理过的人体模型（如用肺癌模型代替健康肺）。
+Import the human body model with Overwrite CAD shape off. Import the lesion with the option on. The voxel data lands on top of the host in the overlap. Repeat the import to add more regions, and raise the priority in the History List when the order matters.
 
-## 操作流程
+### What the replacement can do
 
-## 一、导入人体模型（以Hugo为例）
+- Change material properties in a local region: fat fraction, organ size, tissue parameters.
+- Replace a tissue or organ with a processed model: a lung cancer model in place of a healthy lung.
 
-1. 新建一个空的工程，导入人体模型；
+## Workflow
 
-2. 以导入 Hugo 模型为例，在 Import Bio Model 对话框中，可以调整导入模型的区域，并取消勾选 Overwrite CAD shape 选项；
+### 1. Import the human body model
 
-3. 点击 OK 完成人体模型导入，并在 History List 中查看该人体模型的优先级为 -1。
+1. Start a new, empty project and import the human body model.
+2. In the Import Bio Model dialog, adjust the import region and clear Overwrite CAD shape.
+3. Click OK. Open the History List: the human body model has priority -1.
 
-## 二、导入替代模型（以肺癌模型为例）
+![Figure 1 — Import/Export > Bio Models...](images/01.webp)
 
-1. 关闭所有弹窗，重新打开 Import Bio Model 对话框；
+![Figure 2 — The Import Bio Model dialog with Overwrite CAD shape cleared](images/02.webp)
 
-2. 依次点击：Others -(Current Directory) - OK，并在 Voxel Model Selection 对话框中选择提前制作好的体素模型文件，并选择打开；
+![Figure 3 — History List: the human body model block has priority -1](images/03.webp)
 
-3. 在 Import Bio Model 对话框中预览导入的体素模型，并确保勾选 Overwrite CAD shape 选项，点击 OK；
+**If the body needs a pose.** The screenshots use the Static import option. For a non-default posture, choose PoserGUI instead and set the pose in CST Poser. Save the pose to a `.pose` file through the Save Pose option in the Pose menu before you import the replacement, and keep that file outside the project. The saved `.pose` file is what you can load in the next project.
 
-4. 可根据工程需要，决定是否替换原有人体模型的材料参数；（建议替代模型中的材料名称与原有人体模型的材料名称区别开来，避免材料重名被替代）；
+### 2. Import the replacement model
 
-5. 在 History List 中查看替代模型的优先级为 0。
+1. Close any open dialogs and open Import Bio Model again.
+2. Click Other..., select `<Current Directory>` and click OK. In Voxel Model Selection, select the voxel file.
+3. Check the preview. Make sure Overwrite CAD shape is ticked. Click OK.
+4. Decide whether to replace the material parameters of the host model.
+5. Open the History List: the replacement has priority 0.
 
-## 三、将替代模型定位到目标位置
+![Figure 4 — Import/Export > Bio Models...](images/04.webp)
 
-这部分可根据具体场景操作，本案例中的操作方法仅作为参考。
+![Figure 5 — The Import Bio Model dialog for a custom voxel model](images/05.webp)
 
-1. 激活 Cutting Plane 选项，查看模型的切面；
+![Figure 6 — Selecting the voxel file in Voxel Model Selection](images/06.webp)
 
-2. 选中肺癌模型，激活 Transform 选项（快捷键 Ctrl+T），将肺癌模型移动到肺部；
+![Figure 7 — Overwrite CAD shape ticked before the import](images/07.webp)
 
-3. 可激活 Wire Frame 选项，查看肺癌模型在 Hugo 肺部的位置。
+![Figure 8 — The replacement material list uses distinct names: Fat2, Bones2, Skin2, Muscle2, Blood2](images/08.webp)
 
-## 四、导入多个替代模型
+![Figure 9 — When a material name already exists, CST asks whether to replace it](images/09.webp)
 
-如果导入单个替代的体素模型文件，依旧无法满足仿真需求，可以考虑按照上述步骤重复导入多个替代模型。
+![Figure 10 — History List: the replacement block has priority 0](images/10.webp)
 
-1. 按照"导入替代模型"的方法，重复导入另一个体素模型文件，并勾选 Overwrite CAD shape 选项；
+**Material names matter.** If a material in the replacement has the same name as a material in the host, CST asks whether to replace it. Answer Yes and the host material changes everywhere, not just under the lesion. Rename the replacement materials, as in Figure 8, before the import. That keeps the two material sets separate.
 
-2. 在 History List 中查看替代模型的优先级依旧为 0，可按需决定是否需要修改更高的优先级：
+### 3. Position the replacement
 
-a. 如果本次导入的替代模型，与上一次导入的替代模型未重叠，可以考虑保留其优先级为 0；
+The example moves a lung cancer model into the lungs. Treat the moves as a reference; the exact moves depend on your anatomy.
 
-b. 如果替代模型可能重叠，或是对模型的层级有要求，可以在 History List 中将优先级直接修改为 1。
+1. Turn on Cutting Plane to see a section through the body.
+2. Select the replacement model, turn on Transform (Ctrl+T), and move it into the lung.
+3. Turn on Wire Frame to check the position inside the body.
 
-## 总结
+![Figure 11 — Cutting Plane view through the body](images/11.webp)
 
-- 在CST中，优先级高的组件将覆盖优先级低的组件，通过重复导入体素模型，通过 Overwrite CAD shape 选项和历史树中的参数，控制重叠区域的优先级，实现"病变区域"覆盖原有的人体模型。
+![Figure 12 — Transform Selected Object with the replacement selected](images/12.webp)
 
-- 在导入替代模型之前，建议将替代模型中的材料名称与原有人体模型的材料名称区别开来，避免材料重名。
+![Figure 13 — Wire Frame view of the replacement inside the lung region](images/13.webp)
+
+### 4. Import more than one replacement
+
+One voxel model may not cover everything. Repeat the import for each additional region.
+
+1. Import the next voxel file with Overwrite CAD shape ticked.
+2. Check the History List. The new block also starts at priority 0. Then decide:
+   - No overlap with the first replacement: leave it at 0.
+   - Overlap, or a required hierarchy: edit the priority to 1 in the History List.
+
+![Figure 14 — Overwrite CAD shape ticked for the second replacement](images/14.webp)
+
+![Figure 15 — History List: the second block has priority 0; edit it to 1 when the regions overlap](images/15.webp)
+
+## Summary
+
+- CST resolves overlaps by priority: higher-priority components overwrite lower-priority ones. Overwrite CAD shape plus the History List priority is what lets a custom voxel model sit on top of a licensed body model.
+- Keep material names distinct between the host and the replacement. A collision triggers a replace prompt and can change the host material everywhere.
+- The replacement only needs to cover the region you want to change, not the whole body.
+
+---
+
+{{< zsxq-cta bullets="Complete case walkthroughs with the model files I used|Step-by-step material and mesh setup for realistic biological models|The exact parameters that made the result converge|Ready-to-run project files, so you can skip the setup phase" >}}

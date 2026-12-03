@@ -1,0 +1,28 @@
+{{- /*
+  zsxq-cta — 知识星球引流块
+
+  用法：
+    {{< zsxq-cta >}}
+    {{< zsxq-cta bullets="第一条|第二条|第三条|第四条" >}}
+
+  bullets 用 | 分隔，4 条为宜；内容必须与本篇文章相关（见 .claude/multi-agents/00-英译规范.md 第九节）。
+  二维码图片固定为 /qrcode/zsxq-website.png —— 换图只需替换该文件，全站同步生效。
+*/ -}}
+{{- $bullets := default (slice) (split (default "" (.Get "bullets")) "|") -}}
+<div class="zsxq-cta">
+  <h3>Go deeper with the full library</h3>
+  <p>This post is the condensed version. The knowledge base has the rest:</p>
+  {{- if $bullets }}
+  <ul>
+    {{- range $bullets }}
+    {{- if trim . " " }}
+    <li>{{ . | safeHTML }}</li>
+    {{- end }}
+    {{- end }}
+  </ul>
+  {{- end }}
+  <p><strong>Join 知识星球 &middot; TaohongMaxwell via the website channel — scan the QR code to get the invite.</strong></p>
+  <p class="zsxq-cta-qr">
+    <img src="/qrcode/zsxq-website.png" alt="QR code to join the TaohongMaxwell knowledge base (知识星球) via the website channel" width="420">
+  </p>
+</div>

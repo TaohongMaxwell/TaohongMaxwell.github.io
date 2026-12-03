@@ -1,59 +1,51 @@
 ---
 date: 2024-05-24
 draft: false
-title: "CST_with_Python（二）：控制 CST 建模"
+title: "Automating CST with Python, Part 2: Driving the Model from Python"
+cover:
+  image: "images/03.webp"
+  alt: "The T-Splitter waveguide model in CST Microwave Studio"
+  caption: ""
+  relative: true
+  hidden: false
 categories:
   - EM Simulation
 tags:
   - CST
   - Python
-  - 仿真建模
-  - 自动化
-  - CST_Python_Libraries
-  - Jupyter
-summary: "本文是CST与Python自动化系列的第二篇文章，详细介绍如何使用Jupyter Notebook连接CST Studio Suite，通过Python脚本控制CST创建电磁仿真模型，涵盖调用CST、创建项目、建立模型、设置参数等完整流程。"
+  - Simulation Automation
+  - Modeling
+summary: "How to build the T-Splitter waveguide model in CST from Python: why the geometry goes in as a VBA string, how add_to_history writes the whole block into the History List, and what the offset parameter does."
 ---
-> 原文首发于我的微信公众号 **TaohongMaxwell**：[查看原文](https://mp.weixin.qq.com/s/ZC-kygjtYpESvqghiPLRDA)
 
-## 前言
+> Originally published in Chinese on my WeChat public account **TaohongMaxwell**:
+> [read the Chinese original](https://mp.weixin.qq.com/s?__biz=MzI4MTkwNzk4Mw==&mid=2247485128&idx=1&sn=fd13c1aad486774ae6507020568eb768)
 
-在工程设计、求解计算的过程中，往往存在大量重复性的工作，这些工作不仅耗时耗力，而且容易出错。为了提高工作效率，减少人为错误，我们希望这些重复性工作能够被计算机自动完成，从而让工程师从繁重的重复性劳动中解放出来，将更多的精力投入到创造性的工作中。
+## Background
 
-CST Studio Suite® 提供了 Python 编程接口，也提供了在 Python 环境中执行 VB 脚本的接口。并且，在 CST Studio Suite 2024 中，CST Python Libraries 的特性得到了更新。
+A waveguide model in the GUI is a sequence of clicks. Brick, pick face, align WCS, brick, port, boundary, material, boolean add, cylinder. The sequence is long enough that repeating it by hand for every variant invites mistakes, and the model that comes out is hard to compare against the last one.
 
-现在，我们将使用 Jupyter Notebook 连接到 CST Studio Suite，通过一个演示案例，完成脚本控制建立模型、查看结果等工作，并在 Python 中进行更多自动化任务。
+CST supports Python and VBA, and Python can call wrapped VBA commands. The full scripting surface stays available from Python, including the parts that have no native Python method yet.
 
-文章共分为5个部分，分别介绍以下内容：
+The approach in this walkthrough is a VBA string. The whole model, from the frequency range and the field monitor to the ports and the probe cylinder, is written as one command list. Python hands that list to the History List with `add_to_history`.
 
-搭建 Python 环境
+The detour has a reason. Commands sent through the Python interface do not all become part of the project, and a later update to the history list would skip them. A VBA block stored in the History List is part of the model. The project can rebuild itself from its own history, without the Python session that created it.
 
-控制 CST 建模
+## Before you start
 
-仿真并绘制结果
+The script needs a Python environment that can `import cst`, and a CST project you can write to. If you kept the notebook and the project from the environment setup, open both and continue from the first cell below.
 
-仿真优化
+If you no longer have that project, the cells below rebuild the starting point.
 
-外部后处理
+### Open the test notebook and load the libraries
 
-本期为第 2 篇文章，详细介绍如何使用 Python 控制 CST 创建仿真模型。
-
-## 准备工作
-
-在 上一篇文章 中，我们分享了如何搭建 Python 测试环境的流程。本次案例基于上一篇文章的模型操作。
-
-如果您保留了上次搭建环境时候的 Jupyter Notebook 工程和 CST 工程，可以在关联文件后基于该模型继续操作。
-
-如果您未保留上一次的 CST 工程，可以按照以下步骤操作：
-
-## 打开测试案例并检查对应的库
-
-在 cmd 中输入以下内容（注意全是小写）即可进入控制台。
+In cmd, all lowercase:
 
 ```bash
 jupyter notebook
 ```
 
-打开测试案例，运行有以下代码，加载必要的库。如果有报错提示缺少库，使用 pip 安装缺少的库，直到无报错出现。
+Open the test notebook and run the general imports. If a module is missing, install it with `pip` and rerun until the cell passes.
 
 ```python
 import time
@@ -66,7 +58,7 @@ tmp = tempfile.gettempdir()
 %matplotlib notebook
 ```
 
-运行下面的代码，加载 CST Python 库。
+Then load the CST Python Libraries:
 
 ```python
 # cst related imports
@@ -74,81 +66,71 @@ import cst
 import cst.interface
 import cst.results
 
-print(cst.__file__)
+print(cst.__file__) 
 # should print '<PATH_TO_CST_AMD64>\python_cst_libraries\cst\__init__.py'
 ```
 
-如果成功执行该命令，该单元格的输出将打印库的路径。
+If the cell prints the library path, the interpreter can see CST.
 
-## 调用 CST 并创建项目
+### Start CST and create the project
 
-现在，让我们调用 CST Design Environment，开始初始化连接。
+Open the connection:
 
 ```python
 project = cst.interface.DesignEnvironment()
 ```
 
-执行该代码，打开 CST Design Environment，会出现提示“静态/脚本模式已激活，弹出窗口已被阻止”弹窗，点击“Swich to Interactive Mode”切换到交互模式即可。
-
-运行下面的代码，创建一个空的 CST Microwave Studio 项目。
+CST opens in Quiet/Scripting mode; click `Switch to Interactive Mode` in the dialog. Then create and activate an empty CST Microwave Studio project:
 
 ```python
 mws_project = project.new_mws()
 ```
 
-运行下面的代码，激活当前项目的窗口。
-
 ```python
 mws_project.activate()
 ```
 
-将项目保存在当前用户的 TEMP 文件夹中，即 C:\Users\<Users>\AppData\Local\Temp 路径。
+Save it to the current user's `TEMP` folder, `C:\Users\<Users>\AppData\Local\Temp`:
 
 ```python
-mws_project.save(tmp+ "\CST_TEST.cst" )
+mws_project.save(tmp+"\CST_TEST.cst")
 ```
 
-如果提示“文件已存在”，说明此前已经保存过该文件到该目录，没有赋予文件操作相关的命令，无法覆盖保存。
+If the save reports that the file already exists, an earlier run left a file there. Rename the project, delete the old file, or save somewhere else.
 
-可以修改拟保存的项目名称，也可以在文件管理器中访问该路径删除原有文件。
+![The file already exists message when saving the project](images/01.webp)
 
-此外，用户也可以根据自己的需求，将项目文件保存到指定的位置。
+### Create the offset parameter
 
-## 创建 offset 参数
-
-在模型中创建一个名为 offset 的参数。
+Create the parameter that will move the probe:
 
 ```python
-mws_project.model3d.StoreDoubleParameter( "offset" , 3 )
+mws_project.model3d.StoreDoubleParameter("offset",3)
 ```
 
-请检查该参数在项目参数列表中是否可见。
+Check the Parameter List in the project.
 
-## 建模
+![The offset parameter in the CST Parameter List](images/02.webp)
 
-CST 支持 Python 与 VBA，并通过在 Python 调用封装的 VBA 命令，以获得完整的脚本功能。
+## Modeling
 
-在这里，我们先使用 VBA 定义模型，随后使用 Python 命令 add_to_history 将之前定义的建模命令添加到 History List 中，以完成建模操作。
+### The model
 
-## 模型介绍
+The demo model is a T-Splitter waveguide. In this model, the metal cylinder in the middle of the T-junction is called the probe. It couples energy from the main waveguide into the branch, and from the branch back into the main guide.
 
-选用一个 T 型波导进行建模演示。在 T 形波导结构中，中间的金属结构通常被称为“探针”，它的作用主要是将能量从主波导耦合到分支波导，或者从分支波导耦合到主波导。
+Moving the probe changes the field distribution inside the guide. The `offset` parameter sets that position: the cylinder definition ends up with `Xcenter "-10+offset"`. The same parameter comes back in the optimization step later.
 
-改变探针的位置，能够改变波导内部的场分布。前面设置的 offset 参数的作用就是修改探针的位置。这个参数在建模和优化的过程中会用到。
+![The T-Splitter waveguide model in the CST 3D view](images/03.webp)
 
-我们尝试使用命令来进行建模操作。
+### Define the commands in VBA
 
-## 使用 VBA 定义命令
+In the current interface, not every VBA command has a native Python equivalent. Wrapping the VBA in a Python call keeps the whole command set reachable and keeps the sequence in one place.
 
-在该操作的中间步骤中，并非所有的 VBA 命令都有对应的本地 Python 命令。
+The next two cells build the command string. The first sets the frequency range, the field monitor and the solver. The second creates the geometry, the ports, the boundary conditions, the background material and the probe.
 
-不过，为了保证操作的连续性，通过在 Python 中调用封装的 VBA 命令，仍然可以获得完整的脚本功能控制 CST。
+#### Solver settings
 
-接下来将通过 VBA 代码来定义一些命令。
-
-## 设置求解器参数
-
-设置仿真频率为 8-10 GHz，并设置一个 9GHz 场监视器，求解器选用 T 求解器。
+Frequency range 8 to 10 GHz, a field monitor at 9 GHz, the time domain solver (T-Solver).
 
 ```python
 Full_History = """
@@ -159,13 +141,13 @@ Solver.FrequencyRange 8, 10
 Full_History = Full_History + """
 'Define Monitor
 With Monitor
-.Reset
-.Name "e-field (f=9)"
-.Dimension "Volume"
-.Domain "Frequency"
-.FieldType "Efield"
-.Frequency 9
-.Create
+     .Reset
+     .Name "e-field (f=9)"
+     .Dimension "Volume"
+     .Domain "Frequency"
+     .FieldType "Efield"
+     .Frequency 9
+     .Create
 End With
 """
 
@@ -173,254 +155,262 @@ Full_History = Full_History + """
 'Define Solver
 ChangeSolverType "HF Time Domain"
 With Solver
-.CalculationType "TD-S"
-.StimulationPort "1"
-.StimulationMode "1"
-.MeshAdaption False
-.CalculateModesOnly False
-.SParaSymmetry False
-.StoreTDResultsInCache False
-.FullDeembedding False
-.UseDistributedComputing False
+     .CalculationType "TD-S"
+     .StimulationPort "1"
+     .StimulationMode "1"
+     .MeshAdaption False
+     .CalculateModesOnly False
+     .SParaSymmetry False
+     .StoreTDResultsInCache False
+     .FullDeembedding False
+     .UseDistributedComputing False
 End With
 """
 ```
 
-## 创建 T 型波导模型
+#### Build the T-Splitter waveguide
 
 ```python
 Full_History = Full_History + """
 'Define Units
 With Units
-.Geometry "mm"
-.Frequency "ghz"
-.Time "ns"
-End With
+     .Geometry "mm" 
+     .Frequency "ghz" 
+     .Time "ns" 
+End With 
 
 '  set workplane properties
 
 With WCS
-.SetWorkplaneSize "50"
-.SetWorkplaneRaster "10"
-.SetWorkplaneSnap "TRUE"
-.SetWorkplaneSnapRaster "5"
+     .SetWorkplaneSize "50" 
+     .SetWorkplaneRaster "10"
+     .SetWorkplaneSnap "TRUE" 
+     .SetWorkplaneSnapRaster "5"
 End With
 
 '  new component: component1
-Component.New "component1"
+Component.New "component1" 
 
 '  define brick: component1:solid1
 With Brick
-.Reset
-.Name "solid1"
-.Component "component1"
-.Material "Vacuum"
-.Xrange "-10", "10"
-.Yrange "0", "10"
-.Zrange "0", "40"
-.Create
+     .Reset 
+     .Name "solid1" 
+     .Component "component1" 
+     .Material "Vacuum" 
+     .Xrange "-10", "10" 
+     .Yrange "0", "10" 
+     .Zrange "0", "40" 
+     .Create
 End With
 
 '  pick face
-Pick.PickFaceFromId "component1:solid1", "6"
+Pick.PickFaceFromId "component1:solid1", "6" 
 
 '  align wcs with face
-WCS.AlignWCSWithSelectedFace
-Pick.PickCenterpointFromId "component1:solid1", "6"
-WCS.AlignWCSWithSelectedPoint
+WCS.AlignWCSWithSelectedFace 
+Pick.PickCenterpointFromId "component1:solid1", "6" 
+WCS.AlignWCSWithSelectedPoint 
 
 '  define brick: component1:solid2
 With Brick
-.Reset
-.Name "solid2"
-.Component "component1"
-.Material "Vacuum"
-.Xrange "-5", "5"
-.Yrange "-10", "10"
-.Zrange "0", "20"
-.Create
+     .Reset 
+     .Name "solid2" 
+     .Component "component1" 
+     .Material "Vacuum" 
+     .Xrange "-5", "5" 
+     .Yrange "-10", "10" 
+     .Zrange "0", "20" 
+     .Create
 End With
 
 '  pick face
-Pick.PickFaceFromId "component1:solid2", "1"
+Pick.PickFaceFromId "component1:solid2", "1" 
 
 '  define port: 1
-With Port
-.Reset
-.PortNumber "1"
-.NumberOfModes "1"
-.AdjustPolarization False
-.PolarizationAngle "0.0"
-.ReferencePlaneDistance "0"
-.TextSize "50"
-.Coordinates "Picks"
-.Orientation "xmax"
-.PortOnBound "True"
-.ClipPickedPortToBound "False"
-.Xrange "30", "30"
-.Yrange "0", "10"
-.Zrange "10", "30"
-.Create
-End With
+With Port 
+     .Reset 
+     .PortNumber "1" 
+     .NumberOfModes "1" 
+     .AdjustPolarization False 
+     .PolarizationAngle "0.0" 
+     .ReferencePlaneDistance "0" 
+     .TextSize "50" 
+     .Coordinates "Picks" 
+     .Orientation "xmax" 
+     .PortOnBound "True" 
+     .ClipPickedPortToBound "False" 
+     .Xrange "30", "30" 
+     .Yrange "0", "10" 
+     .Zrange "10", "30" 
+     .Create 
+End With 
 
 '  pick face
-Pick.PickFaceFromId "component1:solid1", "1"
+Pick.PickFaceFromId "component1:solid1", "1" 
 
 '  define port: 2
-With Port
-.Reset
-.PortNumber "2"
-.NumberOfModes "1"
-.AdjustPolarization False
-.PolarizationAngle "0.0"
-.ReferencePlaneDistance "0"
-.TextSize "50"
-.Coordinates "Picks"
-.Orientation "zmax"
-.PortOnBound "True"
-.ClipPickedPortToBound "False"
-.Xrange "-10", "10"
-.Yrange "0", "10"
-.Zrange "40", "40"
-.Create
-End With
+With Port 
+     .Reset 
+     .PortNumber "2" 
+     .NumberOfModes "1" 
+     .AdjustPolarization False 
+     .PolarizationAngle "0.0" 
+     .ReferencePlaneDistance "0" 
+     .TextSize "50" 
+     .Coordinates "Picks" 
+     .Orientation "zmax" 
+     .PortOnBound "True" 
+     .ClipPickedPortToBound "False" 
+     .Xrange "-10", "10" 
+     .Yrange "0", "10" 
+     .Zrange "40", "40" 
+     .Create 
+End With 
 
 '  pick face
-Pick.PickFaceFromId "component1:solid1", "2"
+Pick.PickFaceFromId "component1:solid1", "2" 
 
 '  define port: 3
-With Port
-.Reset
-.PortNumber "3"
-.NumberOfModes "1"
-.AdjustPolarization False
-.PolarizationAngle "0.0"
-.ReferencePlaneDistance "0"
-.TextSize "50"
-.Coordinates "Picks"
-.Orientation "zmin"
-.PortOnBound "True"
-.ClipPickedPortToBound "False"
-.Xrange "-10", "10"
-.Yrange "0", "10"
-.Zrange "0", "0"
-.Create
-End With
+With Port 
+     .Reset 
+     .PortNumber "3" 
+     .NumberOfModes "1" 
+     .AdjustPolarization False 
+     .PolarizationAngle "0.0" 
+     .ReferencePlaneDistance "0" 
+     .TextSize "50" 
+     .Coordinates "Picks" 
+     .Orientation "zmin" 
+     .PortOnBound "True" 
+     .ClipPickedPortToBound "False" 
+     .Xrange "-10", "10" 
+     .Yrange "0", "10" 
+     .Zrange "0", "0" 
+     .Create 
+End With 
 
 '  define boundaries
 With Boundary
-.Xmin "electric"
-.Xmax "electric"
-.Ymin "electric"
-.Ymax "electric"
-.Zmin "electric"
-.Zmax "electric"
-.Xsymmetry "none"
-.Ysymmetry "electric"
-.Zsymmetry "none"
+     .Xmin "electric" 
+     .Xmax "electric" 
+     .Ymin "electric" 
+     .Ymax "electric" 
+     .Zmin "electric" 
+     .Zmax "electric" 
+     .Xsymmetry "none" 
+     .Ysymmetry "electric" 
+     .Zsymmetry "none" 
 End With
 
 '  define background
-With Background
-.ResetBackground
-.XminSpace "0.0"
-.XmaxSpace "0.0"
-.YminSpace "0.0"
-.YmaxSpace "0.0"
-.ZminSpace "0.0"
-.ZmaxSpace "0.0"
-.ApplyInAllDirections "False"
-End With
+With Background 
+     .ResetBackground 
+     .XminSpace "0.0" 
+     .XmaxSpace "0.0" 
+     .YminSpace "0.0" 
+     .YmaxSpace "0.0" 
+     .ZminSpace "0.0" 
+     .ZmaxSpace "0.0" 
+     .ApplyInAllDirections "False" 
+End With 
 
-With Material
-.Reset
-.FrqType "all"
-.Type "Pec"
-.MaterialUnit "Frequency", "Hz"
-.MaterialUnit "Geometry", "m"
-.MaterialUnit "Time", "s"
-.MaterialUnit "Temperature", "Kelvin"
-.Epsilon "1.0"
-.Mu "1.0"
-.ReferenceCoordSystem "Global"
-.CoordSystemType "Cartesian"
-.NLAnisotropy "False"
-.NLAStackingFactor "1"
-.NLADirectionX "1"
-.NLADirectionY "0"
-.NLADirectionZ "0"
-.Rho "0.0"
-.ThermalType "Normal"
-.ThermalConductivity "0.0"
-.SpecificHeat "0.0", "J/K/kg"
-.MetabolicRate "0"
-.BloodFlow "0"
-.VoxelConvection "0"
-.MechanicsType "Unused"
-.Colour "0.6", "0.6", "0.6"
-.Wireframe "False"
-.Reflection "False"
-.Allowoutline "True"
-.Transparentoutline "False"
-.Transparency "0"
-.ChangeBackgroundMaterial
-End With
+With Material 
+     .Reset 
+     .FrqType "all"
+     .Type "Pec"
+     .MaterialUnit "Frequency", "Hz"
+     .MaterialUnit "Geometry", "m"
+     .MaterialUnit "Time", "s"
+     .MaterialUnit "Temperature", "Kelvin"
+     .Epsilon "1.0"
+     .Mu "1.0"
+     .ReferenceCoordSystem "Global"
+     .CoordSystemType "Cartesian"
+     .NLAnisotropy "False"
+     .NLAStackingFactor "1"
+     .NLADirectionX "1"
+     .NLADirectionY "0"
+     .NLADirectionZ "0"
+     .Rho "0.0"
+     .ThermalType "Normal"
+     .ThermalConductivity "0.0"
+     .SpecificHeat "0.0", "J/K/kg"
+     .MetabolicRate "0"
+     .BloodFlow "0"
+     .VoxelConvection "0"
+     .MechanicsType "Unused"
+     .Colour "0.6", "0.6", "0.6" 
+     .Wireframe "False" 
+     .Reflection "False" 
+     .Allowoutline "True" 
+     .Transparentoutline "False" 
+     .Transparency "0" 
+     .ChangeBackgroundMaterial
+End With 
 
 '  activate global coordinates
 WCS.ActivateWCS "global"
 
 '  boolean add shapes: component1:solid1, component1:solid2
-Solid.Add "component1:solid1", "component1:solid2"
+Solid.Add "component1:solid1", "component1:solid2" 
 
 '  pick face
-Pick.PickFaceFromId "component1:solid1", "11"
+Pick.PickFaceFromId "component1:solid1", "11" 
 
 '  align wcs with face
-WCS.AlignWCSWithSelectedFace
-Pick.PickCenterpointFromId "component1:solid1", "11"
-WCS.AlignWCSWithSelectedPoint
+WCS.AlignWCSWithSelectedFace 
+Pick.PickCenterpointFromId "component1:solid1", "11" 
+WCS.AlignWCSWithSelectedPoint 
 
 '  store picked point: 1
-Pick.NextPickToDatabase "1"
+Pick.NextPickToDatabase "1" 
 Pick.PickEndpointFromId "component1:solid1", "9"
 
+
 '  define cylinder: component1:solid2
-With Cylinder
-.Reset
-.Name "solid2"
-.Component "component1"
-.Material "PEC"
-.OuterRadius "1"
-.InnerRadius "0"
-.Axis "z"
-.Zrange "zp(1)", "0"
-.Xcenter "-10+offset"
-.Ycenter "0"
-.Segments "0"
-.Create
-End With
+With Cylinder 
+     .Reset 
+     .Name "solid2" 
+     .Component "component1" 
+     .Material "PEC" 
+     .OuterRadius "1" 
+     .InnerRadius "0" 
+     .Axis "z" 
+     .Zrange "zp(1)", "0" 
+     .Xcenter "-10+offset"
+     .Ycenter "0" 
+     .Segments "0" 
+     .Create 
+End With 
 
 '  activate global coordinates
 WCS.ActivateWCS "global"
 """
 ```
 
-## 将建模命令添加到 History List
+### Add the commands to the History List
 
-随后，我们向 CST 发送建模命令。
-
-注意，这次我们使用的是 Python 命令 add_to_history 。这将执行我们之前定义的命令字符串，并将这些命令添加到 History List 中。
+Send the string to CST:
 
 ```python
-mws_project.model3d.add_to_history ( "My_Splitter" , Full_History)
+mws_project.model3d.add_to_history ("My_Splitter" , Full_History)
 ```
 
-检查几何体是否在界面中可见，并检查求解器和频率设置。
+`add_to_history` runs the commands and records the block as one named entry, `My_Splitter`, in the History List.
 
-至此，已经完成建模、设置场监视器和求解器的步骤。
+![The T-Splitter waveguide model after add_to_history](images/04.webp)
 
-## 总结
+Check that the geometry is visible, then check the solver and the frequency range.
 
-CST 支持 Python 与 VBA，并通过在 Python 调用封装的 VBA 命令，获得完整的脚本功能。
+![Frequency Range Settings showing 8 to 10 GHz](images/05.webp)
 
-先使用 VBA 定义模型，随后使用 Python 命令 add_to_history 将之前定义的建模等命令添加到 History List 中，以完成建模操作。
+The model, the field monitor and the solver are now set.
+
+## Summary
+
+- CST supports Python and VBA, and Python can call wrapped VBA commands, so the full scripting surface stays available.
+- Define the model as a VBA string and send it to the History List with `add_to_history`. The model then rebuilds from its own history instead of depending on the Python session that created it.
+
+---
+
+{{< zsxq-cta bullets="Working Python scripts for every step of the CST workflow|The parameter sweep and optimization recipes I actually use|Error messages I have hit, and what each one really meant|The full project files, so you can run them instead of rebuilding them" >}}

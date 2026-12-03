@@ -1,107 +1,149 @@
 ---
 date: 2025-07-29
 draft: false
-title: "CST生物电磁仿真：手动创建通用Voxel模型"
+title: "Bio-EM Simulation in CST, Part 1: Building a Generic Voxel Model by Hand"
+cover:
+  image: "images/03.webp"
+  alt: "Voxel grid laid out as numbered cells"
+  caption: ""
+  relative: true
+  hidden: false
 categories:
   - EM Simulation
 tags:
   - CST
-  - 体素模型
-  - 生物电磁仿真
-  - Voxel
-  - 手动建模
-summary: 本文介绍在CST中手动创建通用Voxel（体素）模型的方法。体素模型将物体分解为空间网格中的立方体单元，每个单元携带独立材料属性，用于生物电磁仿真中的人体组织建模。包含材料列表、材料属性和.vox配置文件三部分构建流程。
+  - Voxel Model
+  - Bio-EM
+  - MRI
+  - Materials
+summary: "A step-by-step guide to building a CST voxel model by hand: the material list, the material property file, the .vox info file, the numbering order, and the import steps."
 ---
-> 原文首发于我的微信公众号 **TaohongMaxwell**：[查看原文](https://mp.weixin.qq.com/s/7Os8bkD7PVrXzHTGqKuBSQ)
 
-## 前言
+> Originally published in Chinese on my WeChat public account **TaohongMaxwell**:
+> [read the Chinese original](https://mp.weixin.qq.com/s/7Os8bkD7PVrXzHTGqKuBSQ)
 
-体素模型（Voxel Model）使用三维离散化表征方法，将物体分解为空间网格中的立方体单元，每个单元携带独立材料属性（如介电常数、电导率）。在生命科学领域的仿真中，体素模型常用于数字化表示人体内部解剖结构与组织密度的网格模型，是医学成像（如CT/MRI）解析、仿真和可视化研究的核心数据基础。
+## Introduction
 
-体素模型可以根据用户的需要进行定制，在定制高精度解剖仿真模型、验证自动化分割算法、研究非标准形态或病理特征、针对特定植入物/器械进行功能模拟等方面，具有极高的价值。
+A voxel model turns an object into a grid of cubic cells, and every cell carries its own material properties, such as permittivity and conductivity. In life-science simulation this is how a CT or MRI scan becomes something a solver can use: each voxel maps to a tissue type, and the tissue type maps to a set of dielectric and thermal parameters.
 
-本文介绍了手动创建voxel模型的方法，用户可以通过本案例实现体素模型的定制化，为后续仿真与分析奠定基础框架。
-## 方案简介
+CST ships a library of human body models, but the library cannot cover everything. You may need a high-resolution anatomical model of your own, a segmentation algorithm to test, a non-standard morphology or pathology, or a functional simulation for a specific implant or device. Building the voxel model by hand gives you control over all of it, and the format is simple enough to assemble outside CST.
 
-体素模型使用三维离散化表征方法，将物体分解为空间网格中的立方体单元，每个单元携带独立材料属性（如介电常数、电导率）。
+## Approach
 
-在这里，我们依据体素模型的定义方式，尝试手动设计一个体素模型，使用一个简单的人体局部组织模型案例来介绍体素模型的构建方法。
+A voxel model in CST is not one file. It is a small set of files that reference each other:
 
-## 主要流程
+- A `.vox` file in ASCII. This is the master file. It links the material list, the voxel data and, optionally, the preview bitmaps.
+- A material list in ASCII, with the `.txt` extension. It defines every material and its parameters.
+- A material property file, `.txt` for ASCII or `.lat` for binary. It stores one material number per voxel.
+- A preview bitmap, `.bmp`, optional.
 
-- 形成"材料库"：明确"人体组织"所含的组织材料信息，并写入对应的材料参数；
+The example here is a small block of human tissue, sized so the numbers can be checked by hand. The same structure scales to a full anatomical model.
 
-- 定义体素材料：给每一个体素编号，并赋予"材料库"中的材料；
+![Figure 1 — A small voxel block and its tissue materials in the navigation tree](images/01.webp)
 
-- 生成"体素模型"：使用一个.vox文件作为主配置文件，链接"材料库""材料属性"和图像文件。
+### The three steps
 
-## 所需文件
+1. Build the material library. Decide which tissues the model contains and write their parameters into the material list.
+2. Define the voxel material. Number every voxel and assign a material from the library.
+3. Generate the voxel model. Use a `.vox` file to link the material library, the material property file and the image files.
 
-1. .vox文件（ASCII 格式）
+### The files you need
 
-2. 材料列表：.txt文件（ASCII 格式）
+1. `.vox` file, ASCII.
+2. Material list, `.txt`, ASCII.
+3. Material properties, `.txt` or `.lat`, ASCII or binary.
+4. Preview image, `.bmp`, optional.
 
-3. 材料属性：.txt或.lat文件（ASCII或二进制格式）
+## Workflow
 
-4. 可视图像：.bmp文件（可选）
+### 1. Create the material list
 
-## 操作流程
+The material list describes every material in the model: name, number and parameters. The file name is free. Store it as ASCII with the `.txt` extension.
 
-## 一、创建"材料列表"文件
+Material numbers must be integers no larger than 255. Vacuum is conventionally number 0.
 
-"材料列表"文件描述了整个体素模型中涉及的材料信息，包括材料名、材料参数等内容。
+The example file also carries the thermal columns used by the bioheat solver: heat capacity, blood flow and metabolic rate.
 
-文件名不做限制，文件以ASCII格式存储，扩展名为.txt。
+![Figure 2 — The material list in a text editor, with material number, permittivity, permeability, conductivity, density and the thermal columns](images/02.webp)
 
-材料编号必须为≤255的整数，习惯上通常将真空的材料编号编为0。
+### 2. Create the material property file
 
-## 二、创建"材料属性"文件
+The material property file is one long sequence of integer material numbers, one per voxel. The file name is free. Use `.txt` for ASCII or `.lat` for binary. Build the model as text first and convert it when the grid gets large. Binary is the better choice for a full anatomical model.
 
-"材料属性"文件由一长串整型材料属性值组成，描述每个体素的材料信息。
+The minimum number of values is nx × ny × nz. A 3 × 4 × 2 model needs at least 24 values. The values run through the grid in linear order. Each one is a material number from the material list. Filling starts at the left-front-top voxel, position 1, and follows the order in the figure.
 
-文件名不做限制，文件可选用ASCII格式（.txt）或二进制格式（.lat）。建议先以文本文件构建模型，后续可按需转换为二进制格式。若需要构建大型体素模型，建议使用二进制格式。
+![Figure 3 — Numbering order in a 3 × 4 × 2 voxel block and the matching values in rawDetails.txt](images/03.webp)
 
-文件最小数据量取决于X、Y、Z方向体素数量乘积，数值顺序按空间位置线性排列。例如，体素模型包含3×2×4个体素，因此文件至少需包含24个属性值。
+### 3. Create the `.vox` file
 
-文件中的数据对应"材料列表"文件中的材料编号，编号起点在左前上方（位置1），按照图中所示的顺序填充。
+The `.vox` file is the master file. It points to the material list and the voxel data file. Every key is documented in CST's online help under Voxel Data Info File.
 
-## 三、创建"体素模型"（.vox文件）
+![Figure 4 — The Voxel Data Info File page in CST's online help](images/04.webp)
 
-"体素模型"可以由.vox文件描述。在这一步中，我们需要构建一个.vox文件，通过引用"材料列表"和"材料属性"，构建出一个"体素模型"。
+The file for this example:
 
-关于.vox文件各个参数的描述，可以参考CST在线帮助文档中的《Voxel Data Info File》部分。
+```
+[Version]
+1.0
 
-以下是一个.vox文件示例，请注意关键参数：
+[Material]
+//f [MHz]    filename
+100    MSMaterial.txt
 
-从上到下依次为：
+[Background]
+16
 
-- [Material]："材料数据文件"文件名，以及频率
-- [Background]：背景材料的编号（需在材料txt文件中定义）
-- [Voxel]：
-  - [nx/ny/nz]：X、Y、Z方向体素的数量
-  - [dx/dy/dz]：单个体素在X、Y、Z方向的尺寸
-  - [offset]：offset = 0（除非.lat文件包含文件头）
-  - [filename]：材料属性文件名（可为.txt或.lat）
-- [Bitmap]：导入模型时将用于显示的图像
+[Voxel]
+//type    nx    ny    nz    dx[mm]    dy[mm]    dz[mm]    offset    filename
+char    3    4    2    8    8    8    0    rawDetails.txt
 
-## 四、文件导入测试
+[Bitmap]
+front    MSFront.bmp
+side    MSSide.bmp
 
-生成.vox文件后，我们可以在CST中尝试导入该体素模型文件。具体操作步骤可参考下列内容：
+[WCS]
+```
 
-打开Import Bio Model对话框
+![Figure 5 — The same .vox file in a text editor, with the key values highlighted](images/05.webp)
 
-在Import Bio Model对话框中导入自定义体素模型文件
+From top to bottom:
 
-在Voxel Model Selection对话框中选择体素模型文件
+- `[Material]`: the material list file name and the frequency in MHz.
+- `[Background]`: the material number used for the background. It must be defined in the material list. The example uses 16, the number for air.
+- `[Voxel]`: one row per data set.
+  - `[nx/ny/nz]`: the number of voxels in X, Y and Z.
+  - `[dx/dy/dz]`: the size of one voxel in each direction.
+  - `[offset]`: 0 unless the `.lat` file has a header. The value is the header size in bytes.
+  - `[filename]`: the material property file. It can be `.txt` or `.lat`.
+- `[Bitmap]`: the images used to display the model during import.
+- `[Version]` and `[WCS]`: the info file version and optional working coordinate systems. The example leaves `[WCS]` empty.
 
-模型预览窗口中可查看详细属性
+### 4. Import the model
 
-完整的体素模型
+With the `.vox` file in place, import it into CST.
 
-## 总结
+1. Open Import/Export > Bio Models...
+2. In the Import Bio Model dialog, click Other..., select `<Current Directory>` and click OK.
+3. In Voxel Model Selection, select the `.vox` file and open it.
+4. Check the preview. The Tissues... button opens the material table read from the material list.
+5. Click OK to finish the import.
 
-- 分别创建"材料列表"和"材料属性"，并使用.vox文件引用上述文件（可选择是否引用图像文件），可以生成体素模型。
+![Figure 6 — Import/Export > Bio Models...](images/06.webp)
 
-- 在创建"材料属性"文件的过程中，需要留意编号起点和编号顺序。
+![Figure 7 — Choosing the Current Directory entry in the model selection dialog](images/07.webp)
 
-- 鉴于体素模型的特点，除了适用于生物组织仿真之外，广义的体素模型还可以用于复合材料等非均匀介质的物理场仿真。
+![Figure 8 — Selecting OwnVoxel.vox in Voxel Model Selection](images/08.webp)
+
+![Figure 9 — The preview and the material properties read from MSMaterial.txt](images/09.webp)
+
+![Figure 10 — The imported voxel model](images/10.webp)
+
+## Summary
+
+- A voxel model is a material list, a material property file and a `.vox` info file that links them. A bitmap is optional.
+- The material property file needs nx × ny × nz values, starting at the left-front-top voxel and following the order shown above. A wrong start or order scrambles the anatomy.
+- The format is not limited to biological tissue. The same structure works for any non-uniform medium, including composite materials.
+
+---
+
+{{< zsxq-cta bullets="Complete case walkthroughs with the model files I used|Step-by-step material and mesh setup for realistic biological models|The exact parameters that made the result converge|Ready-to-run project files, so you can skip the setup phase" >}}

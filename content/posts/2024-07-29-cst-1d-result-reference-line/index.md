@@ -1,166 +1,198 @@
 ---
 date: 2024-07-29
 draft: false
-title: "CST后处理：在1D结果中添加参考线"
+title: "CST Post-Processing: Adding Reference Lines to 1D Results"
+cover:
+  image: "images/01.webp"
+  alt: "Conducted emission plot with CISPR 25 Class 1 limit lines"
+  caption: ""
+  relative: true
+  hidden: false
 categories:
   - EM Simulation
 tags:
   - CST
-  - 电磁仿真
-  - 后处理
-  - 1D结果
-  - 参考线
-  - 教程
-summary: 本文是一篇CST电磁仿真软件技术教程，系统介绍在1D结果中添加参考线的两种方法：通过EMC Workflow导入标准和手动编写数据文件导入。详细讲解了线性值(VSWR)、对数值(S参数dB)和相位(Phase)三种场景的参考线定义、导入及数据类型匹配要点。
+  - Post-Processing
+  - EMC Standards
+  - Reference Lines
+summary: "Two methods add reference lines to CST 1D results: the built-in EMI Standard Limit Lines macro for EMC standards, and manual import of an ASCII curve. The examples cover VSWR, S-parameters in dB and S-parameter phase, including the data type mismatch that hides a line."
 ---
-> 原文首发于我的微信公众号 **TaohongMaxwell**：[查看原文](https://mp.weixin.qq.com/s/_SdPHBFKfrqUb9PvhuBsYg)
 
-## 引言
+> Originally published in Chinese on my WeChat public account **TaohongMaxwell**:
+> [read the Chinese original](https://mp.weixin.qq.com/s?__biz=MzI4MTkwNzk4Mw==&mid=2247485156&idx=1&sn=e137ddfbd58746514a3684ebdb7875e7)
 
-CST Studio Suite® 是电磁仿真领域的重要工具，其强大的后处理功能对于深入分析仿真结果至关重要。
+![Conducted emission plot with CISPR 25 Class 1 limit lines](images/01.webp)
 
-而在进行 1D 结果解读时，若能在结果中添加对应的参考线，可以显著提升数据解读的效率。
+## Introduction
 
-本文将介绍两种在 CST 中添加参考线的方法，助您更高效地进行仿真分析。
+CST Studio Suite is a standard tool for electromagnetic simulation. Its post-processing features decide how much you can read out of a result. A 1D curve becomes easier to interpret when the relevant limit or reference line sits next to it.
 
-## 方法1：导入 EMC 标准
+Two routes add such a line: the built-in EMC standard macro, and a manual import of your own curve.
 
-该方法通过内置的宏脚本选择或导入标准文件。
+## Method 1: Import an EMC standard
 
-针对已有且常用的 EMC 测试标准，CST 提供了相应的后处理模板（图1.1）。用户可以在 Post-Processing 功能区中点击 EMC Workflow，选择 EMI Standard Limitied Lines。
+The first method uses a built-in macro to select or import a standard file.
 
-## 选择标准
+CST ships post-processing templates for common EMC test standards (Figure 1.1). In the Post-Processing ribbon, open EMC Workflow and choose EMI Standard Limit Lines.
 
-进入 EMI Standard Limitied Lines 后，可以选择对应的 EMC 测试标准（图1.2）。
+![Figure 1.1 — EMI Standard Limit Lines in the EMC Workflow menu](images/02.webp)
 
-点击 OK 后，就可以看到对应标准的参考范围（图1.3）。
+#### Selecting a standard
 
-在左侧的导航树中可以看到，该宏命令在 1D Result 中建立了一个文件夹，并生成了很多描述标准的参考数据文件。
+The dialog lists EMC standards in the EMC Standard drop-down (Figure 1.2). The entries cover common tests such as CISPR 25, FCC 15b, CISPR 32, CISPR 11 and MIL-STD-461G.
 
-我们可以将仿真结果复制到该文件夹中，然后点击该文件夹以显示文件夹下的所有结果，直观地查看结果是否合规。
+![Figure 1.2 — EMC standard selection list](images/03.webp)
 
-## 导入标准/数据
+Click OK to see the limit range for the selected standard (Figure 1.3).
 
-如果列表中没有需要的标准，也可以在 EMI Standard Limitied Lines 这个宏中导入本地的 EMC 测试标准，或者自己根据标准编写参考线（图1.4）。
+![Figure 1.3 — Preview of the limit lines for the selected standard](images/04.webp)
 
-勾选 User defined standard，就可以激活下面的功能。点击 Load File 导入准备好的数据文件。
+The macro creates a folder under 1D Results and fills it with reference data files that describe the standard. Copy your simulation result into that folder, then click the folder to display every curve it contains. The comparison becomes a visual check: is the result above or below the limit?
 
-文档的格式可以点击右下角的 Example Format 参考（图1.5），可以点击 Copy to clipboard 复制粘贴到文本编辑器中。
+#### Importing a standard or your own data
 
-导入完毕后，在 Limit Unit 一栏中勾选对应的单位，即可在结果中生成参考线，最终的效果和图1.3类似。
+If the required standard is not in the list, the same macro accepts a local EMC standard file, or a reference line you write yourself (Figure 1.4). Check User defined standard to enable the fields below, then click Load file and select your data file.
 
-## 方法2：手动编写参考线
+![Figure 1.4 — User defined standard and Load file options](images/05.webp)
 
-该方法通过手动导入外部结果文件到 1D Result 文件夹中，并同时显示多个文件，从而得到参考线。参考线可以根据我们的需要自行编写。
+The Example format button at the bottom right shows the required file format (Figure 1.5). Use Copy to clipboard to move the template into a text editor.
 
-CST 会根据我们导入文件时选择的数据类型，自动匹配合适的绘图类型，并显示在 1D Plot 功能区的 Plot Type 中。
+![Figure 1.5 — Example format for the limit line file](images/06.webp)
 
-而线性值（linear）与对数值（dB）两种显示方式在导入之后不能直接在 Plot Type 中切换。因此参考线的数据格式在导入前，需要特别留意一下。
+After loading the file, select the matching unit under Limit unit (A, V, A/m or V/m). CST then draws the reference line. The result looks like Figure 1.3.
 
-## 2a.对比目标为线性值（linear，如VSWR）
+## Method 2: Write the reference line yourself
 
-本节将演示如何在 VSWR 结果中添加参考线，主要操作可分成三个步骤：
+The second method imports an external result file into the 1D Results folder and displays it with the simulation result. You can write the reference line to match any target.
 
-根据参考范围编辑参考线；
+CST picks the plot type from the data type selected at import, and shows it in the Plot Type group of the 1D Plot ribbon.
 
-将参考线导入到结果中；
+![Figure 2.1(a) — Plot Type options for 1D results](images/07.webp)
 
-选择对应的绘图类型显示结果。
+![Figure 2.1(b) — Data Format selection when importing a file](images/08.webp)
 
-## 定义参考线
+Linear and dB are set at import and cannot be switched later in Plot Type. Decide the data format before you import the reference line.
 
-例如，我们想要对比的结果为 VSWR（图2.2），在 5.6-5.7 GHz 范围内添加纵轴坐标为 2 的参考线。
+### 2a. Linear targets (VSWR)
 
-通过左上角的 Plot Type 可以看到，该结果的显示类型为线性（linear）。
+This example adds a reference line to a VSWR result. The steps are: write the reference line, import it into the result folder, and select the matching plot type.
 
-参考线数据文件的数据的结构非常简单：第一列为横坐标数据，第二列为纵坐标数据，中间可以用空格、Tab或者英文逗号作为分隔符（图2.3）。
+#### Defining the reference line
 
-## 导入参考线
+The target result is VSWR (Figure 2.2). Add a line at y = 2 across 5.6 to 5.7 GHz. The Plot Type in the top left shows that the result is linear.
 
-在导航树的 1D Result 文件夹中新建一个文件夹（例如图2.4中的 compare-VSWR），并将需要对比的原始数据复制到该文件夹中。
+![Figure 2.2 — VSWR result before adding the reference line](images/09.webp)
 
-随后右键点击该文件夹，选择 Import Result Curve From Ascii File，导入刚才编写的参考线（图2.4）。
+The data file is simple: first column for x, second column for y. Spaces, tabs or commas separate the values (Figure 2.3).
 
-在弹窗中选择文件，并在下面的 Data Format 中选择数据类型（图2.5）。
+![Figure 2.3 — Key points of the reference line file](images/10.webp)
 
-默认勾选的类型是 Real，对于线性（linear）的结果而言，选择 Real 或者 Magnitude 都可以。
+#### Importing the reference line
 
-随后点击"打开"，完成导入。
+Create a new folder under 1D Results, for example compare-VSWR in Figure 2.4, and copy the original result into it.
 
-## 显示结果
+Right-click the folder and choose Import Result Curve From ASCII File... to load the reference line (Figure 2.4).
 
-导入完毕后，将导入的结果 Import1 重命名为 VSWR-Reference1。
+![Figure 2.4 — Import Result Curve From ASCII File in the folder context menu](images/11.webp)
 
-点击该文件夹以显示文件夹下的所有结果，直观地查看仿真结果是否符合规范（图2.6）。
+Select the file and choose the data type under Data Format (Figure 2.5).
 
-## 2b.对比目标为对数值（dB，如S参数）
+![Figure 2.5 — File and data type selection](images/12.webp)
 
-前面提到过，导入 CST 结果的文件数据默认勾选为实数（Real）类型。若需要和对数值（dB）的结果进行对比，我们可以在导入文件时选择对应的数据类型。
+Real is selected by default. For a linear result, Real and Magnitude both work. Click Open to finish the import.
 
-## 定义参考线
+#### Displaying the result
 
-例如，我们想要对比的结果为 S 参数（图2.7），该结果的显示类型为对数（dB）。
+Rename the imported curve from Import1 to VSWR-Reference1. Click the folder to show all curves inside it and compare the simulation result with the line (Figure 2.6).
 
-和线性结果的参考线定义类似，我们可以用同样的方式定义以 dB 方式显示的参考线。
+![Figure 2.6 — VSWR result with a single-segment reference line](images/13.webp)
 
-参考图2.7，我们要在 5.5-6 GHz 范围内添加纵轴坐标为 -5 dB 的参考线，只需要将第二列的数值定义为对应值（图2.8），然后保存即可。
+### 2b. Logarithmic targets (S-parameters in dB)
 
-## 导入参考线
+Results imported into CST default to Real. For a dB comparison, select the matching data type during import.
 
-在导入的时候选择正确的数据类型，就能够将此处的纵坐标数值与 dB 值对应上。
+#### Defining the reference line
 
-同样地，在 1D Result 中新建一个文件夹，导入要对比的 S 参数。右键点击该文件夹，选择 Import Result Curve From Ascii File（图2.9）。
+The target result is an S-parameter plotted in dB (Figure 2.7).
 
-在弹窗中选择对应的文件，并在下面的 Data Format 中选择 Magnitude dB 类型，随后点击"打开"，完成导入（图2.10）。
+![Figure 2.7 — S-parameter result in dB before adding the reference line](images/14.webp)
 
-## 显示结果
+The file format is the same. For a line at -5 dB across 5.5 to 6 GHz, write -5 in the second column for the key points (Figure 2.8) and save the file.
 
-导入完毕后，将导入的结果 Import1 重命名为 SP-Reference1。
+![Figure 2.8 — Key points for the dB reference line](images/15.webp)
 
-点击该文件夹以显示文件夹下的所有结果，直观地查看仿真结果是否符合规范（图2.11）。
+#### Importing the reference line
 
-## 2c.对比S参数的相位（Phase）
+The data type at import is what maps the second column to dB. Create a folder under 1D Results, import the S-parameter result you want to compare, then right-click the folder and choose Import Result Curve From ASCII File... (Figure 2.9).
 
-在相位结果中添加参考线，流程和前面一样：确定参考线范围，编辑参考线并导入，选择对应的绘图类型。
+![Figure 2.9 — Import Result Curve From ASCII File for the dB folder](images/16.webp)
 
-## 定义参考曲线
+Select the file and choose Magnitude dB under Data Format, then click Open (Figure 2.10).
 
-将 S 参数结果以相位（Phase）的方式显示，我们希望在 8.6-9.6 GHz 范围内添加纵轴坐标为 -135 的参考线（图2.12）。
+![Figure 2.10 — Selecting Magnitude dB as the data format](images/17.webp)
 
-根据所需范围编写参考线的关键点（图2.13）。
+#### Displaying the result
 
-## 导入参考曲线
+Rename Import1 to SP-Reference1. Click the folder to compare the curves (Figure 2.11).
 
-同样地，在 1D Result 中新建一个文件夹，导入要对比的 S 参数。
+![Figure 2.11 — S-parameter result with the -5 dB reference line](images/18.webp)
 
-在上文中，我们在 S 参数的 dB 绘图类型中添加了参考线，在这里我们要对比的数据类型为相位（Phase），出于演示的目的，我们新建一个文件夹，与 Magnitude dB 数据类型区分开来。
+### 2c. S-parameter phase
 
-右键点击该文件夹，选择 Import Result Curve From Ascii File（图2.14）。
+Phase works the same way: define the range, write the curve, import it with the matching data type, and select the plot type.
 
-## 显示结果
+#### Defining the reference curve
 
-导入完毕后，将导入的结果 Import1 重命名为 SP-Phase_Reference。
+Plot the S-parameter as Phase and add a line at -135 across 8.6 to 9.6 GHz (Figure 2.12).
 
-在 Plot Type 中选择 Phase，将绘图类型修改为相位（图2.16）。
+![Figure 2.12 — S-parameter phase result before adding the reference line](images/19.webp)
 
-点击该文件夹以显示文件夹下的所有结果，直观地查看仿真结果是否符合规范（图2.17）。
+Write the key points for that range (Figure 2.13).
 
-## 拓展：修改结果的数据类型
+![Figure 2.13 — Key points for the phase reference line](images/20.webp)
 
-保证"原始数据"和"参考线"两个数据具有一致的数据格式，可以通过修改参考线的数据类型适应原始数据，也可以通过修改原始数据的类型适应参考线。
+#### Importing the reference curve
 
-如果我们希望在 S 参数中添加参考线，导入时将数据类型错误地勾选为 Real 或者 Magnitude，会导致无法正确地显示参考线。
+Create another folder under 1D Results and import the S-parameter result. A separate folder keeps the phase comparison apart from the Magnitude dB case above.
 
-在导航树中点击该文件夹，以显示文件夹下所有的结果，我们可以看到：以 Magnitude 类型导入的参考线 SP-Reference2 没有显示在结果中（图3.1），因为参考线的数据类型（Magnitude）和 S 参数的数据类型（Magnitude dB）不一致。
+Right-click the folder and choose Import Result Curve From ASCII File... (Figure 2.14).
 
-可以考虑修改原始数据类型，将其数据格式从 1DC 转换为 1D，以适应参考线的结果类型。
+![Figure 2.14 — Import Result Curve From ASCII File for the phase folder](images/21.webp)
 
-修改数据类型的具体操作方法为：切换到 Post-Processing 功能区，点击 Result Templates（图3.2），在后处理模板对话框中选择对应的后处理模板（图3.3），按照实际需要对结果曲线进行数据转换。
+![Figure 2.15 — File selection with Phase as the data format](images/22.webp)
 
-## 总结
+#### Displaying the result
 
-CST 内置了一些 EMC 标准的参考范围标注，用户可以通过调用 EMC Workflow 中的 EMI Standard Limitied Lines 功能进行操作。
+Rename Import1 to SP-Phase_Reference. In Plot Type, select Phase to switch the plot to phase (Figure 2.16).
 
-对于通过 Import Result Curve From Ascii File 手动导入的参考线，可以直接编写参考线的关键数据点，导入的时候选择原始数据对应的数据类型，才能够在同一窗口中与原始数据对比。
+![Figure 2.16 — Plot Type set to Phase](images/23.webp)
 
-如果需要修改数据类型，可以使用后处理任务转换，只有数据类型一致，才能够在同一窗口中显示。
+Click the folder to compare the result with the reference line (Figure 2.17).
+
+![Figure 2.17 — S-parameter phase result with the -135 degree reference line](images/24.webp)
+
+## Extension: changing the data type of a result
+
+Source data and reference line must share a data type. You can change either side to match the other.
+
+If you import a reference line as Real or Magnitude into a dB S-parameter plot, the line will not appear. Open the folder in the Navigation Tree to show all curves. The reference line SP-Reference2, imported as Magnitude, is missing from the dB plot (Figure 3.1) because its data type does not match the S-parameter type (Magnitude dB).
+
+![Figure 3.1 — Reference line imported as Magnitude is not shown in the dB plot](images/25.webp)
+
+The fix is to convert the original result from 1DC to 1D so it matches the reference line.
+
+Open the Post-Processing ribbon and click Result Templates (Figure 3.2). In the Template Based Post-Processing dialog, select the template (Figure 3.3) and apply the conversion your case needs.
+
+![Figure 3.2 — Result Templates button in the Post-Processing ribbon](images/26.webp)
+
+![Figure 3.3 — Template Based Post-Processing dialog](images/27.webp)
+
+## Summary
+
+- CST includes reference ranges for many EMC standards. Open them through EMC Workflow > EMI Standard Limit Lines.
+- For manual reference lines, write the key points, import them with Import Result Curve From ASCII File..., and select the data type that matches the original result. Only matching types share a plot window.
+- If the types differ, convert the result with a post-processing template. The curves appear together only when the data types match.
+
+---
+
+{{< zsxq-cta bullets="Post-processing recipes for 1D results, field monitors and exported data|Standard-limit import workflows for EMC comparison|The parameter sweeps I run before trusting a result|The full project files, so you can run them instead of rebuilding them" >}}

@@ -3,16 +3,17 @@
    核心色沿用站点 PaperMod 语义变量，其余图表/状态变量用 --cfc-* 前缀。 */
 
 /* 默认宽度与站点其它页面一致（沿用 PaperMod .main 的 720px 内容宽与站点底色 Theme 变量）；
-   点击页面右上角「全宽」按钮切到 1180px 宽屏模式（class cfc-wide，偏好存 localStorage cfc-wide） */
+   点击页面右上角「全宽」按钮切到满宽模式，直接贴合浏览器左右边缘（class cfc-wide，偏好存 localStorage cfc-wide） */
 body:has(.cfc-page.cfc-wide) .main {
-    max-width: 1180px;
+    max-width: none;
+    width: 100%;
     padding: 0;
 }
 
 .cfc-page.cfc-wide .wrap {
-    max-width: 1180px;
-    margin: 0 auto;
-    padding: 24px 18px 60px;
+    max-width: none;
+    margin: 0;
+    padding: 20px 16px 60px;
 }
 
 .cfc-page {

@@ -25,7 +25,8 @@ function defaultIds() {
     return ranked[0].items.sort((a, b) => a.price - b.price)[0].id;
   }).filter(Boolean);
 }
-const state = { selected: defaultIds(), scheme: {}, resRate: {}, globalResRate: null, view: 'monthly', budget: 5000, monthlyBudget: 5000, cumCustom: false, pinMonth: null, brandFilter: '全部' };
+const DEFAULT_MONTHLY_BUDGET = 5000, DEFAULT_TOTAL_BUDGET = 250000;
+const state = { selected: defaultIds(), scheme: {}, resRate: {}, globalResRate: null, view: 'monthly', budget: DEFAULT_MONTHLY_BUDGET, monthlyBudget: DEFAULT_MONTHLY_BUDGET, totalBudget: DEFAULT_TOTAL_BUDGET, pinMonth: null, brandFilter: '全部' };
 DATA.models.forEach(m => { state.scheme[m.id] = m.schemes[0].id; state.resRate[m.id] = m.res_default; });
 const byId = id => DATA.models.find(m => m.id === id);
 const nonEV = m => !!m.powertrain && m.powertrain !== '纯电';
@@ -515,35 +516,20 @@ function renderTables() {
   ], ['price', 'cltc']);
 }
 function setView(v) {
-  const prev = state.view;
+  // 固定默认：月供预期支出 5000、全款预期支出 250000；用户改过的值在本次会话内按视图各自记住
+  if (state.view === 'monthly') state.monthlyBudget = state.budget;
+  else state.totalBudget = state.budget;
   state.view = v;
   document.querySelectorAll('[data-view]').forEach(x => x.classList.toggle('on', x.dataset.view === v));
   document.getElementById('budgetLabel').textContent = v === 'cumulative' ? '全款预期支出 ¥' : '月供预期支出 ¥';
-  if (v === 'cumulative') {
-    if (prev === 'monthly') state.monthlyBudget = state.budget;
-    state.cumCustom = false;
-    const cum = series().map(x => x.cum[BASE_MONTHS]);
-    if (cum.length) state.budget = Math.round(Math.max(...cum) * 0.6 / 1000) * 1000;
-  } else {
-    state.budget = state.monthlyBudget;
-  }
+  state.budget = v === 'cumulative' ? state.totalBudget : state.monthlyBudget;
   document.getElementById('budget').value = state.budget;
   renderChart();
 }
-function renderAll() {
-  // 累计视图未手动改过预算时，选择变化后按当前选择重算 60% 默认全款预算（避免空选择残留旧值）
-  if (state.view === 'cumulative' && !state.cumCustom) {
-    const cum = series().map(x => x.cum[BASE_MONTHS]);
-    if (cum.length) {
-      state.budget = Math.round(Math.max(...cum) * 0.6 / 1000) * 1000;
-      document.getElementById('budget').value = state.budget;
-    }
-  }
-  renderFilters(); renderPicks(); renderChart(); saveCfg();
-}
+function renderAll() { renderFilters(); renderPicks(); renderChart(); saveCfg(); }
 
 document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => setView(b.dataset.view));
-document.getElementById('budget').oninput = e => { state.budget = Number(e.target.value) || 0; if (state.view === 'monthly') state.monthlyBudget = state.budget; else state.cumCustom = true; renderChart(); };
+document.getElementById('budget').oninput = e => { state.budget = Number(e.target.value) || 0; if (state.view === 'monthly') state.monthlyBudget = state.budget; else state.totalBudget = state.budget; renderChart(); };
 document.getElementById('showBudget').onchange = renderChart;
 document.getElementById('pinClear').onclick = () => { state.pinMonth = null; renderChart(); };
 document.getElementById('clearSelected').onclick = () => { state.selected = []; state.pinMonth = null; renderAll(); };

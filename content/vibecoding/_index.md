@@ -3,15 +3,15 @@ title: "VibeCoding"
 layout: "about"
 url: "/vibecoding/"
 aliases: ["/skills-page/"]
-summary: Small web pages and agent skills I built or use.
+summary: 我做的小网页与常用的 Agent Skills。
 ---
 
-Small web pages and agent skills I built or use.
+我做的小网页与常用的 Agent Skills。
 
 ## Web Pages
 
-- [Travel Ticket Archive](/vibecoding/travel/) — Flight & train ticket gallery with journey route map visualization
-- [Car Finance Compare](/vibecoding/car-finance/) — 直销车型官方金融方案时间轴对比（中文页面）：每月成本、累计支出与 45 项参数表
+- [Travel Ticket Archive](/vibecoding/travel/) - 机票与火车票收藏，附旅程路线图
+- [Car Finance Compare](/vibecoding/car-finance/) - 汽车厂商官方金融方案对比
 
 ## My Skills
 

@@ -9,7 +9,7 @@
         <h1>{{ .Title }}</h1>
         <div class="muted" id="meta">数据快照 {{ $cf.snapshot_date }}</div>
       </div>
-      <button class="pinbtn" id="widthBtn" type="button" title="切换全宽 / 标准宽度（默认与站点其它页面同宽）" aria-pressed="false">全宽</button>
+      <button class="pinbtn" id="widthBtn" type="button" title="切换全宽（贴合浏览器边缘）/ 标准宽度（与站点其它页面同宽）" aria-pressed="false">全宽</button>
     </div>
 
     <section>
@@ -27,7 +27,7 @@
         <button class="chip" data-view="cumulative" type="button">累计支出</button>
         <span style="width:12px"></span>
         <label for="budget" id="budgetLabel">月供预期支出 ¥</label>
-        <input type="number" id="budget" value="5000" step="100" min="0">
+        <input type="number" id="budget" value="5000" step="1000" min="0">
         <label><input type="checkbox" id="showBudget" checked> 显示</label>
       </div>
       <div class="chartbox">
@@ -82,6 +82,7 @@
       <div><b>数据参考来源：</b><a href="https://www.tesla.cn/support/tesla-financing" target="_blank" rel="noopener">特斯拉官网</a>、<a href="https://afs.airstarfinance.net/af-installments/" target="_blank" rel="noopener">小米汽车金融试算器</a>、<a href="https://www.lixiang.com/mall/one/calc.html" target="_blank" rel="noopener">理想官网金融试算器</a>、<a href="https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ" target="_blank" rel="noopener">小鹏官网金融页</a>、<a href="https://cn.leapmotor.com/" target="_blank" rel="noopener">零跑官网</a>、<a href="https://zeekrlife-h5.zeekrlife.com/finance/" target="_blank" rel="noopener">极氪官网金融计算器</a>、<a href="https://hima.auto/wenjie/financing-calculator/" target="_blank" rel="noopener">鸿蒙智行金融计算器</a> 等品牌官方渠道，仅取公开参数与金融数字，不复制第三方表格、文案或图片。</div>
       <div><b>免责声明：</b>数据为 {{ $cf.snapshot_date }} 核验快照，多数活动截止 {{ $cf.valid_until }}。所有方案均来自公开渠道并逐条标注来源（「媒体转述」表示该方案据媒体报道，最终以品牌官方为准），不做任何推算；实际价格、贴息资格与还款计划以品牌 APP、官网及金融机构审核为准。固定开销与残值率为本地假设，仅保存在浏览器，不随公开数据发布。</div>
       <div>本站与各汽车品牌无隶属关系，所有商标归各自权利人所有。页面内容仅供决策参考，不构成购车或贷款建议。</div>
+      <div><b>反馈：</b>对页面、数据或交互有建议，欢迎到 <a href="https://github.com/TaohongMaxwell/TaohongMaxwell.github.io/issues" target="_blank" rel="noopener">GitHub Issues</a> 提 Issue。</div>
     </footer>
   </div>
   <div id="tip"></div>

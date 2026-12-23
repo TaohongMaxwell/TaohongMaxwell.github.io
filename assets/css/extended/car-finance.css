@@ -2,21 +2,22 @@
    所有规则限定在 .cfc-page 内，避免影响站点其它页面。
    核心色沿用站点 PaperMod 语义变量，其余图表/状态变量用 --cfc-* 前缀。 */
 
-/* 默认宽度与站点其它页面一致（沿用 PaperMod .main 的 720px 内容宽与站点底色 Theme 变量）；
-   点击页面右上角「全宽」按钮切到满宽模式，直接贴合浏览器左右边缘（class cfc-wide，偏好存 localStorage cfc-wide） */
-body:has(.cfc-page.cfc-wide) .main {
+/* 页面常驻全宽：贴合浏览器左右边缘（16px 内边距），不提供全宽 / 标准宽度切换；
+   底色走站点 Theme 变量；不支持 :has() 的旧浏览器回退为站点默认 .main 宽度 */
+body:has(.cfc-page) .main {
     max-width: none;
     width: 100%;
     padding: 0;
 }
 
-.cfc-page.cfc-wide .wrap {
+.cfc-page .wrap {
     max-width: none;
     margin: 0;
     padding: 20px 16px 60px;
 }
 
 .cfc-page {
+    position: relative;
     --cfc-card: var(--entry, #fff);
     --cfc-ink: var(--primary, #1e1e1e);
     --cfc-ink2: var(--secondary, #6c6c6c);
@@ -86,9 +87,11 @@ html[data-theme="dark"] .cfc-page {
     --cfc-tipbg: rgba(12, 13, 15, .94);
 }
 
-.cfc-page .wrap { max-width: none; margin: 0 auto; padding: 8px 0 48px; }
+.cfc-page .wrap { max-width: none; margin: 0; padding: 20px 16px 60px; }
 .cfc-page .head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
 .cfc-page h1 { font-size: 22px; font-weight: 700; letter-spacing: -.01em; margin: 0 0 4px; }
+.cfc-page h1 a { color: inherit; text-decoration: none; }
+.cfc-page h1 a:hover { color: var(--cfc-accent); }
 .cfc-page h2 { font-size: 15px; font-weight: 650; margin: 0 0 10px; }
 .cfc-page .muted { color: var(--cfc-ink2); font-size: 12px; }
 .cfc-page section { background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); padding: 16px 18px; margin: 14px 0; box-shadow: 0 1px 2px rgba(16, 24, 40, .04); }
@@ -136,17 +139,15 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page #chart .pinbg { fill: var(--cfc-pinbg); }
 .cfc-page #chart .pintext { fill: var(--cfc-pintext); }
 .cfc-page #chart .cross { stroke: var(--cfc-break); }
-.cfc-page #tip { position: fixed; pointer-events: none; background: var(--cfc-tipbg); color: #fff; padding: 9px 11px; border-radius: 8px; font-size: 12px; line-height: 1.65; display: none; z-index: 99; white-space: nowrap; box-shadow: 0 8px 24px rgba(0, 0, 0, .18); }
-.cfc-page #pinPanel { display: none; margin-top: 10px; background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: 10px; padding: 10px 12px; font-size: 12px; }
-.cfc-page #pinPanel .pinhead { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
-.cfc-page #pinPanel .pinhead b { color: var(--cfc-ink); }
-.cfc-page #pinPanel .pinitems { display: flex; flex-wrap: wrap; gap: 8px 16px; }
-.cfc-page #pinPanel .pinitem { display: inline-flex; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
-.cfc-page #pinPanel .pinitem i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.cfc-page #tip { position: absolute; pointer-events: none; background: var(--cfc-tipbg); color: #fff; padding: 9px 11px; border-radius: 8px; font-size: 12px; line-height: 1.65; display: none; z-index: 99; white-space: nowrap; box-shadow: 0 8px 24px rgba(0, 0, 0, .18); }
+.cfc-page #tip .tipref { color: #fca5a5; }
+.cfc-page #tip .tipnote { color: #cbd5e1; font-size: 11px; }
 .cfc-page .pinbtn { border: 1px solid var(--cfc-line); background: var(--cfc-card); color: var(--cfc-ink2); border-radius: 999px; padding: 3px 12px; font: inherit; font-size: 11px; cursor: pointer; white-space: nowrap; flex: none; }
 .cfc-page .pinbtn:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }
 .cfc-page .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-top: 10px; }
 .cfc-page .grid div { display: flex; flex-direction: column; gap: 4px; }
+.cfc-page .grid select.preset { width: 100%; font-size: 11px; padding: 3px 6px; color: var(--cfc-ink2); }
+.cfc-page .grid .calc { font-size: 13px; padding: 5px 8px; border: 1px dashed var(--cfc-line); border-radius: 6px; color: var(--cfc-ink); background: var(--cfc-surface2); }
 .cfc-page .warn { background: var(--cfc-warnbg); border: 1px solid var(--cfc-warnline); border-radius: 6px; padding: 8px 10px; font-size: 12px; line-height: 1.7; }
 .cfc-page .howto { background: var(--cfc-howtobg); border: 1px solid var(--cfc-line); border-radius: 6px; padding: 10px 12px; font-size: 12px; line-height: 1.7; }
 .cfc-page .howto a, .cfc-page .src a, .cfc-page td a { color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; }

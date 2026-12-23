@@ -113,17 +113,13 @@ params:
       title: Follow my Xiaohongshu
       url: "https://www.xiaohongshu.com/user/profile/5a771989e8ac2b45d35b8e2d"
 
-  # 搜索
-  fuseOpts:
-      isCaseSensitive: false # 是否大小写敏感
-      shouldSort: true # 是否排序
-      location: 0
-      distance: 1000
-      threshold: 0.4
-      minMatchCharLength: 0
-      # limit: 10 # refer: https://www.fusejs.io/api/methods.html#search
-      keys: ["title", "permalink", "summary", "content"]
-      includeMatches: true
+  # 搜索（PaperMod 内置子串匹配，2026-12 起不再使用 Fuse.js）
+  search:
+      fields: ["title", "summary", "content"] # 索引字段：title / summary / description / content / 自定义 front matter 字段
+      contentlength: 0 # 索引正文最大字符数，0 = 不截断
+      casesensitive: false # 是否大小写敏感
+      limit: 20 # 最多返回条数，0 = 全部
+      fuzzy: true # 标题/标签的拼写容错（编辑距离）
   # 设置网站的标签页的图标，即 favicon
   assets:
       favicon: "favicon.ico"

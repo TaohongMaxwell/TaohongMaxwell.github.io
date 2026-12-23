@@ -1,4 +1,8 @@
-{{ if eq .Params.layout "travel" }}
+{{ if eq .Layout "car-finance" }}
+{{ $carFinance := resources.Get "js/car-finance.js" | minify | fingerprint }}
+<script src="{{ $carFinance.RelPermalink }}" integrity="{{ $carFinance.Data.Integrity }}" defer></script>
+{{ end }}
+{{ if eq .Layout "travel" }}
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"
   crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"

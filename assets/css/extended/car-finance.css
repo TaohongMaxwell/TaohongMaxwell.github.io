@@ -1,0 +1,168 @@
+/* car-finance 页面样式（/vibecoding/car-finance/）
+   所有规则限定在 .cfc-page 内，避免影响站点其它页面。
+   核心色沿用站点 PaperMod 语义变量，其余图表/状态变量用 --cfc-* 前缀。 */
+
+/* 默认宽度与站点其它页面一致（沿用 PaperMod .main 的 720px 内容宽与站点底色 Theme 变量）；
+   点击页面右上角「全宽」按钮切到 1180px 宽屏模式（class cfc-wide，偏好存 localStorage cfc-wide） */
+body:has(.cfc-page.cfc-wide) .main {
+    max-width: 1180px;
+    padding: 0;
+}
+
+.cfc-page.cfc-wide .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 24px 18px 60px;
+}
+
+.cfc-page {
+    --cfc-card: var(--entry, #fff);
+    --cfc-ink: var(--primary, #1e1e1e);
+    --cfc-ink2: var(--secondary, #6c6c6c);
+    --cfc-line: var(--border, #eeeeee);
+    --cfc-accent: var(--link-color, #10b981);
+    --cfc-radius: var(--radius, 8px);
+    --cfc-surface: #f3f5f4;
+    --cfc-surface2: #fafafa;
+    --cfc-chartbg: #fcfefd;
+    --cfc-chartbg2: #f8fbfa;
+    --cfc-hover: #f8faf9;
+    --cfc-grid: #e9eeec;
+    --cfc-gridv: #f0f4f2;
+    --cfc-break: #9aa5a1;
+    --cfc-tick: #8b949e;
+    --cfc-limit: #ef4444;
+    --cfc-limitbg: #fff;
+    --cfc-limittext: #dc2626;
+    --cfc-limitborder: #fecaca;
+    --cfc-pinbg: #1f2937;
+    --cfc-pintext: #fff;
+    --cfc-pinline: #374151;
+    --cfc-chipsel: #e8f7f1;
+    --cfc-chipselink: #065f46;
+    --cfc-legendbg: #f4f7f6;
+    --cfc-legendink: #374151;
+    --cfc-group: #eef4f1;
+    --cfc-groupink: #0b7a5b;
+    --cfc-best: #0b7a5b;
+    --cfc-link: #0b7a5b;
+    --cfc-warnbg: #fff8e6;
+    --cfc-warnline: #f0dca8;
+    --cfc-howtobg: #f6f8fa;
+    --cfc-tipbg: rgba(17, 24, 39, .94);
+    color: var(--cfc-ink);
+    font: 14px/1.5 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+html[data-theme="dark"] .cfc-page {
+    --cfc-surface: rgb(38, 39, 43);
+    --cfc-surface2: rgb(42, 43, 47);
+    --cfc-chartbg: rgb(40, 41, 45);
+    --cfc-chartbg2: rgb(36, 37, 41);
+    --cfc-hover: rgb(52, 53, 58);
+    --cfc-grid: rgb(62, 63, 68);
+    --cfc-gridv: rgb(56, 57, 61);
+    --cfc-break: rgb(120, 122, 126);
+    --cfc-tick: rgb(155, 156, 157);
+    --cfc-limit: #f87171;
+    --cfc-limitbg: rgb(46, 46, 51);
+    --cfc-limittext: #fca5a5;
+    --cfc-limitborder: #7f3535;
+    --cfc-pinbg: rgb(218, 218, 219);
+    --cfc-pintext: rgb(29, 30, 32);
+    --cfc-pinline: rgb(218, 218, 219);
+    --cfc-chipsel: #134e3a;
+    --cfc-chipselink: #a7f3d0;
+    --cfc-legendbg: rgb(38, 39, 43);
+    --cfc-legendink: rgb(218, 218, 219);
+    --cfc-group: #123a2f;
+    --cfc-groupink: #6ee7b7;
+    --cfc-best: #34d399;
+    --cfc-link: #34d399;
+    --cfc-warnbg: #3b3320;
+    --cfc-warnline: #5c4d28;
+    --cfc-howtobg: rgb(38, 39, 43);
+    --cfc-tipbg: rgba(12, 13, 15, .94);
+}
+
+.cfc-page .wrap { max-width: none; margin: 0 auto; padding: 8px 0 48px; }
+.cfc-page .head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.cfc-page h1 { font-size: 22px; font-weight: 700; letter-spacing: -.01em; margin: 0 0 4px; }
+.cfc-page h2 { font-size: 15px; font-weight: 650; margin: 0 0 10px; }
+.cfc-page .muted { color: var(--cfc-ink2); font-size: 12px; }
+.cfc-page section { background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); padding: 16px 18px; margin: 14px 0; box-shadow: 0 1px 2px rgba(16, 24, 40, .04); }
+.cfc-page .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.cfc-page .filterline { display: flex; align-items: flex-start; flex-wrap: wrap; gap: 10px; margin-bottom: 9px; }
+.cfc-page .selectedline { align-items: center; }
+.cfc-page .selectedline #selectedRow { flex: 1 1 240px; min-width: 0; }
+.cfc-page .selectedline #selectedCount { white-space: nowrap; flex: none; }
+.cfc-page .flabel { flex: none; width: 56px; font-size: 12px; font-weight: 600; color: var(--cfc-ink2); padding-top: 6px; }
+.cfc-page #seriesRows { flex: 1 1 0; min-width: 0; }
+.cfc-page .chip { flex: none; white-space: nowrap; border: 1px solid var(--cfc-line); border-radius: 20px; background: var(--cfc-card); color: var(--cfc-ink); padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; transition: all .15s; }
+.cfc-page .chip:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }
+.cfc-page .chip.on { border-color: var(--cfc-accent); background: var(--cfc-accent); color: #fff; }
+.cfc-page .chip.selected { border-color: var(--cfc-accent); background: var(--cfc-chipsel); color: var(--cfc-chipselink); font-weight: 600; }
+.cfc-page .chip .x { margin-left: 6px; opacity: .6; font-weight: 700; }
+.cfc-page .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.cfc-page label { font-size: 12px; color: var(--cfc-ink2); }
+.cfc-page input[type=number], .cfc-page select { font: inherit; font-size: 13px; padding: 5px 8px; border: 1px solid var(--cfc-line); border-radius: 6px; background: var(--cfc-card); color: var(--cfc-ink); }
+.cfc-page input[type=number] { width: 92px; }
+.cfc-page input[type=checkbox] { accent-color: var(--cfc-accent); }
+.cfc-page input:focus-visible, .cfc-page select:focus-visible, .cfc-page button:focus-visible { outline: 2px solid var(--cfc-accent); outline-offset: 1px; }
+.cfc-page .stale { background: var(--cfc-warnbg); border: 1px solid var(--cfc-warnline); color: var(--cfc-ink); border-radius: var(--cfc-radius); padding: 8px 12px; margin: 0 0 12px; font-size: 12px; line-height: 1.7; }
+.cfc-page .picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin-top: 12px; }
+.cfc-page .pick { border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); padding: 10px 12px; }
+.cfc-page .pick .head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+.cfc-page .pick .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-right: 6px; }
+.cfc-page .pick select { width: 100%; margin-bottom: 6px; }
+.cfc-page .kv { font-size: 12px; color: var(--cfc-ink2); display: flex; flex-wrap: wrap; gap: 8px; }
+.cfc-page .kv b { color: var(--cfc-ink); font-weight: 600; }
+.cfc-page .src { font-size: 11px; color: var(--cfc-ink2); margin-top: 6px; word-break: break-all; }
+.cfc-page .legend { display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px; margin: 0 0 10px; }
+.cfc-page .legend span { display: inline-flex; align-items: center; gap: 6px; background: var(--cfc-legendbg); border: 1px solid var(--cfc-line); border-radius: 999px; padding: 4px 11px; color: var(--cfc-legendink); }
+.cfc-page .legend i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
+.cfc-page .chartbox { background: linear-gradient(180deg, var(--cfc-chartbg) 0%, var(--cfc-chartbg2) 100%); border: 1px solid var(--cfc-line); border-radius: 12px; padding: 12px 12px 10px; }
+.cfc-page #chart { width: 100%; height: auto; display: block; touch-action: none; cursor: crosshair; }
+.cfc-page #chart .grid { stroke: var(--cfc-grid); }
+.cfc-page #chart .tick { fill: var(--cfc-tick); }
+.cfc-page #chart .vgrid { stroke: var(--cfc-gridv); }
+.cfc-page #chart .brk { stroke: var(--cfc-break); }
+.cfc-page #chart .brkt { fill: var(--cfc-break); }
+.cfc-page #chart .limline { stroke: var(--cfc-limit); }
+.cfc-page #chart .limbg { fill: var(--cfc-limitbg); stroke: var(--cfc-limitborder); }
+.cfc-page #chart .limtext { fill: var(--cfc-limittext); }
+.cfc-page #chart .pinline { stroke: var(--cfc-pinline); }
+.cfc-page #chart .pinbg { fill: var(--cfc-pinbg); }
+.cfc-page #chart .pintext { fill: var(--cfc-pintext); }
+.cfc-page #chart .cross { stroke: var(--cfc-break); }
+.cfc-page #tip { position: fixed; pointer-events: none; background: var(--cfc-tipbg); color: #fff; padding: 9px 11px; border-radius: 8px; font-size: 12px; line-height: 1.65; display: none; z-index: 99; white-space: nowrap; box-shadow: 0 8px 24px rgba(0, 0, 0, .18); }
+.cfc-page #pinPanel { display: none; margin-top: 10px; background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: 10px; padding: 10px 12px; font-size: 12px; }
+.cfc-page #pinPanel .pinhead { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+.cfc-page #pinPanel .pinhead b { color: var(--cfc-ink); }
+.cfc-page #pinPanel .pinitems { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.cfc-page #pinPanel .pinitem { display: inline-flex; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+.cfc-page #pinPanel .pinitem i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.cfc-page .pinbtn { border: 1px solid var(--cfc-line); background: var(--cfc-card); color: var(--cfc-ink2); border-radius: 999px; padding: 3px 12px; font: inherit; font-size: 11px; cursor: pointer; white-space: nowrap; flex: none; }
+.cfc-page .pinbtn:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }
+.cfc-page .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-top: 10px; }
+.cfc-page .grid div { display: flex; flex-direction: column; gap: 4px; }
+.cfc-page .warn { background: var(--cfc-warnbg); border: 1px solid var(--cfc-warnline); border-radius: 6px; padding: 8px 10px; font-size: 12px; line-height: 1.7; }
+.cfc-page .howto { background: var(--cfc-howtobg); border: 1px solid var(--cfc-line); border-radius: 6px; padding: 10px 12px; font-size: 12px; line-height: 1.7; }
+.cfc-page .howto a, .cfc-page .src a, .cfc-page td a { color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; }
+.cfc-page h3 { font-size: 14px; margin: 18px 0 4px; }
+.cfc-page .tblwrap { overflow-x: auto; margin-top: 10px; }
+.cfc-page table { display: table; border-collapse: collapse; width: 100%; font-size: 12px; word-break: normal; }
+.cfc-page th, .cfc-page td { border: 1px solid var(--cfc-line); padding: 7px 9px; text-align: right; white-space: nowrap; }
+.cfc-page th:first-child, .cfc-page td:first-child { text-align: left; background: var(--cfc-surface2); font-weight: 600; position: sticky; left: 0; z-index: 1; }
+.cfc-page thead th { background: var(--cfc-surface); text-align: center; font-weight: 600; }
+.cfc-page thead th .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+.cfc-page tbody tr:hover td { background: var(--cfc-hover); }
+.cfc-page .best { color: var(--cfc-best); font-weight: 700; }
+.cfc-page .best::after { content: " 最低"; font-size: 10px; font-weight: 600; }
+.cfc-page .small { font-size: 11px; color: var(--cfc-ink2); font-weight: 400; white-space: normal; min-width: 180px; text-align: left; }
+.cfc-page .grouprow td { position: static; background: var(--cfc-group); color: var(--cfc-groupink); font-weight: 700; text-align: left !important; font-size: 12px; padding: 0; }
+.cfc-page .grouprow:hover td { background: var(--cfc-group); }
+.cfc-page .grouplabel { position: sticky; left: 0; display: inline-block; padding: 6px 12px; background: var(--cfc-group); color: var(--cfc-groupink); z-index: 2; border-right: 1px solid var(--cfc-line); white-space: nowrap; }
+.cfc-page .sitefoot { margin-top: 22px; padding: 16px 4px 8px; border-top: 1px solid var(--cfc-line); font-size: 12px; color: var(--cfc-ink2); line-height: 1.9; }
+.cfc-page .sitefoot a { color: var(--cfc-ink2); text-decoration: underline; text-underline-offset: 2px; }
+.cfc-page .sitefoot a:hover { color: var(--cfc-accent); }

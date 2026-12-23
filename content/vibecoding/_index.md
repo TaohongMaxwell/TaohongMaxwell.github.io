@@ -11,6 +11,7 @@ Small web pages and agent skills I built or use.
 ## Web Pages
 
 - [Travel Ticket Archive](/vibecoding/travel/) — Flight & train ticket gallery with journey route map visualization
+- [Car Finance Compare](/vibecoding/car-finance/) — 直销车型官方金融方案时间轴对比（中文页面）：每月成本、累计支出与 45 项参数表
 
 ## My Skills
 

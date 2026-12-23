@@ -1,4 +1,4 @@
-snapshot_date: '2026-12-23'
+snapshot_date: '2026-12-24'
 valid_until: '2026-12-31'
 models:
 - id: tesla-model-y-rwd
@@ -51,7 +51,7 @@ models:
     interest: 0
     note: 60期等额，无尾款
     source: https://www.tesla.cn/modely/design?financeModalTab=finance_options&financeProduct=loan
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   - id: ty-flex
@@ -66,7 +66,7 @@ models:
     interest: 0
     note: 第60个月尾款39,900
     source: https://www.tesla.cn/modely/design?financeModalTab=finance_options&financeProduct=loan
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 35339
@@ -120,7 +120,7 @@ models:
     interest: 0
     note: 60期等额，无尾款
     source: https://www.tesla.cn/support/tesla-financing
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   - id: tyl-flex
@@ -135,7 +135,7 @@ models:
     interest: 0
     note: 第60个月尾款39,900
     source: https://www.tesla.cn/support/tesla-financing
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 35339
@@ -189,7 +189,7 @@ models:
     interest: 0
     note: 60期等额，无尾款
     source: https://www.tesla.cn/support/tesla-financing
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   - id: t3-flex
@@ -204,7 +204,7 @@ models:
     interest: 0
     note: 第60个月尾款39,900
     source: https://www.tesla.cn/support/tesla-financing
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 19252
@@ -258,7 +258,7 @@ models:
     interest: 0
     note: 官方金融页示例口径，60期等额无尾款
     source: https://www.tesla.cn/support/tesla-financing
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 19252
@@ -312,7 +312,7 @@ models:
     interest: 0
     note: 36期；另有现车限时金融（前2年0息月供1500起、尾款5万），后段月供未公布故不单列，本车已另录官网「限时5免3」方案
     source: https://www.12365auto.com/xcdg/20261202/580218.shtml
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: media
   - id: su7-5m3
@@ -330,7 +330,7 @@ models:
     interest: null
     note: 小米汽车金融试算器：首付79,900、融资140,000；前36期2,333、后24期2,566（前3年0息，后2年年费率1.99%）；官方未单独公布总利息
     source: https://afs.airstarfinance.net/af-installments/
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 11605
@@ -384,7 +384,7 @@ models:
     interest: 0
     note: 36期；另有现车限时金融（前2年0息月供1727起、尾款5万），后段月供未公布故不单列，本车已另录官网「限时5免3」方案
     source: https://www.12365auto.com/xcdg/20261202/580218.shtml
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: media
   - id: yu7-5m3
@@ -402,7 +402,7 @@ models:
     interest: null
     note: 小米汽车金融试算器：首付79,900、融资153,600；前36期2,560、后24期2,815（前3年0息，后2年年费率1.99%）；官方未单独公布总利息
     source: https://afs.airstarfinance.net/af-installments/
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 9105
@@ -456,7 +456,7 @@ models:
     interest: 23861
     note: 年费率1.99%，官方允许0–90%首付可调（本期仅录官方示例档）
     source: https://www.lixiang.com/help/loaninstruction.html
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   - id: i6-15
@@ -471,7 +471,7 @@ models:
     interest: 20281
     note: 官方示例档，首付越高利息越少
     source: https://www.lixiang.com/help/loaninstruction.html
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   - id: i6-suihuan
@@ -513,7 +513,7 @@ models:
     interest: 23940
     note: 理想官网金融试算器：购车价249,800、首付39,800、贷款210,000、总利息23,940、年化利率3.80%，每年前11期还息、第12/24/36/48/60期还20%本金
     source: https://www.lixiang.com/mall/one/calc.html
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 21854
@@ -567,7 +567,7 @@ models:
     interest: 0
     note: 0首付起；官方首付比例可调0–71%
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   - id: g6-48
@@ -582,7 +582,7 @@ models:
     interest: 8440
     note: 48期等额，年化约2.41%
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   - id: g6-60
@@ -597,7 +597,7 @@ models:
     interest: 12660
     note: 60期等额，年化约2.88%
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 308
@@ -651,7 +651,7 @@ models:
     interest: 0
     note: 0首付起；官方首付比例可调0–71%
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   - id: p7-48
@@ -666,7 +666,7 @@ models:
     interest: 8940
     note: 48期等额，年化约2.41%
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   - id: p7-60
@@ -681,7 +681,7 @@ models:
     interest: 13410
     note: 60期等额，年化约2.88%
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
 - id: xpeng-g7-602
@@ -734,7 +734,7 @@ models:
     interest: 0
     note: 0首付起；官方首付比例可调0–71%
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   - id: g7-48
@@ -749,7 +749,7 @@ models:
     interest: 9390
     note: 48期等额，年化约2.41%
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   - id: g7-60
@@ -764,7 +764,7 @@ models:
     interest: 14085
     note: 60期等额，年化约2.88%
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
 - id: xpeng-mona-m03
@@ -817,7 +817,7 @@ models:
     interest: 0
     note: 24期，0首付起
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   - id: m03-36
@@ -832,7 +832,7 @@ models:
     interest: 3342
     note: 36期等额，年化约1.79%
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   - id: m03-60
@@ -847,7 +847,7 @@ models:
     interest: 10003
     note: 60期等额，年化约3.20%
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
 - id: xpeng-g9l-702
@@ -900,7 +900,7 @@ models:
     interest: 0
     note: 官网金融计算器结果：融资金额241,800，月还款额10,075
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
 - id: leapmotor-c10-660
@@ -953,7 +953,7 @@ models:
     interest: 0
     note: 官方金融礼至高8万2年0息；指导价132,800，权益后131,300
     source: https://cn.leapmotor.com/
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 13409
@@ -1010,7 +1010,7 @@ models:
     interest: null
     note: 官网金融计算器：整车价269,800、首付20%即53,960、融资215,840；前24期月供3,597、后36期月供4,135；官方未单独公布总利息
     source: https://zeekrlife-h5.zeekrlife.com/finance/
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
 - id: aito-m8-erev-max6
@@ -1063,7 +1063,7 @@ models:
     interest: 48530
     note: 官网金融计算器：0首付、贷款389,800、年费率2.49%、利息48,530、预计月供7,306；增程车型能源费未计入本页纯电模型
     source: https://hima.auto/wenjie/financing-calculator/
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2027-01-04'
     verify_status: official
 - id: tesla-model-y-lr-rwd
@@ -1116,7 +1116,7 @@ models:
     interest: 0
     note: 官网设计页：车辆价格284,500、按首付39,900、60期0息计算
     source: https://www.tesla.cn/modely/design?financeModalTab=finance_options
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 35339
@@ -1170,7 +1170,7 @@ models:
     interest: 0
     note: 官网设计页：车辆价格309,500、按首付39,900、60期0息计算
     source: https://www.tesla.cn/modely/design?financeModalTab=finance_options
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 35339
@@ -1224,7 +1224,7 @@ models:
     interest: null
     note: 官网金融计算器：首付15% 55,350、60期、年化费率2.50%（折合年化利率4.73%）；不享受0息特惠；官方未单独公布总利息
     source: https://tesla.cn/financing-calculator
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 35339
@@ -1278,7 +1278,7 @@ models:
     interest: 0
     note: 官网设计页：车辆价格275,500、按首付39,900、60期0息计算
     source: https://www.tesla.cn/model3/design?financeModalTab=finance_options
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 19252
@@ -1332,7 +1332,7 @@ models:
     interest: null
     note: 官网设计页：车辆价格339,500、月供5,411（标准贷款方案）；官方未单独公布总利息
     source: https://www.tesla.cn/model3/design?financeModalTab=finance_options
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 19252
@@ -1389,7 +1389,7 @@ models:
     interest: null
     note: 小米汽车金融试算器：首付79900、融资170,000；前36期2,833、后24期3,115（前3年0息，后2年年费率1.99%）；官方未单独公布总利息
     source: https://afs.airstarfinance.net/af-installments/
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 11605
@@ -1446,7 +1446,7 @@ models:
     interest: null
     note: 小米汽车金融试算器：首付79900、融资224,000；前36期3,733、后24期4,105（前3年0息，后2年年费率1.99%）；官方未单独公布总利息
     source: https://afs.airstarfinance.net/af-installments/
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 11605
@@ -1500,7 +1500,7 @@ models:
     interest: 0
     note: 小米汽车金融试算器：首付199,900、融资330000、60期0息、月供5500
     source: https://afs.airstarfinance.net/af-installments/
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
 - id: xiaomi-su7-ultra-track
@@ -1553,7 +1553,7 @@ models:
     interest: 0
     note: 小米汽车金融试算器：首付199,900、融资430000、60期0息、月供7167
     source: https://afs.airstarfinance.net/af-installments/
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
 - id: xiaomi-su7-ultra-nb
@@ -1606,7 +1606,7 @@ models:
     interest: 0
     note: 小米汽车金融试算器：首付199,900、融资615000、60期0息、月供10250
     source: https://afs.airstarfinance.net/af-installments/
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
 - id: xiaomi-yu7-lr
@@ -1662,7 +1662,7 @@ models:
     interest: null
     note: 小米汽车金融试算器：首付79900、融资173600；前36期2893、后24期3181（前3年0息，后2年年费率1.99%）；官方未单独公布总利息
     source: https://afs.airstarfinance.net/af-installments/
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 9105
@@ -1719,7 +1719,7 @@ models:
     interest: null
     note: 小米汽车金融试算器：首付79900、融资200000；前36期3333、后24期3665（前3年0息，后2年年费率1.99%）；官方未单独公布总利息
     source: https://afs.airstarfinance.net/af-installments/
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 9105
@@ -1776,7 +1776,7 @@ models:
     interest: null
     note: 小米汽车金融试算器：首付79900、融资250000；前36期4167、后24期4581（前3年0息，后2年年费率1.99%）；官方未单独公布总利息
     source: https://afs.airstarfinance.net/af-installments/
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 9105
@@ -1830,7 +1830,7 @@ models:
     interest: null
     note: 小米汽车金融试算器：首付49,900、融资340,000、60期、月供6,231、年化费率1.99%（近似年化利率3.8%）；官方未单独公布总利息
     source: https://afs.airstarfinance.net/af-installments/
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 9105
@@ -1911,7 +1911,7 @@ models:
     interest: 31920
     note: 理想官网金融试算器：购车价339,800、首付59,800、贷款280,000、总利息31,920、年化利率3.80%，每年前11期还息、第12/24/36/48/60期还20%本金
     source: https://www.lixiang.com/mall/one/calc.html
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
 - id: li-i8-rwd
@@ -1991,7 +1991,7 @@ models:
     interest: 28500
     note: 理想官网金融试算器：购车价309,800、首付59,800、贷款250,000、总利息28,500、年化利率3.80%，每年前11期还息、第12/24/36/48/60期还20%本金
     source: https://www.lixiang.com/mall/one/calc.html
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
 - id: li-i9-home
@@ -2071,7 +2071,7 @@ models:
     interest: 35340
     note: 理想官网金融试算器：购车价369,800、首付59,800、贷款310,000、总利息35,340、年化利率3.80%，每年前11期还息、第12/24/36/48/60期还20%本金
     source: https://www.lixiang.com/mall/one/calc.html
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
 - id: li-mega-home
@@ -2151,7 +2151,7 @@ models:
     interest: 47880
     note: 理想官网金融试算器：购车价509,800、首付89,800、贷款420,000、总利息47,880、年化利率3.80%，每年前11期还息、第12/24/36/48/60期还20%本金
     source: https://www.lixiang.com/mall/one/calc.html
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
 - id: li-l6-ultra
@@ -2231,7 +2231,7 @@ models:
     interest: 23940
     note: 理想官网金融试算器：购车价249,800、首付39,800、贷款210,000、总利息23,940、年化利率3.80%，每年前11期还息、第12/24/36/48/60期还20%本金
     source: https://www.lixiang.com/mall/one/calc.html
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
   sales: 7826
@@ -2312,7 +2312,7 @@ models:
     interest: 34200
     note: 理想官网金融试算器：购车价369,800、首付69,800、贷款300,000、总利息34,200、年化利率3.80%，每年前11期还息、第12/24/36/48/60期还20%本金
     source: https://www.lixiang.com/mall/one/calc.html
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
 - id: li-l8-livis
@@ -2392,7 +2392,7 @@ models:
     interest: 41040
     note: 理想官网金融试算器：购车价429,800、首付69,800、贷款360,000、总利息41,040、年化利率3.80%，每年前11期还息、第12/24/36/48/60期还20%本金
     source: https://www.lixiang.com/mall/one/calc.html
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
 - id: li-l9-livis
@@ -2472,7 +2472,7 @@ models:
     interest: 49020
     note: 理想官网金融试算器：购车价509,800、首付79,800、贷款430,000、总利息49,020、年化利率3.80%，每年前11期还息、第12/24/36/48/60期还20%本金
     source: https://www.lixiang.com/mall/one/calc.html
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
 - id: li-l9-ultra
@@ -2552,7 +2552,7 @@ models:
     interest: 43320
     note: 理想官网金融试算器：购车价459,800、首付79,800、贷款380,000、总利息43,320、年化利率3.80%，每年前11期还息、第12/24/36/48/60期还20%本金
     source: https://www.lixiang.com/mall/one/calc.html
-    collected_at: '2026-12-23'
+    collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
 sales_month: 2026-11

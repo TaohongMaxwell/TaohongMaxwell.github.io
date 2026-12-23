@@ -13,58 +13,142 @@
 
     <section>
       <h2>1. 固定开销与残值（仅保存在本机浏览器，不随公开数据发布）</h2>
-      <div class="grid">
-        <div><label for="parkHome">家停车 ¥/月</label><input type="number" id="parkHome" value="400" min="0"></div>
-        <div><label for="parkWork">公司停车 ¥/月</label><input type="number" id="parkWork" value="450" min="0"></div>
-        <div><label for="wash">洗车 ¥/月</label><input type="number" id="wash" value="100" min="0"></div>
-        <div><label for="highway">高速通行 ¥/月</label><input type="number" id="highway" value="150" min="0">
-          <select class="preset" data-preset="highway" aria-label="高速通行预设">
-            <option value="0">不走高速（¥0）</option>
-            <option value="150">偶尔出游（¥150）</option>
-            <option value="500">经常跑高速（¥500）</option>
-            <option value="1000">高频跨城（¥1000）</option>
-            <option value="">自定义</option>
-          </select></div>
-        <div><label for="km">月里程 km</label><input type="number" id="km" value="1250" min="0">
-          <select class="preset" data-preset="km" aria-label="月里程预设">
-            <option value="600">仅上下班（600 km）</option>
-            <option value="1250">通勤+周末（1250 km）</option>
-            <option value="2000">常出游（2000 km）</option>
-            <option value="3000">高频长途（3000 km）</option>
-            <option value="">自定义</option>
-          </select></div>
-        <div><label for="elec">电价 ¥/度</label><input type="number" id="elec" value="1.3" min="0" step="0.05">
-          <select class="preset" data-preset="elec" aria-label="电价预设">
-            <option value="0.35">家充谷电（0.35）</option>
-            <option value="0.6">家充平峰（0.6）</option>
-            <option value="1.3">公共充电桩（1.3）</option>
-            <option value="1.8">高速/超充（1.8）</option>
-            <option value="">自定义</option>
-          </select></div>
-        <div><label for="maintenance">保养 ¥/月</label><input type="number" id="maintenance" value="50" min="0"></div>
-        <div><label for="repair">修车预留 ¥/月（可选）</label><input type="number" id="repair" value="100" min="0">
-          <select class="preset" data-preset="repair" aria-label="修车预留预设">
-            <option value="100">低（¥100/月）</option>
-            <option value="200">中（¥200/月）</option>
-            <option value="400">高（¥400/月）</option>
-            <option value="">自定义</option>
-          </select></div>
-        <div><label>轮胎均摊 ¥/月</label><span class="calc" id="tireCost">≈ ¥67</span><span class="muted" style="font-size:11px">按月里程自动算：4 条 × 800 元 ÷ 6 万公里</span></div>
-        <div><label for="resRate">兜底残值率 %（5 年 / 60 月）</label><input type="number" id="resRate" value="35" min="0" max="100" step="1"><span class="muted" style="font-size:11px">无官方/网络残值数据时使用</span></div>
+      <div class="howto howto-top">
+        <b>怎么填</b>：各项均为月均估算，任一金额填 0 即不计入；不确定的数值可直接选预设。轮胎均摊随月里程自动计算。所有设置仅保存在本机浏览器，不随公开数据发布。
       </div>
-      <div class="row" style="margin-top:10px">
-        <label><input type="checkbox" id="incTax" checked> 计入购置税与上牌（按车价自动）</label>
-        <label><input type="checkbox" id="incIns" checked> 计入保险费预估</label>
-        <label><input type="checkbox" id="repairOn"> 计入修车预留（可选）</label>
-      </div>
-      <div class="howto" style="margin-top:10px">
-        <b>怎么填</b>：各项均为月均估算，任一项填 0 即不计入；不确定的数值可直接选输入框下方的预设。轮胎均摊随月里程自动变化；修车预留需勾选「计入修车预留」才计入（默认不计入）。<br>
-        <b>参考取值</b>：高速通行约 0.4–0.6 元/公里（常跑高速约每周 250 km）；月里程按通勤单程 15 km、每月 22 个工作日约 660 km，加周末出行约 1,250 km；电价家充约 0.3–0.6 元/度，公共充电桩约 1.0–2.0 元/度（各地各时段不同，以当地为准）。<br>
-        <b>能源费</b>：月里程 × CLTC 电耗 ÷ 100 × 1.18（实际电耗系数）× 1.1（充电损耗）× 电价；例：1250 km、13.8 kWh/100km、1.3 元/度 ≈ ¥291/月（约 0.23 元/km）。<br>
-        <b>购置税与保险</b>：购置税 = 车价 ÷ 1.13 × 5%（上限 1.5 万），另加上牌 300 元；保险为按同一家保险公司估算的预估值（不是实际报价或缴费记录）：首年车价 × 2.89%（提车时一次性），续保车价 × 2.31%/年、按 5 年 4 次续保摊到 60 个月，实际以报价为准。<br>
-        <b>修车预留（可选）</b>：用于过保后的故障维修等不确定支出，质保期内可忽略；各家修车费用公开口径不一，不按品牌自动估算，可按自己情况填写。<br>
-        <b>残值</b>：残值 ≈ 5 年后同款、同配置、相近里程二手车的<b>实际成交价</b>（即卖车能回血的钱），粗算＝裸车价 × 残值率。残值率优先用车型自带残值数据（官方或网络数据）；某车型没有残值数据时，才用上方「兜底残值率 %」（默认 35%）。持有成本不扣残值；回血成本（卖车回血后自己最终承担的养车成本，净支出，不是回血金额）＝累计支出 + 剩余未还月供与尾款 − 该月残值估算，第 60 月与表 1「5 年净成本」一致。计划 5 年内不换车可忽略残值；计划 5 年左右换车，用下方渠道查同款成交价校准，不要直接用默认值下结论。注意：残值是假设不是承诺，新能源车受电池健康度、改款换代、价格战影响大。<br>
-        <b>残值去哪查</b>：① <a href="https://www.dongchedi.com/usedcar" target="_blank" rel="noopener">懂车帝二手车</a> / <a href="https://www.che168.com/" target="_blank" rel="noopener">汽车之家二手车</a>查同款同龄车源与估值；② <a href="https://www.guazi.com/" target="_blank" rel="noopener">瓜子</a>、<a href="https://www.renrenche.com/" target="_blank" rel="noopener">人人车</a>看同款成交价（不看挂牌价）；③ <a href="https://www.cada.cn/" target="_blank" rel="noopener">中国汽车流通协会</a>《中国汽车保值率研究报告》按品牌/车型查 5 年保值率；④ <a href="https://www.jingzhengu.com/" target="_blank" rel="noopener">精真估</a>、<a href="https://www.che300.com/" target="_blank" rel="noopener">车300</a>填车龄与里程查估值。
+      <div class="cards">
+        <div class="card">
+          <h3>停车</h3>
+          <div class="field">
+            <label for="parkHome">家停车 ¥/月</label>
+            <input type="number" id="parkHome" value="400" min="0">
+          </div>
+          <div class="field">
+            <label for="parkWork">公司停车 ¥/月</label>
+            <input type="number" id="parkWork" value="450" min="0">
+          </div>
+          <div class="field">
+            <label for="parkTemp">临时停车 ¥/月</label>
+            <input type="number" id="parkTemp" value="50" min="0">
+            <select class="preset" data-preset="parkTemp" aria-label="临时停车预设">
+              <option value="0">几乎不去收费停车场（¥0）</option>
+              <option value="50">偶尔去（每月几次，¥50）</option>
+              <option value="100">每周去 1–2 次（¥100）</option>
+              <option value="200">每周去 3–4 次（¥200）</option>
+              <option value="300">经常去（几乎每天，¥300）</option>
+              <option value="">自定义</option>
+            </select>
+          </div>
+          <div class="card-note">家停车／公司停车为小区、公司月租；临时停车含商场、路边及充电站停车／超时占位费（常见临停约 5–15 元/小时，超时占位 0.5–3.2 元/分钟不等）。请按是否经常去收费停车场选择，选完仍可改金额。</div>
+        </div>
+
+        <div class="card">
+          <h3>充电</h3>
+          <div class="field">
+            <label for="region">用车地区（秦岭—淮河分界）</label>
+            <select id="region">
+              <option value="south" selected>南方（秦岭—淮河以南）</option>
+              <option value="north">北方（秦岭—淮河以北）</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="elec">电价 ¥/度</label>
+            <input type="number" id="elec" value="1.3" min="0" step="0.05">
+            <select class="preset" data-preset="elec" aria-label="电价预设">
+              <option value="0.35">家充谷电（0.35）</option>
+              <option value="0.6">家充平峰（0.6）</option>
+              <option value="1.3">公共充电桩（1.3）</option>
+              <option value="1.8">高速/超充（1.8）</option>
+              <option value="">自定义</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="rangeRate">续航达成率（CLTC 实际占比）</label>
+            <select id="rangeRate">
+              <option value="85">城区春秋（85%）</option>
+              <option value="75" selected>南方综合（75%）</option>
+              <option value="70">北方综合（70%）</option>
+              <option value="60">高速为主（60%）</option>
+              <option value="50">冬季寒冷（50%）</option>
+            </select>
+          </div>
+          <div class="card-note"><b>能源费</b> = 月里程 × CLTC 电耗 ÷ 100 ÷ 续航达成率 × 1.1（充电损耗）× 电价；例：1250 km、13.8 kWh/100km、75%、1.3 元/度 ≈ ¥329/月。地区只决定推荐续航达成率（南方 75%／北方 70%，参考：城区常温可达 85%–95%，高速 120 km/h 约 60%–70%，-7℃ 约 60%，-20℃ 约 40%–50%）；电价受家充/公共桩、峰谷与运营商影响更大，不按南北自动分档，仍用下方预设调整。公共桩停车／超时费请计入「停车」的临时停车。</div>
+        </div>
+
+        <div class="card">
+          <h3>里程</h3>
+          <div class="field">
+            <label for="km">月里程 km</label>
+            <input type="number" id="km" value="1250" min="0">
+            <select class="preset" data-preset="km" aria-label="月里程预设">
+              <option value="600">仅上下班（600 km）</option>
+              <option value="1250">通勤+周末（1250 km）</option>
+              <option value="2000">常出游（2000 km）</option>
+              <option value="3000">高频长途（3000 km）</option>
+              <option value="">自定义</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="highway">高速通行 ¥/月</label>
+            <input type="number" id="highway" value="150" min="0">
+            <select class="preset" data-preset="highway" aria-label="高速通行预设">
+              <option value="0">不走高速（¥0）</option>
+              <option value="150">偶尔出游（¥150）</option>
+              <option value="500">经常跑高速（¥500）</option>
+              <option value="1000">高频跨城（¥1000）</option>
+              <option value="">自定义</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>轮胎均摊 ¥/月</label>
+            <span class="calc" id="tireCost">≈ ¥100</span>
+            <span class="muted" style="font-size:11px">4 条 × 800 元 ÷ 换胎周期，随月里程自动算</span>
+          </div>
+          <div class="card-note">高速通行约 0.4–0.6 元/公里；月里程参考：通勤单程 15 km、每月 22 个工作日约 660 km，加周末出行约 1,250 km。轮胎按 <b>4 万公里或 5 年先到者</b>自动估算（默认非激烈驾驶；新能源轮胎磨损比燃油车快 30%–50%，城市通勤常见 3–5 万公里，激烈驾驶可自行上调「保养与维护合计」）；单价按 800 元/条估算。</div>
+        </div>
+
+        <div class="card">
+          <h3>保养与维护</h3>
+          <div class="field">
+            <label for="maintTotal">保养与维护合计 ¥/月</label>
+            <input type="number" id="maintTotal" value="150" min="0">
+            <select class="preset" data-preset="maintTotal" aria-label="保养与维护预设">
+              <option value="150">基础：保养 50 + 洗车 100（¥150）</option>
+              <option value="250">含修车预留约 100（¥250）</option>
+              <option value="400">含修车预留约 250（¥400）</option>
+              <option value="">自定义</option>
+            </select>
+          </div>
+          <label class="check"><input type="checkbox" id="incIns" checked> 计入保险费预估（按车价自动）</label>
+          <div class="card-note">「保养与维护合计」含保养、洗车与过保后维修预留，不按品牌自动估算；轮胎已在「里程」卡片自动计算，不重复计入。<br><b>保险</b>按车价自动估算：首年车价 × 2.89%（提车时一次性），续保车价 × 2.31%/年、5 年按 4 次续保摊到 60 个月；仅为预估值，不是实际报价或缴费记录，实际受所在地区赔付情况、年龄偏小、出险记录、车型维修成本等影响，可能明显更高，以保险公司报价为准。</div>
+        </div>
+
+        <div class="card wide">
+          <h3>购置税、上牌与残值兜底</h3>
+          <div class="field-row">
+            <label class="check"><input type="checkbox" id="incTax" checked> 计入购置税与上牌（按车价自动）</label>
+            <div class="field">
+              <label for="plateFee">上牌费 ¥</label>
+              <input type="number" id="plateFee" value="300" min="0">
+              <select class="preset" data-preset="plateFee" aria-label="上牌费预设">
+                <option value="300">自己上牌（约 ¥300）</option>
+                <option value="1000">委托代办（约 ¥1000）</option>
+                <option value="">自定义</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="resRate">兜底残值率 %（5 年 / 60 月）</label>
+              <input type="number" id="resRate" value="35" min="0" max="100" step="1">
+              <span class="muted" style="font-size:11px">仅车型无官方/网络残值数据时使用</span>
+            </div>
+          </div>
+          <div class="card-note">
+            <b>购置税</b>：买方办理注册登记前一次性缴纳的法定税（《车辆购置税法》），不是车企或 4S 店费用，不随贷款方案变化。计税价格 = 发票不含增值税价 = 车价 ÷ 1.13，税率 10%。<b>2026-01-01 至 2027-12-31</b> 购置的新能源汽车（纯电、插混含增程、燃料电池，且列入《减免车辆购置税的新能源汽车车型目录》）减半征收，实际税率 5%，每辆乘用车减税额不超过 1.5 万元；2024–2025 年为免征（免税额不超过 3 万元）；购置日期按购车发票开具日期确定；2028 年起是否延续尚未明确。页面按 2026–2027 减半口径：T = 车价 ÷ 1.13 × 10%，应纳税额 = T − min(T/2, 1.5 万)；约 33.9 万元以下等同 5%，以上按 10% 再减 1.5 万。换电车型车身与电池分别开票时按不含电池车身价计税。<br>
+            <b>上牌费</b>：车辆注册登记的行政工本费（车管所约 130 元，各地略有差异）加代办服务费，不是税；自己办理另加交通／时间成本，页面默认 300 元；委托销售／4S 店代办常见约 1,000 元。可自主办理，经销商不得强制代办或强制购买保险（《汽车销售管理办法》）。<br>
+            <b>残值</b>：残值 ≈ 5 年后同款、同配置、相近里程二手车的实际成交价（卖车能回血的钱），粗算 = 裸车价 × 残值率。残值率优先用车型自带残值数据（官方或网络数据）；某车型没有残值数据时才用上方「兜底残值率 %」（默认 35%）。持有成本不扣残值；回血成本（卖车回血后自己最终承担的养车成本，净支出，不是回血金额）= 累计支出 + 剩余未还月供与尾款 − 该月残值估算，第 60 月与表 1「5 年净成本」一致。残值是假设不是承诺；计划 5 年左右换车时建议用下方渠道查同款成交价校准，不要直接用默认值下结论。<br>
+            <b>残值去哪查</b>：① <a href="https://www.dongchedi.com/usedcar" target="_blank" rel="noopener">懂车帝二手车</a> / <a href="https://www.che168.com/" target="_blank" rel="noopener">汽车之家二手车</a>查同款同龄车源与估值；② <a href="https://www.guazi.com/" target="_blank" rel="noopener">瓜子</a>、<a href="https://www.renrenche.com/" target="_blank" rel="noopener">人人车</a>看同款成交价（不看挂牌价）；③ <a href="https://www.cada.cn/" target="_blank" rel="noopener">中国汽车流通协会</a>《中国汽车保值率研究报告》按品牌/车型查 5 年保值率；④ <a href="https://www.jingzhengu.com/" target="_blank" rel="noopener">精真估</a>、<a href="https://www.che300.com/" target="_blank" rel="noopener">车300</a>填车龄与里程查估值。
+          </div>
+        </div>
       </div>
     </section>
 
@@ -72,7 +156,7 @@
       <h2>2. 选车型（最多 10 款）</h2>
       <div class="filterline"><span class="flabel">厂商</span><div class="chips" id="brandRow"></div></div>
       <div class="filterline"><span class="flabel">系列</span><div id="seriesRows"></div></div>
-      <div class="filterline selectedline" style="margin-top:10px;padding-top:10px;border-top:1px solid var(--cfc-line)"><span class="flabel">已选</span><div class="chips" id="selectedRow"></div><button class="pinbtn" id="defaultSelected" type="button" title="按数据库内销量按价位动态选出销冠（10–15 / 15–20 / 20–25 / 25 万以上），同车系取档内最低价配置；销量随手动刷新更新，不在网页实时获取">默认</button><button class="pinbtn" id="clearSelected" type="button">清空</button><span class="muted" id="selectedCount"></span></div>
+      <div class="filterline selectedline" style="margin-top:10px;padding-top:10px;border-top:1px solid var(--cfc-line)"><span class="flabel">已选</span><div class="chips" id="selectedRow"></div><button class="pinbtn" id="defaultSelected" type="button" title="按数据库内销量按价位动态选出销冠（10–15 / 15–20 / 20–25 / 25–35 / 35 万以上，同车系不重复），同车系取档内最低价配置；销量随手动刷新更新，不在网页实时获取">默认</button><button class="pinbtn" id="clearSelected" type="button">清空</button><span class="muted" id="selectedCount"></span></div>
       <div class="picks" id="picks"></div>
     </section>
 
@@ -91,10 +175,14 @@
         <span class="muted">纵轴刻度：</span>
         <button class="chip" data-scale="linear" type="button" title="等距线性刻度">线性</button>
         <button class="chip on" data-scale="seg" type="button" title="纵轴分段：1 万以下每 1k 一格，1 万以上每 1w 一格（分段压缩）">纵轴分段</button>
+        <button class="chip" data-scale="log" type="button" title="对数刻度：1k / 3k / 1w / 3w / 10w / 30w，1~3~1~3 对数间距">对数</button>
       </div>
       <div class="chartbox">
-        <div class="legend" id="legend"></div>
-        <svg id="chart" viewBox="0 0 1000 380" role="img" aria-label="车型金融方案时间轴对比图"></svg>
+        <div class="chartbar">
+          <div class="legend" id="legend"></div>
+          <button class="zoombtn" id="zoomChart" type="button" title="放大图表（像图片一样查看）">⤢ 放大图表</button>
+        </div>
+        <svg id="chart" class="chart" viewBox="0 0 1000 380" role="img" aria-label="车型金融方案时间轴对比图"></svg>
       </div>
       <div class="muted" id="chartNote" style="margin-top:8px"></div>
     </section>
@@ -109,8 +197,8 @@
     </section>
 
     <footer class="sitefoot">
-      <div><b>数据参考来源：</b><a href="https://www.tesla.cn/support/tesla-financing" target="_blank" rel="noopener">特斯拉官网</a>、<a href="https://afs.airstarfinance.net/af-installments/" target="_blank" rel="noopener">小米汽车金融试算器</a>、<a href="https://www.lixiang.com/mall/one/calc.html" target="_blank" rel="noopener">理想官网金融试算器</a>、<a href="https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ" target="_blank" rel="noopener">小鹏官网金融页</a>、<a href="https://cn.leapmotor.com/" target="_blank" rel="noopener">零跑官网</a>、<a href="https://zeekrlife-h5.zeekrlife.com/finance/" target="_blank" rel="noopener">极氪官网金融计算器</a>、<a href="https://hima.auto/wenjie/financing-calculator/" target="_blank" rel="noopener">鸿蒙智行金融计算器</a> 等品牌官方渠道，仅取公开参数与金融数字，不复制第三方表格、文案或图片。</div>
-      <div><b>免责声明：</b>数据为 {{ $cf.snapshot_date }} 核验快照，多数活动截止 {{ $cf.valid_until }}。所有方案均来自公开渠道并逐条标注来源（「媒体转述」表示该方案据媒体报道，最终以品牌官方为准），不做任何推算；实际价格、贴息资格与还款计划以品牌 APP、官网及金融机构审核为准。固定开销与残值率为本地假设，仅保存在浏览器，不随公开数据发布；其中保险费为按统一保险公司估算的预估值，不是实际报价或缴费记录。</div>
+      <div><b>数据参考来源：</b>各品牌官方网站（特斯拉、小米汽车、理想汽车、小鹏汽车、零跑汽车、极氪、鸿蒙智行等）。具体来源链接见各车型卡片「来源」与参数对比表；仅取公开参数与金融数字，不复制第三方表格、文案或图片。</div>
+      <div><b>免责声明：</b>数据为 {{ $cf.snapshot_date }} 核验快照，多数活动截止 {{ $cf.valid_until }}。所有方案均来自公开渠道并逐条标注来源（「媒体转述」表示该方案据媒体报道，最终以品牌官方为准），不做任何推算；实际价格、贴息资格与还款计划以品牌 APP、官网及金融机构审核为准。固定开销与残值率为本地假设，仅保存在浏览器，不随公开数据发布；其中保险费为按统一保险公司估算的预估值，不是实际报价或缴费记录；购置税按 2026–2027 年新能源汽车减半征收口径估算，实际以税务部门和购车发票为准。</div>
       <div>本站与各汽车品牌无隶属关系，所有商标归各自权利人所有。页面内容仅供决策参考，不构成购车或贷款建议。</div>
       <div><b>反馈：</b>对页面、数据或交互有建议，欢迎提交 <a href="https://github.com/TaohongMaxwell/TaohongMaxwell.github.io/issues" target="_blank" rel="noopener">Issue</a>。</div>
     </footer>

@@ -1,5 +1,5 @@
 ---
-title: "直销车型金融方案时间轴对比"
+title: "直销车型金融方案对比"
 date: 2026-12-23
 layout: "car-finance"
 url: "/vibecoding/car-finance/"

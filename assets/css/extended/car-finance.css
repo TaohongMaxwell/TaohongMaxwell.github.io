@@ -119,6 +119,8 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page .pick .head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
 .cfc-page .pick .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-right: 6px; }
 .cfc-page .pick select { width: 100%; margin-bottom: 6px; }
+.cfc-page .pick .field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 6px; }
+.cfc-page .pick .field select { margin-bottom: 0; }
 .cfc-page .kv { font-size: 12px; color: var(--cfc-ink2); display: flex; flex-wrap: wrap; gap: 8px; }
 .cfc-page .kv b { color: var(--cfc-ink); font-weight: 600; }
 .cfc-page .src { font-size: 11px; color: var(--cfc-ink2); margin-top: 6px; word-break: break-all; }
@@ -126,19 +128,33 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page .legend span { display: inline-flex; align-items: center; gap: 6px; background: var(--cfc-legendbg); border: 1px solid var(--cfc-line); border-radius: 999px; padding: 4px 11px; color: var(--cfc-legendink); }
 .cfc-page .legend i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
 .cfc-page .chartbox { background: linear-gradient(180deg, var(--cfc-chartbg) 0%, var(--cfc-chartbg2) 100%); border: 1px solid var(--cfc-line); border-radius: 12px; padding: 12px 12px 10px; }
-.cfc-page #chart { width: 100%; height: auto; display: block; touch-action: none; cursor: crosshair; }
-.cfc-page #chart .grid { stroke: var(--cfc-grid); }
-.cfc-page #chart .tick { fill: var(--cfc-tick); }
-.cfc-page #chart .vgrid { stroke: var(--cfc-gridv); }
-.cfc-page #chart .brk { stroke: var(--cfc-break); }
-.cfc-page #chart .brkt { fill: var(--cfc-break); }
-.cfc-page #chart .limline { stroke: var(--cfc-limit); }
-.cfc-page #chart .limbg { fill: var(--cfc-limitbg); stroke: var(--cfc-limitborder); }
-.cfc-page #chart .limtext { fill: var(--cfc-limittext); }
-.cfc-page #chart .pinline { stroke: var(--cfc-pinline); }
-.cfc-page #chart .pinbg { fill: var(--cfc-pinbg); }
-.cfc-page #chart .pintext { fill: var(--cfc-pintext); }
-.cfc-page #chart .cross { stroke: var(--cfc-break); }
+.cfc-page .chartbar { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin: 0 0 10px; }
+.cfc-page .chartbar .legend { flex: 1; min-width: 0; margin: 0; }
+.cfc-page .zoombtn { flex: none; border: 1px solid var(--cfc-line); background: var(--cfc-card); color: var(--cfc-ink2); border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 11px; cursor: pointer; white-space: nowrap; }
+.cfc-page .zoombtn:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }
+.cfc-page .zoommodal { position: fixed; inset: 0; z-index: 1000; background: rgba(0, 0, 0, .6); display: flex; align-items: center; justify-content: center; padding: 20px; }
+.cfc-page .zoommodal[hidden] { display: none; }
+.cfc-page .zoompanel { width: min(1400px, 96vw); max-height: 94vh; overflow: auto; background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: 12px; padding: 14px 16px; box-shadow: 0 18px 60px rgba(0, 0, 0, .35); }
+.cfc-page .zoomhead { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+.cfc-page .zoomhead .legend { flex: 1; margin: 0; }
+.cfc-page .zoomchart { background: var(--cfc-chartbg); border: 1px solid var(--cfc-line); border-radius: 10px; padding: 8px; }
+.cfc-page .zoomchart svg { width: 100%; height: auto; display: block; }
+.cfc-page .zoomnote { margin-top: 8px; line-height: 1.7; }
+.cfc-page .zoomclose { flex: none; border: 1px solid var(--cfc-line); background: var(--cfc-card); color: var(--cfc-ink); border-radius: 999px; width: 28px; height: 28px; line-height: 1; font-size: 18px; cursor: pointer; }
+.cfc-page .zoomclose:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }
+.cfc-page .chart { width: 100%; height: auto; display: block; touch-action: none; cursor: crosshair; }
+.cfc-page .chart .grid { stroke: var(--cfc-grid); }
+.cfc-page .chart .tick { fill: var(--cfc-tick); }
+.cfc-page .chart .vgrid { stroke: var(--cfc-gridv); }
+.cfc-page .chart .brk { stroke: var(--cfc-break); }
+.cfc-page .chart .brkt { fill: var(--cfc-break); }
+.cfc-page .chart .limline { stroke: var(--cfc-limit); }
+.cfc-page .chart .limbg { fill: var(--cfc-limitbg); stroke: var(--cfc-limitborder); }
+.cfc-page .chart .limtext { fill: var(--cfc-limittext); }
+.cfc-page .chart .pinline { stroke: var(--cfc-pinline); }
+.cfc-page .chart .pinbg { fill: var(--cfc-pinbg); }
+.cfc-page .chart .pintext { fill: var(--cfc-pintext); }
+.cfc-page .chart .cross { stroke: var(--cfc-break); }
 .cfc-page #tip { position: absolute; pointer-events: none; background: var(--cfc-tipbg); color: #fff; padding: 9px 11px; border-radius: 8px; font-size: 12px; line-height: 1.65; display: none; z-index: 99; white-space: nowrap; box-shadow: 0 8px 24px rgba(0, 0, 0, .18); }
 .cfc-page #tip .tipref { color: #fca5a5; }
 .cfc-page #tip .tipnote { color: #cbd5e1; font-size: 11px; }
@@ -148,6 +164,21 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page .grid div { display: flex; flex-direction: column; gap: 4px; }
 .cfc-page .grid select.preset { width: 100%; font-size: 11px; padding: 3px 6px; color: var(--cfc-ink2); }
 .cfc-page .grid .calc { font-size: 13px; padding: 5px 8px; border: 1px dashed var(--cfc-line); border-radius: 6px; color: var(--cfc-ink); background: var(--cfc-surface2); }
+.cfc-page .howto-top { margin: 0 0 10px; }
+.cfc-page .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; margin-top: 10px; }
+.cfc-page .card { border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); padding: 12px 14px; background: var(--cfc-surface2); display: flex; flex-direction: column; gap: 8px; }
+.cfc-page .card.wide { grid-column: 1 / -1; }
+.cfc-page .card h3 { margin: 0; font-size: 14px; }
+.cfc-page .card .field { display: flex; flex-direction: column; gap: 4px; }
+.cfc-page .card .field > input[type=number], .cfc-page .card .field > select { width: 100%; }
+.cfc-page .card .field-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; }
+.cfc-page .card .field-row .field { flex: 1 1 220px; min-width: 180px; }
+.cfc-page .card .check { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--cfc-ink); cursor: pointer; }
+.cfc-page .card select.preset { width: 100%; font-size: 11px; padding: 3px 6px; color: var(--cfc-ink2); }
+.cfc-page .card .calc { font-size: 13px; padding: 5px 8px; border: 1px dashed var(--cfc-line); border-radius: 6px; color: var(--cfc-ink); background: var(--cfc-surface); }
+.cfc-page .card-note { font-size: 12px; color: var(--cfc-ink2); line-height: 1.7; border-top: 1px dashed var(--cfc-line); padding-top: 8px; margin-top: auto; }
+.cfc-page .card-note b { color: var(--cfc-ink); font-weight: 600; }
+.cfc-page .card-note a { color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; }
 .cfc-page .warn { background: var(--cfc-warnbg); border: 1px solid var(--cfc-warnline); border-radius: 6px; padding: 8px 10px; font-size: 12px; line-height: 1.7; }
 .cfc-page .howto { background: var(--cfc-howtobg); border: 1px solid var(--cfc-line); border-radius: 6px; padding: 10px 12px; font-size: 12px; line-height: 1.7; }
 .cfc-page .howto a, .cfc-page .src a, .cfc-page td a { color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; }

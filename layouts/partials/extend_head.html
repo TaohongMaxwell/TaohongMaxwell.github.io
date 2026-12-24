@@ -6,6 +6,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
 -->
+{{- /* SEO keywords：优先页面 keywords，其次站点 keywords */ -}}
+{{- $kws := slice -}}
+{{- with .Keywords -}}{{- if reflect.IsSlice . -}}{{- range . -}}{{- $kws = $kws | append . -}}{{- end -}}{{- else -}}{{- $kws = $kws | append . -}}{{- end -}}{{- end -}}
+{{- with site.Params.keywords -}}{{- range . -}}{{- $kws = $kws | append . -}}{{- end -}}{{- end -}}
+{{- with $kws }}<meta name="keywords" content="{{ delimit (uniq $kws) ", " }}">{{ end }}
 {{ partial "mathjax.html" . }}
 {{ if eq .Layout "travel" }}
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"

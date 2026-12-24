@@ -61,7 +61,22 @@ pagination:
 
 params:
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
-  description: "Hong TAO's site — EM simulation engineer, AI practitioner, OPC Community Guangzhou host."
+  description: "Hong TAO's site — AI practitioner, OPC Community Guangzhou host, and builder of practical AI web tools such as car-finance comparison."
+  keywords:
+    - Hong TAO
+    - AI Agent
+    - 一人公司
+    - OPC同行社
+    - 广州OPC
+    - 独立开发者
+    - VibeCoding
+    - AI 工具
+    - 汽车金融方案对比
+    - 汽车优选
+    - 电车优选
+    - 新能源汽车选购
+    - 购车成本对比
+    - 桂音方言
   author: Hong Tao # 作者名字
   defaultTheme: auto # 默认背景
   ShowShareButtons: false # 关闭分享的按钮

@@ -50,6 +50,9 @@ body:has(.cfc-page) .main {
     --cfc-link: #0b7a5b;
     --cfc-warnbg: #fff8e6;
     --cfc-warnline: #f0dca8;
+    --cfc-warnink: #92400e;
+    --cfc-stalebg: #dc2626;
+    --cfc-staleink: #fff;
     --cfc-howtobg: #f6f8fa;
     --cfc-tipbg: rgba(17, 24, 39, .94);
     /* 参数对比表列宽：首列（参数项）固定宽，车型列等宽；空间够时平分剩余宽度，最宽不超过 --cfc-colmax，低于最小宽度则横向滚动 */
@@ -87,6 +90,9 @@ html[data-theme="dark"] .cfc-page {
     --cfc-link: #34d399;
     --cfc-warnbg: #3b3320;
     --cfc-warnline: #5c4d28;
+    --cfc-warnink: #fcd34d;
+    --cfc-stalebg: #dc2626;
+    --cfc-staleink: #fff;
     --cfc-howtobg: rgb(38, 39, 43);
     --cfc-tipbg: rgba(12, 13, 15, .94);
 }
@@ -95,14 +101,19 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page .head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
 
 /* 浮窗步骤导航：吸顶胶囊条，随滚动高亮当前区块；点击跳到对应区块（偏移由 section 的 scroll-margin-top 留出）。
-   z-index 100 高于图表浮窗 #tip（99）、低于放大浮层 .zoommodal（1000），避免固定标尺浮窗滚动时盖住导航 */
-.cfc-page .cfc-nav { position: sticky; top: 8px; z-index: 100; display: flex; align-items: center; gap: 2px; width: fit-content; max-width: 100%; margin: 6px 0 4px; padding: 4px; background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: 999px; box-shadow: 0 6px 20px rgba(0, 0, 0, .10); overflow-x: auto; scrollbar-width: none; }
+   z-index 101 高于图表浮窗 #tip（100，同时避开 PaperMod 返回顶部按钮 .top-link 的 99）、低于放大浮层 .zoommodal（1000） */
+.cfc-page .cfc-nav { position: sticky; top: 8px; z-index: 101; display: flex; align-items: center; gap: 2px; width: fit-content; max-width: 100%; margin: 6px 0 4px; padding: 4px; background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: 999px; box-shadow: 0 6px 20px rgba(0, 0, 0, .10); overflow-x: auto; scrollbar-width: none; }
 .cfc-page .cfc-nav::-webkit-scrollbar { display: none; }
 .cfc-page .cfc-nav a { flex: none; display: inline-flex; align-items: center; gap: 5px; padding: 5px 12px; border-radius: 999px; color: var(--cfc-ink2); text-decoration: none; font-size: 13px; font-weight: 500; white-space: nowrap; transition: background .15s, color .15s; }
 .cfc-page .cfc-nav a:hover { background: var(--cfc-hover); color: var(--cfc-ink); }
 .cfc-page .cfc-nav a.on { background: var(--cfc-surface); color: var(--cfc-ink); font-weight: 600; }
 .cfc-page .cfc-nav a .num { font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--cfc-accent); }
 .cfc-page .cfc-nav .snap { flex: none; margin: 0 5px 0 3px; padding: 2px 9px; border-radius: 999px; background: var(--cfc-chipsel); color: var(--cfc-chipselink); font-size: 11px; font-weight: 600; white-space: nowrap; }
+/* 数据过期（valid_until 早于本地当天，由 JS initStaleNotice 加 .expired）：胶囊变红并加「已过期」前缀 */
+.cfc-page .cfc-nav .snap .snap-tag { display: none; }
+.cfc-page .cfc-nav .snap.expired { background: var(--cfc-stalebg); color: var(--cfc-staleink); }
+.cfc-page .cfc-nav .snap.expired .snap-tag { display: inline; }
+.cfc-page .cfc-nav .snap.expired .snap-tag::after { content: " · "; }
 .cfc-page section[id] { scroll-margin-top: 72px; }
 .cfc-page h1 { font-size: 22px; font-weight: 700; letter-spacing: -.01em; margin: 0 0 4px; }
 .cfc-page h1 a { color: inherit; text-decoration: none; }
@@ -112,7 +123,8 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page section { background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); padding: 16px 18px; margin: 14px 0; box-shadow: 0 1px 2px rgba(16, 24, 40, .04); }
 .cfc-page .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .cfc-page .filterline { display: flex; align-items: flex-start; flex-wrap: wrap; gap: 10px; margin-bottom: 9px; }
-.cfc-page .selectedline { align-items: center; }
+.cfc-page .selectedline { align-items: flex-start; }
+.cfc-page .selectedline .pinbtn, .cfc-page .selectedline #selectedCount { margin-top: 3px; } /* 胶囊折成多行时，按钮/计数与第一行对齐 */
 .cfc-page .selectedline #selectedRow { flex: 1 1 240px; min-width: 0; }
 .cfc-page .selectedline #selectedCount { white-space: nowrap; flex: none; }
 .cfc-page .flabel { flex: none; width: 56px; font-size: 12px; font-weight: 600; color: var(--cfc-ink2); padding-top: 6px; }
@@ -129,7 +141,7 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page input[type=checkbox] { accent-color: var(--cfc-accent); }
 .cfc-page input:focus-visible, .cfc-page select:focus-visible, .cfc-page button:focus-visible { outline: 2px solid var(--cfc-accent); outline-offset: 1px; }
 .cfc-page .stale { background: var(--cfc-warnbg); border: 1px solid var(--cfc-warnline); color: var(--cfc-ink); border-radius: var(--cfc-radius); padding: 8px 12px; margin: 0 0 12px; font-size: 12px; line-height: 1.7; }
-.cfc-page .picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin-top: 12px; }
+.cfc-page .picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 10px; margin-top: 12px; } /* auto-fill：只选 1–2 款时卡片不被拉满整行 */
 .cfc-page .pick { border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); padding: 10px 12px; }
 .cfc-page .pick .head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
 .cfc-page .pick .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-right: 6px; }
@@ -149,7 +161,7 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page .zoombtn:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }
 .cfc-page .zoommodal { position: fixed; inset: 0; z-index: 1000; background: rgba(0, 0, 0, .6); display: flex; align-items: center; justify-content: center; padding: 20px; }
 .cfc-page .zoommodal[hidden] { display: none; }
-.cfc-page .zoompanel { width: min(1400px, 96vw); max-height: 94vh; overflow: auto; background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: 12px; padding: 14px 16px; box-shadow: 0 18px 60px rgba(0, 0, 0, .35); }
+.cfc-page .zoompanel { width: 96vw; max-height: 94vh; overflow: auto; background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: 12px; padding: 14px 16px; box-shadow: 0 18px 60px rgba(0, 0, 0, .35); }
 .cfc-page .zoomhead { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
 .cfc-page .zoomhead .legend { flex: 1; margin: 0; }
 .cfc-page .zoomchart { background: var(--cfc-chartbg); border: 1px solid var(--cfc-line); border-radius: 10px; padding: 8px; }
@@ -157,7 +169,8 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page .zoomnote { margin-top: 8px; line-height: 1.7; }
 .cfc-page .zoomclose { flex: none; border: 1px solid var(--cfc-line); background: var(--cfc-card); color: var(--cfc-ink); border-radius: 999px; width: 28px; height: 28px; line-height: 1; font-size: 18px; cursor: pointer; }
 .cfc-page .zoomclose:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }
-.cfc-page .chart { width: 100%; height: auto; display: block; touch-action: none; cursor: crosshair; }
+.cfc-page .chartscroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.cfc-page .chart { width: 100%; height: auto; display: block; cursor: crosshair; } /* 不再 touch-action:none：手指在图表上也能上下滚页面 */
 .cfc-page .chart .grid { stroke: var(--cfc-grid); }
 .cfc-page .chart .tick { fill: var(--cfc-tick); }
 .cfc-page .chart .vgrid { stroke: var(--cfc-gridv); }
@@ -170,7 +183,7 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page .chart .pinbg { fill: var(--cfc-pinbg); }
 .cfc-page .chart .pintext { fill: var(--cfc-pintext); }
 .cfc-page .chart .cross { stroke: var(--cfc-break); }
-.cfc-page #tip { position: absolute; pointer-events: none; background: var(--cfc-tipbg); color: #fff; padding: 9px 11px; border-radius: 8px; font-size: 12px; line-height: 1.65; display: none; z-index: 99; white-space: nowrap; box-shadow: 0 8px 24px rgba(0, 0, 0, .18); }
+.cfc-page #tip { position: absolute; pointer-events: none; background: var(--cfc-tipbg); color: #fff; padding: 9px 11px; border-radius: 8px; font-size: 12px; line-height: 1.65; display: none; z-index: 100; white-space: normal; max-width: calc(100vw - 16px); box-shadow: 0 8px 24px rgba(0, 0, 0, .18); }
 .cfc-page #tip .tipref { color: #fca5a5; }
 .cfc-page #tip .tipnote { color: #cbd5e1; font-size: 11px; }
 .cfc-page .pinbtn { border: 1px solid var(--cfc-line); background: var(--cfc-card); color: var(--cfc-ink2); border-radius: 999px; padding: 3px 12px; font: inherit; font-size: 11px; cursor: pointer; white-space: nowrap; flex: none; }
@@ -180,21 +193,70 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page .grid select.preset { width: 100%; font-size: 11px; padding: 3px 6px; color: var(--cfc-ink2); }
 .cfc-page .grid .calc { font-size: 13px; padding: 5px 8px; border: 1px dashed var(--cfc-line); border-radius: 6px; color: var(--cfc-ink); background: var(--cfc-surface2); }
 .cfc-page .howto-top { margin: 0 0 10px; }
-.cfc-page .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; margin-top: 10px; }
-.cfc-page .card { border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); padding: 12px 14px; background: var(--cfc-surface2); display: flex; flex-direction: column; gap: 8px; }
-.cfc-page .card.wide { grid-column: 1 / -1; }
-.cfc-page .card h3 { margin: 0; font-size: 14px; }
-.cfc-page .card .field { display: flex; flex-direction: column; gap: 4px; }
-.cfc-page .card .field > input[type=number], .cfc-page .card .field > select { width: 100%; }
-.cfc-page .card .field-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; }
-.cfc-page .card .field-row .field { flex: 1 1 220px; min-width: 180px; }
-.cfc-page .card .check { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--cfc-ink); cursor: pointer; }
-.cfc-page .card select.preset { width: 100%; font-size: 11px; padding: 3px 6px; color: var(--cfc-ink2); }
-.cfc-page .card .calc { font-size: 13px; padding: 5px 8px; border: 1px dashed var(--cfc-line); border-radius: 6px; color: var(--cfc-ink); background: var(--cfc-surface); }
-.cfc-page .card-note { font-size: 12px; color: var(--cfc-ink2); line-height: 1.7; border-top: 1px dashed var(--cfc-line); padding-top: 8px; margin-top: 4px; }
+/* 固定开销两栏：左栏类别 + 说明 + 当前花销，右栏详细填写 */
+.cfc-page .fixrows { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
+.cfc-page .fixrow { display: grid; grid-template-columns: minmax(280px, 380px) minmax(0, 1fr); gap: 18px; align-items: start; border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); padding: 14px 16px; background: var(--cfc-surface2); }
+.cfc-page .fixleft { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.cfc-page .fixleft h3 { margin: 0; font-size: 15px; }
+.cfc-page .fixright { min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.cfc-page .fixsum { display: flex; flex-direction: column; gap: 3px; padding: 9px 11px; border: 1px dashed var(--cfc-line); border-radius: 8px; background: var(--cfc-card); }
+.cfc-page .fixsum-k { font-size: 11px; color: var(--cfc-ink2); }
+.cfc-page .fixsum-main { font-size: 16px; font-weight: 700; line-height: 1.35; color: var(--cfc-ink); font-variant-numeric: tabular-nums; }
+.cfc-page .fixsum-ins { font-size: 12px; font-weight: 600; color: var(--cfc-ink); line-height: 1.55; margin-top: 4px; }
+.cfc-page .fixsum-sub { font-size: 11.5px; color: var(--cfc-ink2); line-height: 1.6; }
+.cfc-page .fixleft .card-note { border-top: 1px dashed var(--cfc-line); padding-top: 8px; margin-top: 0; }
+.cfc-page .fixright .card-note { margin-top: 2px; max-width: 720px; } /* 右栏说明文字限宽，避免宽屏下每行 70+ 字扫读困难 */
+.cfc-page .fields { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: flex-start; }
+.cfc-page .fields .field { display: flex; flex-direction: column; gap: 4px; flex: 1 1 240px; max-width: 260px; min-width: 0; } /* 基准 240px：保证输入框+预设下拉并排时下拉仍有足够宽度，窄屏由后续规则改为占满一行 */
+.cfc-page .fields .field > input[type=number], .cfc-page .fields .field > select { width: 100%; }
+.cfc-page .fields .field .inputrow { display: flex; gap: 6px; align-items: stretch; }
+.cfc-page .fields .field .inputrow input[type=number] { flex: 1 1 0; width: auto; min-width: 0; }
+.cfc-page .fields .field .inputrow select.preset { flex: 1.25 1 0; width: auto; min-width: 0; } /* 预设下拉比数字输入略宽，避免「过保/新能源 ¥200」等选项文字被裁切 */
+.cfc-page .fixright .check { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--cfc-ink); cursor: pointer; }
+.cfc-page .check { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--cfc-ink); cursor: pointer; }
+.cfc-page .fields .field .inputrow .check { flex: none; white-space: nowrap; }
+.cfc-page .gate-fields { margin-bottom: 2px; }
+.cfc-page .gate-fields .field { flex: 1 1 190px; max-width: 280px; } /* 第 3 区五个字段在宽屏保持一行 */
+.cfc-page .fields select.preset { width: 100%; font-size: 11px; padding: 3px 6px; color: var(--cfc-ink2); }
+.cfc-page .fields .calc { font-size: 13px; padding: 5px 8px; border: 1px dashed var(--cfc-line); border-radius: 6px; color: var(--cfc-ink); background: var(--cfc-surface); }
+.cfc-page .card-note { font-size: 12px; color: var(--cfc-ink2); line-height: 1.7; border-top: 1px dashed var(--cfc-line); padding-top: 8px; margin-top: 0; }
 .cfc-page .card-note b { color: var(--cfc-ink); font-weight: 600; }
 .cfc-page .card-note a { color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; }
 .cfc-page .warn { background: var(--cfc-warnbg); border: 1px solid var(--cfc-warnline); border-radius: 6px; padding: 8px 10px; font-size: 12px; line-height: 1.7; }
+/* 国标与政策表（第 5 区） */
+.cfc-page .polwrap { overflow-x: auto; margin-top: 10px; -webkit-overflow-scrolling: touch; }
+.cfc-page .poltable { display: table; table-layout: fixed; border-collapse: collapse; width: 100%; min-width: 1134px; font-size: 12px; word-break: normal; }
+.cfc-page .poltable col.pol-status { width: 84px; }
+.cfc-page .poltable col.pol-code { width: 140px; }
+.cfc-page .poltable col.pol-title { width: 270px; }
+.cfc-page .poltable col.pol-when { width: 200px; }
+.cfc-page .poltable col.pol-impact { width: 300px; }
+.cfc-page .poltable col.pol-src { width: 140px; } /* 六列合计 1134px，1280 笔记本不出横向滚动 */
+.cfc-page .poltable th, .cfc-page .poltable td { border: 1px solid var(--cfc-line); padding: 9px 10px; text-align: left; vertical-align: top; white-space: normal; overflow-wrap: anywhere; line-height: 1.65; }
+.cfc-page .poltable thead th { background: var(--cfc-surface); font-weight: 600; font-size: 12px; white-space: nowrap; }
+.cfc-page .poltable tbody tr:hover td { background: var(--cfc-hover); }
+.cfc-page .poltable td:first-child { background: var(--cfc-surface2); }
+.cfc-page .poltag { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; white-space: nowrap; }
+.cfc-page .poltag.on { background: var(--cfc-chipsel); color: var(--cfc-chipselink); }
+.cfc-page .poltag.soon { background: var(--cfc-warnbg); color: var(--cfc-warnink); border: 1px solid var(--cfc-warnline); }
+.cfc-page .poltag.policy { background: var(--cfc-surface); color: var(--cfc-ink); border: 1px solid var(--cfc-line); }
+.cfc-page .poltable .polcode { font-weight: 600; color: var(--cfc-ink); font-variant-numeric: tabular-nums; }
+.cfc-page .poltable .poltitle b { display: block; margin-bottom: 4px; font-size: 12.5px; font-weight: 600; color: var(--cfc-ink); line-height: 1.55; }
+.cfc-page .poltable .polwhat { color: var(--cfc-ink2); font-size: 11.5px; }
+.cfc-page .poltable .polwhen { font-weight: 600; color: var(--cfc-ink); }
+.cfc-page .poltable .polimpact { color: var(--cfc-ink); }
+.cfc-page .poltable .polsrc a { display: block; color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; margin-bottom: 4px; font-size: 11.5px; }
+.cfc-page .poltable .polsrc a:last-child { margin-bottom: 0; }
+/* 数据与口径说明表（附录前） */
+.cfc-page .asekey { margin-top: 8px; }
+.cfc-page .asekey .poltag { margin: 0 2px; }
+.cfc-page .asewrap { overflow-x: auto; margin-top: 10px; -webkit-overflow-scrolling: touch; }
+.cfc-page .asetable { display: table; border-collapse: collapse; width: 100%; min-width: 720px; font-size: 12px; word-break: normal; }
+.cfc-page .asetable col.ase-kind { width: 96px; }
+.cfc-page .asetable col.ase-item { width: 200px; }
+.cfc-page .asetable th, .cfc-page .asetable td { border: 1px solid var(--cfc-line); padding: 8px 10px; text-align: left; vertical-align: top; white-space: normal; overflow-wrap: anywhere; line-height: 1.7; }
+.cfc-page .asetable thead th { background: var(--cfc-surface); font-weight: 600; white-space: nowrap; }
+.cfc-page .asetable td:nth-child(2) { font-weight: 600; color: var(--cfc-ink); }
 .cfc-page .howto { background: var(--cfc-howtobg); border: 1px solid var(--cfc-line); border-radius: 6px; padding: 10px 12px; font-size: 12px; line-height: 1.7; }
 .cfc-page .howto a, .cfc-page .src a, .cfc-page td a { color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; }
 .cfc-page h3 { font-size: 14px; margin: 18px 0 4px; }
@@ -202,30 +264,83 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page .tbl-empty { padding: 12px 0; }
 /* 等宽列：首列固定宽，车型列平分剩余宽度（A 段）；宽度不足「首列 + 车型数 × 最小列宽」时按最小宽度撑开，.tblwrap 出现横向滚动条（B 段）；
    车少时表格不铺满整行，车型列最宽 --cfc-colmax（C 段） */
-.cfc-page table { display: table; table-layout: fixed; border-collapse: collapse; width: max(calc(var(--cfc-labelcol) + var(--cols, 1) * var(--cfc-colmin)), min(100%, calc(var(--cfc-labelcol) + var(--cols, 1) * var(--cfc-colmax)))); font-size: 12px; word-break: normal; }
-.cfc-page col.collabel { width: var(--cfc-labelcol); }
-.cfc-page th, .cfc-page td { border: 1px solid var(--cfc-line); padding: 7px 8px; text-align: right; white-space: normal; overflow-wrap: anywhere; vertical-align: top; line-height: 1.5; font-variant-numeric: tabular-nums; }
-.cfc-page th:first-child, .cfc-page td:first-child { text-align: left; background: var(--cfc-surface2); font-weight: 600; position: sticky; left: 0; z-index: 1; }
-.cfc-page thead th { background: var(--cfc-surface); text-align: center; font-weight: 600; }
-.cfc-page thead th .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
-.cfc-page tbody tr:hover td { background: var(--cfc-hover); }
+.cfc-page .tblwrap table { display: table; table-layout: fixed; border-collapse: collapse; width: max(calc(var(--cfc-labelcol) + var(--cols, 1) * var(--cfc-colmin)), min(100%, calc(var(--cfc-labelcol) + var(--cols, 1) * var(--cfc-colmax)))); font-size: 12px; word-break: normal; }
+.cfc-page .tblwrap col.collabel { width: var(--cfc-labelcol); }
+.cfc-page .tblwrap th, .cfc-page .tblwrap td { border: 1px solid var(--cfc-line); padding: 7px 8px; text-align: right; white-space: normal; overflow-wrap: anywhere; vertical-align: top; line-height: 1.5; font-variant-numeric: tabular-nums; }
+.cfc-page .tblwrap th:first-child, .cfc-page .tblwrap td:first-child { text-align: left; background: var(--cfc-surface2); font-weight: 600; position: sticky; left: 0; z-index: 1; }
+.cfc-page .tblwrap thead th { background: var(--cfc-surface); text-align: center; font-weight: 600; }
+.cfc-page .tblwrap thead th:first-child { background: var(--cfc-surface); } /* 「参数项」表头与其余表头同底色（原被 td:first-child 规则盖成 surface2） */
+.cfc-page .tblwrap thead th .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+.cfc-page .tblwrap tbody tr:hover td { background: var(--cfc-hover); }
 .cfc-page .best { color: var(--cfc-best); font-weight: 700; }
 .cfc-page .best::after { content: " 最低"; font-size: 10px; font-weight: 600; }
 .cfc-page .small { font-size: 11px; color: var(--cfc-ink2); font-weight: 400; text-align: left; }
-.cfc-page .grouprow td { position: static; background: var(--cfc-group); color: var(--cfc-groupink); font-weight: 700; text-align: left !important; font-size: 12px; padding: 0; }
-.cfc-page .grouprow:hover td { background: var(--cfc-group); }
+.cfc-page .tblwrap td.small { text-align: left; } /* 长文本行左对齐（覆盖 td 的 text-align: right） */
+.cfc-page .tblwrap .grouprow td { position: static; background: var(--cfc-group); color: var(--cfc-groupink); font-weight: 700; text-align: left !important; font-size: 12px; padding: 0; }
+.cfc-page .tblwrap tbody tr.grouprow:hover td { background: var(--cfc-group); } /* 压过通用 tr:hover（否则悬停分组行颜色跳变） */
 .cfc-page .grouplabel { position: sticky; left: 0; display: inline-block; padding: 6px 12px; background: var(--cfc-group); color: var(--cfc-groupink); z-index: 2; border-right: 1px solid var(--cfc-line); white-space: nowrap; }
 .cfc-page .sitefoot { margin-top: 22px; padding: 16px 4px 8px; border-top: 1px solid var(--cfc-line); font-size: 12px; color: var(--cfc-ink2); line-height: 1.9; }
 .cfc-page .sitefoot a { color: var(--cfc-ink2); text-decoration: underline; text-underline-offset: 2px; }
 .cfc-page .sitefoot a:hover { color: var(--cfc-accent); }
 
+/* 固定开销两栏在窄屏改为上下排列（左栏说明在上、右栏填写在下） */
+@media (max-width: 900px) {
+    .cfc-page .fixrow { grid-template-columns: 1fr; gap: 12px; }
+}
+
+/* ≤760px：导航压缩（隐藏序号与数据快照角标）——641–760 之间原布局或过期角标会横向溢出（05 国标政策 / 已过期胶囊被裁） */
+@media (max-width: 760px) {
+    .cfc-page .cfc-nav { border-radius: 16px; }
+    .cfc-page .cfc-nav a { padding: 5px 8px; font-size: 11.5px; }
+    .cfc-page .cfc-nav a .num { display: none; }
+    .cfc-page .cfc-nav .snap { display: none; } /* 窄屏隐藏数据快照角标（页面标题下已有数据快照日），保证 5 个步骤完整显示 */
+    .cfc-page .cfc-nav:has(.snap.expired) { flex-wrap: wrap; } /* 数据过期时导航换行，红色「已过期」角标另起一行保持可见 */
+    .cfc-page .cfc-nav .snap.expired { display: inline; }
+    .cfc-page .cfc-nav .snap.expired .snap-body { display: none; }
+    .cfc-page .cfc-nav .snap.expired .snap-tag::after { content: none; }
+    .cfc-page:has(.cfc-nav .snap.expired) section[id] { scroll-margin-top: 96px; } /* 导航多出一行时补锚点偏移 */
+}
 /* 窄屏：收窄首列与车型列、压缩导航按钮（仍可横向滚动） */
 @media (max-width: 640px) {
     .cfc-page { --cfc-labelcol: 104px; --cfc-colmin: 116px; }
-    .cfc-page th, .cfc-page td { padding: 6px 6px; font-size: 11px; }
+    .cfc-page .tblwrap th, .cfc-page .tblwrap td { padding: 6px 6px; font-size: 11px; }
     .cfc-page section[id] { scroll-margin-top: 64px; }
-    .cfc-page .cfc-nav { border-radius: 16px; }
-    .cfc-page .cfc-nav a { padding: 5px 10px; font-size: 12px; }
-    .cfc-page .cfc-nav a .num { display: none; }
-    .cfc-page .cfc-nav .snap { display: none; } /* 窄屏隐藏快照角标（页面标题下已有数据快照日），保证 4 个步骤完整显示 */
+    .cfc-page .selectedline #selectedRow { flex-basis: 100%; } /* 窄屏「已选」胶囊另起一行，避免长车型名撑出横向滚动 */
+    .cfc-page .selectedline .flabel { padding-top: 0; }
+    .cfc-page .filterline #seriesRows { flex: 1 1 100%; } /* 窄屏车型胶囊另起一行，长车型名（如问界新M8）不再撑出横向滚动 */
+    .cfc-page .fields .field { max-width: none; flex-basis: 100%; } /* 窄屏字段占满右栏宽度 */
+    .cfc-page .chart { min-width: 760px; } /* 窄屏图表横向可滚动，避免 1000 宽 viewBox 缩小后刻度/标签只有 3px 看不清 */
 }
+/* 小屏（≤380px）：导航再收紧一点并在放不下时换行，避免最后一个步骤被裁 */
+@media (max-width: 380px) {
+    .cfc-page .cfc-nav { flex-wrap: wrap; }
+    .cfc-page .cfc-nav a { padding: 5px 7px; font-size: 11px; }
+    .cfc-page section[id] { scroll-margin-top: 96px; }
+    .cfc-page .chip { white-space: normal; max-width: 100%; text-align: left; overflow-wrap: anywhere; } /* 长车型名胶囊可换行，不顶出卡片 */
+    .cfc-page .fixrow { padding: 12px; } /* 小屏再省 8px 横向空间 */
+    .cfc-page .fields select.preset { padding: 3px 4px; }
+}
+.cfc-page .tblnote { margin-top: 6px; line-height: 1.7; }
+
+/* 购车条件自检 / 稳定结余法预算闸门 / 下单提车清单 */
+.cfc-page .selfcheck, .cfc-page .gate { border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); background: var(--cfc-surface2); padding: 11px 13px; margin: 0 0 12px; }
+.cfc-page .gate { margin: 10px 0 0; }
+.cfc-page .selfcheck-head, .cfc-page .gate-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin-bottom: 8px; font-size: 13px; }
+.cfc-page .selfcheck-fields { margin-bottom: 8px; }
+.cfc-page .selfcheck-fields .field { flex: 1 1 190px; max-width: 260px; }
+.cfc-page .selfcheck-msg, .cfc-page .gate-out { font-size: 12px; line-height: 1.7; color: var(--cfc-ink); background: var(--cfc-card); border: 1px dashed var(--cfc-line); border-radius: 6px; padding: 8px 10px; margin-top: 8px; }
+.cfc-page .gate-out ul { margin: 4px 0 0; padding-left: 18px; }
+.cfc-page .gate-out li { margin: 3px 0; line-height: 1.65; }
+.cfc-page .gate-ok { color: var(--cfc-best); font-weight: 600; }
+.cfc-page .gate-tight { color: var(--cfc-warnink); font-weight: 600; }
+.cfc-page .gate-over { color: var(--cfc-limittext); font-weight: 600; }
+.cfc-page .fold { border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); padding: 9px 12px; margin-top: 8px; background: var(--cfc-surface2); }
+.cfc-page .fold summary { cursor: pointer; font-weight: 600; font-size: 13px; color: var(--cfc-ink); }
+.cfc-page .fold ul { margin: 8px 0 2px; padding-left: 20px; font-size: 12px; line-height: 1.8; color: var(--cfc-ink); }
+.cfc-page .fold li { margin: 3px 0; }
+.cfc-page .fold b { font-weight: 600; }
+@media (max-width: 640px) {
+    .cfc-page .selfcheck-fields .field { max-width: none; flex-basis: 100%; }
+    .cfc-page .gate .row input[type=number] { width: 100px; }
+}
+.cfc-page .muted a { color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; }

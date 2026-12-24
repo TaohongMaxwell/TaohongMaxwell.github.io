@@ -5,6 +5,8 @@ layout: "opc"
 url: "/opc/"
 aliases: ["/OPC/"]
 summary: "OPC同行社·广州：社区介绍、供需公告板与加入方式。"
+description: "OPC同行社·广州（One-Person Company 一人公司社区）：面向独立创始人、独立开发者与 AI 创作者，提供同行者网络、AI 工具与方法论、广州线下活动与供需对接。"
+keywords: ["OPC同行社", "OPC 广州", "一人公司", "One-Person Company", "独立开发者", "超级个体", "AI 智能体", "广州创业社区", "线下活动"]
 ---
 
 ## 一人公司

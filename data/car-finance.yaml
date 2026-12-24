@@ -1,4 +1,4 @@
-snapshot_date: '2026-12-24'
+snapshot_date: '2026-12-25'
 valid_until: '2026-12-31'
 models:
 - id: tesla-model-y-rwd
@@ -35,6 +35,8 @@ models:
   exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
   banks: 招行/平安/微众/建行/交行/中行/中信/浦发/易鑫
   subsidy: 0 息方案不适用国家贴息
+  charger_benefit: 不含；需另行购买（官方商城第三代家庭充电桩单相版 ¥2,599 起，40 米安装服务包 ¥4,599 起）
+  charger_source: https://shop.tesla.cn/category/charging
   spec_url: https://www.tesla.cn/modely/design?financeModalTab=finance_options&financeProduct=loan
   finance_url: https://www.tesla.cn/support/tesla-financing
   res_default: 38
@@ -104,6 +106,8 @@ models:
   exclusive: 仅适用于未上牌车辆
   banks: 招行/平安/微众/建行/中信/中行/易鑫
   subsidy: 0 息方案不适用国家贴息
+  charger_benefit: 不含；需另行购买（官方商城第三代家庭充电桩单相版 ¥2,599 起，40 米安装服务包 ¥4,599 起）
+  charger_source: https://shop.tesla.cn/category/charging
   spec_url: https://www.tesla.cn/modely/design?financeModalTab=finance_options&financeProduct=loan
   finance_url: https://www.tesla.cn/support/tesla-financing
   res_default: 38
@@ -153,7 +157,7 @@ models:
   body: 4门5座三厢车
   size: 4720×1848×1442
   wheelbase: 2875
-  curb: 0
+  curb: 未核实
   trunk: 594L + 前备厢
   launch: '2026-10-01'
   battery_kwh: 62.5
@@ -173,6 +177,8 @@ models:
   exclusive: 仅适用于未上牌车辆
   banks: 招行/平安/微众/建行/交行/中行/中信/浦发/易鑫
   subsidy: 0 息方案不适用国家贴息
+  charger_benefit: 不含；需另行购买（官方商城第三代家庭充电桩单相版 ¥2,599 起，40 米安装服务包 ¥4,599 起）
+  charger_source: https://shop.tesla.cn/category/charging
   spec_url: https://www.tesla.cn/model3/design?financeModalTab=finance_options
   finance_url: https://www.tesla.cn/support/tesla-financing
   res_default: 40
@@ -222,7 +228,7 @@ models:
   body: 4门5座三厢车
   size: 4720×1848×1442
   wheelbase: 2875
-  curb: 0
+  curb: 未核实
   trunk: 594L + 前备厢
   launch: '2026-10-01'
   battery_kwh: 78.4
@@ -242,6 +248,8 @@ models:
   exclusive: 仅适用于未上牌车辆
   banks: 招行/平安/微众/建行/交行/中行/中信/浦发/易鑫
   subsidy: 0 息方案不适用国家贴息
+  charger_benefit: 不含；需另行购买（官方商城第三代家庭充电桩单相版 ¥2,599 起，40 米安装服务包 ¥4,599 起）
+  charger_source: https://shop.tesla.cn/category/charging
   spec_url: https://www.tesla.cn/model3/design?financeModalTab=finance_options
   finance_url: https://www.tesla.cn/support/tesla-financing
   res_default: 40
@@ -296,25 +304,12 @@ models:
   exclusive: 四项权益四选一，不可叠加
   banks: 小米官方合作金融机构（以 APP 为准）
   subsidy: 以小米汽车 APP 与金融机构审核为准
-  spec_url: https://www.xiaomiev.com/car-config?car_type=YU7
-  finance_url: https://www.xiaomiev.com/car-config?car_type=YU7
+  charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）
+  charger_source: https://www.xiaomiev.com/charge
+  spec_url: https://www.xiaomiev.com/car-config?car_type=SU7
+  finance_url: https://afs.airstarfinance.net/af-installments/
   res_default: 38
   schemes:
-  - id: su7-3y
-    name: 3年0息
-    down: 79900
-    term: 36
-    phases:
-    - from: 1
-      to: 36
-      m: 3889
-    tail: 0
-    interest: 0
-    note: 36期；另有现车限时金融（前2年0息月供1500起、尾款5万），后段月供未公布故不单列，本车已另录官网「限时5免3」方案
-    source: https://www.12365auto.com/xcdg/20261202/580218.shtml
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
-    verify_status: media
   - id: su7-5m3
     name: 限时5免3
     down: 79900
@@ -333,6 +328,21 @@ models:
     collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
+  - id: su7-3y
+    name: 3年0息
+    down: 79900
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 3889
+    tail: 0
+    interest: 0
+    note: 36期；另有现车限时金融（前2年0息月供1500起、尾款5万），后段月供未公布故不单列；本方案为媒体转述，2026-12-24 复核仍无法从公开渠道查证，以小米汽车 APP 与官方门店为准
+    source: https://www.12365auto.com/xcdg/20261202/580218.shtml
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: media
   sales: 11605
 - id: xiaomi-yu7-std
   brand: 小米
@@ -368,25 +378,12 @@ models:
   exclusive: 四项权益四选一；靛石绿新配色限时免费
   banks: 小米官方合作金融机构（以 APP 为准）
   subsidy: 以小米汽车 APP 与金融机构审核为准
+  charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）
+  charger_source: https://www.xiaomiev.com/charge
   spec_url: https://www.xiaomiev.com/car-config?car_type=YU7
-  finance_url: https://www.xiaomiev.com/car-config?car_type=YU7
+  finance_url: https://afs.airstarfinance.net/af-installments/
   res_default: 38
   schemes:
-  - id: yu7-3y
-    name: 3年0息
-    down: 79900
-    term: 36
-    phases:
-    - from: 1
-      to: 36
-      m: 4267
-    tail: 0
-    interest: 0
-    note: 36期；另有现车限时金融（前2年0息月供1727起、尾款5万），后段月供未公布故不单列，本车已另录官网「限时5免3」方案
-    source: https://www.12365auto.com/xcdg/20261202/580218.shtml
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
-    verify_status: media
   - id: yu7-5m3
     name: 限时5免3
     down: 79900
@@ -405,6 +402,21 @@ models:
     collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
+  - id: yu7-3y
+    name: 3年0息
+    down: 79900
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4267
+    tail: 0
+    interest: 0
+    note: 36期；另有现车限时金融（前2年0息月供1727起、尾款5万），后段月供未公布故不单列；本方案为媒体转述，2026-12-24 复核仍无法从公开渠道查证，以小米汽车 APP 与官方门店为准
+    source: https://www.12365auto.com/xcdg/20261202/580218.shtml
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: media
   sales: 9105
 - id: li-i6-rwd
   brand: 理想
@@ -440,6 +452,8 @@ models:
   exclusive: 复购礼（铂金音响/3万积分）可叠加；首任车主每车限一次
   banks: 中行/建行/交行/农行/招行/平安/中信/微众/东正汽车金融
   subsidy: 理想不收取金融服务费；以金融机构审批为准
+  charger_benefit: 以当期购车政策为准：购车权益含家用充电桩时赠 7kW 交流桩及 30 米内基础安装；否则可在官方商城购买 7kW / 20kW 充电桩套包
+  charger_source: https://www.lixiang.com/help/detail/65.html
   spec_url: https://www.lixiang.com/i6
   finance_url: https://www.lixiang.com/help/loaninstruction.html
   res_default: 38
@@ -481,37 +495,37 @@ models:
     phases:
     - from: 1
       to: 11
-      m: 665
+      m: 633
     - from: 12
       to: 12
-      m: 42665
+      m: 40633
     - from: 13
       to: 23
-      m: 532
+      m: 507
     - from: 24
       to: 24
-      m: 42532
+      m: 40507
     - from: 25
       to: 35
-      m: 399
+      m: 380
     - from: 36
       to: 36
-      m: 42399
+      m: 40380
     - from: 37
       to: 47
-      m: 266
+      m: 253
     - from: 48
       to: 48
-      m: 42266
+      m: 40253
     - from: 49
       to: 59
-      m: 133
+      m: 127
     - from: 60
       to: 60
-      m: 42133
+      m: 40127
     tail: 0
-    interest: 23940
-    note: 理想官网金融试算器：购车价249,800、首付39,800、贷款210,000、总利息23,940、年化利率3.80%，每年前11期还息、第12/24/36/48/60期还20%本金
+    interest: 22800
+    note: 理想官网金融试算器（2026-12-24 复核，购车价格按权益后 239,800 元，与同车其余方案同基准）：首付39,800、贷款200,000、总利息22,800、年化利率（单利）3.80%，每年前11期只还利息、第12/24/36/48/60期归还当月利息+20%本金；官网页默认购车价为指导价249,800（未减限时现金减免10,000），按指导价试算总利息为23,940；另有网页金融产品标签显示年费率1.99%，与试算明细不一致，以试算明细为准
     source: https://www.lixiang.com/mall/one/calc.html
     collected_at: '2026-12-24'
     valid_until: '2026-12-31'
@@ -551,6 +565,8 @@ models:
   exclusive: 贴息方案与 3,000 元选装抵扣券互斥；0 息不适用国家贴息
   banks: 小鹏融租/中行/平安/建行/中信/民生/招行/交行/浦发/兴业/工行/农行/广发/上海银行
   subsidy: 低息方案指定银行可享国家贴息（财金〔2026〕1号）
+  charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
+  charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
   spec_url: https://www.xiaopeng.com/G6_2026/configuration.html
   finance_url: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
   res_default: 32
@@ -635,6 +651,8 @@ models:
   exclusive: 贴息方案与 30,000 积分互斥；0 息不适用国家贴息
   banks: 小鹏融租/中行/平安/建行/中信/民生/招行/交行/浦发/兴业/工行/农行/广发/上海银行
   subsidy: 低息方案指定银行可享国家贴息（财金〔2026〕1号）
+  charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
+  charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
   spec_url: https://www.xiaopeng.com/P7%2B_2026/configuration.html
   finance_url: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
   res_default: 32
@@ -684,6 +702,7 @@ models:
     collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
+  sales: 1011
 - id: xpeng-g7-602
   brand: 小鹏
   series: G7
@@ -718,6 +737,8 @@ models:
   exclusive: 贴息方案与积分、电卡三选一；0 息不适用国家贴息
   banks: 小鹏融租/中行/平安/建行/中信/民生/招行/交行/浦发/兴业/工行/农行/广发/上海银行
   subsidy: 低息方案指定银行可享国家贴息（财金〔2026〕1号）
+  charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
+  charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
   spec_url: https://www.xiaopeng.com/G7_2026/configuration.html
   finance_url: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
   res_default: 32
@@ -767,6 +788,7 @@ models:
     collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
+  sales: 218
 - id: xpeng-mona-m03
   brand: 小鹏
   series: MONA M03
@@ -801,6 +823,8 @@ models:
   exclusive: 贴息方案与 30,000 积分、电卡三选一；0 息不适用国家贴息
   banks: 小鹏融租/中行/平安/建行/中信/民生/招行/交行/浦发/兴业/工行/农行/广发/上海银行
   subsidy: 低息方案指定银行可享国家贴息（财金〔2026〕1号）
+  charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
+  charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
   spec_url: https://www.xiaopeng.com/m03_2026/configuration.html
   finance_url: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
   res_default: 32
@@ -850,6 +874,7 @@ models:
     collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
+  sales: 6037
 - id: xpeng-g9l-702
   brand: 小鹏
   series: G9L
@@ -884,6 +909,8 @@ models:
   exclusive: 0 息方案不适用国家贴息
   banks: 小鹏融租/中行/平安/建行/中信/民生/招行/交行/浦发/兴业/工行/农行/广发/上海银行
   subsidy: 低息方案指定银行可享国家贴息（财金〔2026〕1号）
+  charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
+  charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
   spec_url: https://www.xiaopeng.com/g9l/configuration.html
   finance_url: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
   res_default: 32
@@ -903,6 +930,7 @@ models:
     collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
+  sales: 3585
 - id: leapmotor-c10-660
   brand: 零跑
   series: C10
@@ -937,6 +965,8 @@ models:
   exclusive: 金融礼与部分选装礼按门店规则叠加
   banks: 零跑官方合作金融机构（以门店为准）
   subsidy: 以零跑官方金融礼与门店审核为准
+  charger_benefit: 免费 7kW 充电桩（12 月限时权益，价值 2,680 元，不含安装）
+  charger_source: https://www.leapmotor.com/C10.html
   spec_url: https://cn.leapmotor.com/parameter-pk-web.html?carTypeId=10
   finance_url: https://cn.leapmotor.com/
   res_default: 30
@@ -991,6 +1021,8 @@ models:
   exclusive: 详见官网金融计算器温馨提示
   banks: 工行/中行/建行/交行/邮储/招行/兴业/中信/浦发/广发/上海银行/微众/吉致汽金/智慧租赁/天下达租赁
   subsidy: 以金融机构实际审核为准
+  charger_benefit: 需选装：7kW 智能家充桩套餐（10 米）限时优惠价 2,999 元（原价 5,199 元）
+  charger_source: https://www.zeekr.com/
   spec_url: https://www.zeekr.com/
   finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
   res_default: 38
@@ -1047,6 +1079,8 @@ models:
   exclusive: 活动时间以官网最新通知为准；详情咨询华为商城在线客服或用户中心
   banks: 工行/农行/中行/浦发/平安/广发/微众
   subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
+  charger_benefit: 非标配，需单独购买 7kW 交流充电桩或 11kW 直流充电桩
+  charger_source: https://aito.auto/model/m8/configuration/
   spec_url: https://hima.auto/wenjie/m8/configuration
   finance_url: https://hima.auto/wenjie/financing-calculator/
   res_default: 38
@@ -1100,6 +1134,8 @@ models:
   exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
   banks: 招行/平安/微众/建行/交行/中行/浦发/中信/易鑫
   subsidy: 0 息方案不适用国家贴息
+  charger_benefit: 不含；需另行购买（官方商城第三代家庭充电桩单相版 ¥2,599 起，40 米安装服务包 ¥4,599 起）
+  charger_source: https://shop.tesla.cn/category/charging
   spec_url: https://www.tesla.cn/modely/design?financeModalTab=finance_options
   finance_url: https://www.tesla.cn/support/tesla-financing
   res_default: 38
@@ -1154,6 +1190,8 @@ models:
   exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
   banks: 招行/平安/微众/建行/交行/中行/浦发/中信/易鑫
   subsidy: 0 息方案不适用国家贴息
+  charger_benefit: 不含；需另行购买（官方商城第三代家庭充电桩单相版 ¥2,599 起，40 米安装服务包 ¥4,599 起）
+  charger_source: https://shop.tesla.cn/category/charging
   spec_url: https://www.tesla.cn/modely/design?financeModalTab=finance_options
   finance_url: https://www.tesla.cn/support/tesla-financing
   res_default: 38
@@ -1181,7 +1219,9 @@ models:
   powertrain: 纯电
   price: 369000
   list_price: 369000
-  cltc: 0
+  cltc: 14.0
+  cltc_source: https://www.yoojia.com/article/9753574844510463624.html
+  cltc_note: 工信部能源消耗量标识（备案 GD20260824154310001，TSL6480BEVBA6）：续驶里程 659km、电能消耗量 14.0kWh/100km；有驾/58车/HugeAuto 参数页一致
   range_km: 659
   battery: 未核实
   level: 中型SUV
@@ -1208,6 +1248,8 @@ models:
   exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
   banks: 招行/平安/微众/建行/交行/中行/浦发/中信/易鑫
   subsidy: 0 息方案不适用国家贴息
+  charger_benefit: 不含；需另行购买（官方商城第三代家庭充电桩单相版 ¥2,599 起，40 米安装服务包 ¥4,599 起）
+  charger_source: https://shop.tesla.cn/category/charging
   spec_url: https://www.tesla.cn/modely/design?financeModalTab=finance_options
   finance_url: https://tesla.cn/financing-calculator
   res_default: 38
@@ -1235,7 +1277,9 @@ models:
   powertrain: 纯电
   price: 275500
   list_price: 285500
-  cltc: 0
+  cltc: 12.1
+  cltc_source: https://www.jisuepc.com/announce/TSL7000BEVBA4/1910954
+  cltc_note: 工信部公告 TSL7000BEVBA4（备案 GD20260910163310001）：753km 档 12.1kWh/100km（19 寸 738km 档为 12.4）；一鹿有车参数页一致
   range_km: 753
   battery: 78.4kWh 三元锂 · LG
   level: 中型车
@@ -1262,6 +1306,8 @@ models:
   exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
   banks: 招行/平安/微众/建行/交行/中行/浦发/中信/易鑫
   subsidy: 0 息方案不适用国家贴息
+  charger_benefit: 不含；需另行购买（官方商城第三代家庭充电桩单相版 ¥2,599 起，40 米安装服务包 ¥4,599 起）
+  charger_source: https://shop.tesla.cn/category/charging
   spec_url: https://www.tesla.cn/model3/design?financeModalTab=finance_options
   finance_url: https://www.tesla.cn/support/tesla-financing
   res_default: 38
@@ -1289,7 +1335,9 @@ models:
   powertrain: 纯电
   price: 339500
   list_price: 339500
-  cltc: 0
+  cltc: 14.2
+  cltc_source: https://www.jisuepc.com/announce/TSL7000BEVBA5/1942584
+  cltc_note: 工信部公告 TSL7000BEVBA5（备案 GD20250818091710001）：647km 档 14.2kWh/100km（另有 670km 档 13.7）；一鹿有车参数页一致
   range_km: 647
   battery: 未核实
   level: 中型车
@@ -1310,19 +1358,21 @@ models:
   cockpit: AMD Ryzen · 16英寸2K
   policy_period: 2026-10-30 至 2026-12-31
   policy_deadline: 2026-12-31 前下订并提车
-  down_rule: 以官网试算为准
-  terms: 标准贷款
+  down_rule: 首付 15%（50,925 元）
+  terms: 标准贷款 60 期（年化费率 2.50%）
   benefits: 不享限时尾款立减与0息特惠
   exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
   banks: 招行/平安/微众/建行/交行/中行/浦发/中信/易鑫
   subsidy: 0 息方案不适用国家贴息
+  charger_benefit: 不含；需另行购买（官方商城第三代家庭充电桩单相版 ¥2,599 起，40 米安装服务包 ¥4,599 起）
+  charger_source: https://shop.tesla.cn/category/charging
   spec_url: https://www.tesla.cn/model3/design?financeModalTab=finance_options
   finance_url: https://tesla.cn/financing-calculator
   res_default: 38
   schemes:
   - id: t3perf-std
     name: 标准贷款
-    down: 0
+    down: 50925
     term: 60
     phases:
     - from: 1
@@ -1330,8 +1380,8 @@ models:
       m: 5411
     tail: 0
     interest: null
-    note: 官网设计页：车辆价格339,500、月供5,411（标准贷款方案）；官方未单独公布总利息
-    source: https://www.tesla.cn/model3/design?financeModalTab=finance_options
+    note: 官网金融计算器：车辆价格339,500、首付15%即50,925、贷款288,575、60期、月供5,411、年化费率2.50%（折合年化利率4.73%）；不享受0息特惠；官方未单独公布总利息
+    source: https://tesla.cn/financing-calculator
     collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
@@ -1370,7 +1420,9 @@ models:
   exclusive: 现车专享金融方案与6,000元保险补贴不可同享
   banks: 建行/交行/工行/邮储/农行/中行/招行/平安/中信/微众等
   subsidy: 以金融机构审核为准
-  spec_url: https://www.xiaomiev.com/car-config?car_type=YU7
+  charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）
+  charger_source: https://www.xiaomiev.com/charge
+  spec_url: https://www.xiaomiev.com/car-config?car_type=SU7
   finance_url: https://afs.airstarfinance.net/af-installments/
   res_default: 38
   schemes:
@@ -1427,7 +1479,9 @@ models:
   exclusive: 现车专享金融方案与6,000元保险补贴不可同享
   banks: 建行/交行/工行/邮储/农行/中行/招行/平安/中信/微众等
   subsidy: 以金融机构审核为准
-  spec_url: https://www.xiaomiev.com/car-config?car_type=YU7
+  charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）
+  charger_source: https://www.xiaomiev.com/charge
+  spec_url: https://www.xiaomiev.com/car-config?car_type=SU7
   finance_url: https://afs.airstarfinance.net/af-installments/
   res_default: 38
   schemes:
@@ -1457,7 +1511,9 @@ models:
   powertrain: 纯电
   price: 529900
   list_price: 529900
-  cltc: 0
+  cltc: 16.5
+  cltc_source: https://www.jisuepc.com/announce/XMA7000MBEVA6/2134819
+  cltc_note: 工信部公告 XMA7000MBEVA6（备案 GD20241213133810003）：630km 档 16.5kWh/100km；官网参数表无电耗项，一页电车/车300 参数页一致
   range_km: 未核实
   battery: 73kWh 磷酸铁锂 · 宁德时代(中州时代)
   level: 中大型车
@@ -1484,7 +1540,9 @@ models:
   exclusive: 现车专享金融方案与6,000元保险补贴不可同享
   banks: 建行/交行/工行/邮储/农行/中行/招行/平安/中信/微众等
   subsidy: 以金融机构审核为准
-  spec_url: https://www.xiaomiev.com/
+  charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）
+  charger_source: https://www.xiaomiev.com/charge
+  spec_url: https://www.xiaomiev.com/xiaomi/ultra
   finance_url: https://afs.airstarfinance.net/af-installments/
   res_default: 38
   schemes:
@@ -1510,7 +1568,9 @@ models:
   powertrain: 纯电
   price: 629900
   list_price: 629900
-  cltc: 0
+  cltc: 19.4
+  cltc_source: https://www.jisuepc.com/announce/XMA7000MBEVA6/2134819
+  cltc_note: 工信部公告 XMA7000MBEVA6：520km 配置口径 19.4kWh/100km（官方未逐配置公布电耗，一页电车同 520km 口径 19.4，待复核）
   range_km: 未核实
   battery: 73kWh 磷酸铁锂 · 宁德时代(中州时代)
   level: 中大型车
@@ -1537,7 +1597,9 @@ models:
   exclusive: 现车专享金融方案与6,000元保险补贴不可同享
   banks: 建行/交行/工行/邮储/农行/中行/招行/平安/中信/微众等
   subsidy: 以金融机构审核为准
-  spec_url: https://www.xiaomiev.com/
+  charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）
+  charger_source: https://www.xiaomiev.com/charge
+  spec_url: https://www.xiaomiev.com/xiaomi/ultra
   finance_url: https://afs.airstarfinance.net/af-installments/
   res_default: 38
   schemes:
@@ -1563,7 +1625,9 @@ models:
   powertrain: 纯电
   price: 814900
   list_price: 814900
-  cltc: 0
+  cltc: 19.4
+  cltc_source: https://www.jisuepc.com/announce/XMA7000MBEVA6/2134819
+  cltc_note: 工信部公告 XMA7000MBEVA6（备案 GD20241213133810002）：520km 档 19.4kWh/100km；官网参数表/一页电车参数页一致（官网无电耗项）
   range_km: 未核实
   battery: 73kWh 磷酸铁锂 · 宁德时代(中州时代)
   level: 中大型车
@@ -1590,7 +1654,9 @@ models:
   exclusive: 现车专享金融方案与6,000元保险补贴不可同享
   banks: 建行/交行/工行/邮储/农行/中行/招行/平安/中信/微众等
   subsidy: 以金融机构审核为准
-  spec_url: https://www.xiaomiev.com/
+  charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）
+  charger_source: https://www.xiaomiev.com/charge
+  spec_url: https://www.xiaomiev.com/xiaomi/ultra
   finance_url: https://afs.airstarfinance.net/af-installments/
   res_default: 38
   schemes:
@@ -1616,7 +1682,9 @@ models:
   powertrain: 纯电
   price: 253500
   list_price: 253500
-  cltc: 0
+  cltc: 13.3
+  cltc_source: https://www.jisuepc.com/announce/XMA6500LBEVR3/2045673
+  cltc_note: 工信部公告 XMA6500LBEVR3（备案 GD20250424101810001）：835km 档 13.3kWh/100km；官网参数表无电耗项，车300/瓜子参数页一致
   range_km: 835
   battery: 96.3kWh 磷酸铁锂 · 宁德时代
   level: 中大型SUV
@@ -1643,6 +1711,8 @@ models:
   exclusive: 现车专享金融方案与6,000元保险补贴不可同享
   banks: 建行/交行/工行/邮储/农行/中行/招行/平安/中信/微众等
   subsidy: 以金融机构审核为准
+  charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）
+  charger_source: https://www.xiaomiev.com/charge
   spec_url: https://www.xiaomiev.com/car-config?car_type=YU7
   finance_url: https://afs.airstarfinance.net/af-installments/
   res_default: 38
@@ -1673,7 +1743,9 @@ models:
   powertrain: 纯电
   price: 279900
   list_price: 279900
-  cltc: 0
+  cltc: 14.4
+  cltc_source: https://www.jisuepc.com/announce/XMA6500LBEVA5/2061409
+  cltc_note: 工信部公告 XMA6500LBEVA5（备案 GD20250710091710004）：770km 档 14.4kWh/100km；58车参数页一致（官网无电耗项）
   range_km: 770
   battery: 96.3kWh 磷酸铁锂 · 宁德时代
   level: 中大型SUV
@@ -1700,6 +1772,8 @@ models:
   exclusive: 现车专享金融方案与6,000元保险补贴不可同享
   banks: 建行/交行/工行/邮储/农行/中行/招行/平安/中信/微众等
   subsidy: 以金融机构审核为准
+  charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）
+  charger_source: https://www.xiaomiev.com/charge
   spec_url: https://www.xiaomiev.com/car-config?car_type=YU7
   finance_url: https://afs.airstarfinance.net/af-installments/
   res_default: 38
@@ -1730,7 +1804,9 @@ models:
   powertrain: 纯电
   price: 329900
   list_price: 329900
-  cltc: 0
+  cltc: 14.8
+  cltc_source: https://www.jisuepc.com/announce/XMA6500LBEVA1/2134898
+  cltc_note: 工信部公告 XMA6500LBEVA1（备案 GD20250121232010001）：760km 档 14.8kWh/100km；车300/瓜子参数页一致（官网无电耗项）
   range_km: 760
   battery: 101.7kWh 三元锂 · 宁德时代
   level: 中大型SUV
@@ -1757,6 +1833,8 @@ models:
   exclusive: 现车专享金融方案与6,000元保险补贴不可同享
   banks: 建行/交行/工行/邮储/农行/中行/招行/平安/中信/微众等
   subsidy: 以金融机构审核为准
+  charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）
+  charger_source: https://www.xiaomiev.com/charge
   spec_url: https://www.xiaomiev.com/car-config?car_type=YU7
   finance_url: https://afs.airstarfinance.net/af-installments/
   res_default: 38
@@ -1814,6 +1892,8 @@ models:
   exclusive: 现车专享金融方案与6,000元保险补贴不可同享
   banks: 建行/交行/工行/邮储/农行/中行/招行/平安/中信/微众等
   subsidy: 以金融机构审核为准
+  charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）
+  charger_source: https://www.xiaomiev.com/charge
   spec_url: https://www.xiaomiev.com/car-config?car_type=YU7
   finance_url: https://afs.airstarfinance.net/af-installments/
   res_default: 38
@@ -1841,7 +1921,9 @@ models:
   powertrain: 纯电
   price: 339800
   list_price: 339800
-  cltc: 0
+  cltc: 14.8
+  cltc_source: https://www.lixiang.com/news/136.html
+  cltc_note: 理想官网新闻稿（2025-07-29 上市，CLTC 720km）：百公里能耗最低至 14.8kWh
   range_km: 未核实
   battery: 未核实
   level: 未核实
@@ -1868,6 +1950,8 @@ models:
   exclusive: 复购礼（铂金音响/3万积分）可叠加；首任车主每车限一次
   banks: 中行/建行/交行/农行/招行/平安/中信/微众/东正汽车金融
   subsidy: 理想不收取金融服务费；以金融机构审批为准
+  charger_benefit: 以当期购车政策为准：购车权益含家用充电桩时赠 7kW 交流桩及 30 米内基础安装；否则可在官方商城购买 7kW / 20kW 充电桩套包
+  charger_source: https://www.lixiang.com/help/detail/65.html
   spec_url: https://www.lixiang.com/
   finance_url: https://www.lixiang.com/mall/one/calc.html
   res_default: 38
@@ -1921,7 +2005,9 @@ models:
   powertrain: 纯电
   price: 309800
   list_price: 309800
-  cltc: 0
+  cltc: 13.6
+  cltc_source: https://www.lixiang.com/i8
+  cltc_note: 理想官网 i8 产品页：后驱版 CLTC 780km、百公里能耗低至 13.6 千瓦时
   range_km: 未核实
   battery: 未核实
   level: 未核实
@@ -1948,6 +2034,8 @@ models:
   exclusive: 复购礼（铂金音响/3万积分）可叠加；首任车主每车限一次
   banks: 中行/建行/交行/农行/招行/平安/中信/微众/东正汽车金融
   subsidy: 理想不收取金融服务费；以金融机构审批为准
+  charger_benefit: 以当期购车政策为准：购车权益含家用充电桩时赠 7kW 交流桩及 30 米内基础安装；否则可在官方商城购买 7kW / 20kW 充电桩套包
+  charger_source: https://www.lixiang.com/help/detail/65.html
   spec_url: https://www.lixiang.com/
   finance_url: https://www.lixiang.com/mall/one/calc.html
   res_default: 38
@@ -2001,7 +2089,9 @@ models:
   powertrain: 纯电
   price: 369800
   list_price: 369800
-  cltc: 0
+  cltc: 15.1
+  cltc_source: https://www.lixiang.com/i9
+  cltc_note: 理想官网 i9 产品页 / 新闻稿：705km（21 寸）、CLTC 百公里能耗 15.1 千瓦时
   range_km: 未核实
   battery: 未核实
   level: 未核实
@@ -2028,6 +2118,8 @@ models:
   exclusive: 复购礼（铂金音响/3万积分）可叠加；首任车主每车限一次
   banks: 中行/建行/交行/农行/招行/平安/中信/微众/东正汽车金融
   subsidy: 理想不收取金融服务费；以金融机构审批为准
+  charger_benefit: 以当期购车政策为准：购车权益含家用充电桩时赠 7kW 交流桩及 30 米内基础安装；否则可在官方商城购买 7kW / 20kW 充电桩套包
+  charger_source: https://www.lixiang.com/help/detail/65.html
   spec_url: https://www.lixiang.com/
   finance_url: https://www.lixiang.com/mall/one/calc.html
   res_default: 38
@@ -2081,7 +2173,9 @@ models:
   powertrain: 纯电
   price: 509800
   list_price: 509800
-  cltc: 0
+  cltc: 15.9
+  cltc_source: https://www.lixiang.com/mega
+  cltc_note: 理想官网 MEGA 产品页 / 新闻稿：710km、百公里能耗 15.9 千瓦时
   range_km: 未核实
   battery: 未核实
   level: 未核实
@@ -2108,6 +2202,8 @@ models:
   exclusive: 复购礼（铂金音响/3万积分）可叠加；首任车主每车限一次
   banks: 中行/建行/交行/农行/招行/平安/中信/微众/东正汽车金融
   subsidy: 理想不收取金融服务费；以金融机构审批为准
+  charger_benefit: 以当期购车政策为准：购车权益含家用充电桩时赠 7kW 交流桩及 30 米内基础安装；否则可在官方商城购买 7kW / 20kW 充电桩套包
+  charger_source: https://www.lixiang.com/help/detail/65.html
   spec_url: https://www.lixiang.com/
   finance_url: https://www.lixiang.com/mall/one/calc.html
   res_default: 38
@@ -2188,6 +2284,8 @@ models:
   exclusive: 复购礼（铂金音响/3万积分）可叠加；首任车主每车限一次
   banks: 中行/建行/交行/农行/招行/平安/中信/微众/东正汽车金融
   subsidy: 理想不收取金融服务费；以金融机构审批为准
+  charger_benefit: 以当期购车政策为准：购车权益含家用充电桩时赠 7kW 交流桩及 30 米内基础安装；否则可在官方商城购买 7kW / 20kW 充电桩套包
+  charger_source: https://www.lixiang.com/help/detail/65.html
   spec_url: https://www.lixiang.com/
   finance_url: https://www.lixiang.com/mall/one/calc.html
   res_default: 38
@@ -2269,6 +2367,8 @@ models:
   exclusive: 复购礼（铂金音响/3万积分）可叠加；首任车主每车限一次
   banks: 中行/建行/交行/农行/招行/平安/中信/微众/东正汽车金融
   subsidy: 理想不收取金融服务费；以金融机构审批为准
+  charger_benefit: 以当期购车政策为准：购车权益含家用充电桩时赠 7kW 交流桩及 30 米内基础安装；否则可在官方商城购买 7kW / 20kW 充电桩套包
+  charger_source: https://www.lixiang.com/help/detail/65.html
   spec_url: https://www.lixiang.com/
   finance_url: https://www.lixiang.com/mall/one/calc.html
   res_default: 38
@@ -2349,6 +2449,8 @@ models:
   exclusive: 复购礼（铂金音响/3万积分）可叠加；首任车主每车限一次
   banks: 中行/建行/交行/农行/招行/平安/中信/微众/东正汽车金融
   subsidy: 理想不收取金融服务费；以金融机构审批为准
+  charger_benefit: 以当期购车政策为准：购车权益含家用充电桩时赠 7kW 交流桩及 30 米内基础安装；否则可在官方商城购买 7kW / 20kW 充电桩套包
+  charger_source: https://www.lixiang.com/help/detail/65.html
   spec_url: https://www.lixiang.com/
   finance_url: https://www.lixiang.com/mall/one/calc.html
   res_default: 38
@@ -2429,6 +2531,8 @@ models:
   exclusive: 复购礼（铂金音响/3万积分）可叠加；首任车主每车限一次
   banks: 中行/建行/交行/农行/招行/平安/中信/微众/东正汽车金融
   subsidy: 理想不收取金融服务费；以金融机构审批为准
+  charger_benefit: 以当期购车政策为准：购车权益含家用充电桩时赠 7kW 交流桩及 30 米内基础安装；否则可在官方商城购买 7kW / 20kW 充电桩套包
+  charger_source: https://www.lixiang.com/help/detail/65.html
   spec_url: https://www.lixiang.com/
   finance_url: https://www.lixiang.com/mall/one/calc.html
   res_default: 38
@@ -2509,6 +2613,8 @@ models:
   exclusive: 复购礼（铂金音响/3万积分）可叠加；首任车主每车限一次
   banks: 中行/建行/交行/农行/招行/平安/中信/微众/东正汽车金融
   subsidy: 理想不收取金融服务费；以金融机构审批为准
+  charger_benefit: 以当期购车政策为准：购车权益含家用充电桩时赠 7kW 交流桩及 30 米内基础安装；否则可在官方商城购买 7kW / 20kW 充电桩套包
+  charger_source: https://www.lixiang.com/help/detail/65.html
   spec_url: https://www.lixiang.com/
   finance_url: https://www.lixiang.com/mall/one/calc.html
   res_default: 38
@@ -2555,5 +2661,293 @@ models:
     collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
+- id: xpeng-l03-625-max
+  brand: 小鹏
+  series: MONA L03
+  model: MONA L03 625 Max
+  powertrain: 纯电
+  price: 144800
+  list_price: 144800
+  cltc: 12.4
+  range_km: 625
+  battery: 69kWh 磷酸铁锂（3C 超充）· 中创新航
+  level: 紧凑型SUV
+  body: 5门5座SUV
+  size: 4650×1920×1600
+  wheelbase: 2850
+  curb: 1920
+  trunk: 539-1640L + 前备厢102L
+  launch: '2026-07-16'
+  battery_kwh: 69
+  platform: 未核实
+  drive: 后置后驱 183kW/280N·m
+  charge: 10–80% ≥19.1min（3C）
+  accel: 6.6s
+  top_speed: 180km/h
+  warranty: 整车5年/12万公里 · 三电8年/16万公里
+  adas: 小鹏图灵AI智驾 · 图灵芯片 750TOPS
+  cockpit: MT8676 · 15.6英寸中控
+  policy_period: 2026-12-01 至 2026-12-31
+  policy_deadline: 2026-12-31（以定金支付时间为准）
+  down_rule: 0 首付起
+  terms: 2年0息 / 3-5年低息（36/60期）
+  benefits: 2年0息、3年期前2年免息、3-5年低息、融易购Plus 方案与 30,000 商城积分二选一
+  exclusive: 金融方案与 30,000 商城积分二选一
+  banks: 小鹏融资租赁/中国银行/平安银行/建设银行/中信银行/民生银行/招商银行/交通银行/浦发银行/兴业银行/工商银行/农业银行/广发银行/上海银行
+  subsidy: 低息方案指定银行可享国家贴息（财金〔2026〕1号）
+  charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
+  charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
+  spec_url: https://www.xiaopeng.com/L03/configuration.html
+  finance_url: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+  res_default: 35
+  schemes:
+  - id: l03max-2y
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6033
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：L03 625 Max 全国建议零售价 144,800、0 首付、24 期、月供 6,033、利息 0
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: l03max-36
+    name: 3-5年低息36期
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4134
+    tail: 0
+    interest: 4040
+    note: 官网金融计算器：0 首付、36 期、月供 4,134、利息 4,040、年化费率 0.93%
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: l03max-60
+    name: 3-5年低息60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2615
+    tail: 0
+    interest: 12091
+    note: 官网金融计算器：0 首付、60 期、月供 2,615、利息 12,091、年化费率 1.67%
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  sales: 15693
+- id: xpeng-l03-625-ultra-se
+  brand: 小鹏
+  series: MONA L03
+  model: MONA L03 625 Ultra SE
+  powertrain: 纯电
+  price: 156800
+  list_price: 156800
+  cltc: 12.4
+  range_km: 625
+  battery: 69kWh 磷酸铁锂（3C 超充）· 中创新航
+  level: 紧凑型SUV
+  body: 5门5座SUV
+  size: 4650×1920×1600
+  wheelbase: 2850
+  curb: 未核实
+  trunk: 539-1640L + 前备厢102L
+  launch: '2026-07-16'
+  battery_kwh: 69
+  platform: 未核实
+  drive: 后置后驱 183kW/280N·m
+  charge: 10–80% ≥19.1min（3C）
+  accel: 6.6s
+  top_speed: 180km/h
+  warranty: 整车5年/12万公里 · 三电8年/16万公里
+  adas: 小鹏图灵AI智驾 · 图灵芯片 1500TOPS
+  cockpit: MT8676 · 15.6英寸中控
+  policy_period: 2026-12-01 至 2026-12-31
+  policy_deadline: 2026-12-31（以定金支付时间为准）
+  down_rule: 0 首付起
+  terms: 2年0息 / 3-5年低息（36/60期）
+  benefits: 2年0息、3年期前2年免息、3-5年低息、融易购Plus 方案与 30,000 商城积分二选一
+  exclusive: 金融方案与 30,000 商城积分二选一
+  banks: 小鹏融资租赁/中国银行/平安银行/建设银行/中信银行/民生银行/招商银行/交通银行/浦发银行/兴业银行/工商银行/农业银行/广发银行/上海银行
+  subsidy: 低息方案指定银行可享国家贴息（财金〔2026〕1号）
+  charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
+  charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
+  spec_url: https://www.xiaopeng.com/L03/configuration.html
+  finance_url: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+  res_default: 35
+  schemes:
+  - id: l03ultra-2y
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6533
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：L03 625 Ultra SE 全国建议零售价 156,800、0 首付、24 期、月供 6,533、利息 0
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: l03ultra-36
+    name: 3-5年低息36期
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4477
+    tail: 0
+    interest: 4375
+    note: 官网金融计算器：0 首付、36 期、月供 4,477、利息 4,375、年化费率 0.93%
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: l03ultra-60
+    name: 3-5年低息60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2832
+    tail: 0
+    interest: 13093
+    note: 官网金融计算器：0 首付、60 期、月供 2,832、利息 13,093、年化费率 1.67%
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  sales: 15693
 sales_month: 2026-11
-sales_source: 乘联分会 2026-11 零售销量（易车榜 / 上海汽车报整理，车系口径）
+sales_source: 乘联分会 2026-11 零售销量（易车榜 / 上海汽车报整理，车系口径）；小鹏分车型来自车主之家 2026-11 销量页（车系口径）
+policies:
+  - id: battery-safety
+    order: 4
+    title: 动力电池安全新国标：热失控后要求不起火、不爆炸
+    code: GB 38031—2025
+    status: 已实施
+    status_key: on
+    when: 2026-07-01 起新申请型式批准的车型须符合；已获批在售车型过渡期至 2027-07-01
+    what: 热扩散测试要求由「起火、爆炸前 5 分钟提供报警信号」升级为「不起火、不爆炸（仍需报警），烟气不对乘员造成伤害」；新增底部撞击测试，以及 300 次快充循环后的外部短路测试。适用于电动汽车用动力电池（非驱动类电池不适用）。
+    impact: 是否达标看车型向工信部申报公告的时间，不是看车辆出厂日期；2026-07-01 前已获批的车型可卖到 2027-07-01。提车时可核对机动车整车出厂合格证 / 车辆一致性证书「执行标准」栏是否写 GB 38031—2025；已上牌旧车不受影响。
+    sources:
+      - label: 中国政府网（2025-04-15）
+        url: https://www.gov.cn/lianbo/bumen/202504/content_7018797.htm
+      - label: 新华社（2026-06-29）
+        url: https://www.xinhuanet.com/20260629/a39fb6f837fa4510ae1cc8ae21658f3e/c.html
+      - label: 齐鲁晚报（2026-08-20）
+        url: https://www.qlwb.com.cn/detail/28004128.html
+  - id: door-handle
+    order: 5
+    title: 车门把手新国标：必须保留机械释放，全隐藏式电动把手受约束
+    code: GB 48001—2026
+    status: 即将实施
+    status_key: soon
+    when: 2027-01-01 起新申请型式批准车型执行（手部操作空间要求 2028-01-01 起）；已获批车型 2029-01-01 前达标
+    what: 每个车门（不含背门）必须配独立的机械释放外把手与内把手，车辆断电或事故后仍能机械开门；外把手操作空间不小于 60×25×20 mm、承力不小于 500 N；内把手需有永久图形标识并承受规定外力。
+    impact: 全隐藏、无机械释放的电动门把手不再符合新规，2027 年后新申报车型会逐步改为带机械释放的结构；已有在售车型可卖到 2029-01-01 前。2026-08-21 市场监管总局公告 9 家车企因门把手问题召回多款车型（含小鹏、零跑、特斯拉、小米等本页已收录品牌）。打算长期持有可留意改款节奏。
+    sources:
+      - label: 央广网（2026-02-03）
+        url: https://news.cnr.cn/native/gd/20260203/t20260203_527514343.shtml
+      - label: 中国质量报（2026-02-05）
+        url: https://m.cqn.com.cn/zgzlb/content/2026-02/05/content_9143611.htm
+      - label: 央广网转第一财经（2026-12-09）
+        url: https://www.cnr.cn/2013qcpd/2015xc/20261209/t20261209_527897793.shtml
+  - id: physical-controls
+    order: 7
+    title: 实体按键新国标：转向灯、挡位、喇叭等关键功能必须保留实体操纵件
+    code: GB 4094—2026
+    status: 即将实施
+    status_key: soon
+    when: 新申请型式批准车型 2027-07-01 起执行（实体操纵件、AEB 标志、车道偏离预警标志三项要求 2028-07-01 起）；已获批车型 2029-01-01 起执行
+    what: 转向灯、危险警告信号灯、喇叭、挡位、刮水器、除霜除雾、后雾灯、车载事故紧急呼叫系统（AECS）、电动汽车驱动系统电源切断等关键功能必须保留实体操纵件，与大屏解绑：独立电源与控制回路、位置固定、可触觉定位（有效操作面不小于 10×10 mm 或有面差 / 间隙 / 凸起）并带操作反馈；故障与警报显示须位于首层。
+    impact: 关键功能全塞进中控屏的设计将逐步回归实体键。注意实体操纵件条款对新车实际生效是 2028-07-01（新申报）/ 2029-01-01（已获批），2026–2027 年买的车不强制；在意盲操的可以把实体键布局列入试驾检查项。
+    sources:
+      - label: 市场监管总局（2026-12-23）
+        url: https://www.samr.gov.cn/xw/sj/art/2026/art_407d7ac51a77483487f0a355c1a8d5b7.html
+      - label: 车质网转工信部一图读懂（2026-12-17）
+        url: https://www.12365auto.com/news/20261217/581174.shtml
+  - id: single-pedal
+    order: 2
+    title: 单踏板模式新国标：出厂默认不得「松油门即刹停」
+    code: GB 21670—2025
+    status: 分步实施
+    status_key: on
+    when: 新申请型式批准车型大部分要求 2026-01-01 起；单踏板相关条款 2027-01-01 起；已获批在售车型 2027-01-01 起整体执行
+    what: 默认工作状态下，仅松开加速踏板实现的制动不得使车辆减速至停车（单踏板模式可作为非默认设置保留，默认状态能量回收减速度不超过 3 m/s²，切到其他状态需持续提示）；能量回收减速度大于 1.3 m/s² 时必须点亮制动灯；强制安装 ABS。
+    impact: 2027-01-01 起在售新车出厂默认不能「松油门即刹停」，习惯单踏板的驾驶者需手动切换；对从油车转过来的新手更友好。选车时可在试驾中确认默认能量回收强度与单踏板开关位置。
+    sources:
+      - label: 重庆市人民政府转工信部一图读懂（2025-07-07）
+        url: https://cq.gov.cn/ywdt/bmts/202507/t20250707_14794800.html
+      - label: 央广网转第一财经（2026-12-09）
+        url: https://www.cnr.cn/2013qcpd/2015xc/20261209/t20261209_527897793.shtml
+  - id: energy-consumption
+    order: 1
+    title: 电动汽车电耗限值强制国标：不达标不能进购置税减免目录
+    code: GB 36980.1—2025
+    status: 已实施
+    status_key: on
+    when: 2026-01-01 起新申请型式批准纯电乘用车执行；已获批车型过渡期至 2028-01-01
+    what: 全球首个电动汽车电耗限值强制性国标，按车重设定百公里电耗上限，较上一版推荐性标准加严约 11%（约 2 吨车型不超过约 15.1 kWh/100km）。2026-01-01 起，列入购置税减免目录的纯电乘用车也必须满足该限值。
+    impact: 电耗偏高的车型可能无法享受 2026–2027 年购置税减半（或需技术升级）；同电池容量下达标车型续航平均提升约 7%。看车时可直接对比表 2「CLTC 电耗」与车重初步判断。
+    sources:
+      - label: 市场监管总局（2025-12-26）
+        url: https://www.samr.gov.cn/xw/sj/art/2025/art_72323bbf4d894a7ab4b933a037d26fc5.html
+      - label: 工信部 2026—2027 年减免税产品技术要求公告
+        url: https://www.miit.gov.cn/jgsj/zbys/gzdt/art/2025/art_24420ee139384a429886a8199cb11424.html
+  - id: purchase-tax
+    order: 3
+    title: 新能源汽车购置税：2026–2027 年减半征收，减税额上限 1.5 万元
+    code: 财政部 税务总局 工信部公告 2023 年第 10 号
+    status: 执行中
+    status_key: policy
+    when: 2026-01-01 至 2027-12-31 期间开票的新能源乘用车
+    what: 购置税由 2024–2025 年的免征改为减半征收，每辆新能源乘用车减税额不超过 1.5 万元（本页按 T − min(T/2, 15000) 估算，T = 车价 ÷ 1.13 × 10%）。2026 年起进入减免目录的技术门槛提高：纯电须满足 GB 36980.1—2025 电耗限值；插混 / 增程纯电续驶里程不低于 100 公里，并满足油耗与电耗比例要求。
+    impact: 2026–2027 年买新能源车需交一半购置税，约 33.9 万元以下车型相当于按车价 4.4% 缴纳；2028 年是否延续尚未明确。购车前确认车型在当期《减免车辆购置税的新能源汽车车型目录》内。
+    sources:
+      - label: 工信部 2023 年第 10 号公告
+        url: https://www.miit.gov.cn/jgsj/zbys/wjfb/art/2023/art_eda11413329c4071ac3257da3615ed3b.html
+      - label: 工信部 2026—2027 年技术要求公告
+        url: https://www.miit.gov.cn/jgsj/zbys/gzdt/art/2025/art_24420ee139384a429886a8199cb11424.html
+  - id: driver-assistance
+    order: 6
+    title: L2 组合驾驶辅助强制国标：划定三类系统边界，要求驾驶员监测与数据记录
+    code: GB 47955—2026
+    status: 即将实施
+    status_key: soon
+    when: 2027-01-01 起实施（新申请型式批准车型；已获批在售车型的过渡安排以官方后续解读为准）
+    what: 我国首个 L2 级组合驾驶辅助强制性国标，将系统分为基础单车道、基础多车道、领航驾驶辅助三类：基础单车道不允许自动变道；基础多车道变道须由驾驶员拨杆触发；领航驾驶辅助在实线路段、临近路口不得自主变道。标准还对驾驶员状态监测、系统故障响应、运行数据记录（防篡改「黑匣子」）、人机交互与用户告知 / 培训提出要求。
+    impact: 2027 年后「L2.5 / L2.999」等营销话术失去空间，智驾功能边界和宣传口径受国标约束；现阶段选带 NOA 的车，重点看是否配备驾驶员监测、接管提示是否清晰。L2 仍是辅助驾驶，驾驶人要持续观察并随时接管。
+    sources:
+      - label: 新华网（2026-07-13）
+        url: https://www.news.cn/tech/20260713/2743197edc704a85bcb94b5f5c19e49b/c.html
+      - label: 央广网转第一财经（2026-12-09）
+        url: https://www.cnr.cn/2013qcpd/2015xc/20261209/t20261209_527897793.shtml
+  - id: aeb
+    order: 8
+    title: AEB 强制国标：自动紧急制动将从「卖点配置」变为轻型车准入要求
+    code: GB 39901—2025
+    status: 即将实施
+    status_key: soon
+    when: 2028-01-01 起实施
+    what: 《轻型汽车自动紧急制动系统技术要求及试验方法》，要求轻型汽车配备自动紧急制动系统（AEB）并满足相应试验要求，是我国驾驶辅助领域首个强制性国家标准。
+    impact: 2028 年起新上市轻型车必须带 AEB；2026–2027 年买的车不一定全系标配，尤其是入门版，建议选车时确认 AEB 是否标配以及是否支持夜间 / 行人识别。
+    sources:
+      - label: 国家标准全文公开系统
+        url: https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DDE21A4549963A4DF9428F3D7DAB651D
+

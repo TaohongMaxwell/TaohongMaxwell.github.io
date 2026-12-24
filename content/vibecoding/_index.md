@@ -4,6 +4,8 @@ layout: "about"
 url: "/vibecoding/"
 aliases: ["/skills-page/"]
 summary: 我做的小网页与常用的 Agent Skills。
+description: "VibeCoding：Hong TAO 用 AI 做的小网页与常用 AI Agent Skills，包括汽车金融方案对比（电车选购）、旅行票根存档、专利文档解析、信息剪报等 AI 工具。"
+keywords: ["VibeCoding", "AI Agent Skills", "AI 工具", "汽车金融方案对比", "汽车优选", "电车优选", "PatentDigest", "InformationClipper", "Travel Ticket Archive"]
 ---
 
 我做的小网页与常用的 Agent Skills。

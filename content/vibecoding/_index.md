@@ -3,17 +3,16 @@ title: "VibeCoding"
 layout: "about"
 url: "/vibecoding/"
 aliases: ["/skills-page/"]
-summary: 我做的小网页与常用的 Agent Skills。
-description: "VibeCoding：Hong TAO 用 AI 做的小网页与常用 AI Agent Skills，包括汽车金融方案对比（电车选购）、旅行票根存档、专利文档解析、信息剪报等 AI 工具。"
-keywords: ["VibeCoding", "AI Agent Skills", "AI 工具", "汽车金融方案对比", "汽车优选", "电车优选", "PatentDigest", "InformationClipper", "Travel Ticket Archive"]
+summary: Small web pages and agent skills I built or use.
+keywords: ["VibeCoding", "AI Agent Skills", "AI 工具", "新能源车成本预算", "用车成本计算器", "汽车金融方案对比", "汽车优选", "电车优选", "PatentDigest", "InformationClipper", "Travel Ticket Archive"]
 ---
 
-我做的小网页与常用的 Agent Skills。
+Small web pages and agent skills I built or use.
 
 ## Web Pages
 
 - [Travel Ticket Archive](/vibecoding/travel/) - 机票与火车票收藏，附旅程路线图
-- [Car Finance Compare](/vibecoding/car-finance/) - 汽车厂商官方金融方案对比
+- [Car Finance](/vibecoding/car-finance/) - 新能源车成本预算：算清月供、养车与 5 年总账
 
 ## My Skills
 

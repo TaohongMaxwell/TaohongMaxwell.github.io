@@ -4,36 +4,109 @@
 <div class="cfc-page">
   <div class="wrap">
     <div class="stale" id="staleNotice" hidden></div>
-    <div class="head">
-      <div>
-        <h1><a href="{{ .RelPermalink }}" title="返回本页（刷新）">{{ .Title }}</a></h1>
-        <div class="muted" id="meta">数据快照 {{ $cf.snapshot_date }}</div>
-      </div>
+    <div class="topbar">
+      <h1><a href="{{ .RelPermalink }}" title="返回本页（刷新）">{{ .Title }}</a></h1>
+      <button type="button" class="cfc-theme" id="cfcThemeToggle" aria-label="切换明暗主题" aria-pressed="false" title="切换到暗色主题">
+        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      </button>
+      <span class="topbar-meta muted" id="meta">数据快照 {{ $cf.snapshot_date }}</span>
+      <a class="homebtn" href="{{ "/" | relLangURL }}">博客主页</a>
     </div>
 
     <!-- 浮窗步骤导航：吸顶显示，滚动时高亮当前区块，点击跳到对应区块（id 由 JS initNav 读取） -->
     <nav class="cfc-nav" id="cfcNav" aria-label="页面步骤导航">
       <a href="#sec-fixed" data-nav="sec-fixed"><span class="num">01</span>固定开销</a>
-      <a href="#sec-models" data-nav="sec-models"><span class="num">02</span>选车型</a>
+      <a href="#sec-models" data-nav="sec-models"><span class="num">02</span>车型选择</a>
       <a href="#sec-chart" data-nav="sec-chart"><span class="num">03</span>对比视图</a>
-      <a href="#sec-tables" data-nav="sec-tables"><span class="num">04</span>参数对比表</a>
+      <a href="#sec-tables" data-nav="sec-tables"><span class="num">04</span>参数对比</a>
       <a href="#sec-policy" data-nav="sec-policy"><span class="num">05</span>国标政策</a>
+      <a href="#sec-appendix" data-nav="sec-appendix"><span class="num">06</span>购车附录</a>
       <span class="snap" id="cfcSnap" title="车型价格与金融方案的数据快照日：{{ $cf.snapshot_date }}"><span class="snap-tag">已过期</span><span class="snap-body">数据快照 {{ $cf.snapshot_date }}</span></span>
     </nav>
 
     <section id="sec-fixed">
-      <h2>1. 固定开销与残值</h2>
-      <div class="howto howto-top">
-        <b>怎么填</b>：养一台车要花钱的地方分 5 类——停车、充电、上路（过路费、轮胎）、保养/修车/洗车与保险、买车时一次性的购置税与上牌；最后一项是 5 年后卖车能回多少（残值）。每一类左边是类别和当前花销，右边按项填写，说明文字放在右栏下方：拿不准就选下拉里的预设，填 0 表示不花这笔钱。涉及车型的项按已选车型给出大约范围，具体数值看选择的车型和售价。所有数字只保存在你自己的浏览器里，不会上传。
+      <h2>1. 固定开销</h2>
+      <div class="selfcheck" id="selfCheck">
+        <div class="selfcheck-head"><b>购车条件自检</b><span class="muted">先明确需求和用车条件：只影响提示与筛选，不改变你已填的金额</span></div>
+        <div class="fields selfcheck-fields">
+          <div class="field">
+            <label for="seats">常载人数</label>
+            <select id="seats">
+              <option value="1" selected>1–2 人</option>
+              <option value="3">3–4 人</option>
+              <option value="5">5 人</option>
+              <option value="6">6 人以上</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="trip">长途频率</label>
+            <select id="trip">
+              <option value="city" selected>几乎市内</option>
+              <option value="monthly">每月 1–2 次</option>
+              <option value="weekly">每周跨城</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cityLimit">所在城市限牌</label>
+            <select id="cityLimit">
+              <option value="none" selected>不限牌</option>
+              <option value="beijing">北京</option>
+              <option value="shanghai">上海</option>
+              <option value="guangzhou">广州 / 深圳 / 杭州</option>
+              <option value="tianjin">天津</option>
+              <option value="hainan">海南</option>
+            </select>
+          </div>
+        </div>
+        <div class="selfcheck-msg" id="selfCheckMsg" aria-live="polite"></div>
       </div>
-      <div class="fixrows">
-        <div class="fixrow">
+      <div class="howto howto-top">
+        <b>怎么填</b>：固定开销与预算分 7 类：预算承受、停车、里程、充电、保养维护、购车与残值、开支汇总。先填这里，再到「2. 车型选择」勾选车型，车型卡片会标注可承受 / 偏紧 / 超预算。左边看当前结果，右边按项填写；拿不准选预设，填 0 即不计入；涉及车型的项按已选车型给出范围。数字只存在你的浏览器里。<span class="only-narrow">窄屏点左侧文件夹切换类别。</span>
+      </div>
+      <div class="fixwrap"><div class="fixrows">
+        <div class="fixrow active" data-fix-label="预算承受" data-fix-icon="budget">
+          <div class="fixleft">
+            <h3>预算承受</h3>
+            <div class="fixsum">
+              <span class="fixsum-k">建议上限（每月总支出）</span>
+              <b class="fixsum-main" id="sumCap">¥5,100/月</b>
+              <span class="fixsum-k" style="margin-top:6px" id="sumBudgetLabel">期望月供（图表参考线）</span>
+              <b class="fixsum-main" id="sumBudget">¥5,000/月</b>
+            </div>
+          </div>
+          <div class="fixright">
+            <div class="fields">
+              <div class="field">
+                <label for="surplus">月稳定结余 ¥</label>
+                <input type="number" id="surplus" value="6000" step="500" min="0">
+                <span class="muted" style="font-size:11px">扣除固定储蓄、家庭计划与风险缓冲后，每月稳定剩下的钱</span>
+              </div>
+              <div class="field">
+                <label for="margin">余量 %</label>
+                <input type="number" id="margin" value="15" step="1" min="0" max="50">
+                <span class="muted" style="font-size:11px">留 10–20% 余量，别把月供做到极致</span>
+              </div>
+              <div class="field">
+                <label>建议上限（计算结果）</label>
+                <span class="calc" id="gateCap" role="status" aria-live="polite">¥5,100/月</span>
+                <span class="muted" style="font-size:11px">建议上限 = 月稳定结余 × (1 − 余量)，即每月总支出（月供＋养车）上限</span>
+              </div>
+              <div class="field">
+                <label for="budget" id="budgetLabel">期望月供 ¥</label>
+                <input type="number" id="budget" value="5000" step="1000" min="0">
+              </div>
+            </div>
+            <div class="card-note"><b>预算承受</b>：建议上限 = 月稳定结余 × (1 − 余量)。月供峰值 + 月均养车 ≤ 建议上限＝可承受；≤ 月稳定结余＝偏紧；更高＝超预算（含尾款的方案另有提示，需提前预留）。养车按表 1「月均固定开销」口径；期望月供 / 全款预期支出只作图表参考线，默认显示，可在图表图例旁隐藏。选好车型后，第 2 区车型卡片会直接标注可承受 / 偏紧 / 超预算。</div>
+            <div class="gate-out" id="gateOut"></div>
+          </div>
+        </div>
+        <div class="fixrow" data-fix-label="停车" data-fix-icon="park">
           <div class="fixleft">
             <h3>停车</h3>
             <div class="fixsum">
               <span class="fixsum-k">每月花销</span>
               <b class="fixsum-main" id="sumPark">约 ¥900/月</b>
-              <span class="fixsum-sub" id="sumParkSub">家 ¥400 + 公司 ¥450 + 临时 ¥50</span>
             </div>
           </div>
           <div class="fixright">
@@ -49,79 +122,24 @@
               <div class="field">
                 <label for="parkTemp">临时停车 ¥/月</label>
                 <div class="inputrow"><input type="number" id="parkTemp" value="50" min="0"><select class="preset" data-preset="parkTemp" aria-label="临时停车预设">
-                  <option value="0">几乎不去 ¥0</option>
-                  <option value="50">偶尔去 ¥50</option>
-                  <option value="100">每周1–2次 ¥100</option>
-                  <option value="200">每周3–4次 ¥200</option>
-                  <option value="300">经常去 ¥300</option>
+                  <option value="0">几乎不去收费停车场 ¥0</option>
+                  <option value="50">偶尔逛街 / 出游 ¥50</option>
+                  <option value="100">每周去 1–2 次 ¥100</option>
+                  <option value="200">每周去 3–4 次 ¥200</option>
+                  <option value="300">经常去收费停车场 ¥300</option>
                   <option value="">自定义</option>
                 </select></div>
               </div>
             </div>
-            <div class="card-note"><b>家停车、公司停车</b>：小区的固定车位月租和公司的停车月租。<br><b>临时停车</b>：逛商场、路边、景区、充电站的停车费，以及超时占位费；拿不准就按多久去一次收费停车场选。</div>
+            <div class="card-note"><b>家停车、公司停车</b>：小区的固定车位月租和公司的停车月租。<b>临时停车</b>：逛商场、路边、景区、充电站的停车费，以及超时占位费；拿不准就按多久去一次收费停车场选。</div>
           </div>
         </div>
-        <div class="fixrow">
-          <div class="fixleft">
-            <h3>充电</h3>
-            <div class="fixsum">
-              <span class="fixsum-k">每月花销</span>
-              <b class="fixsum-main" id="sumEnergy">约 ¥329/月</b>
-              <span class="fixsum-sub" id="sumEnergySub">按已选车型电耗与电价估算，具体数值看选择的车型</span>
-            </div>
-          </div>
-          <div class="fixright">
-            <div class="fields">
-              <div class="field">
-                <label for="area">用车地区</label>
-                <select id="area">
-                  <option value="huanan">华南（粤桂琼）</option>
-                  <option value="huadong" selected>华东（沪苏浙皖闽赣鲁）</option>
-                  <option value="huazhong">华中（豫鄂湘）</option>
-                  <option value="huabei">华北（京津冀晋蒙）</option>
-                  <option value="dongbei">东北（辽吉黑）</option>
-                  <option value="xinan">西南（渝川黔滇藏）</option>
-                  <option value="xibei">西北（陕甘青宁新）</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="habit">出行习惯</label>
-                <select id="habit">
-                  <option value="city" selected>城区为主（上下班、市区代步）</option>
-                  <option value="highway">高速为主（经常跑长途、跨城）</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="elec">电价 ¥/度</label>
-                <div class="inputrow"><input type="number" id="elec" value="1.3" min="0" step="0.05"><select class="preset" data-preset="elec" aria-label="电价预设">
-                  <option value="0.35">家充谷电 0.35</option>
-                  <option value="0.6">家充平峰 0.6</option>
-                  <option value="1.3">公共充电桩 1.3</option>
-                  <option value="1.8">高速/超充 1.8</option>
-                  <option value="">自定义</option>
-                </select></div>
-              </div>
-              <div class="field">
-                <label for="energyActual">实际月电费 ¥（可选）</label>
-                <input type="number" id="energyActual" value="" min="0" placeholder="留空 = 按公式估算">
-                <span class="muted" style="font-size:11px">填了就用它替代公式估算（所有已选车型都按这个数）</span>
-              </div>
-              <div class="field">
-                <label>续航达成率（自动）</label>
-                <span class="calc" id="rangeRateOut">≈ 75%</span>
-                <span class="muted" style="font-size:11px">按地区与出行习惯自动给出，只用于估算电费</span>
-              </div>
-            </div>
-            <div class="card-note"><b>续航达成率</b>：官方标的续航叫 CLTC，真实路况跑不到满值：天气越冷、车速越快，打折越狠。华南（粤桂琼）冬季温暖，达成率最高；华东、华中、西南按南方冬季湿冷取中间档；华北、西北冬季更冷再低一档；东北严寒再低约 5 个百分点。<br><b>电价</b>：看你主要在哪充：有家充桩选家充，常在外面充选公共桩，常跑高速选高速/超充。<br><b>电费怎么算</b>：每月里程 ×（百公里电耗 ÷ 100）÷ 续航达成率 × 电价，再乘 1.1（充电损耗）；例：月跑 1250 km、百公里 13.8 度、达成率 75%、电价 1.3 元，电费约 ¥329/月。公共桩的停车费记得算进「临时停车」。<br><b>实际月电费</b>：有真实账单（例如家充桩月度电费单）可以填在这里，填了就不按公式估算，单位是元/月。</div>
-          </div>
-        </div>
-        <div class="fixrow">
+        <div class="fixrow" data-fix-label="里程" data-fix-icon="trip">
           <div class="fixleft">
             <h3>里程</h3>
             <div class="fixsum">
               <span class="fixsum-k">每月花销</span>
               <b class="fixsum-main" id="sumTrip">约 ¥250/月</b>
-              <span class="fixsum-sub" id="sumTripSub">高速 ¥150 + 轮胎均摊 ¥100</span>
             </div>
           </div>
           <div class="fixright">
@@ -152,18 +170,84 @@
                 <span class="muted" style="font-size:11px">4 条 × 800 元 ÷ 换胎周期，随月里程自动算</span>
               </div>
             </div>
-            <div class="card-note"><b>月里程</b>：按每天上下班来回 × 上班天数，再加周末出行估。<br><b>高速通行</b>：约 0.4–0.6 元/公里，不常走高速可以填 0。<br><b>轮胎均摊</b>：不用自己填，按 4 条 × 800 元、4 万公里或 5 年（先到者为准）换一次来均摊，跑得越多每月摊得越多。</div>
+            <div class="card-note"><b>月里程</b>：按每天上下班来回 × 上班天数，再加周末出行估。<b>高速通行</b>：约 0.4–0.6 元/公里，不常走高速可以填 0。<b>轮胎均摊</b>：不用自己填，按 4 条 × 800 元、4 万公里或 5 年（先到者为准）换一次来均摊，跑得越多每月摊得越多。</div>
           </div>
         </div>
-        <div class="fixrow">
+        <div class="fixrow" data-fix-label="充电" data-fix-icon="charge">
+          <div class="fixleft">
+            <h3>充电</h3>
+            <div class="fixsum">
+              <span class="fixsum-k">每月花销</span>
+              <b class="fixsum-main" id="sumEnergy">约 ¥260–¥379/月</b>
+            </div>
+          </div>
+          <div class="fixright">
+            <div class="fields">
+              <div class="field">
+                <label for="chargeCond">车位与家充</label>
+                <select id="chargeCond">
+                  <option value="home">有固定车位，能装家充</option>
+                  <option value="nocharge" selected>有固定车位，不能装家充</option>
+                  <option value="none">无固定车位</option>
+                </select>
+                <span class="muted" id="chargeMsg" style="font-size:11px;line-height:1.5"></span>
+              </div>
+              <div class="field">
+                <label for="area">用车地区（大区 → 省份）</label>
+                <div class="regionrow">
+                  <select id="area" aria-label="用车大区">
+                    <option value="huanan">华南</option>
+                    <option value="huadong" selected>华东</option>
+                    <option value="huazhong">华中</option>
+                    <option value="huabei">华北</option>
+                    <option value="dongbei">东北</option>
+                    <option value="xinan">西南</option>
+                    <option value="xibei">西北</option>
+                  </select>
+                  <select id="province" aria-label="用车省份（决定续航达成率）">
+                    <option value="shanghai">上海</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="habit">出行习惯</label>
+                <select id="habit">
+                  <option value="city" selected>城区为主（上下班、市区代步）</option>
+                  <option value="highway">高速为主（经常跑长途、跨城）</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="elec">电价 ¥/度</label>
+                <div class="inputrow"><input type="number" id="elec" value="1.3" min="0" step="0.05"><select class="preset" data-preset="elec" aria-label="电价预设">
+                  <option value="0.35">家充谷电 0.35</option>
+                  <option value="0.6">家充平峰 0.6</option>
+                  <option value="1.3">公共充电桩 1.3</option>
+                  <option value="1.8">高速/超充 1.8</option>
+                  <option value="">自定义</option>
+                </select></div>
+              </div>
+              <div class="field">
+                <label for="energyActual">实际月电费 ¥（可选）</label>
+                <input type="number" id="energyActual" value="" min="0" placeholder="留空 = 按公式估算">
+                <span class="muted" style="font-size:11px">填了就用它替代公式估算（所有已选车型都按这个数）</span>
+              </div>
+              <div class="field">
+                <label>续航达成率（自动）</label>
+                <span class="calc" id="rangeRateOut">≈ 75%</span>
+                <span class="muted" style="font-size:11px">按所选省份与出行习惯自动给出，只用于估算电费</span>
+              </div>
+            </div>
+            <div class="card-note"><b>续航达成率</b>：官方标的续航叫 CLTC，真实路况跑不到满值：天气越冷、车速越快，打折越狠。按省份冬季气温分 4 档（城区为主 / 高速为主）：粤桂琼 80% / 65%；沪苏浙皖闽赣鄂湘渝川黔滇 75% / 60%；京津冀鲁豫陕 70% / 55%；晋蒙辽吉黑甘青宁新藏 65% / 50%。同一大区内省份可能不同档，比如山东低于江苏。<b>电价</b>：看你主要在哪充：有家充桩选家充，常在外面充选公共桩，常跑高速选高速/超充。<b>电费怎么算</b>：每月里程 ×（百公里电耗 ÷ 100）÷ 续航达成率 × 电价，再乘 1.1（充电损耗）；例：月跑 1250 km、百公里 13.8 度、达成率 75%、电价 1.3 元，电费约 ¥329/月。公共桩的停车费记得算进「临时停车」。<b>实际月电费</b>：有真实账单（例如家充桩月度电费单）可以填在这里，填了就不按公式估算，单位是元/月。</div>
+          </div>
+        </div>
+        <div class="fixrow" data-fix-label="保养维护" data-fix-icon="maint">
           <div class="fixleft">
             <h3>保养与维护</h3>
             <div class="fixsum">
               <span class="fixsum-k">每月花销</span>
               <b class="fixsum-main" id="sumMaint">约 ¥150/月</b>
-              <span class="fixsum-sub" id="sumMaintSub">保养 ¥50 + 修车预留 ¥0 + 洗车 ¥100</span>
-              <span class="fixsum-ins" id="sumIns">保险：首年约 ¥3,700–¥11,700（提车时交），之后每年续保约 ¥3,000–¥9,400</span>
-              <span class="fixsum-sub" id="sumInsSub">按已选车型售价估算，具体数值看选择的车型和售价</span>
+              <span class="fixsum-k" style="margin-top:6px">保险</span>
+              <b class="fixsum-ins" id="sumIns"><span id="sumInsA">首年：约 ¥4,185–¥11,268</span><span id="sumInsB">续保：约 ¥3,345–¥9,007/年</span></b>
             </div>
           </div>
           <div class="fixright">
@@ -213,19 +297,17 @@
               </div>
             </div>
             <label class="check"><input type="checkbox" id="incIns" checked> 计入保险费预估（按车价自动）</label>
-            <div class="card-note"><b>保养</b>：定期检查、换空调滤芯和刹车油等，电车比油车省，一般一年几百元。<br><b>修车预留</b>：新车有质保、事故走保险，这里留的是过保后的维修、补胎、雨刮和刹车片等零碎开销，不想预留就填 0；新能源行业参考约 140–420 元/月（按轻微剐蹭 5,000–15,000 元、约 3 年一次折月；C-IASI 维修经济性 M 的车型如 Model Y 可参考 220–560 元/月）。未出险走车损险，出险次年保费可能上浮 1,000–3,000 元/年。<br><b>洗车</b>：按每月洗几次估，自己洗可以填 0；轮胎已在「里程」里自动算，不重复计入。<br><b>保险</b>：按车价粗估，首年约车价的 2.89%（提车时一次交），之后每年续保约 2.31%；图表默认按年实缴（第 13、25、37、49…月各计一次），可在「对比视图」切换为平摊到每月。有实际报价时，把首年保费 / 每年续保费填在上方两个「可选」输入框里，估算即被替代（填了之后所有已选车型都按这个实际值计）；常见四类：车损险（修自己车）、三者险（赔对方人/车/物，建议优先配足）、座位险（按座位赔本车乘客，仅己方有责时赔）、驾乘险（随车的意外险，出险一般不影响次年车险保费）；具体保额与报价以保险公司为准。</div>
+            <div class="card-note"><b>保养</b>：定期检查、换空调滤芯和刹车油等，电车比油车省，一般一年几百元。<b>修车预留</b>：新车有质保、事故走保险，这里留的是过保后的维修、补胎、雨刮和刹车片等零碎开销，不想预留就填 0；新能源行业参考约 140–420 元/月（按轻微剐蹭 5,000–15,000 元、约 3 年一次折月；C-IASI 维修经济性 M 的车型如 Model Y 可参考 220–560 元/月）。未出险走车损险，出险次年保费可能上浮 1,000–3,000 元/年。<b>洗车</b>：按每月洗几次估，自己洗可以填 0；轮胎已在「里程」里自动算，不重复计入。<b>保险</b>：按车价粗估，首年约车价的 2.89%（提车时一次交），之后每年续保约 2.31%；图表默认按年实缴（第 13、25、37、49…月各计一次），可在「对比视图」切换为平摊到每月。有实际报价时，把首年保费 / 每年续保费填在上方两个「可选」输入框里，估算即被替代（填了之后所有已选车型都按这个实际值计）；常见四类：车损险（修自己车）、三者险（赔对方人/车/物，建议优先配足）、座位险（按座位赔本车乘客，仅己方有责时赔）、驾乘险（随车的意外险，出险一般不影响次年车险保费）；具体保额与报价以保险公司为准。</div>
           </div>
         </div>
-        <div class="fixrow">
+        <div class="fixrow" data-fix-label="购车与残值" data-fix-icon="buy">
           <div class="fixleft">
             <h3>买车时的一次性费用与残值</h3>
             <div class="fixsum">
-              <span class="fixsum-k">一次性花销（购置税 + 上牌 + 家充桩）</span>
-              <b class="fixsum-main" id="sumUpfront">约 ¥5,800–¥19,600</b>
-              <span class="fixsum-sub" id="sumUpfrontSub">按已选车型售价估算，具体数值看选择的车型和售价</span>
-              <span class="fixsum-k" style="margin-top:6px">5 年后残值估算</span>
-              <b class="fixsum-main" id="sumResale">约 ¥46,000–¥160,000</b>
-              <span class="fixsum-sub" id="sumResaleSub">按已选车型售价 × 残值率估算，具体数值看选择的车型和售价</span>
+              <span class="fixsum-k">购置税 / 上牌 / 家充桩（一次性）</span>
+              <b class="fixsum-main" id="sumUpfront">约 ¥6,707–¥19,804</b>
+              <span class="fixsum-k" style="margin-top:6px">残值（5 年后卖车可变现）</span>
+              <b class="fixsum-main" id="sumResale">约 ¥50,680–¥148,162</b>
             </div>
           </div>
           <div class="fixright">
@@ -253,141 +335,134 @@
               <div class="field">
                 <label for="resRate">兜底残值率 %（5 年 / 60 月）</label>
                 <input type="number" id="resRate" value="35" min="0" max="100" step="1">
-                <span class="muted" style="font-size:11px">仅车型无残值数据时使用</span>
+                <span class="muted" style="font-size:11px">仅车型无残值数据时使用；残值率 = 5 年后卖车成交价 ÷ 裸车价</span>
               </div>
             </div>
-            <div class="card-note">
-              <b>购置税</b>：上牌前一次性交给国家的税。2026–2027 年买新能源车减半征收：车价 ÷ 1.13 × 10% 是全额，再减一半，最多减 1.5 万元（约 33.9 万元以下的车相当于按车价 4.4% 交，以上的交得更多）。<br><b>上牌费</b>：车管所收的牌照工本费约 130 元；自己跑一趟约 300 元，让 4S 店代办常见约 1000 元。<br><b>家充桩安装</b>：一次性费用。车企随车赠送充电桩并含基础安装时填 0；否则按小区电表到车位的距离估，常见 1,500–5,000 元（超出赠送米数约 40–60 元/米，立柱、开槽、保护箱等另计），以施工方勘测报价为准。<br><b>残值</b>：5 年后卖车大概能拿回的钱，粗算 = 裸车价 × 残值率。车型自带残值数据的自动用车型数据，没有的才用这里的「兜底残值率」（默认 35%）。持有成本不扣残值；回血成本 = 累计花出去的钱 + 剩余未还贷款 − 卖车残值，也就是卖车后自己最终净掏的钱。<br><b>查成交价</b>：<a href="https://www.dongchedi.com/usedcar" target="_blank" rel="noopener">懂车帝二手车</a> / <a href="https://www.che168.com/" target="_blank" rel="noopener">汽车之家二手车</a> / <a href="https://www.guazi.com/" target="_blank" rel="noopener">瓜子</a> / <a href="https://www.renrenche.com/" target="_blank" rel="noopener">人人车</a> / <a href="https://www.jingzhengu.com/" target="_blank" rel="noopener">精真估</a> / <a href="https://www.che300.com/" target="_blank" rel="noopener">车300</a>；保值率报告看<a href="https://www.cada.cn/" target="_blank" rel="noopener">中国汽车流通协会</a>。<br><b>还没算进来的钱</b>：违章罚款、6 年后年检费、贴膜和车内用品、事故自费部分。
-            </div>
+            <div class="card-note"><b>购置税</b>：上牌前一次性交给国家的税。2026–2027 年买新能源车减半征收：车价 ÷ 1.13 × 10% 是全额，再减一半，最多减 1.5 万元（约 33.9 万元以下的车相当于按车价 4.4% 交，以上的交得更多）。<b>上牌费</b>：车管所收的牌照工本费约 130 元；自己跑一趟约 300 元，让 4S 店代办常见约 1000 元。<b>家充桩安装</b>：一次性费用。车企随车赠送充电桩并含基础安装时填 0；否则按小区电表到车位的距离估，常见 1,500–5,000 元（超出赠送米数约 40–60 元/米，立柱、开槽、保护箱等另计），以施工方勘测报价为准。<b>残值是什么</b>：5 年后把车卖掉的预计成交价（可变现金额），粗算 = 裸车价 × 残值率；不是「还欠多少贷款」，也不是「卖车额外多赚的钱」；实际以车况与二手车行情为准。车型自带残值数据时用车型数据，没有才用这里的「兜底残值率」（默认 35%）。持有成本不扣残值；回血成本 = 累计花出去的钱 + 剩余未还贷款 − 卖车残值，也就是卖车后自己最终净掏的钱。<b>查成交价</b>：<a href="https://www.dongchedi.com/usedcar" target="_blank" rel="noopener">懂车帝二手车</a> / <a href="https://www.che168.com/" target="_blank" rel="noopener">汽车之家二手车</a> / <a href="https://www.guazi.com/" target="_blank" rel="noopener">瓜子</a> / <a href="https://www.renrenche.com/" target="_blank" rel="noopener">人人车</a> / <a href="https://www.jingzhengu.com/" target="_blank" rel="noopener">精真估</a> / <a href="https://www.che300.com/" target="_blank" rel="noopener">车300</a>；保值率报告看<a href="https://www.cada.cn/" target="_blank" rel="noopener">中国汽车流通协会</a>。<b>还没算进来的钱</b>：违章罚款、6 年后年检费、贴膜和车内用品、事故自费部分。</div>
           </div>
         </div>
-      </div>
+        <div class="fixrow" data-fix-label="开支汇总" data-fix-icon="summary">
+          <div class="fixleft">
+            <h3>开支汇总</h3>
+            <div class="fixsum">
+              <span class="fixsum-k">固定开支（每月，不随车型）</span>
+              <b class="fixsum-main" id="sumFixed">约 ¥1,300/月</b>
+              <span class="fixsum-k" style="margin-top:6px">浮动开支（每月，按已选车型）</span>
+              <b class="fixsum-main" id="sumVariable">约 ¥3,134–¥7,210/月</b>
+            </div>
+          </div>
+          <div class="fixright">
+            <div class="sumgrid">
+              <div class="sumblock">
+                <div class="sumtitle">固定部分（不随车型变化）</div>
+                <div class="sumline" id="sumFixedDetail"></div>
+              </div>
+              <div class="sumblock">
+                <div class="sumtitle">浮动部分（按已选车型与金融方案）</div>
+                <div class="sumline" id="sumVarDetail"></div>
+                <div class="sumline" id="sumOnceDetail" style="margin-top:4px"></div>
+                <div class="sumline" id="sumResaleDetail" style="margin-top:4px"></div>
+              </div>
+            </div>
+            <div class="card-note"><b>固定部分</b>：停车、高速通行、轮胎均摊、保养、修车预留、洗车，由你填写的参数决定，不随所选车型变化。<b>浮动部分</b>：车贷月供（按各车型所选金融方案的月供峰值）、能源费（按车型电耗与省份续航达成率）、保险（续保费用均摊到每月）、电池租用（如有），以及「提车一次性」（首付、首年保险、购置税与上牌、家充桩安装）；都随所选车型、方案与售价变化。5 年后残值是卖车可变现的预计成交价（不是额外收益），不算开支。</div>
+          </div>
+        </div>
+      </div></div>
     </section>
 
     <section id="sec-models">
-      <h2>2. 选车型（最多 10 款）</h2>
-      <div class="selfcheck" id="selfCheck">
-        <div class="selfcheck-head"><b>先做购车条件自检</b><span class="muted">只影响提示与电价默认，不改变你已填的金额</span></div>
-        <div class="fields selfcheck-fields">
-          <div class="field">
-            <label for="chargeCond">固定车位 / 家充</label>
-            <select id="chargeCond">
-              <option value="home">有固定车位，能装家充</option>
-              <option value="nocharge" selected>有固定车位，不能装家充</option>
-              <option value="none">无固定车位</option>
-            </select>
+      <h2>2. 车型选择</h2>
+      <div class="mdrawer" id="modelDrawer">
+        <div class="mdnav" role="group" aria-label="车型筛选维度">
+          <button type="button" class="mdtab on" id="mdtab-filter" data-dim="filter" aria-expanded="true" aria-controls="mdpane-filter">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v5l-4 2v-7L3 5Z"/></svg>
+            <span class="mdtab-txt">筛选</span><span class="mdtab-sub" id="dimFilterSub">全部</span>
+          </button>
+          <button type="button" class="mdtab" id="mdtab-series" data-dim="series" aria-expanded="false" aria-controls="mdpane-series">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg>
+            <span class="mdtab-txt">系列</span><span class="mdtab-sub" id="dimSeriesSub"></span>
+          </button>
+        </div>
+        <div class="mdb">
+          <div class="mdpane on" id="mdpane-filter" data-pane="filter">
+            <div class="mfgroup"><span class="mflabel">价位</span><div class="chips" id="priceRow"></div></div>
+            <div class="mfgroup"><span class="mflabel">厂商</span><div class="chips" id="brandRow"></div></div>
           </div>
-          <div class="field">
-            <label for="seats">常载人数</label>
-            <select id="seats">
-              <option value="1" selected>1–2 人</option>
-              <option value="3">3–4 人</option>
-              <option value="5">5 人</option>
-              <option value="6">6 人以上</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="trip">长途频率</label>
-            <select id="trip">
-              <option value="city" selected>几乎市内</option>
-              <option value="monthly">每月 1–2 次</option>
-              <option value="weekly">每周跨城</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="cityLimit">所在城市限牌</label>
-            <select id="cityLimit">
-              <option value="none" selected>不限牌 / 其他城市</option>
-              <option value="beijing">北京</option>
-              <option value="shanghai">上海</option>
-              <option value="guangzhou">广州 / 深圳 / 杭州</option>
-              <option value="tianjin">天津</option>
-              <option value="hainan">海南</option>
-            </select>
+          <div class="mdpane" id="mdpane-series" data-pane="series">
+            <div class="mfgroup mfseries"><span class="mflabel">系列</span><div id="seriesRows"></div></div>
           </div>
         </div>
-        <div class="selfcheck-msg" id="selfCheckMsg"></div>
       </div>
-      <div class="filterline"><span class="flabel">价位</span><div class="chips" id="priceRow"></div></div>
-      <div class="filterline"><span class="flabel">厂商</span><div class="chips" id="brandRow"></div></div>
-      <div class="filterline"><span class="flabel">系列</span><div id="seriesRows"></div></div>
-      <div class="filterline selectedline" style="margin-top:10px;padding-top:10px;border-top:1px solid var(--cfc-line)"><span class="flabel">已选</span><div class="chips" id="selectedRow"></div><button class="pinbtn" id="defaultSelected" type="button" title="按数据库内销量按价位动态选出销冠（10–15 / 15–20 / 20–25 / 25–35 / 35 万以上，同车系不重复），同车系取档内最低价配置；销量随手动刷新更新，不在网页实时获取">默认</button><button class="pinbtn" id="clearSelected" type="button">清空</button><span class="muted" id="selectedCount"></span></div>
+      <div class="selectedline">
+        <span class="selectedcount" id="selectedCount"></span>
+        <span class="spacer"></span>
+        <button class="pinbtn" id="defaultSelected" type="button" title="按数据库内销量按价位动态选出销冠（10–15 / 15–20 / 20–25 / 25–35 / 35 万以上，同车系不重复），同车系取档内最低价配置；销量随手动刷新更新，不在网页实时获取">默认</button>
+        <button class="pinbtn" id="clearSelected" type="button">清空</button>
+      </div>
       <div class="picks" id="picks"></div>
     </section>
 
     <section id="sec-chart">
-      <h2>3. 预算承受力与对比视图</h2>
-      <div class="row">
-        <span class="muted">视图：</span>
-        <button class="chip on" data-view="monthly" type="button" title="还贷期内的每月现金支出">每月成本</button>
-        <button class="chip" data-view="cumulative" type="button" title="一直用车、不卖车的累计支出（实际花出去的钱）">持有成本</button>
-        <button class="chip" data-view="net" type="button" title="回血成本 = 假设该月卖车、回血后自己最终承担的养车成本（净支出，不是卖车能拿回的钱）：截至该月累计支出 + 剩余未还月供与尾款 − 该月残值估算">回血成本</button>
-      </div>
-      <div class="gate" id="gate">
-        <div class="gate-head"><b>预算承受力（稳定结余法）</b><span class="muted">按「月稳定结余 → 余量 → 建议上限（计算结果）→ 月供上限」顺序：先算每月真正能稳定剩下的钱，留出余量得到建议上限（每月总支出＝月供＋养车，不超过它算可承受），再对照你设定的月供上限（图表参考线）；养车按表 1「月均固定开销」口径</span></div>
-        <div class="fields gate-fields">
-          <div class="field">
-            <label for="surplus">月稳定结余 ¥</label>
-            <input type="number" id="surplus" value="6000" step="500" min="0">
-            <span class="muted" style="font-size:11px">扣除固定储蓄、家庭计划与风险缓冲后，每月稳定剩下的钱</span>
-          </div>
-          <div class="field">
-            <label for="margin">余量 %</label>
-            <input type="number" id="margin" value="15" step="1" min="0" max="50">
-            <span class="muted" style="font-size:11px">留 10–20% 余量，别把月供做到极致</span>
-          </div>
-          <div class="field">
-            <label>建议上限（计算结果）</label>
-            <span class="calc" id="gateCap" role="status" aria-live="polite">¥5,100/月</span>
-            <span class="muted" style="font-size:11px">建议上限 = 月稳定结余 × (1 − 余量)</span>
-          </div>
-          <div class="field">
-            <label for="budget" id="budgetLabel">月供上限 ¥</label>
-            <div class="inputrow">
-              <input type="number" id="budget" value="5000" step="1000" min="0">
-              <label class="check"><input type="checkbox" id="showBudget" checked> 在图表显示</label>
+      <h2>3. 对比视图</h2>
+      <details class="vizfold" open>
+        <summary>视图与刻度</summary>
+        <div class="vrows">
+          <div class="vrow">
+            <span class="vlabel">视图</span>
+            <div class="chips">
+              <button class="chip on" data-view="monthly" type="button" title="还贷期内的每月现金支出">每月成本</button>
+              <button class="chip" data-view="cumulative" type="button" title="一直用车、不卖车的累计支出（实际花出去的钱）">持有成本</button>
+              <button class="chip" data-view="net" type="button" title="回血成本 = 假设该月卖车、回血后自己最终承担的养车成本（净支出，不是卖车能拿回的钱）：截至该月累计支出 + 剩余未还月供与尾款 − 该月残值估算">回血成本</button>
             </div>
           </div>
-          <div class="field">
-            <label>保险缴费</label>
+          <div class="vrow">
+            <span class="vlabel">纵轴刻度</span>
+            <div class="chips" id="scaleRow">
+              <button class="chip" data-scale="linear" type="button" title="等距线性刻度">线性</button>
+              <button class="chip on" data-scale="seg" type="button" title="纵轴分段：1 万以下每 1k 一格，1 万以上每 1w 一格（分段压缩）">纵轴分段</button>
+              <button class="chip" data-scale="log" type="button" title="对数刻度：1k / 3k / 1w / 3w / 10w / 30w，1~3~1~3 对数间距">对数</button>
+            </div>
+          </div>
+          <div class="vrow">
+            <span class="vlabel">保险缴费</span>
             <div class="chips" id="insModeRow">
               <button class="chip on" data-insmode="annual" type="button" title="首年保费提车时计入，之后每年续保一次（第 13、25、37、49…月各计入一次），图表按各月实际缴费显示">按年实缴</button>
               <button class="chip" data-insmode="monthly" type="button" title="首年保费提车时计入，续保费用按 5 年 4 次均摊到每月，各月支出更平稳">平摊到每月</button>
             </div>
           </div>
         </div>
-        <div class="gate-out" id="gateOut"></div>
-      </div>
-      <div class="row" id="scaleRow" style="margin-top:10px">
-        <span class="muted">纵轴刻度：</span>
-        <button class="chip" data-scale="linear" type="button" title="等距线性刻度">线性</button>
-        <button class="chip on" data-scale="seg" type="button" title="纵轴分段：1 万以下每 1k 一格，1 万以上每 1w 一格（分段压缩）">纵轴分段</button>
-        <button class="chip" data-scale="log" type="button" title="对数刻度：1k / 3k / 1w / 3w / 10w / 30w，1~3~1~3 对数间距">对数</button>
-      </div>
-      <div class="chartbox" style="margin-top:10px">
+      </details>
+      <div class="chartview">
         <div class="chartbar">
           <div class="legend" id="legend"></div>
+          <button class="zoombtn" id="toggleExpect" type="button" aria-pressed="true" title="显示或隐藏图表中的参考线（期望月供 / 全款预期支出）">隐藏期望月供</button>
           <button class="zoombtn" id="zoomChart" type="button" title="放大图表（像图片一样查看）">⤢ 放大图表</button>
         </div>
         <div class="chartscroll"><svg id="chart" class="chart" viewBox="0 0 1000 380" role="img" aria-label="车型金融方案时间轴对比图"></svg></div>
+        <div class="muted" id="chartNote" style="margin-top:8px"></div>
       </div>
-      <div class="muted" id="chartNote" style="margin-top:8px"></div>
     </section>
 
     <section id="sec-tables">
-      <h2>4. 参数对比表（车型为列，绿色标出该项最低）</h2>
-      <div class="muted">与上方勾选车型、所选官方方案、固定开销与残值设置实时联动；手动刷新同步后本表自动更新。各车型列等宽，选车较多时表格可左右拖动（最左参数列固定）。</div>
-      <h3>表 1 · 金融方案、政策与用车成本</h3>
-      <div class="tblwrap" id="financeTable"></div>
-      <div class="muted tblnote">注：表 1「月均固定开销」按 5 年均摊到月显示（含保险续保均摊）；上方图表「保险缴费：按年实缴 / 平摊到每月」只改变每月成本曲线的缴费时点，不改变本行数值。「5 年月均现金支出」「5 年全成本月均」分别为 5 年总支出 ÷ 60、5 年净成本 ÷ 60。表 1「5 年净成本」不含事故/修车风险准备金（如需计入，请在「固定开销 → 修车预留」填写）。</div>
-      <h3>表 2 · 整车基本数据（品牌官网参数页）</h3>
-      <div class="tblwrap" id="basicTable"></div>
+      <h2>4. 参数对比</h2>
+      <div class="muted">车型为列，绿色标出该项最低。与上方已选车型、所选官方方案、固定开销与残值设置实时联动；手动刷新同步后本表自动更新。各车型列等宽，选车较多时表格可左右拖动（最左参数列固定）。</div>
+      <details class="fold">
+        <summary>表 1 · 金融方案、政策与用车成本</summary>
+        <div class="tblwrap" id="financeTable"></div>
+        <div class="muted tblnote">注：表 1「月均固定开销」按 5 年均摊到月显示（含保险续保均摊）；上方图表「保险缴费：按年实缴 / 平摊到每月」只改变每月成本曲线的缴费时点，不改变本行数值。「5 年月均现金支出」「5 年全成本月均」分别为 5 年总支出 ÷ 60、5 年净成本 ÷ 60。表 1「5 年净成本」不含事故/修车风险准备金（如需计入，请在「固定开销 → 修车预留」填写）。</div>
+      </details>
+      <details class="fold">
+        <summary>表 2 · 整车基本数据（品牌官网参数页）</summary>
+        <div class="tblwrap" id="basicTable"></div>
+      </details>
     </section>
 
     <section id="sec-policy">
-      <h2>5. 影响购车决策的国标与政策</h2>
+      <h2>5. 国标政策</h2>
       <div class="muted">下表整理与买车决策直接相关的强制性国家标准与政策（核验日 2026-12-24）；执行时间、过渡期以市场监管总局、工信部正式文本为准。点击来源查看原文。</div>
-      <div class="polwrap">
+      <details class="fold">
+        <summary>国标与政策一览（{{ len $cf.policies }} 条）</summary>
+        <div class="polwrap">
         <table class="poltable">
           <colgroup>
             <col class="pol-status"><col class="pol-code"><col class="pol-title"><col class="pol-when"><col class="pol-impact"><col class="pol-src">
@@ -415,37 +490,39 @@
             {{- end }}
           </tbody>
         </table>
-      </div>
+        </div>
+      </details>
     </section>
 
-    <section id="sec-assumptions">
-      <h2>数据与口径说明</h2>
-      <div class="muted">把页面上每一类数字的来源与算法分开标明：官方数据 / 公式估算 / 本地假设，方便逐项核对。</div>
-      <div class="howto asekey"><b>图例</b>：<span class="poltag on">官方</span> 品牌官网或官方金融试算器公开的数字；<span class="poltag soon">估算</span> 按页面公式算出的参考值，不是官方报价；<span class="poltag policy">本地假设</span> 只保存在你浏览器里的个人参数。</div>
-      <div class="asewrap">
-        <table class="asetable">
+    <section id="sec-appendix">
+      <h2>6. 购车附录</h2>
+      <div class="muted">数据来源与口径、下单前确认与提车验车清单，点击条目标题展开或收起。参考所长 Wy《购车指南》（<a href="https://www.bilibili.com/video/BV15cH56sE1j/" target="_blank" rel="noopener">《如何买人生第一辆车？》B 站视频</a>、<a href="https://spectroscope.feishu.cn/file/STeebYwFgofcXlxTXGFchamtnyd?from=from_copylink" target="_blank" rel="noopener">《购车指南·参考图表》飞书文件</a>，2026-10）与家用汽车三包规定整理（不复制原文）；下单前逐项让销售书面确认，提车时逐项核对，发现问题先拍照录像留证再签字。具体以合同、发票与官方说明书为准。</div>
+      <details class="fold">
+        <summary>数据与口径说明</summary>
+        <div class="fold-body">
+          <div class="muted">把页面上每一类数字的来源与算法分开标明：官方数据 / 公式估算 / 本地假设，方便逐项核对。</div>
+          <div class="howto asekey"><b>图例</b>：<span class="poltag on">官方</span> 品牌官网或官方金融试算器公开的数字；<span class="poltag soon">估算</span> 按页面公式算出的参考值，不是官方报价；<span class="poltag policy">本地假设</span> 只保存在你浏览器里的个人参数。</div>
+          <div class="asewrap">
+          <table class="asetable">
           <colgroup><col class="ase-kind"><col class="ase-item"><col></colgroup>
           <thead><tr><th>类别</th><th>项目</th><th>来源与口径</th></tr></thead>
           <tbody>
-            <tr><td><span class="poltag on">官方</span></td><td>金融方案</td><td>首付、期数、月供、尾款、总利息来自品牌官网金融页或官方金融试算器；每条方案标注来源、采集日、截止日与「官方 / 媒体转述」（媒体方案仅作补充，以品牌官方为准），见各车型卡片「来源」与表 1「方案来源与核验」。</td></tr>
-            <tr><td><span class="poltag on">官方</span></td><td>价格、权益、家充桩、整车参数</td><td>权益后裸车价 = 官方指导价 − 当期官方限时权益，活动期与权益互斥规则按官网当期政策；整车参数与家充桩权益来自品牌官网参数页 / 权益页，见参数对比表与车型卡片。</td></tr>
-            <tr><td><span class="poltag on">官方</span></td><td>CLTC 电耗 / 续航</td><td>优先取品牌官网参数页（如理想官网产品页 / 新闻稿）；官网未公布电耗时，采用工信部公告 / 能源消耗量备案（含第三方公告查询库）或第三方参数站的公开值，并在数据里记录来源（cltc_source / cltc_note）、表 2 该行标注来源。增程 / 插混车型不计纯电能源费。</td></tr>
-            <tr><td><span class="poltag soon">估算</span></td><td>月均能源费</td><td>月里程 × CLTC 电耗 ÷ 100 ÷ 续航达成率 × 1.1（充电损耗）× 电价。达成率按「用车地区 × 出行习惯」取参考档：华南 80/65、华东 / 华中 / 西南 75/60、华北 / 西北 70/55、东北 65/50（城区 / 高速，%）。填写「实际月电费」后直接改用实际值。</td></tr>
-            <tr><td><span class="poltag soon">估算</span></td><td>保险费</td><td>按同一家保险公司口径预估：首年 = 车价 × 2.89%（提车时一次计入），续保 = 车价 × 2.31% / 年；默认按年实缴（第 13、25、37、49…月各计一次），可切换「平摊到每月」。填写「实际首年保费 / 实际续保费」后直接改用实际值。</td></tr>
-            <tr><td><span class="poltag soon">估算</span></td><td>购置税与上牌</td><td>2026–2027 年新能源汽车减半征收：全额税额 T = 车价 ÷ 1.13 × 10%，应纳税额 = T − min(T/2, 15000)；上牌费默认 300 元。</td></tr>
-            <tr><td><span class="poltag soon">估算</span></td><td>轮胎、保养、残值</td><td>轮胎 = 4 条 × 800 元 ÷ min(4 万公里, 5 年) 换胎周期，按月里程自动均摊；残值 = 5 年后「裸车价 × 残值率」，残值率优先用车型数据（res_default），缺失时才用兜底残值率（默认 35%）；保养、洗车为读者自填的常见口径。</td></tr>
-            <tr><td><span class="poltag soon">估算</span></td><td>5 年月均现金支出 / 5 年全成本月均</td><td>5 年总支出 ÷ 60、5 年净成本 ÷ 60，用于和月供、月结余横向对照，不是每月实际扣款。</td></tr>
-            <tr><td><span class="poltag policy">本地假设</span></td><td>固定开销、预算与承受力、购车条件自检</td><td>停车、电价、里程、高速、保养、洗车、修车预留、上牌、家充桩、残值兜底、实际电费 / 实际保费、预算参考线、月稳定结余、余量、自检选项都是你填写的个人参数，只保存在浏览器本地（localStorage），不上传、不随公开数据发布。</td></tr>
-            <tr><td><span class="poltag policy">本地假设</span></td><td>未计入项目</td><td>事故自费部分、违章罚款、6 年后年检费、贴膜与车内用品、选装配置、提前还款违约金、地方补贴 / 置换补贴等未计入计算结果。</td></tr>
-            <tr><td><span class="poltag on">官方</span></td><td>国标与政策</td><td>按市场监管总局、工信部、中国政府网等正式文本整理（核验日 2026-12-24），不构成法律意见，具体执行以官方发布文本为准。</td></tr>
+          <tr><td><span class="poltag on">官方</span></td><td>金融方案</td><td>首付、期数、月供、尾款、总利息来自品牌官网金融页或官方金融试算器；每条方案标注来源、采集日、截止日与「官方 / 媒体转述」（媒体方案仅作补充，以品牌官方为准），见各车型卡片「来源」与表 1「方案来源与核验」。</td></tr>
+          <tr><td><span class="poltag on">官方</span></td><td>价格、权益、家充桩、整车参数</td><td>权益后裸车价 = 官方指导价 − 当期官方限时权益，活动期与权益互斥规则按官网当期政策；整车参数与家充桩权益来自品牌官网参数页 / 权益页，见参数对比表与车型卡片。</td></tr>
+          <tr><td><span class="poltag on">官方</span></td><td>CLTC 电耗 / 续航</td><td>优先取品牌官网参数页（如理想官网产品页 / 新闻稿）；官网未公布电耗时，采用工信部公告 / 能源消耗量备案（含第三方公告查询库）或第三方参数站的公开值，并在数据里记录来源（cltc_source / cltc_note）、表 2 该行标注来源。增程 / 插混车型不计纯电能源费。</td></tr>
+          <tr><td><span class="poltag soon">估算</span></td><td>月均能源费</td><td>月里程 × CLTC 电耗 ÷ 100 ÷ 续航达成率 × 1.1（充电损耗）× 电价。达成率按「省份 × 出行习惯」取参考档（城区 / 高速，%）：粤桂琼 80/65；沪苏浙皖闽赣鄂湘渝川黔滇 75/60；京津冀鲁豫陕 70/55；晋蒙辽吉黑甘青宁新藏 65/50。省份按冬季气温归入对应档位，同一大区内可能不同档（如山东低于江苏）。填写「实际月电费」后直接改用实际值。</td></tr>
+          <tr><td><span class="poltag soon">估算</span></td><td>保险费</td><td>按同一家保险公司口径预估：首年 = 车价 × 2.89%（提车时一次计入），续保 = 车价 × 2.31% / 年；默认按年实缴（第 13、25、37、49…月各计一次），可切换「平摊到每月」。填写「实际首年保费 / 实际续保费」后直接改用实际值。</td></tr>
+          <tr><td><span class="poltag soon">估算</span></td><td>购置税与上牌</td><td>2026–2027 年新能源汽车减半征收：全额税额 T = 车价 ÷ 1.13 × 10%，应纳税额 = T − min(T/2, 15000)；上牌费默认 300 元。</td></tr>
+          <tr><td><span class="poltag soon">估算</span></td><td>轮胎、保养、残值</td><td>轮胎 = 4 条 × 800 元 ÷ min(4 万公里, 5 年) 换胎周期，按月里程自动均摊；残值 = 5 年后卖车可变现的预计成交价（裸车价 × 残值率），不是贷款余额或额外收益；残值率优先用车型数据（res_default），缺失时才用兜底残值率（默认 35%）；保养、洗车为读者自填的常见口径。</td></tr>
+          <tr><td><span class="poltag soon">估算</span></td><td>5 年月均现金支出 / 5 年全成本月均</td><td>5 年总支出 ÷ 60、5 年净成本 ÷ 60，用于和月供、月结余横向对照，不是每月实际扣款。</td></tr>
+          <tr><td><span class="poltag policy">本地假设</span></td><td>固定开销、预算与承受力、购车条件自检</td><td>停车、电价、里程、高速、保养、洗车、修车预留、上牌、家充桩、残值兜底、实际电费 / 实际保费、月稳定结余、余量、自检选项都是你填写的个人参数，只保存在浏览器本地（localStorage），不上传、不随公开数据发布；预算参考线（期望月供 / 全款预期支出）只在本次打开页面期间有效，不写入 localStorage。</td></tr>
+          <tr><td><span class="poltag policy">本地假设</span></td><td>未计入项目</td><td>事故自费部分、违章罚款、6 年后年检费、贴膜与车内用品、选装配置、提前还款违约金、地方补贴 / 置换补贴等未计入计算结果。</td></tr>
+          <tr><td><span class="poltag on">官方</span></td><td>国标与政策</td><td>按市场监管总局、工信部、中国政府网等正式文本整理（核验日 2026-12-24），不构成法律意见，具体执行以官方发布文本为准。</td></tr>
           </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section id="sec-checklist">
-      <h2>附录：下单前确认与提车验车清单</h2>
-      <div class="muted">参考所长 Wy《购车指南》（<a href="https://www.bilibili.com/video/BV15cH56sE1j/" target="_blank" rel="noopener">《如何买人生第一辆车？》B 站视频</a>、<a href="https://spectroscope.feishu.cn/file/STeebYwFgofcXlxTXGFchamtnyd?from=from_copylink" target="_blank" rel="noopener">《购车指南·参考图表》飞书文件</a>，2026-10）与家用汽车三包规定整理（不复制原文）；下单前逐项让销售书面确认，提车时逐项核对，发现问题先拍照录像留证再签字。具体以合同、发票与官方说明书为准。</div>
+          </table>
+          </div>
+        </div>
+      </details>
       <details class="fold">
         <summary>下单前：让销售书面确认的 8 件事</summary>
         <ul>
@@ -484,5 +561,5 @@
   <div id="tip"></div>
 </div>
 
-<script id="scheme-data" type="application/json">{{ $cf | jsonify | safeJS }}</script>
+<script id="scheme-data" type="application/json">{{ dict "models" $cf.models "snapshot_date" $cf.snapshot_date "valid_until" $cf.valid_until | jsonify | safeJS }}</script>
 {{- end -}}

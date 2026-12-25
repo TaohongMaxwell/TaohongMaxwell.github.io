@@ -9,6 +9,8 @@ body:has(.cfc-page) .main {
     width: 100%;
     padding: 0;
 }
+/* 本页取消站点顶栏（站点标题 + 导航）：顶部直接显示页面标题与「博客主页」按钮 */
+body:has(.cfc-page) .header { display: none; }
 
 .cfc-page .wrap {
     max-width: none;
@@ -22,7 +24,8 @@ body:has(.cfc-page) .main {
     --cfc-ink: var(--primary, #1e1e1e);
     --cfc-ink2: var(--secondary, #6c6c6c);
     --cfc-line: var(--border, #eeeeee);
-    --cfc-accent: var(--link-color, #10b981);
+    --cfc-accent: #0b7a5b; /* 站点 --link-color #10b981 在白底对比度不足；改用深一档翡翠绿，保证文字/实底按钮对比度 */
+    --cfc-accent-ink: #fff; /* accent 实底上的文字色 */
     --cfc-radius: var(--radius, 8px);
     --cfc-surface: #f3f5f4;
     --cfc-surface2: #fafafa;
@@ -87,6 +90,8 @@ html[data-theme="dark"] .cfc-page {
     --cfc-group: #123a2f;
     --cfc-groupink: #6ee7b7;
     --cfc-best: #34d399;
+    --cfc-accent: #34d399;
+    --cfc-accent-ink: #052e22; /* 深色主题下 accent 实底用深字，保证对比度 */
     --cfc-link: #34d399;
     --cfc-warnbg: #3b3320;
     --cfc-warnline: #5c4d28;
@@ -97,8 +102,16 @@ html[data-theme="dark"] .cfc-page {
     --cfc-tipbg: rgba(12, 13, 15, .94);
 }
 
-.cfc-page .wrap { max-width: none; margin: 0; padding: 20px 16px 60px; }
-.cfc-page .head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.cfc-page .topbar { display: flex; align-items: center; gap: 10px; min-height: 44px; margin: 0 0 4px; }
+.cfc-page .topbar h1 { margin: 0; font-size: 21px; line-height: 1.2; }
+.cfc-page .topbar-meta { flex: none; }
+.cfc-page .homebtn { margin-left: auto; flex: none; display: inline-flex; align-items: center; justify-content: center; height: 32px; padding: 0 14px; border: 1px solid var(--cfc-line); border-radius: 999px; background: var(--cfc-card); color: var(--cfc-ink); text-decoration: none; font-size: 13px; font-weight: 600; white-space: nowrap; transition: border-color .15s, color .15s; }
+.cfc-page .homebtn:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }
+.cfc-page .cfc-theme { flex: none; width: 32px; height: 32px; padding: 0; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--cfc-line); border-radius: 999px; background: var(--cfc-card); color: var(--cfc-ink2); cursor: pointer; transition: border-color .15s, color .15s; }
+.cfc-page .cfc-theme:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }
+.cfc-page .cfc-theme .icon-sun { display: none; }
+html[data-theme="dark"] .cfc-page .cfc-theme .icon-sun { display: block; }
+html[data-theme="dark"] .cfc-page .cfc-theme .icon-moon { display: none; }
 
 /* 浮窗步骤导航：吸顶胶囊条，随滚动高亮当前区块；点击跳到对应区块（偏移由 section 的 scroll-margin-top 留出）。
    z-index 101 高于图表浮窗 #tip（100，同时避开 PaperMod 返回顶部按钮 .top-link 的 99）、低于放大浮层 .zoommodal（1000） */
@@ -122,43 +135,86 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page .muted { color: var(--cfc-ink2); font-size: 12px; }
 .cfc-page section { background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); padding: 16px 18px; margin: 14px 0; box-shadow: 0 1px 2px rgba(16, 24, 40, .04); }
 .cfc-page .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.cfc-page .filterline { display: flex; align-items: flex-start; flex-wrap: wrap; gap: 10px; margin-bottom: 9px; }
-.cfc-page .selectedline { align-items: flex-start; }
-.cfc-page .selectedline .pinbtn, .cfc-page .selectedline #selectedCount { margin-top: 3px; } /* 胶囊折成多行时，按钮/计数与第一行对齐 */
-.cfc-page .selectedline #selectedRow { flex: 1 1 240px; min-width: 0; }
-.cfc-page .selectedline #selectedCount { white-space: nowrap; flex: none; }
-.cfc-page .flabel { flex: none; width: 56px; font-size: 12px; font-weight: 600; color: var(--cfc-ink2); padding-top: 6px; }
-.cfc-page #seriesRows { flex: 1 1 0; min-width: 0; }
+/* 车型筛选抽屉：左侧维度导航（价位 / 厂商 / 系列）+ 右侧选项面板，与固定开销窄屏文件夹导航同一视觉语言 */
+.cfc-page .mdrawer { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 10px; margin-top: 10px; align-items: start; }
+.cfc-page .mdnav { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.cfc-page .mdtab { display: flex; flex-direction: column; align-items: center; gap: 3px; width: 100%; padding: 10px 6px; border: 1px solid var(--cfc-line); border-radius: 10px; background: var(--cfc-surface2); color: var(--cfc-ink2); font: inherit; font-size: 12px; line-height: 1.3; text-align: center; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
+.cfc-page .mdtab:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }
+.cfc-page .mdtab.on { background: var(--cfc-chipsel); border-color: var(--cfc-accent); color: var(--cfc-chipselink); font-weight: 600; box-shadow: inset 3px 0 0 var(--cfc-accent); }
+.cfc-page .mdtab svg { flex: none; width: 20px; height: 20px; }
+.cfc-page .mdtab-txt { display: block; width: 100%; overflow-wrap: anywhere; }
+.cfc-page .mdtab-sub { display: block; max-width: 100%; font-size: 10px; font-weight: 400; opacity: .85; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.cfc-page .mdb { min-width: 0; border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); background: var(--cfc-surface2); padding: 12px 14px; }
+.cfc-page .mdpane { display: none; }
+.cfc-page .mdpane.on { display: block; }
+.cfc-page .mfseries .mflabel { display: none; } /* 手机抽屉「系列」标签由左侧导航承担 */
+.cfc-page .mfgroup { display: flex; align-items: flex-start; gap: 10px; }
+.cfc-page .mfgroup + .mfgroup { margin-top: 10px; }
+.cfc-page .mflabel { flex: none; width: 36px; font-size: 12px; color: var(--cfc-ink2); padding-top: 6px; }
+.cfc-page .mfgroup > .chips, .cfc-page .mfgroup > #seriesRows { flex: 1 1 0; min-width: 0; }
+.cfc-page #seriesRows { min-width: 0; }
+.cfc-page #seriesRows .chip { white-space: normal; max-width: 100%; text-align: left; overflow-wrap: anywhere; } /* 长车型名（如问界新M8）在窄屏抽屉内换行，不撑出横向滚动 */
+.cfc-page .selectedline { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--cfc-line); }
+.cfc-page .selectedline .selectedcount { font-size: 12px; color: var(--cfc-ink2); white-space: nowrap; }
+.cfc-page .selectedline .spacer { flex: 1 1 auto; }
+.cfc-page .selectedline .pinbtn { margin: 0; }
 .cfc-page .chip { flex: none; white-space: nowrap; border: 1px solid var(--cfc-line); border-radius: 20px; background: var(--cfc-card); color: var(--cfc-ink); padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; transition: all .15s; }
 .cfc-page .chip:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }
-.cfc-page .chip.on { border-color: var(--cfc-accent); background: var(--cfc-accent); color: #fff; }
+.cfc-page .chip.on { border-color: var(--cfc-accent); background: var(--cfc-accent); color: var(--cfc-accent-ink); }
 .cfc-page .chip.selected { border-color: var(--cfc-accent); background: var(--cfc-chipsel); color: var(--cfc-chipselink); font-weight: 600; }
-.cfc-page .chip .x { margin-left: 6px; opacity: .6; font-weight: 700; }
-.cfc-page .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .cfc-page label { font-size: 12px; color: var(--cfc-ink2); }
 .cfc-page input[type=number], .cfc-page select { font: inherit; font-size: 13px; padding: 5px 8px; border: 1px solid var(--cfc-line); border-radius: 6px; background: var(--cfc-card); color: var(--cfc-ink); }
 .cfc-page input[type=number] { width: 92px; }
 .cfc-page input[type=checkbox] { accent-color: var(--cfc-accent); }
 .cfc-page input:focus-visible, .cfc-page select:focus-visible, .cfc-page button:focus-visible { outline: 2px solid var(--cfc-accent); outline-offset: 1px; }
 .cfc-page .stale { background: var(--cfc-warnbg); border: 1px solid var(--cfc-warnline); color: var(--cfc-ink); border-radius: var(--cfc-radius); padding: 8px 12px; margin: 0 0 12px; font-size: 12px; line-height: 1.7; }
-.cfc-page .picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 10px; margin-top: 12px; } /* auto-fill：只选 1–2 款时卡片不被拉满整行 */
-.cfc-page .pick { border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); padding: 10px 12px; }
-.cfc-page .pick .head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+.cfc-page .picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 12px; margin-top: 12px; } /* auto-fill：只选 1–2 款时卡片不被拉满整行 */
+/* 已选车型卡片：标题 + 价格 → 方案下拉 → 2 列关键数字 → 底部来源与操作（左右移动 / 移除） */
+.cfc-page .pick { display: flex; flex-direction: column; gap: 9px; border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); padding: 12px 14px; background: var(--cfc-card); min-width: 0; }
+.cfc-page .pick .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin: 0; }
+.cfc-page .pick .head strong { flex: 1 1 auto; min-width: 0; font-size: 14px; line-height: 1.4; overflow-wrap: anywhere; }
+.cfc-page .pick-head-r { display: inline-flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 5px 6px; flex: none; max-width: 55%; }
+.cfc-page .pick-price { flex: none; font-size: 13px; font-weight: 600; color: var(--cfc-ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cfc-page .pick-badge { flex: none; display: inline-block; padding: 1px 7px; border-radius: 999px; border: 1px solid transparent; font-size: 10.5px; font-weight: 600; line-height: 1.5; white-space: nowrap; }
+.cfc-page .pick-badge.gate-ok { color: var(--cfc-best); background: var(--cfc-chipsel); }
+.cfc-page .pick-badge.gate-tight { color: var(--cfc-warnink); background: var(--cfc-warnbg); border-color: var(--cfc-warnline); }
+.cfc-page .pick-badge.gate-over { color: var(--cfc-limittext); background: var(--cfc-limitbg); border-color: var(--cfc-limitborder); }
 .cfc-page .pick .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-right: 6px; }
-.cfc-page .pick select { width: 100%; margin-bottom: 6px; }
-.cfc-page .pick .field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 6px; }
-.cfc-page .pick .field select { margin-bottom: 0; }
-.cfc-page .kv { font-size: 12px; color: var(--cfc-ink2); display: flex; flex-wrap: wrap; gap: 8px; }
-.cfc-page .kv b { color: var(--cfc-ink); font-weight: 600; }
-.cfc-page .src { font-size: 11px; color: var(--cfc-ink2); margin-top: 6px; word-break: break-all; }
+.cfc-page .pick select { width: 100%; margin: 0; }
+.cfc-page .pick .field { display: flex; flex-direction: column; gap: 4px; margin: 0; }
+.cfc-page .pick-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 10px; padding: 9px 10px; border-radius: 8px; background: var(--cfc-surface); }
+.cfc-page .pick-stats div { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.cfc-page .pick-stats span { font-size: 11px; color: var(--cfc-ink2); }
+.cfc-page .pick-stats b { font-size: 13px; font-weight: 650; color: var(--cfc-ink); font-variant-numeric: tabular-nums; line-height: 1.4; overflow-wrap: anywhere; }
+.cfc-page .pick-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.cfc-page .pick-meta { font-size: 11px; color: var(--cfc-ink2); line-height: 1.5; min-width: 0; overflow-wrap: anywhere; }
+.cfc-page .pick-meta a { color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; }
+.cfc-page .pick-tag { display: inline-block; margin-right: 5px; padding: 0 6px; border-radius: 999px; background: var(--cfc-chipsel); color: var(--cfc-chipselink); font-size: 10px; font-weight: 600; }
+.cfc-page .pick-tag.media { background: var(--cfc-warnbg); color: var(--cfc-warnink); border: 1px solid var(--cfc-warnline); }
+.cfc-page .pick-acts { display: inline-flex; gap: 4px; margin-left: auto; flex: none; }
+.cfc-page .sortbtn, .cfc-page .delbtn { width: 26px; height: 26px; padding: 0; border: 1px solid var(--cfc-line); border-radius: 6px; background: var(--cfc-card); color: var(--cfc-ink2); font: inherit; font-size: 13px; line-height: 1; cursor: pointer; }
+.cfc-page .sortbtn:hover:not(:disabled) { border-color: var(--cfc-accent); color: var(--cfc-accent); }
+.cfc-page .sortbtn:disabled, .cfc-page .delbtn:disabled { opacity: .35; cursor: default; }
+.cfc-page .delbtn:hover:not(:disabled) { border-color: var(--cfc-limit); color: var(--cfc-limittext); }
 .cfc-page .legend { display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px; margin: 0 0 10px; }
 .cfc-page .legend span { display: inline-flex; align-items: center; gap: 6px; background: var(--cfc-legendbg); border: 1px solid var(--cfc-line); border-radius: 999px; padding: 4px 11px; color: var(--cfc-legendink); }
 .cfc-page .legend i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
-.cfc-page .chartbox { background: linear-gradient(180deg, var(--cfc-chartbg) 0%, var(--cfc-chartbg2) 100%); border: 1px solid var(--cfc-line); border-radius: 12px; padding: 12px 12px 10px; }
+/* 第 3 区对比视图：可折叠「视图与刻度」+ 独立图表（图表不进任何卡片，直接排布在页面底色上） */
+.cfc-page #sec-chart { background: transparent; border-color: transparent; box-shadow: none; }
+.cfc-page .vrow { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px; }
+.cfc-page .vrow:last-child { margin-bottom: 0; }
+.cfc-page .vlabel { flex: none; width: 54px; font-size: 12px; color: var(--cfc-ink2); padding-top: 6px; }
+.cfc-page .vizfold { background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); padding: 10px 14px; margin-bottom: 12px; }
+.cfc-page .vizfold > summary { cursor: pointer; font-weight: 600; font-size: 13px; color: var(--cfc-ink); }
+.cfc-page .vizfold[open] > summary { margin-bottom: 9px; }
+.cfc-page .chartview { margin-top: 14px; }
+.cfc-page .chartview .chartbar { flex-wrap: wrap; gap: 8px 10px; margin: 0 0 8px; }
 .cfc-page .chartbar { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin: 0 0 10px; }
 .cfc-page .chartbar .legend { flex: 1; min-width: 0; margin: 0; }
 .cfc-page .zoombtn { flex: none; border: 1px solid var(--cfc-line); background: var(--cfc-card); color: var(--cfc-ink2); border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 11px; cursor: pointer; white-space: nowrap; }
 .cfc-page .zoombtn:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }
+.cfc-page .zoombtn.off { border-style: dashed; color: var(--cfc-ink2); }
+.cfc-page .zoombtn:disabled { opacity: .45; cursor: default; }
 .cfc-page .zoommodal { position: fixed; inset: 0; z-index: 1000; background: rgba(0, 0, 0, .6); display: flex; align-items: center; justify-content: center; padding: 20px; }
 .cfc-page .zoommodal[hidden] { display: none; }
 .cfc-page .zoompanel { width: 96vw; max-height: 94vh; overflow: auto; background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: 12px; padding: 14px 16px; box-shadow: 0 18px 60px rgba(0, 0, 0, .35); }
@@ -188,12 +244,10 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page #tip .tipnote { color: #cbd5e1; font-size: 11px; }
 .cfc-page .pinbtn { border: 1px solid var(--cfc-line); background: var(--cfc-card); color: var(--cfc-ink2); border-radius: 999px; padding: 3px 12px; font: inherit; font-size: 11px; cursor: pointer; white-space: nowrap; flex: none; }
 .cfc-page .pinbtn:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }
-.cfc-page .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-top: 10px; }
-.cfc-page .grid div { display: flex; flex-direction: column; gap: 4px; }
-.cfc-page .grid select.preset { width: 100%; font-size: 11px; padding: 3px 6px; color: var(--cfc-ink2); }
-.cfc-page .grid .calc { font-size: 13px; padding: 5px 8px; border: 1px dashed var(--cfc-line); border-radius: 6px; color: var(--cfc-ink); background: var(--cfc-surface2); }
 .cfc-page .howto-top { margin: 0 0 10px; }
 /* 固定开销两栏：左栏类别 + 说明 + 当前花销，右栏详细填写 */
+.cfc-page .fixnav { display: none; } /* 左侧文件夹类别导航：仅窄屏（≤900px）显示，见下方媒体查询 */
+.cfc-page .only-narrow { display: none; }
 .cfc-page .fixrows { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
 .cfc-page .fixrow { display: grid; grid-template-columns: minmax(280px, 380px) minmax(0, 1fr); gap: 18px; align-items: start; border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); padding: 14px 16px; background: var(--cfc-surface2); }
 .cfc-page .fixleft { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
@@ -202,27 +256,33 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page .fixsum { display: flex; flex-direction: column; gap: 3px; padding: 9px 11px; border: 1px dashed var(--cfc-line); border-radius: 8px; background: var(--cfc-card); }
 .cfc-page .fixsum-k { font-size: 11px; color: var(--cfc-ink2); }
 .cfc-page .fixsum-main { font-size: 16px; font-weight: 700; line-height: 1.35; color: var(--cfc-ink); font-variant-numeric: tabular-nums; }
-.cfc-page .fixsum-ins { font-size: 12px; font-weight: 600; color: var(--cfc-ink); line-height: 1.55; margin-top: 4px; }
-.cfc-page .fixsum-sub { font-size: 11.5px; color: var(--cfc-ink2); line-height: 1.6; }
-.cfc-page .fixleft .card-note { border-top: 1px dashed var(--cfc-line); padding-top: 8px; margin-top: 0; }
-.cfc-page .fixright .card-note { margin-top: 2px; max-width: 720px; } /* 右栏说明文字限宽，避免宽屏下每行 70+ 字扫读困难 */
+.cfc-page .fixsum-ins { display: flex; flex-direction: column; gap: 1px; font-size: 12px; font-weight: 600; color: var(--cfc-ink); line-height: 1.55; margin-top: 4px; }
+.cfc-page .fixsum-ins span { display: block; }
+.cfc-page .fixsum-ins span:empty { display: none; }
+.cfc-page .fixright .card-note { margin-top: 2px; } /* 说明文字占满右栏宽度，随容器自动换行（不限宽，避免宽屏被提前折行） */
+/* 开支汇总文件夹：固定部分 / 浮动部分两栏块 */
+.cfc-page .sumgrid { display: flex; flex-direction: column; gap: 10px; }
+.cfc-page .sumblock { border: 1px solid var(--cfc-line); border-radius: 8px; background: var(--cfc-card); padding: 9px 11px; }
+.cfc-page .sumtitle { font-size: 12px; font-weight: 600; color: var(--cfc-ink); margin-bottom: 4px; }
+.cfc-page .sumline { font-size: 12px; line-height: 1.7; color: var(--cfc-ink2); overflow-wrap: anywhere; }
+.cfc-page .sumline a { color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; }
 .cfc-page .fields { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: flex-start; }
 .cfc-page .fields .field { display: flex; flex-direction: column; gap: 4px; flex: 1 1 240px; max-width: 260px; min-width: 0; } /* 基准 240px：保证输入框+预设下拉并排时下拉仍有足够宽度，窄屏由后续规则改为占满一行 */
 .cfc-page .fields .field > input[type=number], .cfc-page .fields .field > select { width: 100%; }
 .cfc-page .fields .field .inputrow { display: flex; gap: 6px; align-items: stretch; }
+.cfc-page .fields .field .regionrow { display: flex; gap: 6px; align-items: stretch; }
+.cfc-page .fields .field .regionrow select { min-width: 0; }
+.cfc-page .fields .field .regionrow #area,
+.cfc-page .fields .field .regionrow #province { flex: 1 1 0; width: auto; } /* 大区与省份两个下拉等宽并排 */
 .cfc-page .fields .field .inputrow input[type=number] { flex: 1 1 0; width: auto; min-width: 0; }
 .cfc-page .fields .field .inputrow select.preset { flex: 1.25 1 0; width: auto; min-width: 0; } /* 预设下拉比数字输入略宽，避免「过保/新能源 ¥200」等选项文字被裁切 */
-.cfc-page .fixright .check { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--cfc-ink); cursor: pointer; }
 .cfc-page .check { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--cfc-ink); cursor: pointer; }
 .cfc-page .fields .field .inputrow .check { flex: none; white-space: nowrap; }
-.cfc-page .gate-fields { margin-bottom: 2px; }
-.cfc-page .gate-fields .field { flex: 1 1 190px; max-width: 280px; } /* 第 3 区五个字段在宽屏保持一行 */
 .cfc-page .fields select.preset { width: 100%; font-size: 11px; padding: 3px 6px; color: var(--cfc-ink2); }
 .cfc-page .fields .calc { font-size: 13px; padding: 5px 8px; border: 1px dashed var(--cfc-line); border-radius: 6px; color: var(--cfc-ink); background: var(--cfc-surface); }
 .cfc-page .card-note { font-size: 12px; color: var(--cfc-ink2); line-height: 1.7; border-top: 1px dashed var(--cfc-line); padding-top: 8px; margin-top: 0; }
 .cfc-page .card-note b { color: var(--cfc-ink); font-weight: 600; }
 .cfc-page .card-note a { color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; }
-.cfc-page .warn { background: var(--cfc-warnbg); border: 1px solid var(--cfc-warnline); border-radius: 6px; padding: 8px 10px; font-size: 12px; line-height: 1.7; }
 /* 国标与政策表（第 5 区） */
 .cfc-page .polwrap { overflow-x: auto; margin-top: 10px; -webkit-overflow-scrolling: touch; }
 .cfc-page .poltable { display: table; table-layout: fixed; border-collapse: collapse; width: 100%; min-width: 1134px; font-size: 12px; word-break: normal; }
@@ -243,7 +303,6 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page .poltable .polcode { font-weight: 600; color: var(--cfc-ink); font-variant-numeric: tabular-nums; }
 .cfc-page .poltable .poltitle b { display: block; margin-bottom: 4px; font-size: 12.5px; font-weight: 600; color: var(--cfc-ink); line-height: 1.55; }
 .cfc-page .poltable .polwhat { color: var(--cfc-ink2); font-size: 11.5px; }
-.cfc-page .poltable .polwhen { font-weight: 600; color: var(--cfc-ink); }
 .cfc-page .poltable .polimpact { color: var(--cfc-ink); }
 .cfc-page .poltable .polsrc a { display: block; color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; margin-bottom: 4px; font-size: 11.5px; }
 .cfc-page .poltable .polsrc a:last-child { margin-bottom: 0; }
@@ -258,7 +317,7 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page .asetable thead th { background: var(--cfc-surface); font-weight: 600; white-space: nowrap; }
 .cfc-page .asetable td:nth-child(2) { font-weight: 600; color: var(--cfc-ink); }
 .cfc-page .howto { background: var(--cfc-howtobg); border: 1px solid var(--cfc-line); border-radius: 6px; padding: 10px 12px; font-size: 12px; line-height: 1.7; }
-.cfc-page .howto a, .cfc-page .src a, .cfc-page td a { color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; }
+.cfc-page .howto a, .cfc-page td a { color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; }
 .cfc-page h3 { font-size: 14px; margin: 18px 0 4px; }
 .cfc-page .tblwrap { overflow-x: auto; margin-top: 10px; -webkit-overflow-scrolling: touch; }
 .cfc-page .tbl-empty { padding: 12px 0; }
@@ -271,6 +330,10 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page .tblwrap thead th { background: var(--cfc-surface); text-align: center; font-weight: 600; }
 .cfc-page .tblwrap thead th:first-child { background: var(--cfc-surface); } /* 「参数项」表头与其余表头同底色（原被 td:first-child 规则盖成 surface2） */
 .cfc-page .tblwrap thead th .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+.cfc-page .tblwrap thead th .thmove { display: flex; justify-content: center; gap: 3px; margin-top: 4px; }
+.cfc-page .tblmove { width: 24px; height: 21px; padding: 0; border: 1px solid var(--cfc-line); border-radius: 5px; background: var(--cfc-card); color: var(--cfc-ink2); font: inherit; font-size: 12px; line-height: 1; cursor: pointer; }
+.cfc-page .tblmove:hover:not(:disabled) { border-color: var(--cfc-accent); color: var(--cfc-accent); }
+.cfc-page .tblmove:disabled { opacity: .3; cursor: default; }
 .cfc-page .tblwrap tbody tr:hover td { background: var(--cfc-hover); }
 .cfc-page .best { color: var(--cfc-best); font-weight: 700; }
 .cfc-page .best::after { content: " 最低"; font-size: 10px; font-weight: 600; }
@@ -283,64 +346,137 @@ html[data-theme="dark"] .cfc-page {
 .cfc-page .sitefoot a { color: var(--cfc-ink2); text-decoration: underline; text-underline-offset: 2px; }
 .cfc-page .sitefoot a:hover { color: var(--cfc-accent); }
 
-/* 固定开销两栏在窄屏改为上下排列（左栏说明在上、右栏填写在下） */
-@media (max-width: 900px) {
-    .cfc-page .fixrow { grid-template-columns: 1fr; gap: 12px; }
+/* ≤900px（窄屏 / 手机）：固定开销改为交互卡片——左侧是类别「文件夹」竖向导航（吸顶跟随），
+   点文件夹在右侧展开对应的一类（.fixrow.active），不再把 5 张卡片纵向堆叠 */
+/* >900px（电脑端）：车型筛选不折叠成文件夹，价位、厂商、系列三行直接展开 */
+@media (min-width: 901px) {
+    .cfc-page .mdrawer { display: block; }
+    .cfc-page .mdnav { display: none; }
+    .cfc-page .mdb { display: flex; flex-direction: column; gap: 9px; background: transparent; border: none; border-radius: 0; padding: 0; }
+    .cfc-page .mdpane { display: block; }
+    .cfc-page .mfgroup { align-items: flex-start; }
+    .cfc-page .mfgroup > .chips, .cfc-page .mfgroup > #seriesRows { flex: 1 1 0; min-width: 0; }
+    .cfc-page .mflabel { width: 44px; font-weight: 600; }
+    .cfc-page .mfseries .mflabel { display: block; }
 }
 
-/* ≤760px：导航压缩（隐藏序号与数据快照角标）——641–760 之间原布局或过期角标会横向溢出（05 国标政策 / 已过期胶囊被裁） */
+@media (max-width: 900px) {
+    .cfc-page .only-narrow { display: inline; }
+    .cfc-page .fixwrap { display: grid; grid-template-columns: 68px minmax(0, 1fr); gap: 8px; align-items: stretch; margin-top: 10px; }
+    .cfc-page .fixnav { display: block; min-width: 0; }
+    .cfc-page .fixnav-inner { position: sticky; top: 52px; display: flex; flex-direction: column; gap: 6px; max-height: calc(100vh - 64px); max-height: calc(100dvh - 64px); overflow-y: auto; scrollbar-width: none; } /* 7 个文件夹在短屏上可内部滚动，避免底部按钮被吸顶裁掉 */
+    .cfc-page .fixnav-inner::-webkit-scrollbar { display: none; }
+    .cfc-page .fixnav-btn { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%; padding: 9px 3px; border: 1px solid var(--cfc-line); border-radius: 10px; background: var(--cfc-surface2); color: var(--cfc-ink2); font: inherit; font-size: 11px; line-height: 1.25; text-align: center; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
+    .cfc-page .fixnav-btn:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }
+    .cfc-page .fixnav-btn.on { background: var(--cfc-chipsel); border-color: var(--cfc-accent); color: var(--cfc-chipselink); font-weight: 600; box-shadow: inset 3px 0 0 var(--cfc-accent); }
+    .cfc-page .fixnav-btn svg { flex: none; width: 20px; height: 20px; }
+    .cfc-page .fixnav-txt { display: block; width: 100%; overflow-wrap: anywhere; }
+    .cfc-page .fixnav-amt { display: block; width: 100%; font-size: 9.5px; font-weight: 400; line-height: 1.3; opacity: .85; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; } /* 当前花销小字：只做信息展示，不是主要分类入口 */
+    .cfc-page .fixrows { margin-top: 0; gap: 0; min-width: 0; }
+    .cfc-page .fixrow { display: none; grid-template-columns: 1fr; gap: 12px; padding: 10px 12px; }
+    .cfc-page .fixrow.active { display: grid; }
+    .cfc-page .fixrow .fixleft h3 { display: none; } /* 当前类别名已由左侧文件夹标出，卡片内不重复 */
+    .cfc-page .fixrow .fixleft { gap: 0; }
+}
+
+/* ≤760px：导航压缩（保留序号 01–05，只隐藏数据快照角标；收紧字号与间距保证 5 项一行显示） */
 @media (max-width: 760px) {
-    .cfc-page .cfc-nav { border-radius: 16px; }
-    .cfc-page .cfc-nav a { padding: 5px 8px; font-size: 11.5px; }
-    .cfc-page .cfc-nav a .num { display: none; }
-    .cfc-page .cfc-nav .snap { display: none; } /* 窄屏隐藏数据快照角标（页面标题下已有数据快照日），保证 5 个步骤完整显示 */
-    .cfc-page .cfc-nav:has(.snap.expired) { flex-wrap: wrap; } /* 数据过期时导航换行，红色「已过期」角标另起一行保持可见 */
+    .cfc-page .cfc-nav { flex-wrap: wrap; border-radius: 16px; } /* 6 项四字标题一行放不下，允许换行（两行完整显示） */
+    .cfc-page .cfc-nav a { padding: 5px 4px; font-size: 10.5px; gap: 2px; } /* 窄屏保留序号（01–06）：收紧内边距 / 字号 / 间距 */
+    .cfc-page .cfc-nav a .num { font-size: 9px; }
+    .cfc-page .cfc-nav .snap { display: none; } /* 窄屏隐藏数据快照角标（页面标题下已有数据快照日） */
     .cfc-page .cfc-nav .snap.expired { display: inline; }
     .cfc-page .cfc-nav .snap.expired .snap-body { display: none; }
     .cfc-page .cfc-nav .snap.expired .snap-tag::after { content: none; }
-    .cfc-page:has(.cfc-nav .snap.expired) section[id] { scroll-margin-top: 96px; } /* 导航多出一行时补锚点偏移 */
+    .cfc-page section[id] { scroll-margin-top: 88px; } /* 吸顶导航两行时的锚点偏移 */
+    .cfc-page .fixnav-inner { top: 84px; max-height: calc(100vh - 96px); max-height: calc(100dvh - 96px); } /* 吸顶导航变高后，固定开销左侧文件夹导航下移避让 */
+    .cfc-page:has(.cfc-nav .snap.expired) section[id] { scroll-margin-top: 116px; }
+    .cfc-page:has(.cfc-nav .snap.expired) .fixnav-inner { top: 112px; max-height: calc(100vh - 124px); max-height: calc(100dvh - 124px); }
 }
 /* 窄屏：收窄首列与车型列、压缩导航按钮（仍可横向滚动） */
 @media (max-width: 640px) {
     .cfc-page { --cfc-labelcol: 104px; --cfc-colmin: 116px; }
     .cfc-page .tblwrap th, .cfc-page .tblwrap td { padding: 6px 6px; font-size: 11px; }
-    .cfc-page section[id] { scroll-margin-top: 64px; }
-    .cfc-page .selectedline #selectedRow { flex-basis: 100%; } /* 窄屏「已选」胶囊另起一行，避免长车型名撑出横向滚动 */
-    .cfc-page .selectedline .flabel { padding-top: 0; }
-    .cfc-page .filterline #seriesRows { flex: 1 1 100%; } /* 窄屏车型胶囊另起一行，长车型名（如问界新M8）不再撑出横向滚动 */
+    .cfc-page section[id] { scroll-margin-top: 88px; }
+    .cfc-page .mdrawer { grid-template-columns: 64px minmax(0, 1fr); gap: 6px; }
+    .cfc-page .mdtab { font-size: 10.5px; padding: 8px 2px; }
+    .cfc-page .mdtab svg { width: 18px; height: 18px; }
+    .cfc-page .mdtab-sub { font-size: 9.5px; }
+    .cfc-page .mdb { padding: 10px; }
     .cfc-page .fields .field { max-width: none; flex-basis: 100%; } /* 窄屏字段占满右栏宽度 */
+    .cfc-page .fields select.preset { padding: 3px 4px; } /* 窄屏「文件夹 + 卡片」右栏较窄，预设下拉收紧内边距避免长选项被裁 */
+    .cfc-page .fixwrap { grid-template-columns: 64px minmax(0, 1fr); gap: 6px; } /* 手机上左侧文件夹列收窄到 64px，把宽度让给输入框与预设下拉 */
+    .cfc-page .fixnav-btn { font-size: 10.5px; padding: 8px 2px; }
+    /* 手机上家停车与公司停车并排一行，临时停车（输入 + 预设）另起一行占满 */
+    .cfc-page .fixrow[data-fix-label="停车"] .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cfc-page .fixrow[data-fix-label="停车"] .fields .field { max-width: none; flex-basis: auto; min-width: 0; }
+    .cfc-page .fixrow[data-fix-label="停车"] .fields .field:nth-child(3) { grid-column: 1 / -1; }
+    /* 手机上顶栏：隐藏快照小字，保留标题与「博客主页」按钮 */
+    .cfc-page .topbar-meta { display: none; }
+    .cfc-page .topbar h1 { font-size: 19px; }
+    /* 手机上车型卡片紧凑版：胶囊状统计行替代 2 列数字面板，缩小内边距与按钮，5 张卡片不再拉得很长 */
+    .cfc-page .picks { gap: 8px; margin-top: 10px; }
+    .cfc-page .pick { padding: 9px 10px; gap: 6px; }
+    .cfc-page .pick .head strong { font-size: 13px; }
+    .cfc-page .pick-price { font-size: 12px; }
+    .cfc-page .pick-badge { font-size: 10px; padding: 0 6px; }
+    .cfc-page .pick select { font-size: 12px; padding: 4px 6px; }
+    .cfc-page .pick-stats { display: flex; flex-wrap: wrap; gap: 2px 10px; padding: 0; background: transparent; border-radius: 0; }
+    .cfc-page .pick-stats div { flex-direction: row; align-items: baseline; gap: 4px; }
+    .cfc-page .pick-stats span { font-size: 11px; }
+    .cfc-page .pick-stats b { font-size: 12px; }
+    .cfc-page .pick-meta { font-size: 10.5px; }
+    /* 手机上图表工具条：图例单独占一行，开关与放大按钮在下一行靠右，避免两个按钮挤压图例 */
+    .cfc-page .chartview .chartbar { flex-wrap: wrap; }
+    .cfc-page .chartview .chartbar .legend { flex: 1 1 100%; }
+    .cfc-page .chartview .chartbar #toggleExpect { margin-left: auto; }
+    .cfc-page .sortbtn, .cfc-page .delbtn { width: 24px; height: 24px; font-size: 12px; }
     .cfc-page .chart { min-width: 760px; } /* 窄屏图表横向可滚动，避免 1000 宽 viewBox 缩小后刻度/标签只有 3px 看不清 */
+    .cfc-page .zoomchart .chart { min-width: 0; } /* 放大浮层内不再继承 760px 最小宽，保证一屏可看全 */
+    .cfc-page #sec-fixed { padding: 14px 12px; } /* 第 1 区窄屏收紧左右内边距，给「左侧文件夹 + 右侧卡片」留宽 */
 }
 /* 小屏（≤380px）：导航再收紧一点并在放不下时换行，避免最后一个步骤被裁 */
 @media (max-width: 380px) {
-    .cfc-page .cfc-nav { flex-wrap: wrap; }
-    .cfc-page .cfc-nav a { padding: 5px 7px; font-size: 11px; }
-    .cfc-page section[id] { scroll-margin-top: 96px; }
+    .cfc-page .cfc-nav a { padding: 5px 3px; font-size: 10.5px; gap: 2px; } /* ≤380px 再省一点，放不下时由 flex-wrap 换行 */
+    .cfc-page section[id] { scroll-margin-top: 104px; }
     .cfc-page .chip { white-space: normal; max-width: 100%; text-align: left; overflow-wrap: anywhere; } /* 长车型名胶囊可换行，不顶出卡片 */
-    .cfc-page .fixrow { padding: 12px; } /* 小屏再省 8px 横向空间 */
+    .cfc-page .fixrow { padding: 10px; } /* 小屏再省空间，给预设下拉留宽 */
     .cfc-page .fields select.preset { padding: 3px 4px; }
+    .cfc-page #sec-fixed { padding: 14px 10px; } /* 极窄屏再省 4px */
+    .cfc-page .fixwrap { grid-template-columns: 64px minmax(0, 1fr); gap: 4px; } /* 极窄屏再省一点导航列宽与间距 */
+    .cfc-page .fixnav-btn { padding: 8px 1px; }
+    .cfc-page .topbar { gap: 5px; }
+    .cfc-page .topbar h1 { font-size: 16px; }
+    .cfc-page .cfc-theme { width: 28px; height: 28px; }
+    .cfc-page .homebtn { height: 28px; padding: 0 9px; font-size: 12px; }
+    .cfc-page .fixnav-inner { top: 100px; max-height: calc(100vh - 112px); max-height: calc(100dvh - 112px); } /* ≤380px 吸顶步骤导航可能折成多行 */
 }
 .cfc-page .tblnote { margin-top: 6px; line-height: 1.7; }
 
 /* 购车条件自检 / 稳定结余法预算闸门 / 下单提车清单 */
-.cfc-page .selfcheck, .cfc-page .gate { border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); background: var(--cfc-surface2); padding: 11px 13px; margin: 0 0 12px; }
-.cfc-page .gate { margin: 10px 0 0; }
-.cfc-page .selfcheck-head, .cfc-page .gate-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin-bottom: 8px; font-size: 13px; }
+.cfc-page .selfcheck { border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); background: var(--cfc-surface2); padding: 11px 13px; margin: 0 0 12px; }
+.cfc-page .selfcheck-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin-bottom: 8px; font-size: 13px; }
 .cfc-page .selfcheck-fields { margin-bottom: 8px; }
 .cfc-page .selfcheck-fields .field { flex: 1 1 190px; max-width: 260px; }
 .cfc-page .selfcheck-msg, .cfc-page .gate-out { font-size: 12px; line-height: 1.7; color: var(--cfc-ink); background: var(--cfc-card); border: 1px dashed var(--cfc-line); border-radius: 6px; padding: 8px 10px; margin-top: 8px; }
-.cfc-page .gate-out ul { margin: 4px 0 0; padding-left: 18px; }
-.cfc-page .gate-out li { margin: 3px 0; line-height: 1.65; }
 .cfc-page .gate-ok { color: var(--cfc-best); font-weight: 600; }
 .cfc-page .gate-tight { color: var(--cfc-warnink); font-weight: 600; }
 .cfc-page .gate-over { color: var(--cfc-limittext); font-weight: 600; }
 .cfc-page .fold { border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); padding: 9px 12px; margin-top: 8px; background: var(--cfc-surface2); }
 .cfc-page .fold summary { cursor: pointer; font-weight: 600; font-size: 13px; color: var(--cfc-ink); }
+.cfc-page .fold[open] { padding-bottom: 12px; }
+.cfc-page .fold-body { margin-top: 8px; }
+.cfc-page .fold > .tblwrap { margin-top: 8px; }
+.cfc-page .fold > .tblnote { margin-top: 6px; }
+.cfc-page .fold > .polwrap { margin-top: 8px; }
+.cfc-page .fold-body > .muted { line-height: 1.7; }
 .cfc-page .fold ul { margin: 8px 0 2px; padding-left: 20px; font-size: 12px; line-height: 1.8; color: var(--cfc-ink); }
 .cfc-page .fold li { margin: 3px 0; }
 .cfc-page .fold b { font-weight: 600; }
 @media (max-width: 640px) {
-    .cfc-page .selfcheck-fields .field { max-width: none; flex-basis: 100%; }
-    .cfc-page .gate .row input[type=number] { width: 100px; }
+    /* 手机上常载人数与长途频率并排一行，所在城市限牌单独一行 */
+    .cfc-page .selfcheck-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cfc-page .selfcheck-fields .field { max-width: none; flex-basis: auto; min-width: 0; }
+    .cfc-page .selfcheck-fields .field:last-child { grid-column: 1 / -1; }
 }
 .cfc-page .muted a { color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; }

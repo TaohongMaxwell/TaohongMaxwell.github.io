@@ -410,10 +410,11 @@ def main():
             fail(f"{tag}: phases 未覆盖 1..{term}（有空洞）")
         if any(c > 1 for c in cover[1:]):
             fail(f"{tag}: phases 有重叠月份")
-        # valid_until 与 policy_period 结束日一致（WARN）
-        m_period = re.search(r"至\s*(\d{4}-\d{2}-\d{2})\s*$", str(m.get("policy_period", "")))
-        if m_period and s.get("valid_until") != m_period.group(1):
-            warn(f"{tag}: valid_until {s.get('valid_until')} 与 policy_period 结束日 {m_period.group(1)} 不一致")
+        # valid_until 不得晚于 policy_period 结束日（WARN）；policy_period 为车系内方案活动期并集，
+        # 个别方案（如融易购Plus）可早于该结束日
+        m_period = re.search(r"至\s*(\d{4}-\d{2}-\d{2})", str(m.get("policy_period", "")))
+        if m_period and s.get("valid_until") and str(s.get("valid_until")) > m_period.group(1):
+            warn(f"{tag}: valid_until {s.get('valid_until')} 晚于 policy_period 结束日 {m_period.group(1)}")
 
     # 算术对账（WARN）
     for m, s in schemes:
@@ -477,7 +478,7 @@ def main():
                     domains.add(d)
     urls = set()
     for _, _, _, r in resolved_models:
-        for k in ("spec_url", "finance_url", "charger_source", "cltc_source"):
+        for k in ("spec_url", "finance_url", "charger_source", "cltc_source", "repair_economy_source"):
             if r.get(k):
                 urls.add(r[k])
         for s in r.get("schemes") or []:

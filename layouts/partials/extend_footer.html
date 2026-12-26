@@ -19,9 +19,11 @@
 <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/medium-zoom/1.0.6/medium-zoom.min.js" -->
 <!--   integrity="sha512-N9IJRoc3LaP3NDoiGkcPa4gG94kapGpaA5Zq9/Dr04uf5TbLFU5q0o8AbRhLKUUlp8QFS2u7S+Yti0U7QtuZvQ==" -->
 <!--   crossorigin="anonymous" referrerpolicy="no-referrer"></script> -->
+{{ if ne .Layout "car-finance" }}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/medium-zoom/1.1.0/medium-zoom.min.js"
   integrity="sha512-9ZKhgaFdKlsELap/dGw3Iaz5Bj+Las0XXZiRKYZaN9QArg6FtkD5rULNmNH4rTCTFxjPiBGr3MX8smRADRorDA=="
   crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+{{ end }}
 
 <script>
   var OSName = "unknown";

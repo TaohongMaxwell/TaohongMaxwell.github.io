@@ -45,7 +45,8 @@
       "desc": "catalog/<brand-id>/<series-id>.yaml；车系级共享字段，models[] 同名键可覆盖（见 overridable）。",
       "overridable": [
         "spec_url", "finance_url", "res_default", "policy_period", "policy_deadline", "down_rule",
-        "terms", "benefits", "exclusive", "banks", "subsidy", "charger_benefit", "charger_source"
+        "terms", "benefits", "exclusive", "banks", "subsidy", "charger_benefit", "charger_source",
+        "repair_economy", "repair_economy_basis", "repair_economy_source"
       ],
       "fields": {
         "id": {"type": "slug", "required": true, "desc": "品牌内唯一、永不复用；= 文件名"},
@@ -66,7 +67,10 @@
         "banks": {"type": "string", "required": false, "nullable": true},
         "subsidy": {"type": "string", "required": false, "nullable": true},
         "charger_benefit": {"type": "string", "required": false, "nullable": true},
-        "charger_source": {"type": "https_url", "required": false, "nullable": true}
+        "charger_source": {"type": "https_url", "required": false, "nullable": true},
+        "repair_economy": {"type": "enum", "required": false, "nullable": true, "enum": ["G+", "G", "A", "M", "P"], "desc": "C-IASI 耐撞性与维修经济性分指数评级（G+ 优秀+ / G 优秀 / A 良好 / M 一般 / P 较差）；未检索到官方测评记录为 null"},
+        "repair_economy_basis": {"type": "string", "required": false, "nullable": true, "desc": "C-IASI 测评批次与被测年款（如 C-IASI 2025 年第三次测评（2026-03 公布）· 2025 款）"},
+        "repair_economy_source": {"type": "https_url", "required": false, "nullable": true, "desc": "评级来源 URL（优先 ciasi.org.cn 官方页面）"}
       }
     },
     "model": {

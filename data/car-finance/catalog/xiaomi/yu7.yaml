@@ -10,6 +10,9 @@ sales: 9105
 policy_period: 2026-12-01 至 2026-12-31
 charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）
 charger_source: https://www.xiaomiev.com/charge
+repair_economy: A
+repair_economy_basis: C-IASI 2025 年测评车型第五次结果发布（2026-08-27 公布）· 被测 2025 款 长续航版
+repair_economy_source: https://www.ciasi.org.cn/products/show-1012.html
 models:
 - id: xiaomi-yu7-std
   model: YU7 标准版

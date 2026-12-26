@@ -17,6 +17,9 @@ banks: 工行/农行/中行/浦发/平安/广发/微众
 subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
 charger_benefit: 非标配，需单独购买 7kW 交流充电桩或 11kW 直流充电桩
 charger_source: https://aito.auto/model/m8/configuration/
+repair_economy: G
+repair_economy_basis: C-IASI 2025 年测评车型第四次结果发布（2026-05-28 公布）· 被测 2025 款 增程 Max 版 37kWh 6 座版
+repair_economy_source: https://www.ciasi.org.cn/products/show-1008.html
 models:
 - id: aito-m8-erev-max6
   model: 问界 新M8 增程后驱 Max 六座版

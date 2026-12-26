@@ -4,82 +4,82 @@ brands:
   status: active
   direct_sale: true
   crawlable: true
-  official_url: https://tesla.cn/
+  official_url: https://www.tesla.cn/
   domains:
   - tesla.cn
   link_label: 特斯拉官网
   expected_configs: 9
   expected_configs_basis: exact
-  audited_at: '2026-12-25'
-  note: null
+  audited_at: '2026-12-26'
+  note: 官网 design 页内嵌 JSON 可 curl 解析（9 款 exact，2026-12-26 探针）；官方金融试算器 Playwright 逐配置可取月供；完整规格表需另取（官网规格 / 工信部标识）。
 - id: xiaomi
   name: 小米
   status: active
   direct_sale: true
   crawlable: true
-  official_url: https://xiaomiev.com/
+  official_url: https://www.xiaomiev.com/
   domains:
   - xiaomiev.com
   - airstarfinance.net
   link_label: 小米汽车官网
   expected_configs: 15
   expected_configs_basis: exact
-  audited_at: '2026-12-25'
-  note: 精确口径 15 款（2026-12-25 盘点）；缺口 4 款为小米澎程 N70 / N90 增程。
+  audited_at: '2026-12-26'
+  note: paramComparison API（curl）返回 SU7 / YU7 / SU7 Ultra 全字段；探针见 SU7 Ultra 对比 API 当前列 2 款、澎程 N70/N90 参数价格需 showroom 交互，在售配置数待 Phase 1 复核；金融试算器当前仅展示 N90 系列（trial API 可读），SU7 / YU7 入口待复核。
 - id: lixiang
   name: 理想
   status: active
   direct_sale: true
   crawlable: true
-  official_url: https://lixiang.com/
+  official_url: https://www.lixiang.com/
   domains:
   - lixiang.com
   link_label: 理想汽车官网
   expected_configs: 11
   expected_configs_basis: exact
-  audited_at: '2026-12-25'
-  note: 精确口径 11 款；缺 i6 四驱标准版 1 款；L7 已停售不纳入。
+  audited_at: '2026-12-26'
+  note: 车系页 SPA 无结构化配置表（营销文案，部分字段需另找源）；金融试算器 API inst-calculator 逐配置分段月供可得；i6 确认有四驱版（官方配置名待 Phase 1 核定）。
 - id: xpeng
   name: 小鹏
   status: active
   direct_sale: true
   crawlable: true
-  official_url: https://xiaopeng.com/
+  official_url: https://www.xiaopeng.com/
   domains:
   - xiaopeng.com
   link_label: 小鹏汽车官网
   expected_configs: 61
   expected_configs_basis: exact
-  audited_at: '2026-12-25'
-  note: 精确口径 61 款（11 车系，2026-12-25 盘点）；缺 P7、GX、X9、2026 款 G9、MONA L05 共 5 个新车系 29 款 + 已收车系 25 款。
+  audited_at: '2026-12-26'
+  note: 11 个配置页 Next.js 静态内嵌 JSON（curl 可解析）；金融计算器 XHR nextApi/logan/financial/calculate 逐配置官方月供可得；注意 G6_2026 1704 Max 疑为增程、P7N 与金融侧栏 P7 命名待 Phase 1 核对。
 - id: leapmotor
   name: 零跑
   status: active
   direct_sale: true
   crawlable: true
-  official_url: https://leapmotor.com/
+  official_url: https://cn.leapmotor.com/
   domains:
   - leapmotor.com
   - leapmotor.cn
   link_label: 零跑汽车官网
   expected_configs: 59
   expected_configs_basis: approx
-  audited_at: '2026-12-25'
-  note: 约 59 款（2027 款经销商汇总，待配置器逐项核对）。
+  audited_at: '2026-12-26'
+  note: getcartypes 接口 15 条 = 10 车系 exact；参数页 Playwright 全字段可得；官网无公开网页金融试算器 → 接入时 schemes 空 + finance_note；各车系配置数待逐项核对。
 - id: zeekr
   name: 极氪
   status: active
   direct_sale: true
   crawlable: true
-  official_url: https://zeekrlife.com/
+  official_url: https://www.zeekrlife.com/
   domains:
   - zeekrlife.com
   - zeekr.com
   link_label: 极氪官网
   expected_configs: 44
   expected_configs_basis: approx
-  audited_at: '2026-12-25'
-  note: 约 44 款（官网 SPA / 接口 401，车系与版本数来自官方配置页链接 + 媒体汇总）。
+  audited_at: '2026-12-26'
+  note: SPA；api-gw-toc 接口需浏览器上下文（curl 401 / XHR 200，历史 401 结论已过时）可拿车系年款清单；逐配置价格与金融月供需 Phase 1 交互驱动确认。
 - id: hima
   name: 鸿蒙智行
   status: active
@@ -91,13 +91,13 @@ brands:
   link_label: 鸿蒙智行官网
   expected_configs: 124
   expected_configs_basis: exact
-  audited_at: '2026-12-25'
-  note: 含问界 / 智界 / 享界 / 尊界 / 尚界五个子品牌；剔除经典版 / 特别版后约 112 款。aito.auto 的链接标题见 meta.yaml source_sites。
+  audited_at: '2026-12-26'
+  note: 配置页 SSR + mapping JSON + queryLoanSetting 接口返回全品牌 275 条价格与 120 条官方费率结构（无逐配置月供，需驱动试算器 DOM 或空 schemes）；在售配置数按 2026-12-25 盘点 124，Phase 1 按官网在售口径复核；aito.auto 路径注意 m8（非 m8-new）。
 - id: nio
   name: 蔚来
   status: blocked
   direct_sale: true
-  crawlable: false
+  crawlable: true
   official_url: https://www.nio.cn/
   domains:
   - nio.cn
@@ -105,177 +105,192 @@ brands:
   link_label: null
   expected_configs: null
   expected_configs_basis: null
-  audited_at: '2026-12-25'
-  note: 官网无公开网页金融试算器，权益需咨询蔚来顾问或 APP，第三方测算值不入库；换电车型需 battery_modes。
+  audited_at: '2026-12-26'
+  note: 探针 2026-12-26：nio.cn 可达，10 在售车系页 200；参数价格在配置器 SPA（Playwright 可采，ES9 3 版本实测），但官网无公开金融数字（finance/loans 404、站内金融字样零命中）；BaaS 月租非贷款月供（走 battery_modes）；ET5T 配置器 slug TT5 两次异常。
 - id: onvo
   name: 乐道
   status: blocked
   direct_sale: true
-  crawlable: false
+  crawlable: true
   official_url: https://www.onvo.cn/
   domains:
   - onvo.cn
   link_label: null
   expected_configs: null
   expected_configs_basis: null
-  audited_at: '2026-12-25'
-  note: 同蔚来：无公开网页金融试算器；换电车型需 battery_modes。
+  audited_at: '2026-12-26'
+  note: 探针 2026-12-26：3 车系（L60/L80/L90），配置器 Playwright 可采（L60 5 版本 exact）；官网无贷款金融数字，BaaS 月租走 battery_modes；参数价格可爬、金融不公开。
 - id: firefly
   name: 萤火虫
   status: candidate
   direct_sale: true
-  crawlable: null
-  official_url: null
-  domains: []
+  crawlable: true
+  official_url: https://www.firefly.com.cn/
+  domains:
+  - firefly.com.cn
   link_label: null
   expected_configs: null
   expected_configs_basis: null
-  audited_at: '2026-12-25'
-  note: 蔚来直营体系；官方金融数字公开性待核实；换电车型需 battery_modes。
+  audited_at: '2026-12-26'
+  note: 探针 2026-12-26：官网 firefly.com.cn；主车型 3 版本 + halo 子线，配置器 Playwright 可采（价格 exact）；官网无贷款金融数字，电池租用走 battery_modes。
 - id: avatr
   name: 阿维塔
   status: candidate
   direct_sale: null
-  crawlable: null
-  official_url: null
-  domains: []
+  crawlable: true
+  official_url: https://www.avatr.com/
+  domains:
+  - avatr.com
   link_label: null
-  expected_configs: null
-  expected_configs_basis: null
-  audited_at: '2026-12-25'
-  note: 直营 + 授权混合；需先核实是否全国统一售价与官方金融数字可获得性。
+  expected_configs: 27
+  expected_configs_basis: exact
+  audited_at: '2026-12-26'
+  note: 探针 2026-12-26：6 在售车系 / 27 款配置 exact（06/06T/07/07L/11/12），参数表 curl 静态全量可采；权益页仅公开活动措辞（5 年 0 息、16 万限额），无逐配置月供与试算器；直达+授权混合渠道（原文「以销售门店交付车辆为准」），直销口径待拍板。
 - id: im
   name: 智己
   status: candidate
   direct_sale: null
-  crawlable: null
-  official_url: null
-  domains: []
+  crawlable: true
+  official_url: https://www.immotors.com/
+  domains:
+  - immotors.com
   link_label: null
   expected_configs: null
   expected_configs_basis: null
-  audited_at: '2026-12-25'
-  note: 直营 + 授权混合，有地区报价差异；需核实直销口径与官方逐配置月供。
+  audited_at: '2026-12-26'
+  note: 探针 2026-12-26：6 车系（LS9/LS8/LS6/L6/LS7/L7），配置表 Playwright 可采（L6 5 版本 exact）；站内无金融数字，权益页正文两次不渲染（BLOCKED）；官网全国统一官方指导价。
 - id: voyah
   name: 岚图
   status: candidate
   direct_sale: null
-  crawlable: null
-  official_url: null
-  domains: []
+  crawlable: true
+  official_url: https://www.voyah.com.cn/
+  domains:
+  - voyah.com.cn
   link_label: null
   expected_configs: null
   expected_configs_basis: null
-  audited_at: '2026-12-25'
-  note: 直营 + 授权混合；官方金融方案公开程度待核实。
+  audited_at: '2026-12-26'
+  note: 探针 2026-12-26：官网静态页 curl 可采（追光 4 款 exact，参数 JSON-LD）；未发现公开金融页（finance.html 404）；门店体系规模大（销售 698 / 交付 293），直营口径待拍板。
 - id: denza
   name: 腾势
   status: candidate
   direct_sale: null
-  crawlable: null
-  official_url: null
-  domains: []
+  crawlable: true
+  official_url: https://www.tengshiauto.com/
+  domains:
+  - tengshiauto.com
+  - denza.com
   link_label: null
   expected_configs: null
   expected_configs_basis: null
-  audited_at: '2026-12-25'
-  note: 比亚迪高端品牌，已引入经销商加盟，渠道非纯直营；官方金融页有方案，是否放宽「全国统一售价」口径待定。
+  audited_at: '2026-12-26'
+  note: 探针 2026-12-26：官网实为 tengshiauto.com（denza.com 为品牌世界页）；getCarTypeList 接口 + 配置对比页 Playwright 可采（11 车系，N8 纯电 4 配置 exact）；金融计算器 /financial 交互公开，需 Playwright；渠道口径按既有注释「已引入经销商加盟」，待拍板。
 - id: fangchengbao
   name: 方程豹
   status: candidate
   direct_sale: null
-  crawlable: null
-  official_url: null
-  domains: []
+  crawlable: true
+  official_url: https://www.fangchengbao.com/
+  domains:
+  - fangchengbao.com
   link_label: null
   expected_configs: null
   expected_configs_basis: null
-  audited_at: '2026-12-25'
-  note: 同腾势：已引入经销商加盟；官方金融页有方案，口径待定。
+  audited_at: '2026-12-26'
+  note: 探针 2026-12-26：官网静态 disposition 配置表 curl 可采（豹5 8 款 exact，全国建议零售价）；金融计算器 /financial 需 Playwright（curl 被断）；渠道口径同腾势待拍板。
 - id: yangwang
   name: 仰望
   status: candidate
   direct_sale: true
-  crawlable: null
-  official_url: null
-  domains: []
+  crawlable: true
+  official_url: https://www.yangwangauto.com/
+  domains:
+  - yangwangauto.com
   link_label: null
   expected_configs: null
   expected_configs_basis: null
-  audited_at: '2026-12-25'
-  note: 比亚迪高端，直营为主，体量小，官方金融信息有限。
+  audited_at: '2026-12-26'
+  note: 探针 2026-12-26：车型页静态可采（U8 1,008,000 元起等，近似数）；官网无金融入口，拟 schemes 空 + finance_note；部分参数为页面动画文案，需从内嵌数据提取。
 - id: rox
   name: 极石
   status: candidate
   direct_sale: null
-  crawlable: null
-  official_url: null
-  domains: []
+  crawlable: false
+  official_url: https://www.roxmotor.com/
+  domains:
+  - roxmotor.com
   link_label: null
   expected_configs: null
   expected_configs_basis: null
-  audited_at: '2026-12-25'
-  note: 直营或代理混合，体量小；直销判定与数据源待核实。
+  audited_at: '2026-12-26'
+  note: 探针 2026-12-26：官网静态 ADAMAS 参数可采，但价格未公开、无金融入口；官网有「授权加盟」招商页（直营+授权混合），接入价值低，建议暂不接入。
 - id: polestar
   name: 极星
   status: candidate
   direct_sale: null
-  crawlable: null
-  official_url: null
-  domains: []
+  crawlable: false
+  official_url: https://www.polestar.cn/
+  domains:
+  - polestar.cn
+  - polestar.com
   link_label: null
   expected_configs: null
   expected_configs_basis: null
-  audited_at: '2026-12-25'
-  note: 直营或代理混合，体量小；待核实。
+  audited_at: '2026-12-26'
+  note: 探针 2026-12-26：官网为静态展示站，价格与金融均不公开（车型规格在用户手册 PDF），可爬价值有限，建议暂不接入。
 - id: smart
   name: smart
   status: candidate
   direct_sale: null
-  crawlable: null
-  official_url: null
-  domains: []
+  crawlable: true
+  official_url: https://www.smart.cn/
+  domains:
+  - smart.cn
   link_label: null
   expected_configs: null
   expected_configs_basis: null
-  audited_at: '2026-12-25'
-  note: 直营或代理混合；待核实。
+  audited_at: '2026-12-26'
+  note: 探针 2026-12-26：6 车系（#1/#2/#3/#5/#5 超级电混/#6），配置表 SPA 需 Playwright；金融仅说明页（合作机构 11 家、贴息政策），无逐配置月供；直营 + 门店交付口径待拍板。
 - id: lotus
   name: 路特斯
   status: candidate
   direct_sale: null
-  crawlable: null
-  official_url: null
-  domains: []
+  crawlable: true
+  official_url: https://www.lotuscars.com.cn/
+  domains:
+  - lotuscars.com.cn
   link_label: null
   expected_configs: null
   expected_configs_basis: null
-  audited_at: '2026-12-25'
-  note: 直营或代理混合，体量小；待核实。
+  audited_at: '2026-12-26'
+  note: 探针 2026-12-26：Vue SPA；金融计算器 finance.lotuscars.com.cn 逐配置公开（ELETRE 600 ¥588,000 / 12 期月供 ¥50,200.5 / 年化费率 3.39%）；车型 Emeya/Eletre/Emira 偏超跑，门店体验店体系；口径与体量待拍板。
 - id: arcfox
   name: 极狐
   status: candidate
   direct_sale: null
-  crawlable: null
-  official_url: null
-  domains: []
+  crawlable: true
+  official_url: https://www.arcfox.com.cn/
+  domains:
+  - arcfox.com.cn
   link_label: null
   expected_configs: null
   expected_configs_basis: null
-  audited_at: '2026-12-25'
-  note: 直营或代理混合，地区差异大；待核实。
+  audited_at: '2026-12-26'
+  note: 探针 2026-12-26：官网静态站 curl 可采（S5 三版 exact：指导价 12.18/13.18/14.48 万，限时补贴价 11.58/12.58/13.88 万）；无公开金融计算器（拟 schemes 空 + finance_note）；线下极狐空间 / 中心 / 交付中心体系，直销口径待拍板。
 - id: hyptec
   name: 昊铂
   status: candidate
   direct_sale: null
-  crawlable: null
-  official_url: null
-  domains: []
+  crawlable: true
+  official_url: https://www.hyptec.com/
+  domains:
+  - hyptec.com
   link_label: null
   expected_configs: null
   expected_configs_basis: null
-  audited_at: '2026-12-25'
-  note: 直营或代理混合；待核实。
+  audited_at: '2026-12-26'
+  note: 探针 2026-12-26：广汽昊铂官网 hyptec.com；配置表 Playwright 可采（昊铂 GT 5 版 exact，统一零售价 15.38–20.39 万）；无公开金融计算器（拟 schemes 空 + finance_note）；经销商 + 合作加盟渠道，口径待拍板。
 - id: byd
   name: 比亚迪（王朝 / 海洋）
   status: excluded

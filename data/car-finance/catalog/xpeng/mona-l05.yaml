@@ -1,0 +1,1382 @@
+id: mona-l05
+name: L05
+order: 0
+spec_url: https://www.xiaopeng.com/L05/configuration.html
+finance_url: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L05
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2025-05-20 至 2027-04-02
+policy_deadline: 2026-12-31（官网金融页：以定金支付时间为准）
+down_rule: 0 首付起（金融计算器默认 downRate 0，官网可调）
+terms: 2年0息 / 3年期前2年免息 / 3-5年低息 / 融易购Plus年付尾款 / 限时优惠费率
+benefits: 官网配置页全国建议零售价统一售价；金融计算器 0 首付起
+exclusive: 2年0息、3年期前2年免息、3-5年低息、融易购Plus 方案与 30,000 商城积分二选一（官网金融页原文）
+banks: 小鹏融资租赁/中国银行/平安银行/建设银行/中信银行/民生银行/招商银行/交通银行/浦发银行/兴业银行/工商银行/农业银行/广发银行/上海银行
+subsidy: 低息方案（客户实际承担利率＞0%）指定银行可享国家贴息（财金〔2026〕1号）：平安银行、中信银行、民生银行、交通银行、上海银行、浦发银行；0 息方案所有机构均不适用国家贴息
+charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
+charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
+models:
+- id: xpeng-mona-l05-560-plus
+  model: L05 560 Plus
+  powertrain: 纯电
+  price: 144800
+  list_price: 144800
+  cltc_kwh_100km: 11.7
+  range_km: 560
+  battery: 58.2kWh 磷酸铁锂3C超充
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4870
+    width: 1930
+    height: 1636
+  wheelbase_mm: 2940
+  curb_kg: null
+  trunk: 702 - 1913（二排放倒可扩展容积）
+  launch: null
+  battery_kwh: 58.2
+  platform: null
+  drive: 单电机后驱 183kW
+  charge: 10–80% ≥19.1min
+  accel_s: 7.3
+  top_speed_kmh: null
+  warranty: null
+  adas: 无图灵AI芯片（官网：图灵AI芯片 -）
+  cockpit: MT8676 · 17.3英寸中控
+  finance_note: null
+  schemes:
+  - id: xpeng-mona-l05-560-plus-s1
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 12403
+    tail: 0
+    interest: 4040
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 12 期、月供 12,403 元、利息 4,040 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-560-plus-s2
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6370
+    tail: 0
+    interest: 8080
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 24 期、月供 6,370 元、利息 8,080 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-560-plus-s3
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4359
+    tail: 0
+    interest: 12120
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 36 期、月供 4,359 元、利息 12,120 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-560-plus-s4
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3353
+    tail: 0
+    interest: 16160
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 48 期、月供 3,353 元、利息 16,160 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-560-plus-s5
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2750
+    tail: 0
+    interest: 20200
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 60 期、月供 2,750 元、利息 20,200 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-560-plus-s6
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6033
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 24 期、月供 6,033 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-560-plus-s7
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 4022
+    - from: 25
+      to: 36
+      m: 4359
+    tail: 0
+    interest: 4040
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 36 期、月供 4,359 元、利息 4,040 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-560-plus-s8
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4134
+    tail: 0
+    interest: 4040
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 36 期、月供 4,134 元、利息 4,040 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-560-plus-s9
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3186
+    tail: 0
+    interest: 8109
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 48 期、月供 3,186 元、利息 8,109 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-560-plus-s10
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2615
+    tail: 0
+    interest: 12091
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 60 期、月供 2,615 元、利息 12,091 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-560-plus-s11
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 28960
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 28960
+    - from: 25
+      to: 35
+      m: 337
+    - from: 36
+      to: 36
+      m: 29297
+    - from: 37
+      to: 47
+      m: 337
+    - from: 48
+      to: 48
+      m: 29297
+    - from: 49
+      to: 59
+      m: 337
+    - from: 60
+      to: 60
+      m: 29297
+    tail: 0
+    interest: 12120
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 60 期、月供 29,297 元、利息 12,120 元、活动期 2026-09-16 至 2027-01-01
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/L05/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-mona-l05-535-max
+  model: L05 535 Max
+  powertrain: 纯电
+  price: 154800
+  list_price: 154800
+  cltc_kwh_100km: 12.2
+  range_km: 535
+  battery: 58.2kWh 磷酸铁锂3C超充
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4870
+    width: 1930
+    height: 1636
+  wheelbase_mm: 2940
+  curb_kg: null
+  trunk: 702 - 1913（二排放倒可扩展容积）
+  launch: null
+  battery_kwh: 58.2
+  platform: null
+  drive: 单电机后驱 183kW
+  charge: 10–80% ≥19.1min
+  accel_s: 7.3
+  top_speed_kmh: null
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 750TOPS
+  cockpit: MT8676 · 17.3英寸中控
+  finance_note: null
+  schemes:
+  - id: xpeng-mona-l05-535-max-s1
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 13260
+    tail: 0
+    interest: 4319
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 12 期、月供 13,260 元、利息 4,319 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-535-max-s2
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6810
+    tail: 0
+    interest: 8638
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 24 期、月供 6,810 元、利息 8,638 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-535-max-s3
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4660
+    tail: 0
+    interest: 12957
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,660 元、利息 12,957 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-535-max-s4
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3585
+    tail: 0
+    interest: 17276
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 48 期、月供 3,585 元、利息 17,276 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-535-max-s5
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2940
+    tail: 0
+    interest: 21595
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 2,940 元、利息 21,595 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-535-max-s6
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6450
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 24 期、月供 6,450 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-535-max-s7
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 4300
+    - from: 25
+      to: 36
+      m: 4660
+    tail: 0
+    interest: 4319
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,660 元、利息 4,319 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-535-max-s8
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4420
+    tail: 0
+    interest: 4319
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,420 元、利息 4,319 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-535-max-s9
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3406
+    tail: 0
+    interest: 8669
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 48 期、月供 3,406 元、利息 8,669 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-535-max-s10
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2795
+    tail: 0
+    interest: 12926
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 2,795 元、利息 12,926 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-535-max-s11
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 30960
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 30960
+    - from: 25
+      to: 35
+      m: 360
+    - from: 36
+      to: 36
+      m: 31320
+    - from: 37
+      to: 47
+      m: 360
+    - from: 48
+      to: 48
+      m: 31320
+    - from: 49
+      to: 59
+      m: 360
+    - from: 60
+      to: 60
+      m: 31320
+    tail: 0
+    interest: 12957
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 31,320 元、利息 12,957 元、活动期 2026-09-16 至 2027-01-01
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/L05/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-mona-l05-635-max
+  model: L05 635 Max
+  powertrain: 纯电
+  price: 164800
+  list_price: 164800
+  cltc_kwh_100km: 12.6
+  range_km: 635
+  battery: 71.1kWh 磷酸铁锂3C超充
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4870
+    width: 1930
+    height: 1636
+  wheelbase_mm: 2940
+  curb_kg: null
+  trunk: 702 - 1913（二排放倒可扩展容积）
+  launch: null
+  battery_kwh: 71.1
+  platform: null
+  drive: 单电机后驱 183kW
+  charge: 10–80% ≥19.1min
+  accel_s: 6.8
+  top_speed_kmh: null
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 750TOPS
+  cockpit: MT8676 · 17.3英寸中控
+  finance_note: null
+  schemes:
+  - id: xpeng-mona-l05-635-max-s1
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 14116
+    tail: 0
+    interest: 4598
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 12 期、月供 14,116 元、利息 4,598 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-max-s2
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 7250
+    tail: 0
+    interest: 9196
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 24 期、月供 7,250 元、利息 9,196 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-max-s3
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4961
+    tail: 0
+    interest: 13794
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 36 期、月供 4,961 元、利息 13,794 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-max-s4
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3816
+    tail: 0
+    interest: 18392
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 48 期、月供 3,816 元、利息 18,392 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-max-s5
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3130
+    tail: 0
+    interest: 22990
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 60 期、月供 3,130 元、利息 22,990 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-max-s6
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6867
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 24 期、月供 6,867 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-max-s7
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 4578
+    - from: 25
+      to: 36
+      m: 4961
+    tail: 0
+    interest: 4598
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 36 期、月供 4,961 元、利息 4,598 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-max-s8
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4705
+    tail: 0
+    interest: 4598
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 36 期、月供 4,705 元、利息 4,598 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-max-s9
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3626
+    tail: 0
+    interest: 9229
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 48 期、月供 3,626 元、利息 9,229 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-max-s10
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2976
+    tail: 0
+    interest: 13761
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 60 期、月供 2,976 元、利息 13,761 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-max-s11
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 32960
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 32960
+    - from: 25
+      to: 35
+      m: 383
+    - from: 36
+      to: 36
+      m: 33343
+    - from: 37
+      to: 47
+      m: 383
+    - from: 48
+      to: 48
+      m: 33343
+    - from: 49
+      to: 59
+      m: 383
+    - from: 60
+      to: 60
+      m: 33343
+    tail: 0
+    interest: 13794
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 60 期、月供 33,343 元、利息 13,794 元、活动期 2026-09-16 至 2027-01-01
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/L05/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-mona-l05-635-ultra-se
+  model: L05 635 Ultra SE
+  powertrain: 纯电
+  price: 176800
+  list_price: 176800
+  cltc_kwh_100km: 12.6
+  range_km: 635
+  battery: 71.1kWh 磷酸铁锂3C超充
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4870
+    width: 1930
+    height: 1636
+  wheelbase_mm: 2940
+  curb_kg: null
+  trunk: 702 - 1913（二排放倒可扩展容积）
+  launch: null
+  battery_kwh: 71.1
+  platform: null
+  drive: 单电机后驱 183kW
+  charge: 10–80% ≥19.1min
+  accel_s: 6.8
+  top_speed_kmh: null
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 1500TOPS
+  cockpit: MT8676 · 17.3英寸中控
+  finance_note: null
+  schemes:
+  - id: xpeng-mona-l05-635-ultra-se-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 7367
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 24 期、月供 7,367 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-ultra-se-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 4911
+    - from: 25
+      to: 36
+      m: 5322
+    tail: 0
+    interest: 4933
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 36 期、月供 5,322 元、利息 4,933 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-ultra-se-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 5048
+    tail: 0
+    interest: 4933
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 36 期、月供 5,048 元、利息 4,933 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-ultra-se-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3890
+    tail: 0
+    interest: 9901
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 48 期、月供 3,890 元、利息 9,901 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-ultra-se-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3193
+    tail: 0
+    interest: 14763
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 60 期、月供 3,193 元、利息 14,763 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-ultra-se-s6
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 35360
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 35360
+    - from: 25
+      to: 35
+      m: 411
+    - from: 36
+      to: 36
+      m: 35771
+    - from: 37
+      to: 47
+      m: 411
+    - from: 48
+      to: 48
+      m: 35771
+    - from: 49
+      to: 59
+      m: 411
+    - from: 60
+      to: 60
+      m: 35771
+    tail: 0
+    interest: 14798
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 60 期、月供 35,771 元、利息 14,798 元、活动期 2026-09-16 至 2027-01-01
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  - id: xpeng-mona-l05-635-ultra-se-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 15144
+    tail: 0
+    interest: 4933
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 12 期、月供 15,144 元、利息 4,933 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-ultra-se-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 7778
+    tail: 0
+    interest: 9865
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 24 期、月供 7,778 元、利息 9,865 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-ultra-se-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 5322
+    tail: 0
+    interest: 14798
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 36 期、月供 5,322 元、利息 14,798 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-ultra-se-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 4094
+    tail: 0
+    interest: 19731
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 48 期、月供 4,094 元、利息 19,731 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-635-ultra-se-s11
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3358
+    tail: 0
+    interest: 24664
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 60 期、月供 3,358 元、利息 24,664 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/L05/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-mona-l05-1310-max
+  model: L05 1310 Max
+  powertrain: 增程
+  price: 154800
+  list_price: 154800
+  cltc_kwh_100km: 13.1
+  range_km: 310
+  battery: 37.2kWh 磷酸铁锂3C超充
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4870
+    width: 1930
+    height: 1636
+  wheelbase_mm: 2940
+  curb_kg: null
+  trunk: 702 - 1913（二排放倒可扩展容积）
+  launch: null
+  battery_kwh: 37.2
+  platform: null
+  drive: 单电机后驱 183kW
+  charge: 10–80% ≥14.7min
+  accel_s: 6.8
+  top_speed_kmh: null
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 750TOPS
+  cockpit: MT8676 · 17.3英寸中控
+  finance_note: null
+  schemes:
+  - id: xpeng-mona-l05-1310-max-s1
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 13260
+    tail: 0
+    interest: 4319
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 12 期、月供 13,260 元、利息 4,319 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-max-s2
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6810
+    tail: 0
+    interest: 8638
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 24 期、月供 6,810 元、利息 8,638 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-max-s3
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4660
+    tail: 0
+    interest: 12957
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,660 元、利息 12,957 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-max-s4
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3585
+    tail: 0
+    interest: 17276
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 48 期、月供 3,585 元、利息 17,276 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-max-s5
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2940
+    tail: 0
+    interest: 21595
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 2,940 元、利息 21,595 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-max-s6
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6450
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 24 期、月供 6,450 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-max-s7
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 4300
+    - from: 25
+      to: 36
+      m: 4660
+    tail: 0
+    interest: 4319
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,660 元、利息 4,319 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-max-s8
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4420
+    tail: 0
+    interest: 4319
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,420 元、利息 4,319 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-max-s9
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3406
+    tail: 0
+    interest: 8669
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 48 期、月供 3,406 元、利息 8,669 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-max-s10
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2795
+    tail: 0
+    interest: 12926
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 2,795 元、利息 12,926 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-max-s11
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 30960
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 30960
+    - from: 25
+      to: 35
+      m: 360
+    - from: 36
+      to: 36
+      m: 31320
+    - from: 37
+      to: 47
+      m: 360
+    - from: 48
+      to: 48
+      m: 31320
+    - from: 49
+      to: 59
+      m: 360
+    - from: 60
+      to: 60
+      m: 31320
+    tail: 0
+    interest: 12957
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 31,320 元、利息 12,957 元、活动期 2026-09-16 至 2027-01-01
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/L05/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-mona-l05-1310-ultra-se
+  model: L05 1310 Ultra SE
+  powertrain: 增程
+  price: 166800
+  list_price: 166800
+  cltc_kwh_100km: 13.1
+  range_km: 310
+  battery: 37.2kWh 磷酸铁锂3C超充
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4870
+    width: 1930
+    height: 1636
+  wheelbase_mm: 2940
+  curb_kg: null
+  trunk: 702 - 1913（二排放倒可扩展容积）
+  launch: null
+  battery_kwh: 37.2
+  platform: null
+  drive: 单电机后驱 183kW
+  charge: 10–80% ≥14.7min
+  accel_s: 6.8
+  top_speed_kmh: null
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 1500TOPS
+  cockpit: MT8676 · 17.3英寸中控
+  finance_note: null
+  schemes:
+  - id: xpeng-mona-l05-1310-ultra-se-s1
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 14288
+    tail: 0
+    interest: 4654
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 12 期、月供 14,288 元、利息 4,654 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-ultra-se-s2
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 7338
+    tail: 0
+    interest: 9307
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 24 期、月供 7,338 元、利息 9,307 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-ultra-se-s3
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 5021
+    tail: 0
+    interest: 13961
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 36 期、月供 5,021 元、利息 13,961 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-ultra-se-s4
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3863
+    tail: 0
+    interest: 18615
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 48 期、月供 3,863 元、利息 18,615 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-ultra-se-s5
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3168
+    tail: 0
+    interest: 23269
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 60 期、月供 3,168 元、利息 23,269 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-ultra-se-s6
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6950
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 24 期、月供 6,950 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-ultra-se-s7
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 4633
+    - from: 25
+      to: 36
+      m: 5021
+    tail: 0
+    interest: 4654
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 36 期、月供 5,021 元、利息 4,654 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-ultra-se-s8
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4763
+    tail: 0
+    interest: 4654
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 36 期、月供 4,763 元、利息 4,654 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-ultra-se-s9
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3670
+    tail: 0
+    interest: 9341
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 48 期、月供 3,670 元、利息 9,341 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-ultra-se-s10
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3012
+    tail: 0
+    interest: 13928
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 60 期、月供 3,012 元、利息 13,928 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-mona-l05-1310-ultra-se-s11
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 33360
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 33360
+    - from: 25
+      to: 35
+      m: 388
+    - from: 36
+      to: 36
+      m: 33748
+    - from: 37
+      to: 47
+      m: 388
+    - from: 48
+      to: 48
+      m: 33748
+    - from: 49
+      to: 59
+      m: 388
+    - from: 60
+      to: 60
+      m: 33748
+    tail: 0
+    interest: 13961
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 60 期、月供 33,748 元、利息 13,961 元、活动期 2026-09-16 至 2027-01-01
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/L05/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）

@@ -17,6 +17,9 @@ banks: 工行/中行/建行/交行/邮储/招行/兴业/中信/浦发/广发/上
 subsidy: 以金融机构实际审核为准
 charger_benefit: 需选装：7kW 智能家充桩套餐（10 米）限时优惠价 2,999 元（原价 5,199 元）
 charger_source: https://www.zeekr.com/
+repair_economy: A
+repair_economy_basis: C-IASI 2022 年测评车型第二次结果发布（2023-04-24 公布）· 被测 2022 款 超长续航单电机 WE 版
+repair_economy_source: https://www.ciasi.org.cn/products/show-767.html
 models:
 - id: zeekr-001-max
   model: 焕新极氪001 Max版

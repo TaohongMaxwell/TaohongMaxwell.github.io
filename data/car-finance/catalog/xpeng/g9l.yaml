@@ -1,31 +1,711 @@
 id: g9l
 name: G9L
-order: 0
+order: 1
 spec_url: https://www.xiaopeng.com/g9l/configuration.html
 finance_url: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
 spec_verify_status: official
-spec_collected_at: '2026-12-24'
+spec_collected_at: '2026-12-26'
 res_default: 32
 sales: 3585
-policy_period: 2026-12-01 至 2026-12-31
-policy_deadline: 2026-12-31（以定金支付时间为准）
-down_rule: 0 首付起，首付比例 0–79% 可调
-terms: 2年0息 / 3年期前2年免息 / 3-5年低息 / 融易购Plus
-benefits: 上市限时售价 231,800 元；贴息方案与 40,000 积分或 5,000 元选装抵扣券二选一
-exclusive: 0 息方案不适用国家贴息
-banks: 小鹏融租/中行/平安/建行/中信/民生/招行/交行/浦发/兴业/工行/农行/广发/上海银行
-subsidy: 低息方案指定银行可享国家贴息（财金〔2026〕1号）
+policy_period: 2025-02-20 至 2027-04-02
+policy_deadline: 2026-12-31（官网金融页：以定金支付时间为准）
+down_rule: 0 首付起（融资额 5 万元起），首付比例以计算器当期为准
+terms: 2年0息 / 3年期前2年免息 / 3-5年低息（36/48/60期）/ 融易购Plus年付尾款 / 限时优惠费率 年费率2.49%
+benefits: 0 首付起金融方案；与 40,000 商城积分二选一（2026-12-26 官网金融页）
+exclusive: 「2年0息」「3年期前2年免息」「3-5年低息」「融易购Plus」方案与 40,000 商城积分二选一（官网金融页原文）
+banks: 小鹏融资租赁/中国银行/平安银行/建设银行/中信银行/民生银行/招商银行/交通银行/浦发银行/兴业银行/工商银行/农业银行/广发银行/上海银行
+subsidy: 低息方案（客户实际承担利率＞0%）指定银行可享国家贴息（财金〔2026〕1号）：平安银行、中信银行、民生银行、交通银行、上海银行、浦发银行；0 息方案所有机构均不适用国家贴息
 charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
 charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
 models:
+- id: xpeng-g9l-755-4wd-ultra-flagship
+  model: G9L 755 四驱Ultra旗舰版
+  powertrain: 纯电
+  price: 319800
+  list_price: 319800
+  cltc_kwh_100km: 16.2
+  cltc_source: https://www.xiaopeng.com/g9l/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+  range_km: 755
+  battery: 三元锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5120
+    width: 1999
+    height: 1782
+  wheelbase_mm: 3100
+  curb_kg: null
+  trunk: 1152L(含230L下沉式储物空间)
+  launch: null
+  battery_kwh: 110
+  platform: 800V
+  drive: 双电机四驱 前160kW/后270kW
+  charge: 11.7（12分钟补能 ≤530km）
+  accel_s: 4.45
+  top_speed_kmh: 200
+  warranty: 整车5年/12万公里
+  adas: 小鹏图灵AI智驾 · 图灵AI芯片 3颗
+  cockpit: 17.3英寸中控 + 8.8英寸仪表 + 88英寸AR-HUD
+  schemes:
+  - id: xpeng-g9l-755-4wd-ultra-flagship-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 13325
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 24 期、月供 13,325 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-755-4wd-ultra-flagship-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 8883
+    - from: 25
+      to: 36
+      m: 9547
+    tail: 0
+    interest: 7963
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 36 期、月供 9,547 元、利息 7,963 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-755-4wd-ultra-flagship-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9105
+    tail: 0
+    interest: 7963
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 36 期、月供 9,105 元、利息 7,963 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-755-4wd-ultra-flagship-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 6996
+    tail: 0
+    interest: 15990
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 48 期、月供 6,996 元、利息 15,990 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-755-4wd-ultra-flagship-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5730
+    tail: 0
+    interest: 23985
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 60 期、月供 5,730 元、利息 23,985 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-755-4wd-ultra-flagship-s6
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 63960
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 63960
+    - from: 25
+      to: 35
+      m: 744
+    - from: 36
+      to: 36
+      m: 64704
+    - from: 37
+      to: 47
+      m: 744
+    - from: 48
+      to: 48
+      m: 64704
+    - from: 49
+      to: 59
+      m: 744
+    - from: 60
+      to: 60
+      m: 64704
+    tail: 0
+    interest: 26767
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 60 期、月供 64,704 元、利息 26,767 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  - id: xpeng-g9l-755-4wd-ultra-flagship-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 27314
+    tail: 0
+    interest: 7963
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 12 期、月供 27,314 元、利息 7,963 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-755-4wd-ultra-flagship-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 13989
+    tail: 0
+    interest: 15926
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 24 期、月供 13,989 元、利息 15,926 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-755-4wd-ultra-flagship-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9547
+    tail: 0
+    interest: 23889
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 36 期、月供 9,547 元、利息 23,889 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-755-4wd-ultra-flagship-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 7326
+    tail: 0
+    interest: 31852
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 48 期、月供 7,326 元、利息 31,852 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-755-4wd-ultra-flagship-s11
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5994
+    tail: 0
+    interest: 39815
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 60 期、月供 5,994 元、利息 39,815 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+- id: xpeng-g9l-660-4wd-ultra
+  model: G9L 660 四驱Ultra
+  powertrain: 纯电
+  price: 289800
+  list_price: 289800
+  cltc_kwh_100km: 16.1
+  cltc_source: https://www.xiaopeng.com/g9l/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+  range_km: 660
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5120
+    width: 1999
+    height: 1782
+  wheelbase_mm: 3100
+  curb_kg: null
+  trunk: 1152L(含230L下沉式储物空间)
+  launch: null
+  battery_kwh: 91.9
+  platform: 800V
+  drive: 双电机四驱 前160kW/后270kW
+  charge: 10.7（12分钟补能 ≤490km）
+  accel_s: 4.6
+  top_speed_kmh: 200
+  warranty: 整车5年/12万公里
+  adas: 小鹏图灵AI智驾 · 图灵AI芯片 3颗
+  cockpit: 17.3英寸中控 + 8.8英寸仪表 + 88英寸AR-HUD
+  schemes:
+  - id: xpeng-g9l-660-4wd-ultra-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 12075
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 24 期、月供 12,075 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 8050
+    - from: 25
+      to: 36
+      m: 8651
+    tail: 0
+    interest: 7216
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 36 期、月供 8,651 元、利息 7,216 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 8250
+    tail: 0
+    interest: 7216
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 36 期、月供 8,250 元、利息 7,216 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 6339
+    tail: 0
+    interest: 14490
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 48 期、月供 6,339 元、利息 14,490 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5192
+    tail: 0
+    interest: 21735
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 60 期、月供 5,192 元、利息 21,735 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-s6
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 57960
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 57960
+    - from: 25
+      to: 35
+      m: 674
+    - from: 36
+      to: 36
+      m: 58634
+    - from: 37
+      to: 47
+      m: 674
+    - from: 48
+      to: 48
+      m: 58634
+    - from: 49
+      to: 59
+      m: 674
+    - from: 60
+      to: 60
+      m: 58634
+    tail: 0
+    interest: 24256
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 60 期、月供 58,634 元、利息 24,256 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 24751
+    tail: 0
+    interest: 7216
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 12 期、月供 24,751 元、利息 7,216 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 12676
+    tail: 0
+    interest: 14432
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 24 期、月供 12,676 元、利息 14,432 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 8651
+    tail: 0
+    interest: 21648
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 36 期、月供 8,651 元、利息 21,648 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 6639
+    tail: 0
+    interest: 28864
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 48 期、月供 6,639 元、利息 28,864 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-s11
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5431
+    tail: 0
+    interest: 36080
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 60 期、月供 5,431 元、利息 36,080 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+- id: xpeng-g9l-660-4wd-ultra-se
+  model: G9L 660 四驱Ultra SE
+  powertrain: 纯电
+  price: 259800
+  list_price: 259800
+  cltc_kwh_100km: 16.1
+  cltc_source: https://www.xiaopeng.com/g9l/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+  range_km: 660
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5120
+    width: 1999
+    height: 1782
+  wheelbase_mm: 3100
+  curb_kg: null
+  trunk: 1152L(含230L下沉式储物空间)
+  launch: null
+  battery_kwh: 91.9
+  platform: 800V
+  drive: 双电机四驱 前160kW/后270kW
+  charge: 10.7（12分钟补能 ≤490km）
+  accel_s: 4.6
+  top_speed_kmh: 200
+  warranty: 整车5年/12万公里
+  adas: 小鹏图灵AI智驾 · 图灵AI芯片 2颗
+  cockpit: 17.3英寸中控 + 8.8英寸仪表 + 88英寸AR-HUD
+  schemes:
+  - id: xpeng-g9l-660-4wd-ultra-se-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 10825
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 24 期、月供 10,825 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-se-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 7217
+    - from: 25
+      to: 36
+      m: 7756
+    tail: 0
+    interest: 6469
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,756 元、利息 6,469 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-se-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 7396
+    tail: 0
+    interest: 6469
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,396 元、利息 6,469 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-se-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 5683
+    tail: 0
+    interest: 12990
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 48 期、月供 5,683 元、利息 12,990 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-se-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4655
+    tail: 0
+    interest: 19485
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 4,655 元、利息 19,485 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-se-s6
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 51960
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 51960
+    - from: 25
+      to: 35
+      m: 604
+    - from: 36
+      to: 36
+      m: 52564
+    - from: 37
+      to: 47
+      m: 604
+    - from: 48
+      to: 48
+      m: 52564
+    - from: 49
+      to: 59
+      m: 604
+    - from: 60
+      to: 60
+      m: 52564
+    tail: 0
+    interest: 21745
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 52,564 元、利息 21,745 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-se-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 22189
+    tail: 0
+    interest: 6469
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 12 期、月供 22,189 元、利息 6,469 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-se-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 11364
+    tail: 0
+    interest: 12938
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 24 期、月供 11,364 元、利息 12,938 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-se-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 7756
+    tail: 0
+    interest: 19407
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,756 元、利息 19,407 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-se-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 5952
+    tail: 0
+    interest: 25876
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 48 期、月供 5,952 元、利息 25,876 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-660-4wd-ultra-se-s11
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4869
+    tail: 0
+    interest: 32345
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 4,869 元、利息 32,345 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
 - id: xpeng-g9l-702
-  model: G9L 702 后轮驱动版
+  model: G9L 702 Max
   powertrain: 纯电
   price: 241800
   list_price: 241800
   cltc_kwh_100km: 14.9
+  cltc_source: https://www.xiaopeng.com/g9l/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
   range_km: 702
-  battery: 91.9kWh 磷酸铁锂(5C) · 中创新航
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
   level: 中大型SUV
   body: 5门5座SUV
   seats: 5
@@ -35,19 +715,19 @@ models:
     height: 1782
   wheelbase_mm: 3100
   curb_kg: 2600
-  trunk: 1152L(含230L下沉) + 前备厢109L
+  trunk: 1152L(含230L下沉式储物空间)
   launch: '2026-09-17'
   battery_kwh: 91.9
   platform: 800V
-  drive: 后置后轮驱动 270kW
-  charge: 10–80% 约10.7min
+  drive: 后置后驱 270kW
+  charge: 10.7（12分钟补能 ≤520km）
   accel_s: 6.8
   top_speed_kmh: 200
   warranty: 整车5年/12万公里
-  adas: 小鹏图灵AI智驾 · 图灵芯片 750TOPS
-  cockpit: 17.3英寸中控 + 88英寸AR-HUD
+  adas: 小鹏图灵AI智驾 · 图灵AI芯片 1颗
+  cockpit: 17.3英寸中控 + 8.8英寸仪表 + 88英寸AR-HUD
   schemes:
-  - id: g9l-2y
+  - id: xpeng-g9l-702-s1
     name: 2年0息
     down: 0
     term: 24
@@ -57,8 +737,640 @@ models:
       m: 10075
     tail: 0
     interest: 0
-    note: 官网金融计算器结果：融资金额241,800，月还款额10,075
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 24 期、月供 10,075 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-702-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 6717
+    - from: 25
+      to: 36
+      m: 7218
+    tail: 0
+    interest: 6021
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 36 期、月供 7,218 元、利息 6,021 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-702-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 6884
+    tail: 0
+    interest: 6021
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 36 期、月供 6,884 元、利息 6,021 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-702-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 5289
+    tail: 0
+    interest: 12090
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 48 期、月供 5,289 元、利息 12,090 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-702-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4332
+    tail: 0
+    interest: 18135
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 60 期、月供 4,332 元、利息 18,135 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-702-s6
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 48360
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 48360
+    - from: 25
+      to: 35
+      m: 562
+    - from: 36
+      to: 36
+      m: 48922
+    - from: 37
+      to: 47
+      m: 562
+    - from: 48
+      to: 48
+      m: 48922
+    - from: 49
+      to: 59
+      m: 562
+    - from: 60
+      to: 60
+      m: 48922
+    tail: 0
+    interest: 20239
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 60 期、月供 48,922 元、利息 20,239 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  - id: xpeng-g9l-702-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 20652
+    tail: 0
+    interest: 6021
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 12 期、月供 20,652 元、利息 6,021 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-702-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 10577
+    tail: 0
+    interest: 12042
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 24 期、月供 10,577 元、利息 12,042 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-702-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 7218
+    tail: 0
+    interest: 18062
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 36 期、月供 7,218 元、利息 18,062 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-702-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 5539
+    tail: 0
+    interest: 24083
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 48 期、月供 5,539 元、利息 24,083 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-702-s11
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4532
+    tail: 0
+    interest: 30104
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 60 期、月供 4,532 元、利息 30,104 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+- id: xpeng-g9l-1602-4wd-ultra-flagship
+  model: G9L 1602 四驱Ultra旗舰版
+  powertrain: 增程
+  price: 309800
+  list_price: 309800
+  cltc_kwh_100km: 16.7
+  cltc_source: https://www.xiaopeng.com/g9l/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+  range_km: 435
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5120
+    width: 1999
+    height: 1782
+  wheelbase_mm: 3100
+  curb_kg: null
+  trunk: 1152L(含230L下沉式储物空间)
+  launch: null
+  battery_kwh: 63.3
+  platform: 800V
+  drive: 双电机四驱 前160kW/后210kW
+  charge: 10.7（12分钟补能 ≤322km）
+  accel_s: 4.95
+  top_speed_kmh: 200
+  warranty: 整车5年/12万公里
+  adas: 小鹏图灵AI智驾 · 图灵AI芯片 3颗
+  cockpit: 17.3英寸中控 + 8.8英寸仪表 + 88英寸AR-HUD
+  schemes:
+  - id: xpeng-g9l-1602-4wd-ultra-flagship-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 12908
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 24 期、月供 12,908 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-flagship-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 8606
+    - from: 25
+      to: 36
+      m: 9248
+    tail: 0
+    interest: 7714
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 36 期、月供 9,248 元、利息 7,714 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-flagship-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 8820
+    tail: 0
+    interest: 7714
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 36 期、月供 8,820 元、利息 7,714 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-flagship-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 6777
+    tail: 0
+    interest: 15490
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 48 期、月供 6,777 元、利息 15,490 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-flagship-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5551
+    tail: 0
+    interest: 23235
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 5,551 元、利息 23,235 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-flagship-s6
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 61960
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 61960
+    - from: 25
+      to: 35
+      m: 720
+    - from: 36
+      to: 36
+      m: 62680
+    - from: 37
+      to: 47
+      m: 720
+    - from: 48
+      to: 48
+      m: 62680
+    - from: 49
+      to: 59
+      m: 720
+    - from: 60
+      to: 60
+      m: 62680
+    tail: 0
+    interest: 25930
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 62,680 元、利息 25,930 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-flagship-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 26460
+    tail: 0
+    interest: 7714
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 12 期、月供 26,460 元、利息 7,714 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-flagship-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 13551
+    tail: 0
+    interest: 15428
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 24 期、月供 13,551 元、利息 15,428 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-flagship-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9248
+    tail: 0
+    interest: 23142
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 36 期、月供 9,248 元、利息 23,142 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-flagship-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 7097
+    tail: 0
+    interest: 30856
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 48 期、月供 7,097 元、利息 30,856 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-flagship-s11
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5806
+    tail: 0
+    interest: 38570
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 5,806 元、利息 38,570 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+- id: xpeng-g9l-1602-4wd-ultra-se
+  model: G9L 1602 四驱Ultra SE
+  powertrain: 增程
+  price: 259800
+  list_price: 259800
+  cltc_kwh_100km: 16.7
+  cltc_source: https://www.xiaopeng.com/g9l/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+  range_km: 435
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5120
+    width: 1999
+    height: 1782
+  wheelbase_mm: 3100
+  curb_kg: null
+  trunk: 1152L(含230L下沉式储物空间)
+  launch: null
+  battery_kwh: 63.3
+  platform: 800V
+  drive: 双电机四驱 前160kW/后210kW
+  charge: 10.7（12分钟补能 ≤322km）
+  accel_s: 4.95
+  top_speed_kmh: 200
+  warranty: 整车5年/12万公里
+  adas: 小鹏图灵AI智驾 · 图灵AI芯片 2颗
+  cockpit: 17.3英寸中控 + 8.8英寸仪表 + 88英寸AR-HUD
+  schemes:
+  - id: xpeng-g9l-1602-4wd-ultra-se-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 10825
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 24 期、月供 10,825 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-se-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 7217
+    - from: 25
+      to: 36
+      m: 7756
+    tail: 0
+    interest: 6469
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,756 元、利息 6,469 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-se-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 7396
+    tail: 0
+    interest: 6469
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,396 元、利息 6,469 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-se-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 5683
+    tail: 0
+    interest: 12990
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 48 期、月供 5,683 元、利息 12,990 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-se-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4655
+    tail: 0
+    interest: 19485
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 4,655 元、利息 19,485 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-se-s6
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 51960
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 51960
+    - from: 25
+      to: 35
+      m: 604
+    - from: 36
+      to: 36
+      m: 52564
+    - from: 37
+      to: 47
+      m: 604
+    - from: 48
+      to: 48
+      m: 52564
+    - from: 49
+      to: 59
+      m: 604
+    - from: 60
+      to: 60
+      m: 52564
+    tail: 0
+    interest: 21745
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 52,564 元、利息 21,745 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-se-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 22189
+    tail: 0
+    interest: 6469
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 12 期、月供 22,189 元、利息 6,469 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-se-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 11364
+    tail: 0
+    interest: 12938
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 24 期、月供 11,364 元、利息 12,938 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-se-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 7756
+    tail: 0
+    interest: 19407
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,756 元、利息 19,407 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-se-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 5952
+    tail: 0
+    interest: 25876
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 48 期、月供 5,952 元、利息 25,876 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g9l-1602-4wd-ultra-se-s11
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4869
+    tail: 0
+    interest: 32345
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 4,869 元、利息 32,345 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
     verify_status: official

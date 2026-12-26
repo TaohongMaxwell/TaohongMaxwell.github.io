@@ -1,31 +1,265 @@
 id: g6
 name: G6
-order: 3
+order: 6
 spec_url: https://www.xiaopeng.com/G6_2026/configuration.html
-finance_url: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+finance_url: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
 spec_verify_status: official
-spec_collected_at: '2026-12-24'
+spec_collected_at: '2026-12-26'
 res_default: 32
 sales: 308
-policy_period: 2026-12-01 至 2026-12-31
-policy_deadline: 2026-12-31（以定金支付时间为准）
-down_rule: 0 首付起，首付比例 0–71% 可调
-terms: 2年0息 / 3年期前2年免息 / 3-5年低息 / 5年期前2年免息
-benefits: 8,000 元购车补贴（权益价）；贴息方案或 3,000 元选装抵扣券二选一
-exclusive: 贴息方案与 3,000 元选装抵扣券互斥；0 息不适用国家贴息
-banks: 小鹏融租/中行/平安/建行/中信/民生/招行/交行/浦发/兴业/工行/农行/广发/上海银行
-subsidy: 低息方案指定银行可享国家贴息（财金〔2026〕1号）
+policy_period: 2025-02-20 至 2027-04-02
+policy_deadline: 2026-12-31（官网金融页：以定金支付时间为准）
+down_rule: 0 首付起（融资额 5 万元起），首付比例以计算器当期为准
+terms: 2年0息 / 3年期前2年免息 / 3-5年低息（36/48/60期）/ 5年期前2年免息 / 5050灵活尾款 / 限时优惠费率 年费率2.49%
+benefits: 0 首付起金融方案；限时优惠费率年费率 2.49%（1-5 年期）；贴息方案与 3,000 元选装抵扣券二选一
+exclusive: 「2年0息」「3年期前2年免息」「3-5年低息」「5年期前2年免息」方案与 3,000 元选装抵扣券二选一（官网金融页原文）
+banks: 小鹏融资租赁/中国银行/平安银行/建设银行/中信银行/民生银行/招商银行/交通银行/浦发银行/兴业银行/工商银行/农业银行/广发银行/上海银行
+subsidy: 低息方案（客户实际承担利率＞0%）指定银行可享国家贴息（财金〔2026〕1号）：平安银行、中信银行、民生银行、交通银行、上海银行、浦发银行；0 息方案所有机构均不适用国家贴息
 charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
 charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
 models:
+- id: xpeng-g6-1704-max
+  model: G6 1704 Max
+  powertrain: 增程
+  price: 186800
+  list_price: 186800
+  cltc_kwh_100km: 13.9
+  cltc_source: https://www.xiaopeng.com/G6_2026/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+  range_km: 430
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4771
+    width: 1920
+    height: 1650
+  wheelbase_mm: 2890
+  curb_kg: null
+  trunk: 635-1740 L （二排放倒可扩展容积）
+  launch: null
+  battery_kwh: null
+  platform: 800V SiC
+  drive: 后置后驱 218kW
+  charge: 10–80% ≥12min（12分钟补能 ≤314km）
+  accel_s: 6.7
+  top_speed_kmh: 202
+  warranty: 整车5年/12万公里
+  adas: 小鹏图灵AI智驾 · 图灵芯片 750TOPS
+  cockpit: MT8676 · 15.6英寸中控 + 10.25英寸仪表
+  schemes:
+  - id: xpeng-g6-1704-max-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 7783
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：1704 Max 全国建议零售价 186,800 元、首付 0 元、分 24 期、月供 7,783 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-1704-max-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 5189
+    - from: 25
+      to: 36
+      m: 5576
+    tail: 0
+    interest: 4651
+    note: 官网金融计算器：1704 Max 全国建议零售价 186,800 元、首付 0 元、分 36 期、月供 5,576 元、利息 4,651 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-1704-max-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 5318
+    tail: 0
+    interest: 4651
+    note: 官网金融计算器：1704 Max 全国建议零售价 186,800 元、首付 0 元、分 36 期、月供 5,318 元、利息 4,651 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-1704-max-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 4086
+    tail: 0
+    interest: 9340
+    note: 官网金融计算器：1704 Max 全国建议零售价 186,800 元、首付 0 元、分 48 期、月供 4,086 元、利息 9,340 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-1704-max-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3347
+    tail: 0
+    interest: 14010
+    note: 官网金融计算器：1704 Max 全国建议零售价 186,800 元、首付 0 元、分 60 期、月供 3,347 元、利息 14,010 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-1704-max-s6
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 15954
+    tail: 0
+    interest: 4651
+    note: 官网金融计算器：1704 Max 全国建议零售价 186,800 元、首付 0 元、分 12 期、月供 15,954 元、利息 4,651 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-1704-max-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 8171
+    tail: 0
+    interest: 9303
+    note: 官网金融计算器：1704 Max 全国建议零售价 186,800 元、首付 0 元、分 24 期、月供 8,171 元、利息 9,303 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-1704-max-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 5576
+    tail: 0
+    interest: 13954
+    note: 官网金融计算器：1704 Max 全国建议零售价 186,800 元、首付 0 元、分 36 期、月供 5,576 元、利息 13,954 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-1704-max-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 4279
+    tail: 0
+    interest: 18605
+    note: 官网金融计算器：1704 Max 全国建议零售价 186,800 元、首付 0 元、分 48 期、月供 4,279 元、利息 18,605 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-1704-max-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3501
+    tail: 0
+    interest: 23257
+    note: 官网金融计算器：1704 Max 全国建议零售价 186,800 元、首付 0 元、分 60 期、月供 3,501 元、利息 23,257 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-1704-max-s11
+    name: 5050灵活尾款
+    down: 93400
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 356
+    tail: 93400
+    interest: 4268
+    note: 官网金融计算器：1704 Max 全国建议零售价 186,800 元、首付 93,400 元、分 12 期、月供 356 元、利息 4,268 元、活动期 2025-02-20 至 2027-04-02、尾款 93,400 元
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-1704-max-s12
+    name: 5050灵活尾款
+    down: 93400
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 367
+    tail: 93400
+    interest: 8817
+    note: 官网金融计算器：1704 Max 全国建议零售价 186,800 元、首付 93,400 元、分 24 期、月供 367 元、利息 8,817 元、活动期 2025-02-20 至 2027-04-02、尾款 93,400 元
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-1704-max-s13
+    name: 5年期前2年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 3113
+    - from: 25
+      to: 60
+      m: 3501
+    tail: 0
+    interest: 13954
+    note: 官网金融计算器：1704 Max 全国建议零售价 186,800 元、首付 0 元、分 60 期、月供 3,501 元、利息 13,954 元、活动期 2026-10-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
 - id: xpeng-g6-625
-  model: G6 625 科技版
+  model: G6 625 Max 科技版
   powertrain: 纯电
-  price: 168800
+  price: 176800
   list_price: 176800
   cltc_kwh_100km: 12.5
+  cltc_source: https://www.xiaopeng.com/G6_2026/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
   range_km: 625
-  battery: 68.5kWh 磷酸铁锂(5C) · 中创新航
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
   level: 中型SUV
   body: 5门5座SUV
   seats: 5
@@ -35,60 +269,448 @@ models:
     height: 1650
   wheelbase_mm: 2890
   curb_kg: 2030
-  trunk: 647-1752L
+  trunk: 647-1752 L （二排放倒可扩展容积）
   launch: '2026-01-08'
-  battery_kwh: 68.5
+  battery_kwh: null
   platform: 800V SiC
-  drive: 后置后轮驱动 218kW
-  charge: 10–80% 12min · 382kW
+  drive: 后置后驱 218kW
+  charge: 10–80% ≥12min（12分钟补能 ≤442km）
   accel_s: 6.4
   top_speed_kmh: 202
   warranty: 整车5年/12万公里
   adas: 小鹏图灵AI智驾 · 图灵芯片 750TOPS
   cockpit: MT8676 · 15.6英寸中控 + 10.25英寸仪表
   schemes:
-  - id: g6-2y
+  - id: xpeng-g6-625-s1
     name: 2年0息
     down: 0
     term: 24
     phases:
     - from: 1
       to: 24
-      m: 7033
+      m: 7367
     tail: 0
     interest: 0
-    note: 0首付起；官方首付比例可调0–71%
-    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
+    note: 官网金融计算器：625 Max 科技版 全国建议零售价 176,800 元、首付 0 元、分 24 期、月供 7,367 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
     verify_status: official
-  - id: g6-48
-    name: 3-5年低息48期
+  - id: xpeng-g6-625-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 4911
+    - from: 25
+      to: 36
+      m: 5278
+    tail: 0
+    interest: 4402
+    note: 官网金融计算器：625 Max 科技版 全国建议零售价 176,800 元、首付 0 元、分 36 期、月供 5,278 元、利息 4,402 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 5033
+    tail: 0
+    interest: 4402
+    note: 官网金融计算器：625 Max 科技版 全国建议零售价 176,800 元、首付 0 元、分 36 期、月供 5,033 元、利息 4,402 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-s4
+    name: 3-5年低息
     down: 0
     term: 48
     phases:
     - from: 1
       to: 48
-      m: 3693
+      m: 3868
     tail: 0
-    interest: 8440
-    note: 48期等额，年化约2.41%
-    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
+    interest: 8840
+    note: 官网金融计算器：625 Max 科技版 全国建议零售价 176,800 元、首付 0 元、分 48 期、月供 3,868 元、利息 8,840 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
     verify_status: official
-  - id: g6-60
-    name: 3-5年低息60期
+  - id: xpeng-g6-625-s5
+    name: 3-5年低息
     down: 0
     term: 60
     phases:
     - from: 1
       to: 60
-      m: 3025
+      m: 3168
     tail: 0
-    interest: 12660
-    note: 60期等额，年化约2.88%
-    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
+    interest: 13260
+    note: 官网金融计算器：625 Max 科技版 全国建议零售价 176,800 元、首付 0 元、分 60 期、月供 3,168 元、利息 13,260 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-s6
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 15100
+    tail: 0
+    interest: 4402
+    note: 官网金融计算器：625 Max 科技版 全国建议零售价 176,800 元、首付 0 元、分 12 期、月供 15,100 元、利息 4,402 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 7734
+    tail: 0
+    interest: 8805
+    note: 官网金融计算器：625 Max 科技版 全国建议零售价 176,800 元、首付 0 元、分 24 期、月供 7,734 元、利息 8,805 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 5278
+    tail: 0
+    interest: 13207
+    note: 官网金融计算器：625 Max 科技版 全国建议零售价 176,800 元、首付 0 元、分 36 期、月供 5,278 元、利息 13,207 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 4050
+    tail: 0
+    interest: 17609
+    note: 官网金融计算器：625 Max 科技版 全国建议零售价 176,800 元、首付 0 元、分 48 期、月供 4,050 元、利息 17,609 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3314
+    tail: 0
+    interest: 22012
+    note: 官网金融计算器：625 Max 科技版 全国建议零售价 176,800 元、首付 0 元、分 60 期、月供 3,314 元、利息 22,012 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-s11
+    name: 5050灵活尾款
+    down: 88400
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 337
+    tail: 88400
+    interest: 4040
+    note: 官网金融计算器：625 Max 科技版 全国建议零售价 176,800 元、首付 88,400 元、分 12 期、月供 337 元、利息 4,040 元、活动期 2025-02-20 至 2027-04-02、尾款 88,400 元
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-s12
+    name: 5050灵活尾款
+    down: 88400
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 348
+    tail: 88400
+    interest: 8345
+    note: 官网金融计算器：625 Max 科技版 全国建议零售价 176,800 元、首付 88,400 元、分 24 期、月供 348 元、利息 8,345 元、活动期 2025-02-20 至 2027-04-02、尾款 88,400 元
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-s13
+    name: 5年期前2年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 2947
+    - from: 25
+      to: 60
+      m: 3314
+    tail: 0
+    interest: 13207
+    note: 官网金融计算器：625 Max 科技版 全国建议零售价 176,800 元、首付 0 元、分 60 期、月供 3,314 元、利息 13,207 元、活动期 2026-10-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+- id: xpeng-g6-625-max-flagship
+  model: G6 625 Max 旗舰版
+  powertrain: 纯电
+  price: 186800
+  list_price: 186800
+  cltc_kwh_100km: 12.5
+  cltc_source: https://www.xiaopeng.com/G6_2026/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+  range_km: 625
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4758
+    width: 1920
+    height: 1650
+  wheelbase_mm: 2890
+  curb_kg: null
+  trunk: 647-1752 L （二排放倒可扩展容积）
+  launch: null
+  battery_kwh: null
+  platform: 800V SiC
+  drive: 后置后驱 218kW
+  charge: 10–80% ≥12min（12分钟补能 ≤442km）
+  accel_s: 6.4
+  top_speed_kmh: 202
+  warranty: 整车5年/12万公里
+  adas: 小鹏图灵AI智驾 · 图灵芯片 750TOPS
+  cockpit: MT8676 · 15.6英寸中控 + 10.25英寸仪表
+  schemes:
+  - id: xpeng-g6-625-max-flagship-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 7783
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：625 Max 旗舰版 全国建议零售价 186,800 元、首付 0 元、分 24 期、月供 7,783 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-max-flagship-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 5189
+    - from: 25
+      to: 36
+      m: 5576
+    tail: 0
+    interest: 4651
+    note: 官网金融计算器：625 Max 旗舰版 全国建议零售价 186,800 元、首付 0 元、分 36 期、月供 5,576 元、利息 4,651 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-max-flagship-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 5318
+    tail: 0
+    interest: 4651
+    note: 官网金融计算器：625 Max 旗舰版 全国建议零售价 186,800 元、首付 0 元、分 36 期、月供 5,318 元、利息 4,651 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-max-flagship-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 4086
+    tail: 0
+    interest: 9340
+    note: 官网金融计算器：625 Max 旗舰版 全国建议零售价 186,800 元、首付 0 元、分 48 期、月供 4,086 元、利息 9,340 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-max-flagship-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3347
+    tail: 0
+    interest: 14010
+    note: 官网金融计算器：625 Max 旗舰版 全国建议零售价 186,800 元、首付 0 元、分 60 期、月供 3,347 元、利息 14,010 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-max-flagship-s6
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 15954
+    tail: 0
+    interest: 4651
+    note: 官网金融计算器：625 Max 旗舰版 全国建议零售价 186,800 元、首付 0 元、分 12 期、月供 15,954 元、利息 4,651 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-max-flagship-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 8171
+    tail: 0
+    interest: 9303
+    note: 官网金融计算器：625 Max 旗舰版 全国建议零售价 186,800 元、首付 0 元、分 24 期、月供 8,171 元、利息 9,303 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-max-flagship-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 5576
+    tail: 0
+    interest: 13954
+    note: 官网金融计算器：625 Max 旗舰版 全国建议零售价 186,800 元、首付 0 元、分 36 期、月供 5,576 元、利息 13,954 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-max-flagship-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 4279
+    tail: 0
+    interest: 18605
+    note: 官网金融计算器：625 Max 旗舰版 全国建议零售价 186,800 元、首付 0 元、分 48 期、月供 4,279 元、利息 18,605 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-max-flagship-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3501
+    tail: 0
+    interest: 23257
+    note: 官网金融计算器：625 Max 旗舰版 全国建议零售价 186,800 元、首付 0 元、分 60 期、月供 3,501 元、利息 23,257 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-max-flagship-s11
+    name: 5050灵活尾款
+    down: 93400
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 356
+    tail: 93400
+    interest: 4268
+    note: 官网金融计算器：625 Max 旗舰版 全国建议零售价 186,800 元、首付 93,400 元、分 12 期、月供 356 元、利息 4,268 元、活动期 2025-02-20 至 2027-04-02、尾款 93,400 元
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-max-flagship-s12
+    name: 5050灵活尾款
+    down: 93400
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 367
+    tail: 93400
+    interest: 8817
+    note: 官网金融计算器：625 Max 旗舰版 全国建议零售价 186,800 元、首付 93,400 元、分 24 期、月供 367 元、利息 8,817 元、活动期 2025-02-20 至 2027-04-02、尾款 93,400 元
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-g6-625-max-flagship-s13
+    name: 5年期前2年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 3113
+    - from: 25
+      to: 60
+      m: 3501
+    tail: 0
+    interest: 13954
+    note: 官网金融计算器：625 Max 旗舰版 全国建议零售价 186,800 元、首付 0 元、分 60 期、月供 3,501 元、利息 13,954 元、活动期 2026-10-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G6_2026
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
     verify_status: official

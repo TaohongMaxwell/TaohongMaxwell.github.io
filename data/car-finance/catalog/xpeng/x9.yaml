@@ -1,0 +1,1503 @@
+id: x9
+name: X9
+order: 7
+spec_url: https://www.xiaopeng.com/X9_2026/configuration.html
+finance_url: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=X9_2026
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2025-05-20 至 2027-04-02
+policy_deadline: 2026-12-31（官网金融页：以定金支付时间为准）
+down_rule: 0 首付起（金融计算器默认 downRate 0，官网可调）
+terms: 3年0息 / 5年期前3年免息 / 5年低息 / 5050灵活尾款 / 限时优惠费率
+benefits: 官网配置页全国建议零售价统一售价；金融计算器 0 首付起
+exclusive: 3年0息、5年期前3年免息、5年低息 方案与 50,000 商城积分、5,000 元选装抵扣券三选一（官网金融页原文）
+banks: 小鹏融资租赁/中国银行/平安银行/建设银行/中信银行/民生银行/招商银行/交通银行/浦发银行/兴业银行/工商银行/农业银行/广发银行/上海银行
+subsidy: 低息方案（客户实际承担利率＞0%）指定银行可享国家贴息（财金〔2026〕1号）：平安银行、中信银行、民生银行、交通银行、上海银行、浦发银行；0 息方案所有机构均不适用国家贴息
+charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
+charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
+repair_economy: M
+repair_economy_basis: C-IASI 2024 年测评车型第二次结果发布（2025-03-20 公布）· 被测 2024 款 610 长续航 Pro
+repair_economy_source: https://www.ciasi.org.cn/products/show-976.html
+models:
+- id: xpeng-x9-1602-max
+  model: X9 1602 Max
+  powertrain: 增程
+  price: 309800
+  list_price: 309800
+  cltc_kwh_100km: 16.5
+  range_km: 452
+  battery: 63.3kWh 磷酸铁锂5C超充
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5316
+    width: 1988
+    height: 1785
+  wheelbase_mm: 3160
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 63.3
+  platform: 800V
+  drive: 单电机后驱 210kW
+  charge: 10–80% ≥11.7min
+  accel_s: 8
+  top_speed_kmh: 180
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 750TOPS
+  cockpit: 17.3英寸中控 + 10.25英寸仪表
+  finance_note: null
+  schemes:
+  - id: xpeng-x9-1602-max-s1
+    name: 3年0息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 8606
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：1602 Max 全国建议零售价 309,800 元、首付 0 元、分 36 期、月供 8,606 元、利息 0 元、活动期 2025-08-13 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-max-s2
+    name: 5年期前3年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 36
+      m: 5163
+    - from: 37
+      to: 60
+      m: 5884
+    tail: 0
+    interest: 17287
+    note: 官网金融计算器：1602 Max 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 5,884 元、利息 17,287 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-max-s3
+    name: 5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5419
+    tail: 0
+    interest: 15335
+    note: 官网金融计算器：1602 Max 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 5,419 元、利息 15,335 元、活动期 2025-08-13 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-max-s4
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 26537
+    tail: 0
+    interest: 8643
+    note: 官网金融计算器：1602 Max 全国建议零售价 309,800 元、首付 0 元、分 12 期、月供 26,537 元、利息 8,643 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-max-s5
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 13629
+    tail: 0
+    interest: 17287
+    note: 官网金融计算器：1602 Max 全国建议零售价 309,800 元、首付 0 元、分 24 期、月供 13,629 元、利息 17,287 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-max-s6
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9326
+    tail: 0
+    interest: 25930
+    note: 官网金融计算器：1602 Max 全国建议零售价 309,800 元、首付 0 元、分 36 期、月供 9,326 元、利息 25,930 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-max-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 7174
+    tail: 0
+    interest: 34574
+    note: 官网金融计算器：1602 Max 全国建议零售价 309,800 元、首付 0 元、分 48 期、月供 7,174 元、利息 34,574 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-max-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5884
+    tail: 0
+    interest: 43217
+    note: 官网金融计算器：1602 Max 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 5,884 元、利息 43,217 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-max-s9
+    name: 5050灵活尾款
+    down: 154900
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 660
+    tail: 154900
+    interest: 7915
+    note: 官网金融计算器：1602 Max 全国建议零售价 309,800 元、首付 154,900 元、分 12 期、月供 660 元、利息 7,915 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-max-s10
+    name: 5050灵活尾款
+    down: 154900
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 679
+    tail: 154900
+    interest: 16295
+    note: 官网金融计算器：1602 Max 全国建议零售价 309,800 元、首付 154,900 元、分 24 期、月供 679 元、利息 16,295 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/X9_2026/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-x9-1602-ultra-se
+  model: X9 1602 Ultra SE
+  powertrain: 增程
+  price: 321800
+  list_price: 321800
+  cltc_kwh_100km: 16.5
+  range_km: 452
+  battery: 63.3kWh 磷酸铁锂5C超充
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5316
+    width: 1988
+    height: 1785
+  wheelbase_mm: 3160
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 63.3
+  platform: 800V
+  drive: 单电机后驱 210kW
+  charge: 10–80% ≥11.7min
+  accel_s: 8
+  top_speed_kmh: 180
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 1500TOPS
+  cockpit: 17.3英寸中控 + 10.25英寸仪表
+  finance_note: null
+  schemes:
+  - id: xpeng-x9-1602-ultra-se-s1
+    name: 5050灵活尾款
+    down: 160900
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 685
+    tail: 160900
+    interest: 8222
+    note: 官网金融计算器：1602 Ultra SE 全国建议零售价 321,800 元、首付 160,900 元、分 12 期、月供 685 元、利息 8,222 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-se-s2
+    name: 5050灵活尾款
+    down: 160900
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 705
+    tail: 160900
+    interest: 16927
+    note: 官网金融计算器：1602 Ultra SE 全国建议零售价 321,800 元、首付 160,900 元、分 24 期、月供 705 元、利息 16,927 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-se-s3
+    name: 3年0息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 8939
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：1602 Ultra SE 全国建议零售价 321,800 元、首付 0 元、分 36 期、月供 8,939 元、利息 0 元、活动期 2025-08-13 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-se-s4
+    name: 5年期前3年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 36
+      m: 5363
+    - from: 37
+      to: 60
+      m: 6112
+    tail: 0
+    interest: 17956
+    note: 官网金融计算器：1602 Ultra SE 全国建议零售价 321,800 元、首付 0 元、分 60 期、月供 6,112 元、利息 17,956 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-se-s5
+    name: 5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5629
+    tail: 0
+    interest: 15929
+    note: 官网金融计算器：1602 Ultra SE 全国建议零售价 321,800 元、首付 0 元、分 60 期、月供 5,629 元、利息 15,929 元、活动期 2025-08-13 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-se-s6
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 27565
+    tail: 0
+    interest: 8978
+    note: 官网金融计算器：1602 Ultra SE 全国建议零售价 321,800 元、首付 0 元、分 12 期、月供 27,565 元、利息 8,978 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-se-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 14157
+    tail: 0
+    interest: 17956
+    note: 官网金融计算器：1602 Ultra SE 全国建议零售价 321,800 元、首付 0 元、分 24 期、月供 14,157 元、利息 17,956 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-se-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9687
+    tail: 0
+    interest: 26935
+    note: 官网金融计算器：1602 Ultra SE 全国建议零售价 321,800 元、首付 0 元、分 36 期、月供 9,687 元、利息 26,935 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-se-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 7452
+    tail: 0
+    interest: 35913
+    note: 官网金融计算器：1602 Ultra SE 全国建议零售价 321,800 元、首付 0 元、分 48 期、月供 7,452 元、利息 35,913 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-se-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6112
+    tail: 0
+    interest: 44891
+    note: 官网金融计算器：1602 Ultra SE 全国建议零售价 321,800 元、首付 0 元、分 60 期、月供 6,112 元、利息 44,891 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/X9_2026/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-x9-1602-ultra
+  model: X9 1602 Ultra
+  powertrain: 增程
+  price: 329800
+  list_price: 329800
+  cltc_kwh_100km: 16.5
+  range_km: 452
+  battery: 63.3kWh 磷酸铁锂5C超充
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5316
+    width: 1988
+    height: 1785
+  wheelbase_mm: 3160
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 63.3
+  platform: 800V
+  drive: 单电机后驱 210kW
+  charge: 10–80% ≥11.7min
+  accel_s: 8
+  top_speed_kmh: 180
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 2250TOPS
+  cockpit: 17.3英寸中控 + 10.25英寸仪表
+  finance_note: null
+  schemes:
+  - id: xpeng-x9-1602-ultra-s1
+    name: 5050灵活尾款
+    down: 164900
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 702
+    tail: 164900
+    interest: 8426
+    note: 官网金融计算器：1602 Ultra 全国建议零售价 329,800 元、首付 164,900 元、分 12 期、月供 702 元、利息 8,426 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-s2
+    name: 5050灵活尾款
+    down: 164900
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 723
+    tail: 164900
+    interest: 17347
+    note: 官网金融计算器：1602 Ultra 全国建议零售价 329,800 元、首付 164,900 元、分 24 期、月供 723 元、利息 17,347 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-s3
+    name: 3年0息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9161
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：1602 Ultra 全国建议零售价 329,800 元、首付 0 元、分 36 期、月供 9,161 元、利息 0 元、活动期 2025-08-13 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-s4
+    name: 5年期前3年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 36
+      m: 5497
+    - from: 37
+      to: 60
+      m: 6263
+    tail: 0
+    interest: 18403
+    note: 官网金融计算器：1602 Ultra 全国建议零售价 329,800 元、首付 0 元、分 60 期、月供 6,263 元、利息 18,403 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-s5
+    name: 5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5769
+    tail: 0
+    interest: 16325
+    note: 官网金融计算器：1602 Ultra 全国建议零售价 329,800 元、首付 0 元、分 60 期、月供 5,769 元、利息 16,325 元、活动期 2025-08-13 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-s6
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 28250
+    tail: 0
+    interest: 9201
+    note: 官网金融计算器：1602 Ultra 全国建议零售价 329,800 元、首付 0 元、分 12 期、月供 28,250 元、利息 9,201 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 14508
+    tail: 0
+    interest: 18403
+    note: 官网金融计算器：1602 Ultra 全国建议零售价 329,800 元、首付 0 元、分 24 期、月供 14,508 元、利息 18,403 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9928
+    tail: 0
+    interest: 27604
+    note: 官网金融计算器：1602 Ultra 全国建议零售价 329,800 元、首付 0 元、分 36 期、月供 9,928 元、利息 27,604 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 7638
+    tail: 0
+    interest: 36806
+    note: 官网金融计算器：1602 Ultra 全国建议零售价 329,800 元、首付 0 元、分 48 期、月供 7,638 元、利息 36,806 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-1602-ultra-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6263
+    tail: 0
+    interest: 46007
+    note: 官网金融计算器：1602 Ultra 全国建议零售价 329,800 元、首付 0 元、分 60 期、月供 6,263 元、利息 46,007 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/X9_2026/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-x9-665-max
+  model: X9 665 Max
+  powertrain: 纯电
+  price: 309800
+  list_price: 309800
+  cltc_kwh_100km: 16.2
+  range_km: 665
+  battery: 94.8kWh 磷酸铁锂5C超充
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5316
+    width: 1988
+    height: 1785
+  wheelbase_mm: 3160
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 94.8
+  platform: 800V
+  drive: 单电机前驱 235kW
+  charge: 10–80% ≥11.7min
+  accel_s: 7.7
+  top_speed_kmh: 200
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 750TOPS
+  cockpit: 17.3英寸中控 + 10.25英寸仪表
+  finance_note: null
+  schemes:
+  - id: xpeng-x9-665-max-s1
+    name: 5050灵活尾款
+    down: 154900
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 660
+    tail: 154900
+    interest: 7915
+    note: 官网金融计算器：665 Max 全国建议零售价 309,800 元、首付 154,900 元、分 12 期、月供 660 元、利息 7,915 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-665-max-s2
+    name: 5050灵活尾款
+    down: 154900
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 679
+    tail: 154900
+    interest: 16295
+    note: 官网金融计算器：665 Max 全国建议零售价 309,800 元、首付 154,900 元、分 24 期、月供 679 元、利息 16,295 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-665-max-s3
+    name: 3年0息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 8606
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：665 Max 全国建议零售价 309,800 元、首付 0 元、分 36 期、月供 8,606 元、利息 0 元、活动期 2025-08-13 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-665-max-s4
+    name: 5年期前3年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 36
+      m: 5163
+    - from: 37
+      to: 60
+      m: 5884
+    tail: 0
+    interest: 17287
+    note: 官网金融计算器：665 Max 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 5,884 元、利息 17,287 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-665-max-s5
+    name: 5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5419
+    tail: 0
+    interest: 15335
+    note: 官网金融计算器：665 Max 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 5,419 元、利息 15,335 元、活动期 2025-08-13 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-665-max-s6
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 26537
+    tail: 0
+    interest: 8643
+    note: 官网金融计算器：665 Max 全国建议零售价 309,800 元、首付 0 元、分 12 期、月供 26,537 元、利息 8,643 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-665-max-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 13629
+    tail: 0
+    interest: 17287
+    note: 官网金融计算器：665 Max 全国建议零售价 309,800 元、首付 0 元、分 24 期、月供 13,629 元、利息 17,287 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-665-max-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9326
+    tail: 0
+    interest: 25930
+    note: 官网金融计算器：665 Max 全国建议零售价 309,800 元、首付 0 元、分 36 期、月供 9,326 元、利息 25,930 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-665-max-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 7174
+    tail: 0
+    interest: 34574
+    note: 官网金融计算器：665 Max 全国建议零售价 309,800 元、首付 0 元、分 48 期、月供 7,174 元、利息 34,574 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-665-max-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5884
+    tail: 0
+    interest: 43217
+    note: 官网金融计算器：665 Max 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 5,884 元、利息 43,217 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/X9_2026/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-x9-650-ultra-se
+  model: X9 650 Ultra SE
+  powertrain: 纯电
+  price: 321800
+  list_price: 321800
+  cltc_kwh_100km: 16.3
+  range_km: 650
+  battery: 94.8kWh 磷酸铁锂5C超充
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5316
+    width: 1988
+    height: 1785
+  wheelbase_mm: 3160
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 94.8
+  platform: 800V
+  drive: 单电机前驱 235kW
+  charge: 10–80% ≥11.7min
+  accel_s: 7.7
+  top_speed_kmh: 200
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 1500TOPS
+  cockpit: 17.3英寸中控 + 10.25英寸仪表
+  finance_note: null
+  schemes:
+  - id: xpeng-x9-650-ultra-se-s1
+    name: 5050灵活尾款
+    down: 160900
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 685
+    tail: 160900
+    interest: 8222
+    note: 官网金融计算器：650 Ultra SE 全国建议零售价 321,800 元、首付 160,900 元、分 12 期、月供 685 元、利息 8,222 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-se-s2
+    name: 5050灵活尾款
+    down: 160900
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 705
+    tail: 160900
+    interest: 16927
+    note: 官网金融计算器：650 Ultra SE 全国建议零售价 321,800 元、首付 160,900 元、分 24 期、月供 705 元、利息 16,927 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-se-s3
+    name: 3年0息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 8939
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：650 Ultra SE 全国建议零售价 321,800 元、首付 0 元、分 36 期、月供 8,939 元、利息 0 元、活动期 2025-08-13 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-se-s4
+    name: 5年期前3年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 36
+      m: 5363
+    - from: 37
+      to: 60
+      m: 6112
+    tail: 0
+    interest: 17956
+    note: 官网金融计算器：650 Ultra SE 全国建议零售价 321,800 元、首付 0 元、分 60 期、月供 6,112 元、利息 17,956 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-se-s5
+    name: 5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5629
+    tail: 0
+    interest: 15929
+    note: 官网金融计算器：650 Ultra SE 全国建议零售价 321,800 元、首付 0 元、分 60 期、月供 5,629 元、利息 15,929 元、活动期 2025-08-13 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-se-s6
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 27565
+    tail: 0
+    interest: 8978
+    note: 官网金融计算器：650 Ultra SE 全国建议零售价 321,800 元、首付 0 元、分 12 期、月供 27,565 元、利息 8,978 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-se-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 14157
+    tail: 0
+    interest: 17956
+    note: 官网金融计算器：650 Ultra SE 全国建议零售价 321,800 元、首付 0 元、分 24 期、月供 14,157 元、利息 17,956 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-se-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9687
+    tail: 0
+    interest: 26935
+    note: 官网金融计算器：650 Ultra SE 全国建议零售价 321,800 元、首付 0 元、分 36 期、月供 9,687 元、利息 26,935 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-se-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 7452
+    tail: 0
+    interest: 35913
+    note: 官网金融计算器：650 Ultra SE 全国建议零售价 321,800 元、首付 0 元、分 48 期、月供 7,452 元、利息 35,913 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-se-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6112
+    tail: 0
+    interest: 44891
+    note: 官网金融计算器：650 Ultra SE 全国建议零售价 321,800 元、首付 0 元、分 60 期、月供 6,112 元、利息 44,891 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/X9_2026/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-x9-650-ultra
+  model: X9 650 Ultra
+  powertrain: 纯电
+  price: 329800
+  list_price: 329800
+  cltc_kwh_100km: 16.3
+  range_km: 650
+  battery: 94.8kWh 磷酸铁锂5C超充
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5316
+    width: 1988
+    height: 1785
+  wheelbase_mm: 3160
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 94.8
+  platform: 800V
+  drive: 单电机前驱 235kW
+  charge: 10–80% ≥11.7min
+  accel_s: 7.7
+  top_speed_kmh: 200
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 2250TOPS
+  cockpit: 17.3英寸中控 + 10.25英寸仪表
+  finance_note: null
+  schemes:
+  - id: xpeng-x9-650-ultra-s1
+    name: 5050灵活尾款
+    down: 164900
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 702
+    tail: 164900
+    interest: 8426
+    note: 官网金融计算器：650 Ultra 全国建议零售价 329,800 元、首付 164,900 元、分 12 期、月供 702 元、利息 8,426 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-s2
+    name: 5050灵活尾款
+    down: 164900
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 723
+    tail: 164900
+    interest: 17347
+    note: 官网金融计算器：650 Ultra 全国建议零售价 329,800 元、首付 164,900 元、分 24 期、月供 723 元、利息 17,347 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-s3
+    name: 3年0息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9161
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：650 Ultra 全国建议零售价 329,800 元、首付 0 元、分 36 期、月供 9,161 元、利息 0 元、活动期 2025-08-13 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-s4
+    name: 5年期前3年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 36
+      m: 5497
+    - from: 37
+      to: 60
+      m: 6263
+    tail: 0
+    interest: 18403
+    note: 官网金融计算器：650 Ultra 全国建议零售价 329,800 元、首付 0 元、分 60 期、月供 6,263 元、利息 18,403 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-s5
+    name: 5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5769
+    tail: 0
+    interest: 16325
+    note: 官网金融计算器：650 Ultra 全国建议零售价 329,800 元、首付 0 元、分 60 期、月供 5,769 元、利息 16,325 元、活动期 2025-08-13 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-s6
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 28250
+    tail: 0
+    interest: 9201
+    note: 官网金融计算器：650 Ultra 全国建议零售价 329,800 元、首付 0 元、分 12 期、月供 28,250 元、利息 9,201 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 14508
+    tail: 0
+    interest: 18403
+    note: 官网金融计算器：650 Ultra 全国建议零售价 329,800 元、首付 0 元、分 24 期、月供 14,508 元、利息 18,403 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9928
+    tail: 0
+    interest: 27604
+    note: 官网金融计算器：650 Ultra 全国建议零售价 329,800 元、首付 0 元、分 36 期、月供 9,928 元、利息 27,604 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 7638
+    tail: 0
+    interest: 36806
+    note: 官网金融计算器：650 Ultra 全国建议零售价 329,800 元、首付 0 元、分 48 期、月供 7,638 元、利息 36,806 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-650-ultra-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6263
+    tail: 0
+    interest: 46007
+    note: 官网金融计算器：650 Ultra 全国建议零售价 329,800 元、首付 0 元、分 60 期、月供 6,263 元、利息 46,007 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/X9_2026/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-x9-750-ultra
+  model: X9 750 Ultra
+  powertrain: 纯电
+  price: 349800
+  list_price: 349800
+  cltc_kwh_100km: 15.9
+  range_km: 750
+  battery: 110.0kWh 三元锂5C超充
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5316
+    width: 1988
+    height: 1785
+  wheelbase_mm: 3160
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 110
+  platform: 800V
+  drive: 单电机前驱 235kW
+  charge: 10–80% ≥11.7min
+  accel_s: 7.7
+  top_speed_kmh: 200
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 2250TOPS
+  cockpit: 17.3英寸中控 + 10.25英寸仪表
+  finance_note: null
+  schemes:
+  - id: xpeng-x9-750-ultra-s1
+    name: 5050灵活尾款
+    down: 174900
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 745
+    tail: 174900
+    interest: 8937
+    note: 官网金融计算器：750 Ultra 全国建议零售价 349,800 元、首付 174,900 元、分 12 期、月供 745 元、利息 8,937 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-750-ultra-s2
+    name: 5050灵活尾款
+    down: 174900
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 767
+    tail: 174900
+    interest: 18399
+    note: 官网金融计算器：750 Ultra 全国建议零售价 349,800 元、首付 174,900 元、分 24 期、月供 767 元、利息 18,399 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-750-ultra-s3
+    name: 3年0息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9717
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：750 Ultra 全国建议零售价 349,800 元、首付 0 元、分 36 期、月供 9,717 元、利息 0 元、活动期 2025-08-13 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-750-ultra-s4
+    name: 5年期前3年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 36
+      m: 5830
+    - from: 37
+      to: 60
+      m: 6643
+    tail: 0
+    interest: 19519
+    note: 官网金融计算器：750 Ultra 全国建议零售价 349,800 元、首付 0 元、分 60 期、月供 6,643 元、利息 19,519 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-750-ultra-s5
+    name: 5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6119
+    tail: 0
+    interest: 17315
+    note: 官网金融计算器：750 Ultra 全国建议零售价 349,800 元、首付 0 元、分 60 期、月供 6,119 元、利息 17,315 元、活动期 2025-08-13 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-750-ultra-s6
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 29963
+    tail: 0
+    interest: 9759
+    note: 官网金融计算器：750 Ultra 全国建议零售价 349,800 元、首付 0 元、分 12 期、月供 29,963 元、利息 9,759 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-750-ultra-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 15388
+    tail: 0
+    interest: 19519
+    note: 官网金融计算器：750 Ultra 全国建议零售价 349,800 元、首付 0 元、分 24 期、月供 15,388 元、利息 19,519 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-750-ultra-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 10530
+    tail: 0
+    interest: 29278
+    note: 官网金融计算器：750 Ultra 全国建议零售价 349,800 元、首付 0 元、分 36 期、月供 10,530 元、利息 29,278 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-750-ultra-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 8101
+    tail: 0
+    interest: 39038
+    note: 官网金融计算器：750 Ultra 全国建议零售价 349,800 元、首付 0 元、分 48 期、月供 8,101 元、利息 39,038 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-750-ultra-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6643
+    tail: 0
+    interest: 48797
+    note: 官网金融计算器：750 Ultra 全国建议零售价 349,800 元、首付 0 元、分 60 期、月供 6,643 元、利息 48,797 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/X9_2026/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-x9-710-4wd-ultra
+  model: X9 710四驱 Ultra
+  powertrain: 纯电
+  price: 369800
+  list_price: 369800
+  cltc_kwh_100km: 16.7
+  range_km: 710
+  battery: 110.0kWh 三元锂5C超充
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5316
+    width: 1988
+    height: 1785
+  wheelbase_mm: 3160
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 110
+  platform: 800V
+  drive: 双电机四驱（前235/后135kW）
+  charge: 10–80% ≥11.7min
+  accel_s: 5.7
+  top_speed_kmh: 200
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 2250TOPS
+  cockpit: 17.3英寸中控 + 10.25英寸仪表
+  finance_note: null
+  schemes:
+  - id: xpeng-x9-710-4wd-ultra-s1
+    name: 5050灵活尾款
+    down: 184900
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 787
+    tail: 184900
+    interest: 9448
+    note: 官网金融计算器：710四驱 Ultra 全国建议零售价 369,800 元、首付 184,900 元、分 12 期、月供 787 元、利息 9,448 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-710-4wd-ultra-s2
+    name: 5050灵活尾款
+    down: 184900
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 810
+    tail: 184900
+    interest: 19451
+    note: 官网金融计算器：710四驱 Ultra 全国建议零售价 369,800 元、首付 184,900 元、分 24 期、月供 810 元、利息 19,451 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-710-4wd-ultra-s3
+    name: 3年0息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 10272
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：710四驱 Ultra 全国建议零售价 369,800 元、首付 0 元、分 36 期、月供 10,272 元、利息 0 元、活动期 2025-08-13 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-710-4wd-ultra-s4
+    name: 5年期前3年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 36
+      m: 6163
+    - from: 37
+      to: 60
+      m: 7023
+    tail: 0
+    interest: 20635
+    note: 官网金融计算器：710四驱 Ultra 全国建议零售价 369,800 元、首付 0 元、分 60 期、月供 7,023 元、利息 20,635 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-710-4wd-ultra-s5
+    name: 5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6468
+    tail: 0
+    interest: 18305
+    note: 官网金融计算器：710四驱 Ultra 全国建议零售价 369,800 元、首付 0 元、分 60 期、月供 6,468 元、利息 18,305 元、活动期 2025-08-13 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-710-4wd-ultra-s6
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 31676
+    tail: 0
+    interest: 10317
+    note: 官网金融计算器：710四驱 Ultra 全国建议零售价 369,800 元、首付 0 元、分 12 期、月供 31,676 元、利息 10,317 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-710-4wd-ultra-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 16268
+    tail: 0
+    interest: 20635
+    note: 官网金融计算器：710四驱 Ultra 全国建议零售价 369,800 元、首付 0 元、分 24 期、月供 16,268 元、利息 20,635 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-710-4wd-ultra-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 11132
+    tail: 0
+    interest: 30952
+    note: 官网金融计算器：710四驱 Ultra 全国建议零售价 369,800 元、首付 0 元、分 36 期、月供 11,132 元、利息 30,952 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-710-4wd-ultra-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 8564
+    tail: 0
+    interest: 41270
+    note: 官网金融计算器：710四驱 Ultra 全国建议零售价 369,800 元、首付 0 元、分 48 期、月供 8,564 元、利息 41,270 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-x9-710-4wd-ultra-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 7023
+    tail: 0
+    interest: 51587
+    note: 官网金融计算器：710四驱 Ultra 全国建议零售价 369,800 元、首付 0 元、分 60 期、月供 7,023 元、利息 51,587 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/X9_2026/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）

@@ -12,10 +12,10 @@
 
 - `brands[]`：仅 `status: active` 的品牌，数组顺序即页面厂商顺序。字段：`id`、`name`、`domains`、`link_label`、`official_url`、`expected_configs`、`expected_configs_basis`（`exact` / `approx`）、`audited_at`、`note`。
 - `catalog[brandId][seriesId]`：一个车系一个对象（车系共享字段 + `models[]`）：
-  - 车系级：`id`、`name`、`order`、`spec_url`、`finance_url`、`spec_verify_status`、`spec_collected_at`、`res_default`（5 年残值率 %）、`sales`（车系月零售销量，可为 null）、`policy_period`、`policy_deadline`、`down_rule`、`terms`、`benefits`、`exclusive`、`banks`、`subsidy`、`charger_benefit`、`charger_source`；
+  - 车系级：`id`、`name`、`order`、`spec_url`、`finance_url`、`spec_verify_status`、`spec_collected_at`、`res_default`（5 年残值率 %）、`sales`（车系月零售销量，可为 null）、`policy_period`、`policy_deadline`、`down_rule`、`terms`、`benefits`、`exclusive`、`banks`、`subsidy`、`charger_benefit`、`charger_source`、`repair_economy`（C-IASI 耐撞性与维修经济性评级 G+/G/A/M/P，可为 null）、`repair_economy_basis`、`repair_economy_source`；
   - `models[]` 配置级：`id`（全库唯一）、`model`、`powertrain`（`纯电` / `增程` / `插混`）、`price`（权益后裸车价，元）、`list_price`（官方指导价，元）、`cltc_kwh_100km`（CLTC 电耗，kWh/100km，可为 null）、`range_km`、`battery`、`level`、`body`、`seats`、`size_mm{length,width,height}`、`wheelbase_mm`、`curb_kg`（整数或 `{min,max}`）、`trunk`、`launch`、`battery_kwh`、`platform`、`drive`、`charge`、`accel_s`、`top_speed_kmh`、`warranty`、`adas`、`cockpit`、`cltc_source`、`cltc_note`、`extra_specs`、`finance_note`（无官方金融方案时的说明）、`schemes[]`；某配置与车系级同名字段不同时，配置级字段覆盖车系级。
   - `schemes[]` 金融方案：`id`、`name`、`down`（首付元）、`term`（期数）、`phases[{from,to,m}]`（连续覆盖第 1..term 期，`m` 为该段月供元）、`tail`（尾款元）、`interest`（官方总利息元，可为 null 表示未公布）、`note`、`source`（官方来源 URL）、`collected_at`、`valid_until`、`verify_status`（`official` 官方 / `media` 媒体转述；`schemes` 可为空数组，此时用 `finance_note` 说明，页面可通过本机手动方案对比）。
-  - 缺失值统一为 `null`（页面显示「未核实」）；价格与金融数字以数据快照日为准，实际以品牌官网为准。
+  - 缺失值统一为 `null`（页面显示「未核实」）；价格与金融数字以数据更新日期为准，实际以品牌官网为准。
 - `policies[]`：与购车相关的国标与政策（`order`、`title`、`code`、`status`、`when`、`what`、`impact`、`sources[]`）。
 
 ## 页面计算口径（复核数字时使用）
@@ -30,7 +30,7 @@
 
 ## 导出结果与复核链接
 
-- 页面「导出 TXT」「导出 JSON」导出的是**核心结果**（不含 48 项全表）：数据元信息（`snapshot_date` / `valid_until` / `schema_version` / API 与 llms.txt 地址 / `reproduce_url`）、本机设定（视图、预算、余量、保险方式、残值率、固定开销输入、续航达成率 / 轮胎 / 保养均摊）、每款已选车型的当前方案（官方 / 媒体 / 手动）、核心结果（提车一次性、5 年总支出、5 年净成本、5 年月均现金支出、5 年全成本月均、月均固定开销、月均能源费、残值率与残值、月供峰值）以及来源链接（官方参数页、官方金融页、方案来源）。
+- 页面图表工具栏的「导出数据」（「隐藏期望月供」旁）导出 JSON 文件，内容为**核心结果**（不含 49 项全表）：数据元信息（`snapshot_date` / `valid_until` / `schema_version` / API 与 llms.txt 地址 / `reproduce_url`）、本机设定（视图、预算、余量、保险方式、残值率、固定开销输入、续航达成率 / 轮胎 / 保养均摊）、每款已选车型的当前方案（官方 / 媒体 / 手动）、核心结果（提车一次性、5 年总支出、5 年净成本、5 年月均现金支出、5 年全成本月均、月均固定开销、月均能源费、残值率与残值、月供峰值）以及来源链接（官方参数页、官方金融页、方案来源）。
 - `data.reproduce_url`（导出）是复合深链：`https://taohongmaxwell.github.io/vibecoding/car-finance/?s=<base64url(UTF-8 JSON)>`。打开即按同一组状态重新计算并渲染页面，供 AI 或人工在原页面复核。
 - `?s=` 解码后的 JSON：`{ v: 1, selected: [modelId...], schemes: {modelId: schemeId}, battery: {modelId: modeId}, manualByModel: {modelId: [scheme...]}, cfg: {固定开销与地区等输入}, view: { view, scale, insMode, monthlyBudget, totalBudget, showExpect, resRate } }`。手动方案 `id` 以 `manual:` 开头、`verify_status: "manual"`，属于本机输入而非官方数据；页面也会把状态保存在用户本机 localStorage（键 `cfc-selection`、`cfc-manualSchemes`、`cfc-view` 及既有 `cfc-*`）。
 
@@ -47,7 +47,7 @@
 1. 只使用 index.json 中的字段与上述口径计算/解释，缺失值（null）如实说明，不要编造或推算官方未公布的数据。
 2. 如果用户提供复核链接（?s=... 的页面地址），先打开它并用页面显示的当前方案与核心结果核对，再回答；若与导出文本不一致，以页面复核链接为准。
 3. 用户补充的手动方案（verify_status=manual）要标注「手动填写，非官方数据」，与官方方案分开表述。
-4. 给结论时同时给出车型、方案名、首付/期数/月供分段/尾款/总利息，以及 5 年总支出、5 年净成本、月均等关键数字，并附上官方参数页 / 金融页 / 方案来源链接与数据快照日。
+4. 给结论时同时给出车型、方案名、首付/期数/月供分段/尾款/总利息，以及 5 年总支出、5 年净成本、月均等关键数字，并附上官方参数页 / 金融页 / 方案来源链接与数据更新日期。
 
 用户需求：{在此填写预算、用车地区、月里程、期望车型或问题}
 ```
@@ -55,7 +55,7 @@
 ### 只能接收粘贴文本的 AI 应用版（DeepSeek / 豆包等）
 
 ```text
-下面是我从「新能源车成本预算」页面导出的测算结果（包含数据快照、本机设定、每款车当前金融方案、核心结果和复核链接）。请基于这些内容回答我的问题：
+下面是我从「新能源车成本预算」页面导出的测算结果（包含数据更新日期、本机设定、每款车当前金融方案、核心结果和复核链接）。请基于这些内容回答我的问题：
 1. 只使用我给的数据，区分「官方数据 / 公式估算 / 本机手动方案（非官方）」；缺失或未公布的信息直接说明，不要猜测。
 2. 需要复核时，请引用其中的「复核本页」链接、数据 API 链接和官方来源链接，方便我打开原页面核对。
 3. 比较车型时列出关键差异（首付、月供、总利息、5 年总支出、5 年净成本、月均成本、残值）并给出适合我的建议与理由。
@@ -67,5 +67,5 @@
 
 ## 免责声明
 
-- 本站与各汽车品牌无隶属关系，商标归各自权利人所有；数据为公开页面官方数据的快照，存在时效性，实际价格、权益与金融方案以品牌官网、APP 及金融机构审核为准。
+- 本站与各汽车品牌无隶属关系，商标归各自权利人所有；数据来自公开页面官方信息，存在时效性，实际价格、权益与金融方案以品牌官网、APP 及金融机构审核为准。
 - 页面中的估算（保险、能源费、轮胎、保养、残值、预算承受等）基于上述公式与读者本机假设，不构成购车或贷款建议；国标与政策信息不构成法律意见。

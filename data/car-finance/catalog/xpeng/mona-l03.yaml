@@ -1,105 +1,33 @@
 id: mona-l03
-name: MONA L03
-order: 1
+name: L03
+order: 2
 spec_url: https://www.xiaopeng.com/L03/configuration.html
-finance_url: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+finance_url: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
 spec_verify_status: official
-spec_collected_at: '2026-12-24'
+spec_collected_at: '2026-12-26'
 res_default: 35
 sales: 15693
-policy_period: 2026-12-01 至 2026-12-31
-policy_deadline: 2026-12-31（以定金支付时间为准）
-down_rule: 0 首付起
-terms: 2年0息 / 3-5年低息（36/60期）
+policy_period: 2025-05-20 至 2027-04-02
+policy_deadline: 2026-12-31（官网金融页：以定金支付时间为准）
+down_rule: 0 首付起（融资额 5 万元起），首付比例以计算器当期为准
+terms: 2年0息 / 3年期前2年免息 / 3-5年低息（36/48/60期）/ 融易购Plus年付尾款 / 限时优惠费率 年费率2.79%
 benefits: 2年0息、3年期前2年免息、3-5年低息、融易购Plus 方案与 30,000 商城积分二选一
-exclusive: 金融方案与 30,000 商城积分二选一
+exclusive: 「2年0息」「3年期前2年免息」「3-5年低息」「融易购Plus」方案与 30,000 商城积分二选一（官网金融页原文）
 banks: 小鹏融资租赁/中国银行/平安银行/建设银行/中信银行/民生银行/招商银行/交通银行/浦发银行/兴业银行/工商银行/农业银行/广发银行/上海银行
-subsidy: 低息方案指定银行可享国家贴息（财金〔2026〕1号）
+subsidy: 低息方案（客户实际承担利率＞0%）指定银行可享国家贴息（财金〔2026〕1号）：平安银行、中信银行、民生银行、交通银行、上海银行、浦发银行；0 息方案所有机构均不适用国家贴息
 charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
 charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
 models:
-- id: xpeng-l03-625-max
-  model: MONA L03 625 Max
+- id: xpeng-l03-550-plus
+  model: L03 550 Plus
   powertrain: 纯电
-  price: 144800
-  list_price: 144800
-  cltc_kwh_100km: 12.4
-  range_km: 625
-  battery: 69kWh 磷酸铁锂（3C 超充）· 中创新航
-  level: 紧凑型SUV
-  body: 5门5座SUV
-  seats: 5
-  size_mm:
-    length: 4650
-    width: 1920
-    height: 1600
-  wheelbase_mm: 2850
-  curb_kg: 1920
-  trunk: 539-1640L + 前备厢102L
-  launch: '2026-07-16'
-  battery_kwh: 69
-  platform: null
-  drive: 后置后驱 183kW/280N·m
-  charge: 10–80% ≥19.1min（3C）
-  accel_s: 6.6
-  top_speed_kmh: 180
-  warranty: 整车5年/12万公里 · 三电8年/16万公里
-  adas: 小鹏图灵AI智驾 · 图灵芯片 750TOPS
-  cockpit: MT8676 · 15.6英寸中控
-  schemes:
-  - id: l03max-2y
-    name: 2年0息
-    down: 0
-    term: 24
-    phases:
-    - from: 1
-      to: 24
-      m: 6033
-    tail: 0
-    interest: 0
-    note: 官网金融计算器：L03 625 Max 全国建议零售价 144,800、0 首付、24 期、月供 6,033、利息 0
-    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
-    verify_status: official
-  - id: l03max-36
-    name: 3-5年低息36期
-    down: 0
-    term: 36
-    phases:
-    - from: 1
-      to: 36
-      m: 4134
-    tail: 0
-    interest: 4040
-    note: 官网金融计算器：0 首付、36 期、月供 4,134、利息 4,040、年化费率 0.93%
-    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
-    verify_status: official
-  - id: l03max-60
-    name: 3-5年低息60期
-    down: 0
-    term: 60
-    phases:
-    - from: 1
-      to: 60
-      m: 2615
-    tail: 0
-    interest: 12091
-    note: 官网金融计算器：0 首付、60 期、月供 2,615、利息 12,091、年化费率 1.67%
-    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
-    verify_status: official
-- id: xpeng-l03-625-ultra-se
-  model: MONA L03 625 Ultra SE
-  powertrain: 纯电
-  price: 156800
-  list_price: 156800
-  cltc_kwh_100km: 12.4
-  range_km: 625
-  battery: 69kWh 磷酸铁锂（3C 超充）· 中创新航
+  price: 123800
+  list_price: 123800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 550
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
   level: 紧凑型SUV
   body: 5门5座SUV
   seats: 5
@@ -109,19 +37,1149 @@ models:
     height: 1600
   wheelbase_mm: 2850
   curb_kg: null
-  trunk: 539-1640L + 前备厢102L
+  trunk: '539'
+  launch: null
+  battery_kwh: 56
+  platform: null
+  drive: 后置后驱 183kW
+  charge: 10–80% ≥19.1min · 30–80% ≥15.8min
+  accel_s: 7.5
+  top_speed_kmh: null
+  warranty: 整车5年/12万公里 · 三电8年/16万公里
+  adas: 基础辅助驾驶（本配置无图灵芯片）
+  cockpit: MT8676 · 15.6英寸中控 + W-HUD
+  schemes:
+  - id: xpeng-l03-550-plus-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 5158
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：550 Plus 全国建议零售价 123,800 元、首付 0 元、分 24 期、月供 5,158 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-550-plus-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 3439
+    - from: 25
+      to: 36
+      m: 3727
+    tail: 0
+    interest: 3454
+    note: 官网金融计算器：550 Plus 全国建议零售价 123,800 元、首付 0 元、分 36 期、月供 3,727 元、利息 3,454 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-550-plus-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 3535
+    tail: 0
+    interest: 3454
+    note: 官网金融计算器：550 Plus 全国建议零售价 123,800 元、首付 0 元、分 36 期、月供 3,535 元、利息 3,454 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-550-plus-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 2724
+    tail: 0
+    interest: 6933
+    note: 官网金融计算器：550 Plus 全国建议零售价 123,800 元、首付 0 元、分 48 期、月供 2,724 元、利息 6,933 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-550-plus-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2236
+    tail: 0
+    interest: 10337
+    note: 官网金融计算器：550 Plus 全国建议零售价 123,800 元、首付 0 元、分 60 期、月供 2,236 元、利息 10,337 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-550-plus-s6
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 24760
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 24760
+    - from: 25
+      to: 35
+      m: 288
+    - from: 36
+      to: 36
+      m: 25048
+    - from: 37
+      to: 47
+      m: 288
+    - from: 48
+      to: 48
+      m: 25048
+    - from: 49
+      to: 59
+      m: 288
+    - from: 60
+      to: 60
+      m: 25048
+    tail: 0
+    interest: 10362
+    note: 官网金融计算器：550 Plus 全国建议零售价 123,800 元、首付 0 元、分 60 期、月供 25,048 元、利息 10,362 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  - id: xpeng-l03-550-plus-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 10605
+    tail: 0
+    interest: 3454
+    note: 官网金融计算器：550 Plus 全国建议零售价 123,800 元、首付 0 元、分 12 期、月供 10,605 元、利息 3,454 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-550-plus-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 5446
+    tail: 0
+    interest: 6908
+    note: 官网金融计算器：550 Plus 全国建议零售价 123,800 元、首付 0 元、分 24 期、月供 5,446 元、利息 6,908 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-550-plus-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 3727
+    tail: 0
+    interest: 10362
+    note: 官网金融计算器：550 Plus 全国建议零售价 123,800 元、首付 0 元、分 36 期、月供 3,727 元、利息 10,362 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-550-plus-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 2867
+    tail: 0
+    interest: 13816
+    note: 官网金融计算器：550 Plus 全国建议零售价 123,800 元、首付 0 元、分 48 期、月供 2,867 元、利息 13,816 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-550-plus-s11
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2351
+    tail: 0
+    interest: 17270
+    note: 官网金融计算器：550 Plus 全国建议零售价 123,800 元、首付 0 元、分 60 期、月供 2,351 元、利息 17,270 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+- id: xpeng-l03-650-plus
+  model: L03 650 Plus
+  powertrain: 纯电
+  price: 133800
+  list_price: 133800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 650
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
+  level: 紧凑型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4650
+    width: 1920
+    height: 1600
+  wheelbase_mm: 2850
+  curb_kg: null
+  trunk: '539'
+  launch: null
+  battery_kwh: 69
+  platform: null
+  drive: 后置后驱 183kW
+  charge: 10–80% ≥19.1min · 30–80% ≥15.8min
+  accel_s: 6.6
+  top_speed_kmh: null
+  warranty: 整车5年/12万公里 · 三电8年/16万公里
+  adas: 基础辅助驾驶（本配置无图灵芯片）
+  cockpit: MT8676 · 15.6英寸中控 + W-HUD
+  schemes:
+  - id: xpeng-l03-650-plus-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 5575
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：650 Plus 全国建议零售价 133,800 元、首付 0 元、分 24 期、月供 5,575 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-650-plus-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 3717
+    - from: 25
+      to: 36
+      m: 4028
+    tail: 0
+    interest: 3733
+    note: 官网金融计算器：650 Plus 全国建议零售价 133,800 元、首付 0 元、分 36 期、月供 4,028 元、利息 3,733 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-650-plus-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 3820
+    tail: 0
+    interest: 3733
+    note: 官网金融计算器：650 Plus 全国建议零售价 133,800 元、首付 0 元、分 36 期、月供 3,820 元、利息 3,733 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-650-plus-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 2944
+    tail: 0
+    interest: 7493
+    note: 官网金融计算器：650 Plus 全国建议零售价 133,800 元、首付 0 元、分 48 期、月供 2,944 元、利息 7,493 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-650-plus-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2416
+    tail: 0
+    interest: 11172
+    note: 官网金融计算器：650 Plus 全国建议零售价 133,800 元、首付 0 元、分 60 期、月供 2,416 元、利息 11,172 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-650-plus-s6
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 26760
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 26760
+    - from: 25
+      to: 35
+      m: 311
+    - from: 36
+      to: 36
+      m: 27071
+    - from: 37
+      to: 47
+      m: 311
+    - from: 48
+      to: 48
+      m: 27071
+    - from: 49
+      to: 59
+      m: 311
+    - from: 60
+      to: 60
+      m: 27071
+    tail: 0
+    interest: 11199
+    note: 官网金融计算器：650 Plus 全国建议零售价 133,800 元、首付 0 元、分 60 期、月供 27,071 元、利息 11,199 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  - id: xpeng-l03-650-plus-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 11461
+    tail: 0
+    interest: 3733
+    note: 官网金融计算器：650 Plus 全国建议零售价 133,800 元、首付 0 元、分 12 期、月供 11,461 元、利息 3,733 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-650-plus-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 5886
+    tail: 0
+    interest: 7466
+    note: 官网金融计算器：650 Plus 全国建议零售价 133,800 元、首付 0 元、分 24 期、月供 5,886 元、利息 7,466 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-650-plus-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4028
+    tail: 0
+    interest: 11199
+    note: 官网金融计算器：650 Plus 全国建议零售价 133,800 元、首付 0 元、分 36 期、月供 4,028 元、利息 11,199 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-650-plus-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3099
+    tail: 0
+    interest: 14932
+    note: 官网金融计算器：650 Plus 全国建议零售价 133,800 元、首付 0 元、分 48 期、月供 3,099 元、利息 14,932 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-650-plus-s11
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2541
+    tail: 0
+    interest: 18665
+    note: 官网金融计算器：650 Plus 全国建议零售价 133,800 元、首付 0 元、分 60 期、月供 2,541 元、利息 18,665 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+- id: xpeng-l03-525-max
+  model: L03 525 Max
+  powertrain: 纯电
+  price: 134800
+  list_price: 134800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 525
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
+  level: 紧凑型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4650
+    width: 1920
+    height: 1600
+  wheelbase_mm: 2850
+  curb_kg: null
+  trunk: '539'
+  launch: null
+  battery_kwh: 56
+  platform: null
+  drive: 后置后驱 183kW
+  charge: 10–80% ≥19.1min · 30–80% ≥15.8min
+  accel_s: 7.5
+  top_speed_kmh: null
+  warranty: 整车5年/12万公里 · 三电8年/16万公里
+  adas: 小鹏图灵AI智驾 · 图灵芯片 1颗
+  cockpit: MT8676 · 15.6英寸中控 + W-HUD
+  schemes:
+  - id: xpeng-l03-525-max-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 5617
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：525 Max 全国建议零售价 134,800 元、首付 0 元、分 24 期、月供 5,617 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-max-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 3744
+    - from: 25
+      to: 36
+      m: 4058
+    tail: 0
+    interest: 3761
+    note: 官网金融计算器：525 Max 全国建议零售价 134,800 元、首付 0 元、分 36 期、月供 4,058 元、利息 3,761 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-max-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 3849
+    tail: 0
+    interest: 3761
+    note: 官网金融计算器：525 Max 全国建议零售价 134,800 元、首付 0 元、分 36 期、月供 3,849 元、利息 3,761 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-max-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 2966
+    tail: 0
+    interest: 7549
+    note: 官网金融计算器：525 Max 全国建议零售价 134,800 元、首付 0 元、分 48 期、月供 2,966 元、利息 7,549 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-max-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2434
+    tail: 0
+    interest: 11256
+    note: 官网金融计算器：525 Max 全国建议零售价 134,800 元、首付 0 元、分 60 期、月供 2,434 元、利息 11,256 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-max-s6
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 26960
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 26960
+    - from: 25
+      to: 35
+      m: 313
+    - from: 36
+      to: 36
+      m: 27273
+    - from: 37
+      to: 47
+      m: 313
+    - from: 48
+      to: 48
+      m: 27273
+    - from: 49
+      to: 59
+      m: 313
+    - from: 60
+      to: 60
+      m: 27273
+    tail: 0
+    interest: 11283
+    note: 官网金融计算器：525 Max 全国建议零售价 134,800 元、首付 0 元、分 60 期、月供 27,273 元、利息 11,283 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  - id: xpeng-l03-525-max-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 11547
+    tail: 0
+    interest: 3761
+    note: 官网金融计算器：525 Max 全国建议零售价 134,800 元、首付 0 元、分 12 期、月供 11,547 元、利息 3,761 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-max-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 5930
+    tail: 0
+    interest: 7522
+    note: 官网金融计算器：525 Max 全国建议零售价 134,800 元、首付 0 元、分 24 期、月供 5,930 元、利息 7,522 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-max-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4058
+    tail: 0
+    interest: 11283
+    note: 官网金融计算器：525 Max 全国建议零售价 134,800 元、首付 0 元、分 36 期、月供 4,058 元、利息 11,283 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-max-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3122
+    tail: 0
+    interest: 15044
+    note: 官网金融计算器：525 Max 全国建议零售价 134,800 元、首付 0 元、分 48 期、月供 3,122 元、利息 15,044 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-max-s11
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2560
+    tail: 0
+    interest: 18805
+    note: 官网金融计算器：525 Max 全国建议零售价 134,800 元、首付 0 元、分 60 期、月供 2,560 元、利息 18,805 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+- id: xpeng-l03-625-max
+  model: L03 625 Max
+  powertrain: 纯电
+  price: 144800
+  list_price: 144800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 625
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
+  level: 紧凑型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4650
+    width: 1920
+    height: 1600
+  wheelbase_mm: 2850
+  curb_kg: 1920
+  trunk: '539'
   launch: '2026-07-16'
   battery_kwh: 69
   platform: null
-  drive: 后置后驱 183kW/280N·m
-  charge: 10–80% ≥19.1min（3C）
+  drive: 后置后驱 183kW
+  charge: 10–80% ≥19.1min · 30–80% ≥15.8min
   accel_s: 6.6
-  top_speed_kmh: 180
+  top_speed_kmh: null
   warranty: 整车5年/12万公里 · 三电8年/16万公里
-  adas: 小鹏图灵AI智驾 · 图灵芯片 1500TOPS
-  cockpit: MT8676 · 15.6英寸中控
+  adas: 小鹏图灵AI智驾 · 图灵芯片 1颗
+  cockpit: MT8676 · 15.6英寸中控 + W-HUD
   schemes:
-  - id: l03ultra-2y
+  - id: xpeng-l03-625-max-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6033
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：625 Max 全国建议零售价 144,800 元、首付 0 元、分 24 期、月供 6,033 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-625-max-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 4022
+    - from: 25
+      to: 36
+      m: 4359
+    tail: 0
+    interest: 4040
+    note: 官网金融计算器：625 Max 全国建议零售价 144,800 元、首付 0 元、分 36 期、月供 4,359 元、利息 4,040 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-625-max-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4134
+    tail: 0
+    interest: 4040
+    note: 官网金融计算器：625 Max 全国建议零售价 144,800 元、首付 0 元、分 36 期、月供 4,134 元、利息 4,040 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-625-max-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3186
+    tail: 0
+    interest: 8109
+    note: 官网金融计算器：625 Max 全国建议零售价 144,800 元、首付 0 元、分 48 期、月供 3,186 元、利息 8,109 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-625-max-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2615
+    tail: 0
+    interest: 12091
+    note: 官网金融计算器：625 Max 全国建议零售价 144,800 元、首付 0 元、分 60 期、月供 2,615 元、利息 12,091 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-625-max-s6
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 28960
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 28960
+    - from: 25
+      to: 35
+      m: 337
+    - from: 36
+      to: 36
+      m: 29297
+    - from: 37
+      to: 47
+      m: 337
+    - from: 48
+      to: 48
+      m: 29297
+    - from: 49
+      to: 59
+      m: 337
+    - from: 60
+      to: 60
+      m: 29297
+    tail: 0
+    interest: 12120
+    note: 官网金融计算器：625 Max 全国建议零售价 144,800 元、首付 0 元、分 60 期、月供 29,297 元、利息 12,120 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  - id: xpeng-l03-625-max-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 12403
+    tail: 0
+    interest: 4040
+    note: 官网金融计算器：625 Max 全国建议零售价 144,800 元、首付 0 元、分 12 期、月供 12,403 元、利息 4,040 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-625-max-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6370
+    tail: 0
+    interest: 8080
+    note: 官网金融计算器：625 Max 全国建议零售价 144,800 元、首付 0 元、分 24 期、月供 6,370 元、利息 8,080 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-625-max-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4359
+    tail: 0
+    interest: 12120
+    note: 官网金融计算器：625 Max 全国建议零售价 144,800 元、首付 0 元、分 36 期、月供 4,359 元、利息 12,120 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-625-max-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3353
+    tail: 0
+    interest: 16160
+    note: 官网金融计算器：625 Max 全国建议零售价 144,800 元、首付 0 元、分 48 期、月供 3,353 元、利息 16,160 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-625-max-s11
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2750
+    tail: 0
+    interest: 20200
+    note: 官网金融计算器：625 Max 全国建议零售价 144,800 元、首付 0 元、分 60 期、月供 2,750 元、利息 20,200 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+- id: xpeng-l03-525-ultra-se
+  model: L03 525 Ultra SE
+  powertrain: 纯电
+  price: 146800
+  list_price: 146800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 525
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
+  level: 紧凑型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4650
+    width: 1920
+    height: 1600
+  wheelbase_mm: 2850
+  curb_kg: null
+  trunk: '539'
+  launch: null
+  battery_kwh: 56
+  platform: null
+  drive: 后置后驱 183kW
+  charge: 10–80% ≥19.1min · 30–80% ≥15.8min
+  accel_s: 7.5
+  top_speed_kmh: null
+  warranty: 整车5年/12万公里 · 三电8年/16万公里
+  adas: 小鹏图灵AI智驾 · 图灵芯片 2颗
+  cockpit: MT8676 · 15.6英寸中控 + W-HUD
+  schemes:
+  - id: xpeng-l03-525-ultra-se-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6117
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：525 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 24 期、月供 6,117 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-ultra-se-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 4078
+    - from: 25
+      to: 36
+      m: 4419
+    tail: 0
+    interest: 4096
+    note: 官网金融计算器：525 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 36 期、月供 4,419 元、利息 4,096 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-ultra-se-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4192
+    tail: 0
+    interest: 4096
+    note: 官网金融计算器：525 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 36 期、月供 4,192 元、利息 4,096 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-ultra-se-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3230
+    tail: 0
+    interest: 8221
+    note: 官网金融计算器：525 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 48 期、月供 3,230 元、利息 8,221 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-ultra-se-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2651
+    tail: 0
+    interest: 12258
+    note: 官网金融计算器：525 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 60 期、月供 2,651 元、利息 12,258 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-ultra-se-s6
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 29360
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 29360
+    - from: 25
+      to: 35
+      m: 341
+    - from: 36
+      to: 36
+      m: 29701
+    - from: 37
+      to: 47
+      m: 341
+    - from: 48
+      to: 48
+      m: 29701
+    - from: 49
+      to: 59
+      m: 341
+    - from: 60
+      to: 60
+      m: 29701
+    tail: 0
+    interest: 12287
+    note: 官网金融计算器：525 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 60 期、月供 29,701 元、利息 12,287 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  - id: xpeng-l03-525-ultra-se-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 12575
+    tail: 0
+    interest: 4096
+    note: 官网金融计算器：525 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 12 期、月供 12,575 元、利息 4,096 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-ultra-se-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6458
+    tail: 0
+    interest: 8191
+    note: 官网金融计算器：525 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 24 期、月供 6,458 元、利息 8,191 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-ultra-se-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4419
+    tail: 0
+    interest: 12287
+    note: 官网金融计算器：525 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 36 期、月供 4,419 元、利息 12,287 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-ultra-se-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3400
+    tail: 0
+    interest: 16383
+    note: 官网金融计算器：525 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 48 期、月供 3,400 元、利息 16,383 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-525-ultra-se-s11
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2788
+    tail: 0
+    interest: 20479
+    note: 官网金融计算器：525 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 60 期、月供 2,788 元、利息 20,479 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+- id: xpeng-l03-625-ultra-se
+  model: L03 625 Ultra SE
+  powertrain: 纯电
+  price: 156800
+  list_price: 156800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 625
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
+  level: 紧凑型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4650
+    width: 1920
+    height: 1600
+  wheelbase_mm: 2850
+  curb_kg: null
+  trunk: '539'
+  launch: '2026-07-16'
+  battery_kwh: 69
+  platform: null
+  drive: 后置后驱 183kW
+  charge: 10–80% ≥19.1min · 30–80% ≥15.8min
+  accel_s: 6.6
+  top_speed_kmh: null
+  warranty: 整车5年/12万公里 · 三电8年/16万公里
+  adas: 小鹏图灵AI智驾 · 图灵芯片 2颗
+  cockpit: MT8676 · 15.6英寸中控 + W-HUD
+  schemes:
+  - id: xpeng-l03-625-ultra-se-s1
     name: 2年0息
     down: 0
     term: 24
@@ -131,13 +1189,31 @@ models:
       m: 6533
     tail: 0
     interest: 0
-    note: 官网金融计算器：L03 625 Ultra SE 全国建议零售价 156,800、0 首付、24 期、月供 6,533、利息 0
-    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
+    note: 官网金融计算器：625 Ultra SE 全国建议零售价 156,800 元、首付 0 元、分 24 期、月供 6,533 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
     verify_status: official
-  - id: l03ultra-36
-    name: 3-5年低息36期
+  - id: xpeng-l03-625-ultra-se-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 4356
+    - from: 25
+      to: 36
+      m: 4720
+    tail: 0
+    interest: 4375
+    note: 官网金融计算器：625 Ultra SE 全国建议零售价 156,800 元、首付 0 元、分 36 期、月供 4,720 元、利息 4,375 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-625-ultra-se-s3
+    name: 3-5年低息
     down: 0
     term: 36
     phases:
@@ -146,13 +1222,28 @@ models:
       m: 4477
     tail: 0
     interest: 4375
-    note: 官网金融计算器：0 首付、36 期、月供 4,477、利息 4,375、年化费率 0.93%
-    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
+    note: 官网金融计算器：625 Ultra SE 全国建议零售价 156,800 元、首付 0 元、分 36 期、月供 4,477 元、利息 4,375 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
     verify_status: official
-  - id: l03ultra-60
-    name: 3-5年低息60期
+  - id: xpeng-l03-625-ultra-se-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3450
+    tail: 0
+    interest: 8781
+    note: 官网金融计算器：625 Ultra SE 全国建议零售价 156,800 元、首付 0 元、分 48 期、月供 3,450 元、利息 8,781 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-625-ultra-se-s5
+    name: 3-5年低息
     down: 0
     term: 60
     phases:
@@ -161,8 +1252,803 @@ models:
       m: 2832
     tail: 0
     interest: 13093
-    note: 官网金融计算器：0 首付、60 期、月供 2,832、利息 13,093、年化费率 1.67%
-    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
+    note: 官网金融计算器：625 Ultra SE 全国建议零售价 156,800 元、首付 0 元、分 60 期、月供 2,832 元、利息 13,093 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-625-ultra-se-s6
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 31360
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 31360
+    - from: 25
+      to: 35
+      m: 365
+    - from: 36
+      to: 36
+      m: 31725
+    - from: 37
+      to: 47
+      m: 365
+    - from: 48
+      to: 48
+      m: 31725
+    - from: 49
+      to: 59
+      m: 365
+    - from: 60
+      to: 60
+      m: 31725
+    tail: 0
+    interest: 13124
+    note: 官网金融计算器：625 Ultra SE 全国建议零售价 156,800 元、首付 0 元、分 60 期、月供 31,725 元、利息 13,124 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  - id: xpeng-l03-625-ultra-se-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 13431
+    tail: 0
+    interest: 4375
+    note: 官网金融计算器：625 Ultra SE 全国建议零售价 156,800 元、首付 0 元、分 12 期、月供 13,431 元、利息 4,375 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-625-ultra-se-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6898
+    tail: 0
+    interest: 8749
+    note: 官网金融计算器：625 Ultra SE 全国建议零售价 156,800 元、首付 0 元、分 24 期、月供 6,898 元、利息 8,749 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-625-ultra-se-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4720
+    tail: 0
+    interest: 13124
+    note: 官网金融计算器：625 Ultra SE 全国建议零售价 156,800 元、首付 0 元、分 36 期、月供 4,720 元、利息 13,124 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-625-ultra-se-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3631
+    tail: 0
+    interest: 17499
+    note: 官网金融计算器：625 Ultra SE 全国建议零售价 156,800 元、首付 0 元、分 48 期、月供 3,631 元、利息 17,499 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-625-ultra-se-s11
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2978
+    tail: 0
+    interest: 21874
+    note: 官网金融计算器：625 Ultra SE 全国建议零售价 156,800 元、首付 0 元、分 60 期、月供 2,978 元、利息 21,874 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+- id: xpeng-l03-1380-plus
+  model: L03 1380 Plus
+  powertrain: 增程
+  price: 123800
+  list_price: 123800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 325
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
+  level: 紧凑型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4650
+    width: 1920
+    height: 1600
+  wheelbase_mm: 2850
+  curb_kg: null
+  trunk: '539'
+  launch: null
+  battery_kwh: 37.2
+  platform: null
+  drive: 后置后驱 183kW
+  charge: 10–80% ≥14.7min · 30–80% ≥10.1min
+  accel_s: 6.8
+  top_speed_kmh: null
+  warranty: 整车5年/12万公里 · 三电8年/16万公里
+  adas: 基础辅助驾驶（本配置无图灵芯片）
+  cockpit: MT8676 · 15.6英寸中控 + W-HUD
+  schemes:
+  - id: xpeng-l03-1380-plus-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 5158
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：1380 Plus 全国建议零售价 123,800 元、首付 0 元、分 24 期、月供 5,158 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1380-plus-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 3439
+    - from: 25
+      to: 36
+      m: 3727
+    tail: 0
+    interest: 3454
+    note: 官网金融计算器：1380 Plus 全国建议零售价 123,800 元、首付 0 元、分 36 期、月供 3,727 元、利息 3,454 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1380-plus-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 3535
+    tail: 0
+    interest: 3454
+    note: 官网金融计算器：1380 Plus 全国建议零售价 123,800 元、首付 0 元、分 36 期、月供 3,535 元、利息 3,454 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1380-plus-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 2724
+    tail: 0
+    interest: 6933
+    note: 官网金融计算器：1380 Plus 全国建议零售价 123,800 元、首付 0 元、分 48 期、月供 2,724 元、利息 6,933 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1380-plus-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2236
+    tail: 0
+    interest: 10337
+    note: 官网金融计算器：1380 Plus 全国建议零售价 123,800 元、首付 0 元、分 60 期、月供 2,236 元、利息 10,337 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1380-plus-s6
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 24760
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 24760
+    - from: 25
+      to: 35
+      m: 288
+    - from: 36
+      to: 36
+      m: 25048
+    - from: 37
+      to: 47
+      m: 288
+    - from: 48
+      to: 48
+      m: 25048
+    - from: 49
+      to: 59
+      m: 288
+    - from: 60
+      to: 60
+      m: 25048
+    tail: 0
+    interest: 10362
+    note: 官网金融计算器：1380 Plus 全国建议零售价 123,800 元、首付 0 元、分 60 期、月供 25,048 元、利息 10,362 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  - id: xpeng-l03-1380-plus-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 10605
+    tail: 0
+    interest: 3454
+    note: 官网金融计算器：1380 Plus 全国建议零售价 123,800 元、首付 0 元、分 12 期、月供 10,605 元、利息 3,454 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1380-plus-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 5446
+    tail: 0
+    interest: 6908
+    note: 官网金融计算器：1380 Plus 全国建议零售价 123,800 元、首付 0 元、分 24 期、月供 5,446 元、利息 6,908 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1380-plus-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 3727
+    tail: 0
+    interest: 10362
+    note: 官网金融计算器：1380 Plus 全国建议零售价 123,800 元、首付 0 元、分 36 期、月供 3,727 元、利息 10,362 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1380-plus-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 2867
+    tail: 0
+    interest: 13816
+    note: 官网金融计算器：1380 Plus 全国建议零售价 123,800 元、首付 0 元、分 48 期、月供 2,867 元、利息 13,816 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1380-plus-s11
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2351
+    tail: 0
+    interest: 17270
+    note: 官网金融计算器：1380 Plus 全国建议零售价 123,800 元、首付 0 元、分 60 期、月供 2,351 元、利息 17,270 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+- id: xpeng-l03-1330-max
+  model: L03 1330 Max
+  powertrain: 增程
+  price: 134800
+  list_price: 134800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 315
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
+  level: 紧凑型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4650
+    width: 1920
+    height: 1600
+  wheelbase_mm: 2850
+  curb_kg: null
+  trunk: '539'
+  launch: null
+  battery_kwh: 37.2
+  platform: null
+  drive: 后置后驱 183kW
+  charge: 10–80% ≥14.7min · 30–80% ≥10.1min
+  accel_s: 6.8
+  top_speed_kmh: null
+  warranty: 整车5年/12万公里 · 三电8年/16万公里
+  adas: 小鹏图灵AI智驾 · 图灵芯片 1颗
+  cockpit: MT8676 · 15.6英寸中控 + W-HUD
+  schemes:
+  - id: xpeng-l03-1330-max-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 5617
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：1330 Max 全国建议零售价 134,800 元、首付 0 元、分 24 期、月供 5,617 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-max-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 3744
+    - from: 25
+      to: 36
+      m: 4058
+    tail: 0
+    interest: 3761
+    note: 官网金融计算器：1330 Max 全国建议零售价 134,800 元、首付 0 元、分 36 期、月供 4,058 元、利息 3,761 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-max-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 3849
+    tail: 0
+    interest: 3761
+    note: 官网金融计算器：1330 Max 全国建议零售价 134,800 元、首付 0 元、分 36 期、月供 3,849 元、利息 3,761 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-max-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 2966
+    tail: 0
+    interest: 7549
+    note: 官网金融计算器：1330 Max 全国建议零售价 134,800 元、首付 0 元、分 48 期、月供 2,966 元、利息 7,549 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-max-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2434
+    tail: 0
+    interest: 11256
+    note: 官网金融计算器：1330 Max 全国建议零售价 134,800 元、首付 0 元、分 60 期、月供 2,434 元、利息 11,256 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-max-s6
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 26960
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 26960
+    - from: 25
+      to: 35
+      m: 313
+    - from: 36
+      to: 36
+      m: 27273
+    - from: 37
+      to: 47
+      m: 313
+    - from: 48
+      to: 48
+      m: 27273
+    - from: 49
+      to: 59
+      m: 313
+    - from: 60
+      to: 60
+      m: 27273
+    tail: 0
+    interest: 11283
+    note: 官网金融计算器：1330 Max 全国建议零售价 134,800 元、首付 0 元、分 60 期、月供 27,273 元、利息 11,283 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  - id: xpeng-l03-1330-max-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 11547
+    tail: 0
+    interest: 3761
+    note: 官网金融计算器：1330 Max 全国建议零售价 134,800 元、首付 0 元、分 12 期、月供 11,547 元、利息 3,761 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-max-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 5930
+    tail: 0
+    interest: 7522
+    note: 官网金融计算器：1330 Max 全国建议零售价 134,800 元、首付 0 元、分 24 期、月供 5,930 元、利息 7,522 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-max-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4058
+    tail: 0
+    interest: 11283
+    note: 官网金融计算器：1330 Max 全国建议零售价 134,800 元、首付 0 元、分 36 期、月供 4,058 元、利息 11,283 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-max-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3122
+    tail: 0
+    interest: 15044
+    note: 官网金融计算器：1330 Max 全国建议零售价 134,800 元、首付 0 元、分 48 期、月供 3,122 元、利息 15,044 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-max-s11
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2560
+    tail: 0
+    interest: 18805
+    note: 官网金融计算器：1330 Max 全国建议零售价 134,800 元、首付 0 元、分 60 期、月供 2,560 元、利息 18,805 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+- id: xpeng-l03-1330-ultra-se
+  model: L03 1330 Ultra SE
+  powertrain: 增程
+  price: 146800
+  list_price: 146800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 315
+  battery: 磷酸铁锂电池包（液冷恒温无热蔓延，IP68 级防尘防水）
+  level: 紧凑型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4650
+    width: 1920
+    height: 1600
+  wheelbase_mm: 2850
+  curb_kg: null
+  trunk: '539'
+  launch: null
+  battery_kwh: 37.2
+  platform: null
+  drive: 后置后驱 183kW
+  charge: 10–80% ≥14.7min · 30–80% ≥10.1min
+  accel_s: 6.8
+  top_speed_kmh: null
+  warranty: 整车5年/12万公里 · 三电8年/16万公里
+  adas: 小鹏图灵AI智驾 · 图灵芯片 2颗
+  cockpit: MT8676 · 15.6英寸中控 + W-HUD
+  schemes:
+  - id: xpeng-l03-1330-ultra-se-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6117
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：1330 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 24 期、月供 6,117 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-ultra-se-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 4078
+    - from: 25
+      to: 36
+      m: 4419
+    tail: 0
+    interest: 4096
+    note: 官网金融计算器：1330 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 36 期、月供 4,419 元、利息 4,096 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-ultra-se-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4192
+    tail: 0
+    interest: 4096
+    note: 官网金融计算器：1330 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 36 期、月供 4,192 元、利息 4,096 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-ultra-se-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3230
+    tail: 0
+    interest: 8221
+    note: 官网金融计算器：1330 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 48 期、月供 3,230 元、利息 8,221 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-ultra-se-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2651
+    tail: 0
+    interest: 12258
+    note: 官网金融计算器：1330 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 60 期、月供 2,651 元、利息 12,258 元、活动期 2025-08-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-ultra-se-s6
+    name: 融易购Plus年付尾款
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 29360
+    - from: 13
+      to: 23
+      m: 0
+    - from: 24
+      to: 24
+      m: 29360
+    - from: 25
+      to: 35
+      m: 341
+    - from: 36
+      to: 36
+      m: 29701
+    - from: 37
+      to: 47
+      m: 341
+    - from: 48
+      to: 48
+      m: 29701
+    - from: 49
+      to: 59
+      m: 341
+    - from: 60
+      to: 60
+      m: 29701
+    tail: 0
+    interest: 12287
+    note: 官网金融计算器：1330 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 60 期、月供 29,701 元、利息 12,287 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-01'
+    verify_status: official
+  - id: xpeng-l03-1330-ultra-se-s7
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 12575
+    tail: 0
+    interest: 4096
+    note: 官网金融计算器：1330 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 12 期、月供 12,575 元、利息 4,096 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-ultra-se-s8
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6458
+    tail: 0
+    interest: 8191
+    note: 官网金融计算器：1330 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 24 期、月供 6,458 元、利息 8,191 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-ultra-se-s9
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4419
+    tail: 0
+    interest: 12287
+    note: 官网金融计算器：1330 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 36 期、月供 4,419 元、利息 12,287 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-ultra-se-s10
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3400
+    tail: 0
+    interest: 16383
+    note: 官网金融计算器：1330 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 48 期、月供 3,400 元、利息 16,383 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-l03-1330-ultra-se-s11
+    name: 限时优惠费率 年费率2.79%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2788
+    tail: 0
+    interest: 20479
+    note: 官网金融计算器：1330 Ultra SE 全国建议零售价 146,800 元、首付 0 元、分 60 期、月供 2,788 元、利息 20,479 元、活动期 2025-05-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
     verify_status: official

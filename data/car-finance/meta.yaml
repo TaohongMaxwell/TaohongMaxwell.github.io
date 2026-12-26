@@ -1,6 +1,6 @@
 schema_version: 2
-snapshot_date: '2026-12-25'
-valid_until: '2026-12-31'
+snapshot_date: '2026-12-26'
+valid_until: '2027-04-02'
 sales_month: 2026-11
 sales_source: 乘联分会 2026-11 零售销量（易车榜 / 上海汽车报整理，车系口径）；小鹏分车型来自车主之家 2026-11 销量页（车系口径）
 source_sites:
@@ -16,3 +16,6 @@ source_sites:
 - domains:
   - 12365auto.com
   label: 媒体报道
+- domains:
+  - ciasi.org.cn
+  label: 中保研 C-IASI 官网

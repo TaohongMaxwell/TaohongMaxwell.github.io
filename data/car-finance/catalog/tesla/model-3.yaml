@@ -10,6 +10,9 @@ policy_deadline: 2026-12-31 前下订并提车
 subsidy: 0 息方案不适用国家贴息
 charger_benefit: 不含；需另行购买（官方商城第三代家庭充电桩单相版 ¥2,599 起，40 米安装服务包 ¥4,599 起）
 charger_source: https://shop.tesla.cn/category/charging
+repair_economy: M
+repair_economy_basis: C-IASI 2024 年测评车型第三次结果发布（2025-07-29 公布）· 被测 2023 款 后轮驱动版
+repair_economy_source: https://www.ciasi.org.cn/products/show-925.html
 models:
 - id: tesla-model-3-rwd
   model: Model 3 后轮驱动版

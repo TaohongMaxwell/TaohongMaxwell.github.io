@@ -11,7 +11,7 @@
 {{- with .Keywords -}}{{- if reflect.IsSlice . -}}{{- range . -}}{{- $kws = $kws | append . -}}{{- end -}}{{- else -}}{{- $kws = $kws | append . -}}{{- end -}}{{- end -}}
 {{- with site.Params.keywords -}}{{- range . -}}{{- $kws = $kws | append . -}}{{- end -}}{{- end -}}
 {{- with $kws }}<meta name="keywords" content="{{ delimit (uniq $kws) ", " }}">{{ end }}
-{{ partial "mathjax.html" . }}
+{{ if ne .Layout "car-finance" }}{{ partial "mathjax.html" . }}{{ end }}
 {{ if eq .Layout "travel" }}
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"
   crossorigin="anonymous" referrerpolicy="no-referrer" />

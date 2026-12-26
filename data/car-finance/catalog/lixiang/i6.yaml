@@ -17,6 +17,9 @@ banks: 中行/建行/交行/农行/招行/平安/中信/微众/东正汽车金�
 subsidy: 理想不收取金融服务费；以金融机构审批为准
 charger_benefit: 以当期购车政策为准：购车权益含家用充电桩时赠 7kW 交流桩及 30 米内基础安装；否则可在官方商城购买 7kW / 20kW 充电桩套包
 charger_source: https://www.lixiang.com/help/detail/65.html
+repair_economy: G
+repair_economy_basis: C-IASI 2025 年测评车型第三次结果发布（2026-03-26 公布）· 被测 2025 款 理想 i6
+repair_economy_source: https://www.ciasi.org.cn/products/show-1006.html
 models:
 - id: li-i6-rwd
   model: i6 后轮驱动版

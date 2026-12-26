@@ -1,0 +1,1956 @@
+id: gx
+name: GX
+order: 3
+spec_url: https://www.xiaopeng.com/GX/configuration.html
+finance_url: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=GX
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2025-02-20 至 2027-04-02
+policy_deadline: 2026-12-31（官网金融页：以定金支付时间为准）
+down_rule: 0 首付起（金融计算器默认 downRate 0，官网可调）
+terms: 2年0息 / 3年期前2年免息 / 3-5年低息 / 5年期前2年免息 / 5050灵活尾款 / 限时优惠费率
+benefits: 官网配置页全国建议零售价统一售价；金融计算器 0 首付起
+exclusive: 2年0息、3年期前2年免息、3-5年低息、5年期前2年免息 方案与 40,000 商城积分、每年 1,000 度电卡（4年）三选一（官网金融页原文）
+banks: 小鹏融资租赁/中国银行/平安银行/建设银行/中信银行/民生银行/招商银行/交通银行/浦发银行/兴业银行/工商银行/农业银行/广发银行/上海银行
+subsidy: 低息方案（客户实际承担利率＞0%）指定银行可享国家贴息（财金〔2026〕1号）：平安银行、中信银行、民生银行、交通银行、上海银行、浦发银行；0 息方案所有机构均不适用国家贴息
+charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
+charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
+models:
+- id: xpeng-gx-1585-4wd-max
+  model: GX 1585四驱Max
+  powertrain: 增程
+  price: 289800
+  list_price: 289800
+  cltc_kwh_100km: 16.8
+  range_km: 430
+  battery: 63.3kWh 磷酸铁锂5C超充
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5265
+    width: 1999
+    height: 1800
+  wheelbase_mm: 3115
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 63.3
+  platform: 800V
+  drive: 双电机四驱（前160/后210kW）
+  charge: 10–80% ≥11.7min
+  accel_s: 4.98
+  top_speed_kmh: 200
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 750TOPS
+  cockpit: 17.3英寸中控 + 8.8英寸仪表
+  finance_note: null
+  schemes:
+  - id: xpeng-gx-1585-4wd-max-s1
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 12075
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：1585四驱Max 全国建议零售价 289,800 元、首付 0 元、分 24 期、月供 12,075 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-max-s2
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 8050
+    - from: 25
+      to: 36
+      m: 8651
+    tail: 0
+    interest: 7216
+    note: 官网金融计算器：1585四驱Max 全国建议零售价 289,800 元、首付 0 元、分 36 期、月供 8,651 元、利息 7,216 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-max-s3
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 8250
+    tail: 0
+    interest: 7216
+    note: 官网金融计算器：1585四驱Max 全国建议零售价 289,800 元、首付 0 元、分 36 期、月供 8,250 元、利息 7,216 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-max-s4
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 6339
+    tail: 0
+    interest: 14490
+    note: 官网金融计算器：1585四驱Max 全国建议零售价 289,800 元、首付 0 元、分 48 期、月供 6,339 元、利息 14,490 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-max-s5
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5192
+    tail: 0
+    interest: 21735
+    note: 官网金融计算器：1585四驱Max 全国建议零售价 289,800 元、首付 0 元、分 60 期、月供 5,192 元、利息 21,735 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-max-s6
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 24751
+    tail: 0
+    interest: 7216
+    note: 官网金融计算器：1585四驱Max 全国建议零售价 289,800 元、首付 0 元、分 12 期、月供 24,751 元、利息 7,216 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-max-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 12676
+    tail: 0
+    interest: 14432
+    note: 官网金融计算器：1585四驱Max 全国建议零售价 289,800 元、首付 0 元、分 24 期、月供 12,676 元、利息 14,432 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-max-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 8651
+    tail: 0
+    interest: 21648
+    note: 官网金融计算器：1585四驱Max 全国建议零售价 289,800 元、首付 0 元、分 36 期、月供 8,651 元、利息 21,648 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-max-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 6639
+    tail: 0
+    interest: 28864
+    note: 官网金融计算器：1585四驱Max 全国建议零售价 289,800 元、首付 0 元、分 48 期、月供 6,639 元、利息 28,864 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-max-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5431
+    tail: 0
+    interest: 36080
+    note: 官网金融计算器：1585四驱Max 全国建议零售价 289,800 元、首付 0 元、分 60 期、月供 5,431 元、利息 36,080 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-max-s11
+    name: 5050灵活尾款
+    down: 144900
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 552
+    tail: 144900
+    interest: 6622
+    note: 官网金融计算器：1585四驱Max 全国建议零售价 289,800 元、首付 144,900 元、分 12 期、月供 552 元、利息 6,622 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-max-s12
+    name: 5050灵活尾款
+    down: 144900
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 570
+    tail: 144900
+    interest: 13679
+    note: 官网金融计算器：1585四驱Max 全国建议零售价 289,800 元、首付 144,900 元、分 24 期、月供 570 元、利息 13,679 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-max-s13
+    name: 5年期前2年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 12
+      m: 4830
+    - from: 13
+      to: 24
+      m: 4830
+    - from: 25
+      to: 36
+      m: 5431
+    - from: 37
+      to: 48
+      m: 5431
+    - from: 49
+      to: 60
+      m: 5431
+    tail: 0
+    interest: 21648
+    note: 官网金融计算器：1585四驱Max 全国建议零售价 289,800 元、首付 0 元、分 60 期、月供 5,431 元、利息 21,648 元、活动期 2026-10-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/GX/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-gx-1585-4wd-ultra-se
+  model: GX 1585四驱Ultra SE
+  powertrain: 增程
+  price: 309800
+  list_price: 309800
+  cltc_kwh_100km: 16.8
+  range_km: 430
+  battery: 63.3kWh 磷酸铁锂5C超充
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5265
+    width: 1999
+    height: 1800
+  wheelbase_mm: 3115
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 63.3
+  platform: 800V
+  drive: 双电机四驱（前160/后210kW）
+  charge: 10–80% ≥11.7min
+  accel_s: 4.98
+  top_speed_kmh: 200
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 1500TOPS
+  cockpit: 17.3英寸中控 + 8.8英寸仪表
+  finance_note: null
+  schemes:
+  - id: xpeng-gx-1585-4wd-ultra-se-s1
+    name: 5年期前2年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 12
+      m: 5163
+    - from: 13
+      to: 24
+      m: 5163
+    - from: 25
+      to: 36
+      m: 5806
+    - from: 37
+      to: 48
+      m: 5806
+    - from: 49
+      to: 60
+      m: 5806
+    tail: 0
+    interest: 23142
+    note: 官网金融计算器：1585四驱Ultra SE 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 5,806 元、利息 23,142 元、活动期 2026-10-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-se-s2
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 12908
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：1585四驱Ultra SE 全国建议零售价 309,800 元、首付 0 元、分 24 期、月供 12,908 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-se-s3
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 8606
+    - from: 25
+      to: 36
+      m: 9248
+    tail: 0
+    interest: 7714
+    note: 官网金融计算器：1585四驱Ultra SE 全国建议零售价 309,800 元、首付 0 元、分 36 期、月供 9,248 元、利息 7,714 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-se-s4
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 8820
+    tail: 0
+    interest: 7714
+    note: 官网金融计算器：1585四驱Ultra SE 全国建议零售价 309,800 元、首付 0 元、分 36 期、月供 8,820 元、利息 7,714 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-se-s5
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 6777
+    tail: 0
+    interest: 15490
+    note: 官网金融计算器：1585四驱Ultra SE 全国建议零售价 309,800 元、首付 0 元、分 48 期、月供 6,777 元、利息 15,490 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-se-s6
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5551
+    tail: 0
+    interest: 23235
+    note: 官网金融计算器：1585四驱Ultra SE 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 5,551 元、利息 23,235 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-se-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 26460
+    tail: 0
+    interest: 7714
+    note: 官网金融计算器：1585四驱Ultra SE 全国建议零售价 309,800 元、首付 0 元、分 12 期、月供 26,460 元、利息 7,714 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-se-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 13551
+    tail: 0
+    interest: 15428
+    note: 官网金融计算器：1585四驱Ultra SE 全国建议零售价 309,800 元、首付 0 元、分 24 期、月供 13,551 元、利息 15,428 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-se-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9248
+    tail: 0
+    interest: 23142
+    note: 官网金融计算器：1585四驱Ultra SE 全国建议零售价 309,800 元、首付 0 元、分 36 期、月供 9,248 元、利息 23,142 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-se-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 7097
+    tail: 0
+    interest: 30856
+    note: 官网金融计算器：1585四驱Ultra SE 全国建议零售价 309,800 元、首付 0 元、分 48 期、月供 7,097 元、利息 30,856 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-se-s11
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5806
+    tail: 0
+    interest: 38570
+    note: 官网金融计算器：1585四驱Ultra SE 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 5,806 元、利息 38,570 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-se-s12
+    name: 5050灵活尾款
+    down: 154900
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 590
+    tail: 154900
+    interest: 7079
+    note: 官网金融计算器：1585四驱Ultra SE 全国建议零售价 309,800 元、首付 154,900 元、分 12 期、月供 590 元、利息 7,079 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-se-s13
+    name: 5050灵活尾款
+    down: 154900
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 609
+    tail: 154900
+    interest: 14623
+    note: 官网金融计算器：1585四驱Ultra SE 全国建议零售价 309,800 元、首付 154,900 元、分 24 期、月供 609 元、利息 14,623 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/GX/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-gx-1585-4wd-ultra
+  model: GX 1585四驱Ultra
+  powertrain: 增程
+  price: 329800
+  list_price: 329800
+  cltc_kwh_100km: 16.8
+  range_km: 430
+  battery: 63.3kWh 磷酸铁锂5C超充
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5265
+    width: 1999
+    height: 1800
+  wheelbase_mm: 3115
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 63.3
+  platform: 800V
+  drive: 双电机四驱（前160/后210kW）
+  charge: 10–80% ≥11.7min
+  accel_s: 4.98
+  top_speed_kmh: 200
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 2250TOPS
+  cockpit: 17.3英寸中控 + 8.8英寸仪表
+  finance_note: null
+  schemes:
+  - id: xpeng-gx-1585-4wd-ultra-s1
+    name: 5年期前2年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 12
+      m: 5497
+    - from: 13
+      to: 24
+      m: 5497
+    - from: 25
+      to: 36
+      m: 6181
+    - from: 37
+      to: 48
+      m: 6181
+    - from: 49
+      to: 60
+      m: 6181
+    tail: 0
+    interest: 24636
+    note: 官网金融计算器：1585四驱Ultra 全国建议零售价 329,800 元、首付 0 元、分 60 期、月供 6,181 元、利息 24,636 元、活动期 2026-10-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-s2
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 13742
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：1585四驱Ultra 全国建议零售价 329,800 元、首付 0 元、分 24 期、月供 13,742 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-s3
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 9161
+    - from: 25
+      to: 36
+      m: 9845
+    tail: 0
+    interest: 8212
+    note: 官网金融计算器：1585四驱Ultra 全国建议零售价 329,800 元、首付 0 元、分 36 期、月供 9,845 元、利息 8,212 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-s4
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9389
+    tail: 0
+    interest: 8212
+    note: 官网金融计算器：1585四驱Ultra 全国建议零售价 329,800 元、首付 0 元、分 36 期、月供 9,389 元、利息 8,212 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-s5
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 7214
+    tail: 0
+    interest: 16490
+    note: 官网金融计算器：1585四驱Ultra 全国建议零售价 329,800 元、首付 0 元、分 48 期、月供 7,214 元、利息 16,490 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-s6
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5909
+    tail: 0
+    interest: 24735
+    note: 官网金融计算器：1585四驱Ultra 全国建议零售价 329,800 元、首付 0 元、分 60 期、月供 5,909 元、利息 24,735 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 28168
+    tail: 0
+    interest: 8212
+    note: 官网金融计算器：1585四驱Ultra 全国建议零售价 329,800 元、首付 0 元、分 12 期、月供 28,168 元、利息 8,212 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 14426
+    tail: 0
+    interest: 16424
+    note: 官网金融计算器：1585四驱Ultra 全国建议零售价 329,800 元、首付 0 元、分 24 期、月供 14,426 元、利息 16,424 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9845
+    tail: 0
+    interest: 24636
+    note: 官网金融计算器：1585四驱Ultra 全国建议零售价 329,800 元、首付 0 元、分 36 期、月供 9,845 元、利息 24,636 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 7555
+    tail: 0
+    interest: 32848
+    note: 官网金融计算器：1585四驱Ultra 全国建议零售价 329,800 元、首付 0 元、分 48 期、月供 7,555 元、利息 32,848 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-s11
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6181
+    tail: 0
+    interest: 41060
+    note: 官网金融计算器：1585四驱Ultra 全国建议零售价 329,800 元、首付 0 元、分 60 期、月供 6,181 元、利息 41,060 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-s12
+    name: 5050灵活尾款
+    down: 164900
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 628
+    tail: 164900
+    interest: 7536
+    note: 官网金融计算器：1585四驱Ultra 全国建议零售价 329,800 元、首付 164,900 元、分 12 期、月供 628 元、利息 7,536 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-s13
+    name: 5050灵活尾款
+    down: 164900
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 649
+    tail: 164900
+    interest: 15567
+    note: 官网金融计算器：1585四驱Ultra 全国建议零售价 329,800 元、首付 164,900 元、分 24 期、月供 649 元、利息 15,567 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/GX/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-gx-1585-4wd-ultra-flagship
+  model: GX 1585四驱Ultra旗舰版
+  powertrain: 增程
+  price: 359800
+  list_price: 359800
+  cltc_kwh_100km: 16.8
+  range_km: 430
+  battery: 63.3kWh 磷酸铁锂5C超充
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5265
+    width: 1999
+    height: 1800
+  wheelbase_mm: 3115
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 63.3
+  platform: 800V
+  drive: 双电机四驱（前160/后210kW）
+  charge: 10–80% ≥11.7min
+  accel_s: 4.98
+  top_speed_kmh: 200
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 2250TOPS
+  cockpit: 17.3英寸中控 + 8.8英寸仪表
+  finance_note: null
+  schemes:
+  - id: xpeng-gx-1585-4wd-ultra-flagship-s1
+    name: 5年期前2年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 12
+      m: 5997
+    - from: 13
+      to: 24
+      m: 5997
+    - from: 25
+      to: 36
+      m: 6743
+    - from: 37
+      to: 48
+      m: 6743
+    - from: 49
+      to: 60
+      m: 6743
+    tail: 0
+    interest: 26877
+    note: 官网金融计算器：1585四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 60 期、月供 6,743 元、利息 26,877 元、活动期 2026-10-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-flagship-s2
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 14992
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：1585四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 24 期、月供 14,992 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-flagship-s3
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 9994
+    - from: 25
+      to: 36
+      m: 10741
+    tail: 0
+    interest: 8959
+    note: 官网金融计算器：1585四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 36 期、月供 10,741 元、利息 8,959 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-flagship-s4
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 10243
+    tail: 0
+    interest: 8959
+    note: 官网金融计算器：1585四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 36 期、月供 10,243 元、利息 8,959 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-flagship-s5
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 7871
+    tail: 0
+    interest: 17990
+    note: 官网金融计算器：1585四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 48 期、月供 7,871 元、利息 17,990 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-flagship-s6
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6446
+    tail: 0
+    interest: 26985
+    note: 官网金融计算器：1585四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 60 期、月供 6,446 元、利息 26,985 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-flagship-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 30730
+    tail: 0
+    interest: 8959
+    note: 官网金融计算器：1585四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 12 期、月供 30,730 元、利息 8,959 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-flagship-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 15738
+    tail: 0
+    interest: 17918
+    note: 官网金融计算器：1585四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 24 期、月供 15,738 元、利息 17,918 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-flagship-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 10741
+    tail: 0
+    interest: 26877
+    note: 官网金融计算器：1585四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 36 期、月供 10,741 元、利息 26,877 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-flagship-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 8242
+    tail: 0
+    interest: 35836
+    note: 官网金融计算器：1585四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 48 期、月供 8,242 元、利息 35,836 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-flagship-s11
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6743
+    tail: 0
+    interest: 44795
+    note: 官网金融计算器：1585四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 60 期、月供 6,743 元、利息 44,795 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-flagship-s12
+    name: 5050灵活尾款
+    down: 179900
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 685
+    tail: 179900
+    interest: 8221
+    note: 官网金融计算器：1585四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 179,900 元、分 12 期、月供 685 元、利息 8,221 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-1585-4wd-ultra-flagship-s13
+    name: 5050灵活尾款
+    down: 179900
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 708
+    tail: 179900
+    interest: 16983
+    note: 官网金融计算器：1585四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 179,900 元、分 24 期、月供 708 元、利息 16,983 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/GX/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-gx-665-max
+  model: GX 665Max
+  powertrain: 纯电
+  price: 279800
+  list_price: 279800
+  cltc_kwh_100km: 15.2
+  range_km: 665
+  battery: 91.9kWh 磷酸铁锂5C超充
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5265
+    width: 1999
+    height: 1800
+  wheelbase_mm: 3115
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 91.9
+  platform: 800V
+  drive: 单电机两驱
+  charge: 10–80% ≥11.7min
+  accel_s: 6.97
+  top_speed_kmh: 200
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 750TOPS
+  cockpit: 17.3英寸中控 + 8.8英寸仪表
+  finance_note: null
+  schemes:
+  - id: xpeng-gx-665-max-s1
+    name: 5年期前2年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 12
+      m: 4663
+    - from: 13
+      to: 24
+      m: 4663
+    - from: 25
+      to: 36
+      m: 5244
+    - from: 37
+      to: 48
+      m: 5244
+    - from: 49
+      to: 60
+      m: 5244
+    tail: 0
+    interest: 20901
+    note: 官网金融计算器：665Max 全国建议零售价 279,800 元、首付 0 元、分 60 期、月供 5,244 元、利息 20,901 元、活动期 2026-10-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-max-s2
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 11658
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：665Max 全国建议零售价 279,800 元、首付 0 元、分 24 期、月供 11,658 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-max-s3
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 7772
+    - from: 25
+      to: 36
+      m: 8353
+    tail: 0
+    interest: 6967
+    note: 官网金融计算器：665Max 全国建议零售价 279,800 元、首付 0 元、分 36 期、月供 8,353 元、利息 6,967 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-max-s4
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 7966
+    tail: 0
+    interest: 6967
+    note: 官网金融计算器：665Max 全国建议零售价 279,800 元、首付 0 元、分 36 期、月供 7,966 元、利息 6,967 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-max-s5
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 6121
+    tail: 0
+    interest: 13990
+    note: 官网金融计算器：665Max 全国建议零售价 279,800 元、首付 0 元、分 48 期、月供 6,121 元、利息 13,990 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-max-s6
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5013
+    tail: 0
+    interest: 20985
+    note: 官网金融计算器：665Max 全国建议零售价 279,800 元、首付 0 元、分 60 期、月供 5,013 元、利息 20,985 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-max-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 23897
+    tail: 0
+    interest: 6967
+    note: 官网金融计算器：665Max 全国建议零售价 279,800 元、首付 0 元、分 12 期、月供 23,897 元、利息 6,967 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-max-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 12239
+    tail: 0
+    interest: 13934
+    note: 官网金融计算器：665Max 全国建议零售价 279,800 元、首付 0 元、分 24 期、月供 12,239 元、利息 13,934 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-max-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 8353
+    tail: 0
+    interest: 20901
+    note: 官网金融计算器：665Max 全国建议零售价 279,800 元、首付 0 元、分 36 期、月供 8,353 元、利息 20,901 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-max-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 6410
+    tail: 0
+    interest: 27868
+    note: 官网金融计算器：665Max 全国建议零售价 279,800 元、首付 0 元、分 48 期、月供 6,410 元、利息 27,868 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-max-s11
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5244
+    tail: 0
+    interest: 34835
+    note: 官网金融计算器：665Max 全国建议零售价 279,800 元、首付 0 元、分 60 期、月供 5,244 元、利息 34,835 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-max-s12
+    name: 5050灵活尾款
+    down: 139900
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 533
+    tail: 139900
+    interest: 6393
+    note: 官网金融计算器：665Max 全国建议零售价 279,800 元、首付 139,900 元、分 12 期、月供 533 元、利息 6,393 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-max-s13
+    name: 5050灵活尾款
+    down: 139900
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 550
+    tail: 139900
+    interest: 13207
+    note: 官网金融计算器：665Max 全国建议零售价 279,800 元、首付 139,900 元、分 24 期、月供 550 元、利息 13,207 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/GX/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-gx-665-ultra-se
+  model: GX 665Ultra SE
+  powertrain: 纯电
+  price: 299800
+  list_price: 299800
+  cltc_kwh_100km: 15.2
+  range_km: 665
+  battery: 91.9kWh 磷酸铁锂5C超充
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5265
+    width: 1999
+    height: 1800
+  wheelbase_mm: 3115
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 91.9
+  platform: 800V
+  drive: 单电机两驱
+  charge: 10–80% ≥11.7min
+  accel_s: 6.97
+  top_speed_kmh: 200
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 1500TOPS
+  cockpit: 17.3英寸中控 + 8.8英寸仪表
+  finance_note: null
+  schemes:
+  - id: xpeng-gx-665-ultra-se-s1
+    name: 5年期前2年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 12
+      m: 4997
+    - from: 13
+      to: 24
+      m: 4997
+    - from: 25
+      to: 36
+      m: 5619
+    - from: 37
+      to: 48
+      m: 5619
+    - from: 49
+      to: 60
+      m: 5619
+    tail: 0
+    interest: 22395
+    note: 官网金融计算器：665Ultra SE 全国建议零售价 299,800 元、首付 0 元、分 60 期、月供 5,619 元、利息 22,395 元、活动期 2026-10-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-se-s2
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 12492
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：665Ultra SE 全国建议零售价 299,800 元、首付 0 元、分 24 期、月供 12,492 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-se-s3
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 8328
+    - from: 25
+      to: 36
+      m: 8950
+    tail: 0
+    interest: 7465
+    note: 官网金融计算器：665Ultra SE 全国建议零售价 299,800 元、首付 0 元、分 36 期、月供 8,950 元、利息 7,465 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-se-s4
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 8535
+    tail: 0
+    interest: 7465
+    note: 官网金融计算器：665Ultra SE 全国建议零售价 299,800 元、首付 0 元、分 36 期、月供 8,535 元、利息 7,465 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-se-s5
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 6558
+    tail: 0
+    interest: 14990
+    note: 官网金融计算器：665Ultra SE 全国建议零售价 299,800 元、首付 0 元、分 48 期、月供 6,558 元、利息 14,990 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-se-s6
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5371
+    tail: 0
+    interest: 22485
+    note: 官网金融计算器：665Ultra SE 全国建议零售价 299,800 元、首付 0 元、分 60 期、月供 5,371 元、利息 22,485 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-se-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 25605
+    tail: 0
+    interest: 7465
+    note: 官网金融计算器：665Ultra SE 全国建议零售价 299,800 元、首付 0 元、分 12 期、月供 25,605 元、利息 7,465 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-se-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 13114
+    tail: 0
+    interest: 14930
+    note: 官网金融计算器：665Ultra SE 全国建议零售价 299,800 元、首付 0 元、分 24 期、月供 13,114 元、利息 14,930 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-se-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 8950
+    tail: 0
+    interest: 22395
+    note: 官网金融计算器：665Ultra SE 全国建议零售价 299,800 元、首付 0 元、分 36 期、月供 8,950 元、利息 22,395 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-se-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 6868
+    tail: 0
+    interest: 29860
+    note: 官网金融计算器：665Ultra SE 全国建议零售价 299,800 元、首付 0 元、分 48 期、月供 6,868 元、利息 29,860 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-se-s11
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5619
+    tail: 0
+    interest: 37325
+    note: 官网金融计算器：665Ultra SE 全国建议零售价 299,800 元、首付 0 元、分 60 期、月供 5,619 元、利息 37,325 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-se-s12
+    name: 5050灵活尾款
+    down: 149900
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 571
+    tail: 149900
+    interest: 6850
+    note: 官网金融计算器：665Ultra SE 全国建议零售价 299,800 元、首付 149,900 元、分 12 期、月供 571 元、利息 6,850 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-se-s13
+    name: 5050灵活尾款
+    down: 149900
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 590
+    tail: 149900
+    interest: 14151
+    note: 官网金融计算器：665Ultra SE 全国建议零售价 299,800 元、首付 149,900 元、分 24 期、月供 590 元、利息 14,151 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/GX/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-gx-665-ultra
+  model: GX 665Ultra
+  powertrain: 纯电
+  price: 319800
+  list_price: 319800
+  cltc_kwh_100km: 15.2
+  range_km: 665
+  battery: 91.9kWh 磷酸铁锂5C超充
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5265
+    width: 1999
+    height: 1800
+  wheelbase_mm: 3115
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 91.9
+  platform: 800V
+  drive: 单电机两驱
+  charge: 10–80% ≥11.7min
+  accel_s: 6.97
+  top_speed_kmh: 200
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 2250TOPS
+  cockpit: 17.3英寸中控 + 8.8英寸仪表
+  finance_note: null
+  schemes:
+  - id: xpeng-gx-665-ultra-s1
+    name: 5年期前2年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 12
+      m: 5330
+    - from: 13
+      to: 24
+      m: 5330
+    - from: 25
+      to: 36
+      m: 5994
+    - from: 37
+      to: 48
+      m: 5994
+    - from: 49
+      to: 60
+      m: 5994
+    tail: 0
+    interest: 23889
+    note: 官网金融计算器：665Ultra 全国建议零售价 319,800 元、首付 0 元、分 60 期、月供 5,994 元、利息 23,889 元、活动期 2026-10-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-s2
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 13325
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：665Ultra 全国建议零售价 319,800 元、首付 0 元、分 24 期、月供 13,325 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-s3
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 8883
+    - from: 25
+      to: 36
+      m: 9547
+    tail: 0
+    interest: 7963
+    note: 官网金融计算器：665Ultra 全国建议零售价 319,800 元、首付 0 元、分 36 期、月供 9,547 元、利息 7,963 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-s4
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9105
+    tail: 0
+    interest: 7963
+    note: 官网金融计算器：665Ultra 全国建议零售价 319,800 元、首付 0 元、分 36 期、月供 9,105 元、利息 7,963 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-s5
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 6996
+    tail: 0
+    interest: 15990
+    note: 官网金融计算器：665Ultra 全国建议零售价 319,800 元、首付 0 元、分 48 期、月供 6,996 元、利息 15,990 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-s6
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5730
+    tail: 0
+    interest: 23985
+    note: 官网金融计算器：665Ultra 全国建议零售价 319,800 元、首付 0 元、分 60 期、月供 5,730 元、利息 23,985 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 27314
+    tail: 0
+    interest: 7963
+    note: 官网金融计算器：665Ultra 全国建议零售价 319,800 元、首付 0 元、分 12 期、月供 27,314 元、利息 7,963 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 13989
+    tail: 0
+    interest: 15926
+    note: 官网金融计算器：665Ultra 全国建议零售价 319,800 元、首付 0 元、分 24 期、月供 13,989 元、利息 15,926 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 9547
+    tail: 0
+    interest: 23889
+    note: 官网金融计算器：665Ultra 全国建议零售价 319,800 元、首付 0 元、分 36 期、月供 9,547 元、利息 23,889 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 7326
+    tail: 0
+    interest: 31852
+    note: 官网金融计算器：665Ultra 全国建议零售价 319,800 元、首付 0 元、分 48 期、月供 7,326 元、利息 31,852 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-s11
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5994
+    tail: 0
+    interest: 39815
+    note: 官网金融计算器：665Ultra 全国建议零售价 319,800 元、首付 0 元、分 60 期、月供 5,994 元、利息 39,815 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-s12
+    name: 5050灵活尾款
+    down: 159900
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 609
+    tail: 159900
+    interest: 7307
+    note: 官网金融计算器：665Ultra 全国建议零售价 319,800 元、首付 159,900 元、分 12 期、月供 609 元、利息 7,307 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-665-ultra-s13
+    name: 5050灵活尾款
+    down: 159900
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 629
+    tail: 159900
+    interest: 15095
+    note: 官网金融计算器：665Ultra 全国建议零售价 319,800 元、首付 159,900 元、分 24 期、月供 629 元、利息 15,095 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/GX/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
+- id: xpeng-gx-750-4wd-ultra-flagship
+  model: GX 750四驱Ultra旗舰版
+  powertrain: 纯电
+  price: 359800
+  list_price: 359800
+  cltc_kwh_100km: 16.3
+  range_km: 750
+  battery: 110.0kWh 三元锂5C超充
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5265
+    width: 1999
+    height: 1800
+  wheelbase_mm: 3115
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 110
+  platform: 800V
+  drive: 双电机四驱（前160/后270kW）
+  charge: 10–80% ≥11.7min
+  accel_s: 4.7
+  top_speed_kmh: 200
+  warranty: null
+  adas: 小鹏图灵AI智驾 · 图灵芯片 2250TOPS
+  cockpit: 17.3英寸中控 + 8.8英寸仪表
+  finance_note: null
+  schemes:
+  - id: xpeng-gx-750-4wd-ultra-flagship-s1
+    name: 5年期前2年免息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 12
+      m: 5997
+    - from: 13
+      to: 24
+      m: 5997
+    - from: 25
+      to: 36
+      m: 6743
+    - from: 37
+      to: 48
+      m: 6743
+    - from: 49
+      to: 60
+      m: 6743
+    tail: 0
+    interest: 26877
+    note: 官网金融计算器：750四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 60 期、月供 6,743 元、利息 26,877 元、活动期 2026-10-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-750-4wd-ultra-flagship-s2
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 14992
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：750四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 24 期、月供 14,992 元、利息 0 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-750-4wd-ultra-flagship-s3
+    name: 3年期前2年免息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 24
+      m: 9994
+    - from: 25
+      to: 36
+      m: 10741
+    tail: 0
+    interest: 8959
+    note: 官网金融计算器：750四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 36 期、月供 10,741 元、利息 8,959 元、活动期 2025-12-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-750-4wd-ultra-flagship-s4
+    name: 3-5年低息
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 10243
+    tail: 0
+    interest: 8959
+    note: 官网金融计算器：750四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 36 期、月供 10,243 元、利息 8,959 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-750-4wd-ultra-flagship-s5
+    name: 3-5年低息
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 7871
+    tail: 0
+    interest: 17990
+    note: 官网金融计算器：750四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 48 期、月供 7,871 元、利息 17,990 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-750-4wd-ultra-flagship-s6
+    name: 3-5年低息
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6446
+    tail: 0
+    interest: 26985
+    note: 官网金融计算器：750四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 60 期、月供 6,446 元、利息 26,985 元、活动期 2025-11-01 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-750-4wd-ultra-flagship-s7
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 30730
+    tail: 0
+    interest: 8959
+    note: 官网金融计算器：750四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 12 期、月供 30,730 元、利息 8,959 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-750-4wd-ultra-flagship-s8
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 15738
+    tail: 0
+    interest: 17918
+    note: 官网金融计算器：750四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 24 期、月供 15,738 元、利息 17,918 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-750-4wd-ultra-flagship-s9
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 10741
+    tail: 0
+    interest: 26877
+    note: 官网金融计算器：750四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 36 期、月供 10,741 元、利息 26,877 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-750-4wd-ultra-flagship-s10
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 8242
+    tail: 0
+    interest: 35836
+    note: 官网金融计算器：750四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 48 期、月供 8,242 元、利息 35,836 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-750-4wd-ultra-flagship-s11
+    name: 限时优惠费率 年费率2.49%
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6743
+    tail: 0
+    interest: 44795
+    note: 官网金融计算器：750四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 0 元、分 60 期、月供 6,743 元、利息 44,795 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-750-4wd-ultra-flagship-s12
+    name: 5050灵活尾款
+    down: 179900
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 685
+    tail: 179900
+    interest: 8221
+    note: 官网金融计算器：750四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 179,900 元、分 12 期、月供 685 元、利息 8,221 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  - id: xpeng-gx-750-4wd-ultra-flagship-s13
+    name: 5050灵活尾款
+    down: 179900
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 708
+    tail: 179900
+    interest: 16983
+    note: 官网金融计算器：750四驱Ultra旗舰版 全国建议零售价 359,800 元、首付 179,900 元、分 24 期、月供 708 元、利息 16,983 元、活动期 2025-02-20 至 2027-04-02
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-26'
+    valid_until: '2027-04-02'
+    verify_status: official
+  cltc_source: https://www.xiaopeng.com/GX/configuration.html
+  cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）

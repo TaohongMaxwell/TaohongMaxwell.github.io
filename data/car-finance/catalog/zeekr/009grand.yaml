@@ -1,0 +1,104 @@
+id: 009grand
+name: 极氪009光辉
+order: 4
+spec_url: https://m.zeekrlife.com/config?modelInfoId=6&versionCompare=1
+finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 官网金融计算器当期政策（2026-12-26 采集）
+policy_deadline: null
+down_rule: 首付20%起（0%–80%可调）
+terms: 限时特惠 / 常规分期 / 尾款产品 / 直租方案
+benefits: 详见官网金融计算器当期政策
+exclusive: 详见官网金融计算器温馨提示
+banks: 工行/中行/建行/交行/邮储/招行/兴业/中信/浦发/广发/上海银行/微众/吉致汽金/智慧租赁/天下达租赁
+subsidy: 以金融机构实际审核为准
+charger_benefit: 官方购车权益未含家用充电桩，充电桩需选装
+charger_source: https://www.zeekrlife.com/
+models:
+- id: zeekr-009grand-grand
+  model: 焕新极氪009光辉
+  trim: 极氪009光辉
+  powertrain: 纯电
+  price: 799000
+  list_price: 799000
+  cltc_kwh_100km: null
+  range_km: null
+  battery: null
+  level: 中大型MPV
+  body: 4门4座MPV
+  seats: 4
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: null
+  charge: null
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []
+- id: zeekr-009grand-collection
+  model: 焕新极氪009光辉 典藏版
+  trim: 极氪009光辉 典藏版
+  powertrain: 纯电
+  price: 899000
+  list_price: 899000
+  cltc_kwh_100km: null
+  range_km: null
+  battery: null
+  level: 中大型MPV
+  body: 4门4座MPV
+  seats: 4
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: null
+  charge: null
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []
+- id: zeekr-009grand-dunhuang
+  model: 焕新极氪009光辉 敦煌限定版
+  trim: 极氪009光辉 敦煌限定版
+  powertrain: 纯电
+  price: 1399000
+  list_price: 1399000
+  cltc_kwh_100km: null
+  range_km: null
+  battery: null
+  level: 中大型MPV
+  body: 4门4座MPV
+  seats: 4
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: null
+  charge: null
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  finance_note: 全球限量 99 台，官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []

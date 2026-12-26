@@ -79,7 +79,7 @@ brands:
   expected_configs: 44
   expected_configs_basis: approx
   audited_at: '2026-12-26'
-  note: SPA；api-gw-toc 接口需浏览器上下文（curl 401 / XHR 200，历史 401 结论已过时）可拿车系年款清单；逐配置价格与金融月供需 Phase 1 交互驱动确认。
+  note: SPA；api-gw-toc 接口需浏览器上下文；2026-12-26 Phase 2 落盘 11 车系 35 款（001/007/007GT/009/009光辉/7X/8X/9X/X/MIX/001 FR）；9x 7 款 + 001 Max 有官方方案，其余 schemes 空 + finance_note；009/009光辉/001FR/MIX/X 尺寸等字段官网未采到；8X 金融接口空；2027-01-04 刷新时补全。
 - id: hima
   name: 鸿蒙智行
   status: active

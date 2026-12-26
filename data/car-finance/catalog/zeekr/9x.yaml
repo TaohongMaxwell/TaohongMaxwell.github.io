@@ -1,0 +1,356 @@
+id: '9x'
+name: 极氪9X
+order: 7
+spec_url: https://m.zeekrlife.com/config?modelInfoId=10&versionCompare=1
+finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 官网金融计算器当期政策（2026-12-26 采集）
+policy_deadline: null
+down_rule: 首付20%起（0%–80%可调）
+terms: 限时特惠 / 常规分期 / 尾款产品 / 直租方案
+benefits: 详见官网金融计算器当期政策
+exclusive: 详见官网金融计算器温馨提示
+banks: 工行/中行/建行/交行/邮储/招行/兴业/中信/浦发/广发/上海银行/微众/吉致汽金/智慧租赁/天下达租赁
+subsidy: 以金融机构实际审核为准
+charger_benefit: 官方购车权益未含家用充电桩，充电桩需选装
+charger_source: https://www.zeekrlife.com/
+models:
+- id: zeekr-9x-6-seat-max
+  model: 极氪9X 六座 Max版
+  trim: 六座 Max版
+  powertrain: 插混
+  price: 465900
+  list_price: 465900
+  cltc_kwh_100km: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5239
+    width: 2029
+    height: 1819
+  wheelbase_mm: 3169
+  curb_kg: null
+  trunk: 1082L
+  launch: null
+  battery_kwh: null
+  platform: 900V
+  drive: 双电机四驱 660kW（三电机兆瓦电驱为高配）
+  charge: null
+  accel_s: 3.9
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H9 · 双Thor-U 1400TOPS
+  cockpit: 双8295智能座舱计算平台
+  schemes:
+  - id: zeekr-9x-6-seat-max-s1
+    name: 限时特惠 5免2
+    down: 93180
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 6212
+    - from: 25
+      to: 60
+      m: 7141
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价465,900、首付20%即93,180、融资372,720；前24期月供6,212、后36期月供7,141；官网未公示活动截止日（2026-12-26 采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-26'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: zeekr-9x-6-seat-ultra
+  model: 极氪9X 六座 Ultra版
+  trim: 六座 Ultra版
+  powertrain: 插混
+  price: 485900
+  list_price: 485900
+  cltc_kwh_100km: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5239
+    width: 2029
+    height: 1819
+  wheelbase_mm: 3169
+  curb_kg: null
+  trunk: 1082L
+  launch: null
+  battery_kwh: null
+  platform: 900V
+  drive: 双电机四驱 660kW
+  charge: null
+  accel_s: 3.9
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H9 · 双Thor-U 1400TOPS
+  cockpit: 双8295智能座舱计算平台
+  schemes:
+  - id: zeekr-9x-6-seat-ultra-s1
+    name: 限时特惠 5免2
+    down: 97180
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 6479
+    - from: 25
+      to: 60
+      m: 7447
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价485,900、首付20%即97,180、融资388,720；前24期月供6,479、后36期月供7,447；官网未公示活动截止日（2026-12-26 采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-26'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: zeekr-9x-5-seat-ultra
+  model: 极氪9X 五座 Ultra版
+  trim: 五座 Ultra版
+  powertrain: 插混
+  price: 471900
+  list_price: 471900
+  cltc_kwh_100km: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5239
+    width: 2029
+    height: 1819
+  wheelbase_mm: 3169
+  curb_kg: null
+  trunk: 1082L
+  launch: null
+  battery_kwh: null
+  platform: 900V
+  drive: 双电机四驱 660kW
+  charge: null
+  accel_s: 4.2
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H9 · 双Thor-U 1400TOPS
+  cockpit: 双8295智能座舱计算平台
+  schemes:
+  - id: zeekr-9x-5-seat-ultra-s1
+    name: 限时特惠 5免2
+    down: 94380
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 6292
+    - from: 25
+      to: 60
+      m: 7233
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价471,900、首付20%即94,380、融资377,520；前24期月供6,292、后36期月供7,233；官网未公示活动截止日（2026-12-26 采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-26'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: zeekr-9x-6-seat-hyper
+  model: 极氪9X 六座 Hyper版
+  trim: 六座 Hyper版
+  powertrain: 插混
+  price: 559900
+  list_price: 559900
+  cltc_kwh_100km: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5239
+    width: 2029
+    height: 1819
+  wheelbase_mm: 3169
+  curb_kg: null
+  trunk: 1082L
+  launch: null
+  battery_kwh: null
+  platform: 900V
+  drive: 三电机兆瓦电驱 1030kW
+  charge: null
+  accel_s: 3.1
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H9 · 双Thor-U 1400TOPS
+  cockpit: 双8295智能座舱计算平台
+  schemes:
+  - id: zeekr-9x-6-seat-hyper-s1
+    name: 限时特惠 5免2
+    down: 111980
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 7465
+    - from: 25
+      to: 60
+      m: 8581
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价559,900、首付20%即111,980、融资447,920；前24期月供7,465、后36期月供8,581；官网未公示活动截止日（2026-12-26 采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-26'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: zeekr-9x-5-seat-hyper
+  model: 极氪9X 五座 Hyper版
+  trim: 五座 Hyper版
+  powertrain: 插混
+  price: 545900
+  list_price: 545900
+  cltc_kwh_100km: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5239
+    width: 2029
+    height: 1819
+  wheelbase_mm: 3169
+  curb_kg: null
+  trunk: 1082L
+  launch: null
+  battery_kwh: null
+  platform: 900V
+  drive: 三电机兆瓦电驱 1030kW
+  charge: null
+  accel_s: 3.1
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H9 · 双Thor-U 1400TOPS
+  cockpit: 双8295智能座舱计算平台
+  schemes:
+  - id: zeekr-9x-5-seat-hyper-s1
+    name: 限时特惠 5免2
+    down: 109180
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 7279
+    - from: 25
+      to: 60
+      m: 8367
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价545,900、首付20%即109,180、融资436,720；前24期月供7,279、后36期月供8,367；官网未公示活动截止日（2026-12-26 采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-26'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: zeekr-9x-6-seat-yaohei
+  model: 极氪9X 六座 曜黑版
+  trim: 六座 曜黑版
+  powertrain: 插混
+  price: 599900
+  list_price: 599900
+  cltc_kwh_100km: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5239
+    width: 2029
+    height: 1819
+  wheelbase_mm: 3169
+  curb_kg: null
+  trunk: 1082L
+  launch: null
+  battery_kwh: null
+  platform: 900V
+  drive: 三电机兆瓦电驱 1030kW
+  charge: null
+  accel_s: 3.1
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H9 · 双Thor-U 1400TOPS
+  cockpit: 双8295智能座舱计算平台
+  schemes:
+  - id: zeekr-9x-6-seat-yaohei-s1
+    name: 限时特惠 5免2
+    down: 119980
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 7999
+    - from: 25
+      to: 60
+      m: 9194
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价599,900、首付20%即119,980、融资479,920；前24期月供7,999、后36期月供9,194；官网未公示活动截止日（2026-12-26 采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-26'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: zeekr-9x-5-seat-yaohei
+  model: 极氪9X 五座 曜黑版
+  trim: 五座 曜黑版
+  powertrain: 插混
+  price: 585900
+  list_price: 585900
+  cltc_kwh_100km: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5239
+    width: 2029
+    height: 1819
+  wheelbase_mm: 3169
+  curb_kg: null
+  trunk: 1082L
+  launch: null
+  battery_kwh: null
+  platform: 900V
+  drive: 三电机兆瓦电驱 1030kW
+  charge: null
+  accel_s: 3.1
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H9 · 双Thor-U 1400TOPS
+  cockpit: 双8295智能座舱计算平台
+  schemes:
+  - id: zeekr-9x-5-seat-yaohei-s1
+    name: 限时特惠 5免2
+    down: 117180
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 7812
+    - from: 25
+      to: 60
+      m: 8980
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价585,900、首付20%即117,180、融资468,720；前24期月供7,812、后36期月供8,980；官网未公示活动截止日（2026-12-26 采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-26'
+    valid_until: '2026-12-31'
+    verify_status: official

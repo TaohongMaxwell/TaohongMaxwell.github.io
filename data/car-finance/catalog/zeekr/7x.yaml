@@ -1,0 +1,104 @@
+id: 7x
+name: 极氪7X
+order: 5
+spec_url: https://m.zeekrlife.com/config?modelInfoId=8&versionCompare=1
+finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 官网金融计算器当期政策（2026-12-26 采集）
+policy_deadline: null
+down_rule: 首付20%起（0%–80%可调）
+terms: 限时特惠 / 常规分期 / 尾款产品 / 直租方案
+benefits: 详见官网金融计算器当期政策
+exclusive: 详见官网金融计算器温馨提示
+banks: 工行/中行/建行/交行/邮储/招行/兴业/中信/浦发/广发/上海银行/微众/吉致汽金/智慧租赁/天下达租赁
+subsidy: 以金融机构实际审核为准
+charger_benefit: 官方购车权益未含家用充电桩，充电桩需选装
+charger_source: https://www.zeekrlife.com/
+models:
+- id: zeekr-7x-75-rwd-max
+  model: 2027款极氪7X 75度后驱 Max版
+  trim: 75度后驱 Max版
+  powertrain: 纯电
+  price: 229800
+  list_price: 229800
+  cltc_kwh_100km: null
+  range_km: null
+  battery: 75kWh 磷酸铁锂（神盾金砖电池）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 75
+  platform: 900V
+  drive: 后置后驱 370kW
+  charge: 10–80% 约10min
+  accel_s: 5.4
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H7 · Thor-U 700TOPS
+  cockpit: null
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []
+- id: zeekr-7x-rwd-max-plus
+  model: 2027款极氪7X 后驱Max+版
+  trim: 后驱Max+版
+  powertrain: 纯电
+  price: 239800
+  list_price: 239800
+  cltc_kwh_100km: null
+  range_km: 680
+  battery: 75kWh 磷酸铁锂（神盾金砖电池）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 75
+  platform: 900V
+  drive: 后置后驱 370kW
+  charge: 10–80% 约10min
+  accel_s: 5.1
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H7 · Thor-U 700TOPS
+  cockpit: null
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []
+- id: zeekr-7x-awd-ultra
+  model: 2027款极氪7X 四驱Ultra版
+  trim: 四驱Ultra版
+  powertrain: 纯电
+  price: 269800
+  list_price: 269800
+  cltc_kwh_100km: 13.9
+  range_km: 802
+  battery: 103kWh 三元锂（麒麟电池）· 宁德时代（时代吉利）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 103
+  platform: 900V
+  drive: 双电机四驱 585kW
+  charge: 10–80% 约10min（6C）
+  accel_s: 2.98
+  top_speed_kmh: 255
+  warranty: null
+  adas: 千里浩瀚 H7 · Thor-U 700TOPS
+  cockpit: null
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []

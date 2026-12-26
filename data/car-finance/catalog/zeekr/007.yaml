@@ -1,0 +1,113 @@
+id: '007'
+name: 极氪007
+order: 1
+spec_url: https://m.zeekrlife.com/config?modelInfoId=5&versionCompare=1
+finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 官网金融计算器当期政策（2026-12-26 采集）
+policy_deadline: null
+down_rule: 首付20%起（0%–80%可调）
+terms: 限时特惠 / 常规分期 / 尾款产品 / 直租方案
+benefits: 详见官网金融计算器当期政策
+exclusive: 详见官网金融计算器温馨提示
+banks: 工行/中行/建行/交行/邮储/招行/兴业/中信/浦发/广发/上海银行/微众/吉致汽金/智慧租赁/天下达租赁
+subsidy: 以金融机构实际审核为准
+charger_benefit: 官方购车权益未含家用充电桩，充电桩需选装
+charger_source: https://www.zeekrlife.com/
+models:
+- id: zeekr-007-103-awd-ultra
+  model: 焕新极氪007 103度四驱Ultra版
+  trim: 103度四驱Ultra版
+  powertrain: 纯电
+  price: 243900
+  list_price: 243900
+  cltc_kwh_100km: null
+  range_km: 800
+  battery: 103kWh 三元锂（麒麟电池）· 宁德时代（时代吉利）
+  level: 中型车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4858
+    width: 1900
+    height: 1450
+  wheelbase_mm: 2925
+  curb_kg: null
+  trunk: null
+  launch: '2026-04'
+  battery_kwh: 103
+  platform: 900V
+  drive: 双电机四驱 585kW
+  charge: 10–80% 约10min
+  accel_s: 2.73
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H7 · Thor-U 700TOPS
+  cockpit: null
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []
+- id: zeekr-007-103-rwd-max
+  model: 焕新极氪007 103度后驱Max版
+  trim: 103度后驱Max版
+  powertrain: 纯电
+  price: 223900
+  list_price: 223900
+  cltc_kwh_100km: null
+  range_km: 905
+  battery: 103kWh 三元锂（麒麟电池）· 宁德时代（时代吉利）
+  level: 中型车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4858
+    width: 1900
+    height: 1450
+  wheelbase_mm: 2925
+  curb_kg: null
+  trunk: null
+  launch: '2026-04'
+  battery_kwh: 103
+  platform: 900V
+  drive: 后置后驱 370kW
+  charge: 10–80% 约10min
+  accel_s: 4.6
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H7 · Thor-U 700TOPS
+  cockpit: null
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []
+- id: zeekr-007-75-rwd-max
+  model: 焕新极氪007 75度后驱Max版
+  trim: 75度后驱Max版
+  powertrain: 纯电
+  price: 203900
+  list_price: 203900
+  cltc_kwh_100km: null
+  range_km: 715
+  battery: 75kWh 磷酸铁锂（神盾金砖电池）
+  level: 中型车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4858
+    width: 1900
+    height: 1450
+  wheelbase_mm: 2925
+  curb_kg: null
+  trunk: null
+  launch: '2026-04'
+  battery_kwh: 75
+  platform: 800V
+  drive: 后置后驱 370kW
+  charge: 10–80% 约10.5min
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H7 · Thor-U 700TOPS
+  cockpit: null
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []

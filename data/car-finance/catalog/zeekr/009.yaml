@@ -1,0 +1,104 @@
+id: 009
+name: 极氪009
+order: 3
+spec_url: https://m.zeekrlife.com/config?modelInfoId=2&versionCompare=1
+finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 官网金融计算器当期政策（2026-12-26 采集）
+policy_deadline: null
+down_rule: 首付20%起（0%–80%可调）
+terms: 限时特惠 / 常规分期 / 尾款产品 / 直租方案
+benefits: 详见官网金融计算器当期政策
+exclusive: 详见官网金融计算器温馨提示
+banks: 工行/中行/建行/交行/邮储/招行/兴业/中信/浦发/广发/上海银行/微众/吉致汽金/智慧租赁/天下达租赁
+subsidy: 以金融机构实际审核为准
+charger_benefit: 官方购车权益未含家用充电桩，充电桩需选装
+charger_source: https://www.zeekrlife.com/
+models:
+- id: zeekr-009-6-ultra-plus-admin
+  model: 焕新极氪009 六座 Ultra+行政版
+  trim: 六座 Ultra+行政版
+  powertrain: 纯电
+  price: 469800
+  list_price: 469800
+  cltc_kwh_100km: null
+  range_km: 720
+  battery: 115kWh 三元锂（麒麟电池）
+  level: 中大型MPV
+  body: 5门6座MPV
+  seats: 6
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: null
+  launch: 2026-04
+  battery_kwh: 115
+  platform: 900V
+  drive: 双电机四驱 680kW
+  charge: SoC 10–80% 约10min
+  accel_s: 3.9
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H7 · Thor-U 700TOPS
+  cockpit: 双8295智能座舱计算平台
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []
+- id: zeekr-009-7-ultra-plus-family
+  model: 焕新极氪009 七座 Ultra+齐家版
+  trim: 七座 Ultra+齐家版
+  powertrain: 纯电
+  price: 459800
+  list_price: 459800
+  cltc_kwh_100km: null
+  range_km: 720
+  battery: 115kWh 三元锂（麒麟电池）
+  level: 中大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: null
+  launch: 2026-04
+  battery_kwh: 115
+  platform: 900V
+  drive: 双电机四驱 680kW
+  charge: SoC 10–80% 约10min
+  accel_s: 3.9
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H7 · Thor-U 700TOPS
+  cockpit: 双8295智能座舱计算平台
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []
+- id: zeekr-009-7-ultra
+  model: 焕新极氪009 七座 Ultra版
+  trim: 七座 Ultra版
+  powertrain: 纯电
+  price: 439800
+  list_price: 439800
+  cltc_kwh_100km: null
+  range_km: 740
+  battery: 70kWh 磷酸铁锂（神盾金砖电池）
+  level: 中大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: null
+  launch: 2026-04
+  battery_kwh: 70
+  platform: 800V
+  drive: null
+  charge: SoC 10–80% 约11.5min
+  accel_s: 6.9
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H7 · Thor-U 700TOPS
+  cockpit: 双8295智能座舱计算平台
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []

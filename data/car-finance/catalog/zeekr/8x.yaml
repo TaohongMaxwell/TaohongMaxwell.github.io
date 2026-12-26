@@ -1,0 +1,132 @@
+id: 8x
+name: 极氪8X
+order: 6
+spec_url: https://m.zeekrlife.com/config?modelInfoId=11&versionCompare=1
+finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: null
+policy_deadline: null
+down_rule: 官网金融计算器未提供该车系（2026-12-26 采集时金融试算器未返回 8X 版本）
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: https://www.zeekrlife.com/
+models:
+- id: zeekr-8x-max
+  model: 极氪8X Max版
+  trim: Max版
+  powertrain: 插混
+  price: 356800
+  list_price: 356800
+  cltc_kwh_100km: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: 900V
+  drive: null
+  charge: null
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  finance_note: 官网参数接口（modelVersion/finance/list）未返回 8X 版本，价格来自车型页金融选择器展示；官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []
+- id: zeekr-8x-ultra
+  model: 极氪8X Ultra版
+  trim: Ultra版
+  powertrain: 插混
+  price: 376800
+  list_price: 376800
+  cltc_kwh_100km: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: 900V
+  drive: null
+  charge: null
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []
+- id: zeekr-8x-ultra-plus
+  model: 极氪8X Ultra+版
+  trim: Ultra+版
+  powertrain: 插混
+  price: 426800
+  list_price: 426800
+  cltc_kwh_100km: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: 900V
+  drive: null
+  charge: null
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []
+- id: zeekr-8x-yaoying
+  model: 极氪8X 曜影
+  trim: 曜影
+  powertrain: 插混
+  price: 500800
+  list_price: 500800
+  cltc_kwh_100km: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: 900V
+  drive: null
+  charge: null
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []

@@ -1,0 +1,82 @@
+id: 'mix'
+name: 极氪MIX
+order: 9
+spec_url: https://m.zeekrlife.com/config?modelInfoId=7&versionCompare=1
+finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 官网金融计算器当期政策（2026-12-26 采集）
+policy_deadline: null
+down_rule: 首付20%起（0%–80%可调）
+terms: 限时特惠 / 常规分期 / 尾款产品 / 直租方案
+benefits: 详见官网金融计算器当期政策
+exclusive: 详见官网金融计算器温馨提示
+banks: 工行/中行/建行/交行/邮储/招行/兴业/中信/浦发/广发/上海银行/微众/吉致汽金/智慧租赁/天下达租赁
+subsidy: 以金融机构实际审核为准
+charger_benefit: 官方购车权益未含家用充电桩，充电桩需选装
+charger_source: https://www.zeekrlife.com/
+models:
+- id: zeekr-mix-long-range
+  model: 极氪MIX 长续航智驾版
+  trim: 长续航智驾版
+  powertrain: 纯电
+  price: 299900
+  list_price: 299900
+  cltc_kwh_100km: null
+  range_km: 702
+  battery: 102kWh 三元锂（麒麟电池）
+  level: 中型MPV
+  body: 对开门4座MPV
+  seats: 4
+  size_mm:
+    length: 4688
+    width: 1995
+    height: 1755
+  wheelbase_mm: 3008
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 102
+  platform: 800V
+  drive: null
+  charge: 极充 15min 续航增加最高 500km
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H7 · 双NVIDIA DRIVE Orin-X 508TOPS
+  cockpit: null
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []
+- id: zeekr-mix-standard
+  model: 极氪MIX 智驾版
+  trim: 智驾版
+  powertrain: 纯电
+  price: 279900
+  list_price: 279900
+  cltc_kwh_100km: null
+  range_km: null
+  battery: 76kWh 磷酸铁锂（金砖二代电池）
+  level: 中型MPV
+  body: 对开门4座MPV
+  seats: 4
+  size_mm:
+    length: 4688
+    width: 1995
+    height: 1755
+  wheelbase_mm: 3008
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 76
+  platform: 800V
+  drive: null
+  charge: 5.5C 超快充
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: 千里浩瀚 H7 · 双NVIDIA DRIVE Orin-X 508TOPS
+  cockpit: null
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []

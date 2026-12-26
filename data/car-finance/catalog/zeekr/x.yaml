@@ -1,0 +1,113 @@
+id: 'x'
+name: 极氪X
+order: 8
+spec_url: https://m.zeekrlife.com/config?modelInfoId=3&versionCompare=1
+finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 官网金融计算器当期政策（2026-12-26 采集）
+policy_deadline: null
+down_rule: 首付20%起（0%–80%可调）
+terms: 限时特惠 / 常规分期 / 尾款产品 / 直租方案
+benefits: 详见官网金融计算器当期政策
+exclusive: 详见官网金融计算器温馨提示
+banks: 工行/中行/建行/交行/邮储/招行/兴业/中信/浦发/广发/上海银行/微众/吉致汽金/智慧租赁/天下达租赁
+subsidy: 以金融机构实际审核为准
+charger_benefit: 官方购车权益未含家用充电桩，充电桩需选装
+charger_source: https://www.zeekrlife.com/
+models:
+- id: zeekr-x-max-5-seat
+  model: 焕新极氪X Max五座版
+  trim: Max五座版
+  powertrain: 纯电
+  price: 155800
+  list_price: 155800
+  cltc_kwh_100km: null
+  range_km: 530
+  battery: 61kWh 磷酸铁锂（神盾金砖电池）
+  level: 紧凑型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4450
+    width: 1836
+    height: 1572
+  wheelbase_mm: 2750
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 61
+  platform: null
+  drive: 后置后驱 365kW
+  charge: SoC 10–80% 约15min
+  accel_s: 3.69
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []
+- id: zeekr-x-max-4-seat
+  model: 焕新极氪X Max四座版
+  trim: Max四座版
+  powertrain: 纯电
+  price: 159800
+  list_price: 159800
+  cltc_kwh_100km: null
+  range_km: 530
+  battery: 61kWh 磷酸铁锂（神盾金砖电池）
+  level: 紧凑型SUV
+  body: 5门4座SUV
+  seats: 4
+  size_mm:
+    length: 4450
+    width: 1836
+    height: 1572
+  wheelbase_mm: 2750
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 61
+  platform: null
+  drive: 后置后驱 365kW
+  charge: SoC 10–80% 约15min
+  accel_s: 3.69
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []
+- id: zeekr-x-ultra-5-seat
+  model: 焕新极氪X Ultra五座版
+  trim: Ultra五座版
+  powertrain: 纯电
+  price: 175800
+  list_price: 175800
+  cltc_kwh_100km: null
+  range_km: 530
+  battery: 61kWh 磷酸铁锂（神盾金砖电池）
+  level: 紧凑型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4450
+    width: 1836
+    height: 1572
+  wheelbase_mm: 2750
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 61
+  platform: null
+  drive: 双电机四驱
+  charge: SoC 10–80% 约15min
+  accel_s: 3.69
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
+  schemes: []

@@ -23,6 +23,7 @@ repair_economy_source: https://www.ciasi.org.cn/products/show-767.html
 models:
 - id: zeekr-001-max
   model: 焕新极氪001 Max版
+  trim: Max版
   powertrain: 纯电
   price: 269800
   list_price: 269800

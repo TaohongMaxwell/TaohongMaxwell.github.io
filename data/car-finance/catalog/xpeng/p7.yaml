@@ -7,7 +7,7 @@ spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: null
 sales: null
-policy_period: 2025-02-20 至 2027-04-02
+policy_period: 2025-02-20 至 2027-04-01
 policy_deadline: 2026-12-31（官网金融页：以定金支付时间为准）
 down_rule: 0 首付起（金融计算器默认 downRate 0，官网可调）
 terms: 3年0息 / 5年期前3年免息 / 5年低息 / 5050灵活尾款 / 限时优惠费率
@@ -23,6 +23,7 @@ repair_economy_source: https://www.ciasi.org.cn/products/show-1005.html
 models:
 - id: xpeng-p7-702-max
   model: P7 702 Max
+  trim: 702 Max
   powertrain: 纯电
   price: 203800
   list_price: 203800
@@ -61,10 +62,10 @@ models:
       m: 5661
     tail: 0
     interest: 0
-    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 0 元、分 36 期、月供 5,661 元、利息 0 元、活动期 2025-12-01 至 2027-04-02
+    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 0 元、分 36 期、月供 5,661 元、利息 0 元、活动期 2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-702-max-s2
     name: 5年期前3年免息
@@ -79,10 +80,10 @@ models:
       m: 3820
     tail: 0
     interest: 10149
-    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 0 元、分 60 期、月供 3,820 元、利息 10,149 元、活动期 2025-12-01 至 2027-04-02
+    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 0 元、分 60 期、月供 3,820 元、利息 10,149 元、活动期 2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-702-max-s3
     name: 5年低息
@@ -94,10 +95,10 @@ models:
       m: 3565
     tail: 0
     interest: 10088
-    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 0 元、分 60 期、月供 3,565 元、利息 10,088 元、活动期 2025-12-01 至 2027-04-02
+    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 0 元、分 60 期、月供 3,565 元、利息 10,088 元、活动期 2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-702-max-s4
     name: 限时优惠费率 年费率2.49%
@@ -109,11 +110,12 @@ models:
       m: 17406
     tail: 0
     interest: 5075
-    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 0 元、分 12 期、月供 17,406 元、利息 5,075 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 0 元、分 12 期、月供 17,406 元、利息 5,075 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-702-max-s5
     name: 限时优惠费率 年费率2.49%
     down: 0
@@ -124,11 +126,12 @@ models:
       m: 8915
     tail: 0
     interest: 10149
-    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 0 元、分 24 期、月供 8,915 元、利息 10,149 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 0 元、分 24 期、月供 8,915 元、利息 10,149 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-702-max-s6
     name: 限时优惠费率 年费率2.49%
     down: 0
@@ -139,11 +142,12 @@ models:
       m: 6084
     tail: 0
     interest: 15224
-    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 0 元、分 36 期、月供 6,084 元、利息 15,224 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 0 元、分 36 期、月供 6,084 元、利息 15,224 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-702-max-s7
     name: 限时优惠费率 年费率2.49%
     down: 0
@@ -154,11 +158,12 @@ models:
       m: 4669
     tail: 0
     interest: 20298
-    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 0 元、分 48 期、月供 4,669 元、利息 20,298 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 0 元、分 48 期、月供 4,669 元、利息 20,298 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-702-max-s8
     name: 限时优惠费率 年费率2.49%
     down: 0
@@ -169,11 +174,12 @@ models:
       m: 3820
     tail: 0
     interest: 25373
-    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 0 元、分 60 期、月供 3,820 元、利息 25,373 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 0 元、分 60 期、月供 3,820 元、利息 25,373 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-702-max-s9
     name: 5050灵活尾款
     down: 101900
@@ -184,10 +190,10 @@ models:
       m: 388
     tail: 101900
     interest: 4657
-    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 101,900 元、分 12 期、月供 388 元、利息 4,657 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 101,900 元、分 12 期、月供 388 元、利息 4,657 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-702-max-s10
     name: 5050灵活尾款
@@ -199,15 +205,16 @@ models:
       m: 401
     tail: 101900
     interest: 9619
-    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 101,900 元、分 24 期、月供 401 元、利息 9,619 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：702 Max 全国建议零售价 203,800 元、首付 101,900 元、分 24 期、月供 401 元、利息 9,619 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   cltc_source: https://www.xiaopeng.com/P7N/configuration.html
   cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
 - id: xpeng-p7-820-max
   model: P7 820 Max
+  trim: 820 Max
   powertrain: 纯电
   price: 223800
   list_price: 223800
@@ -246,10 +253,10 @@ models:
       m: 426
     tail: 111900
     interest: 5114
-    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 111,900 元、分 12 期、月供 426 元、利息 5,114 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 111,900 元、分 12 期、月供 426 元、利息 5,114 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-820-max-s2
     name: 5050灵活尾款
@@ -261,10 +268,10 @@ models:
       m: 440
     tail: 111900
     interest: 10563
-    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 111,900 元、分 24 期、月供 440 元、利息 10,563 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 111,900 元、分 24 期、月供 440 元、利息 10,563 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-820-max-s3
     name: 3年0息
@@ -276,10 +283,10 @@ models:
       m: 6217
     tail: 0
     interest: 0
-    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 0 元、分 36 期、月供 6,217 元、利息 0 元、活动期 2025-12-01 至 2027-04-02
+    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 0 元、分 36 期、月供 6,217 元、利息 0 元、活动期 2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-820-max-s4
     name: 5年期前3年免息
@@ -294,10 +301,10 @@ models:
       m: 4194
     tail: 0
     interest: 11145
-    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 0 元、分 60 期、月供 4,194 元、利息 11,145 元、活动期 2025-12-01 至 2027-04-02
+    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 0 元、分 60 期、月供 4,194 元、利息 11,145 元、活动期 2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-820-max-s5
     name: 5年低息
@@ -309,10 +316,10 @@ models:
       m: 3915
     tail: 0
     interest: 11078
-    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 0 元、分 60 期、月供 3,915 元、利息 11,078 元、活动期 2025-12-01 至 2027-04-02
+    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 0 元、分 60 期、月供 3,915 元、利息 11,078 元、活动期 2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-820-max-s6
     name: 限时优惠费率 年费率2.49%
@@ -324,11 +331,12 @@ models:
       m: 19114
     tail: 0
     interest: 5573
-    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 0 元、分 12 期、月供 19,114 元、利息 5,573 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 0 元、分 12 期、月供 19,114 元、利息 5,573 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-820-max-s7
     name: 限时优惠费率 年费率2.49%
     down: 0
@@ -339,11 +347,12 @@ models:
       m: 9789
     tail: 0
     interest: 11145
-    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 0 元、分 24 期、月供 9,789 元、利息 11,145 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 0 元、分 24 期、月供 9,789 元、利息 11,145 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-820-max-s8
     name: 限时优惠费率 年费率2.49%
     down: 0
@@ -354,11 +363,12 @@ models:
       m: 6681
     tail: 0
     interest: 16718
-    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 0 元、分 36 期、月供 6,681 元、利息 16,718 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 0 元、分 36 期、月供 6,681 元、利息 16,718 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-820-max-s9
     name: 限时优惠费率 年费率2.49%
     down: 0
@@ -369,11 +379,12 @@ models:
       m: 5127
     tail: 0
     interest: 22290
-    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 0 元、分 48 期、月供 5,127 元、利息 22,290 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 0 元、分 48 期、月供 5,127 元、利息 22,290 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-820-max-s10
     name: 限时优惠费率 年费率2.49%
     down: 0
@@ -384,15 +395,17 @@ models:
       m: 4194
     tail: 0
     interest: 27863
-    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 0 元、分 60 期、月供 4,194 元、利息 27,863 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：820 Max 全国建议零售价 223,800 元、首付 0 元、分 60 期、月供 4,194 元、利息 27,863 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   cltc_source: https://www.xiaopeng.com/P7N/configuration.html
   cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
 - id: xpeng-p7-750-4wd-max
   model: P7 750 四驱 Max
+  trim: 750 四驱 Max
   powertrain: 纯电
   price: 243800
   list_price: 243800
@@ -431,10 +444,10 @@ models:
       m: 464
     tail: 121900
     interest: 5571
-    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 121,900 元、分 12 期、月供 464 元、利息 5,571 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 121,900 元、分 12 期、月供 464 元、利息 5,571 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-750-4wd-max-s2
     name: 5050灵活尾款
@@ -446,10 +459,10 @@ models:
       m: 479
     tail: 121900
     interest: 11507
-    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 121,900 元、分 24 期、月供 479 元、利息 11,507 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 121,900 元、分 24 期、月供 479 元、利息 11,507 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-750-4wd-max-s3
     name: 3年0息
@@ -461,10 +474,10 @@ models:
       m: 6772
     tail: 0
     interest: 0
-    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 0 元、分 36 期、月供 6,772 元、利息 0 元、活动期 2025-12-01 至 2027-04-02
+    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 0 元、分 36 期、月供 6,772 元、利息 0 元、活动期 2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-750-4wd-max-s4
     name: 5年期前3年免息
@@ -479,10 +492,10 @@ models:
       m: 4569
     tail: 0
     interest: 12141
-    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 0 元、分 60 期、月供 4,569 元、利息 12,141 元、活动期 2025-12-01 至 2027-04-02
+    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 0 元、分 60 期、月供 4,569 元、利息 12,141 元、活动期 2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-750-4wd-max-s5
     name: 5年低息
@@ -494,10 +507,10 @@ models:
       m: 4264
     tail: 0
     interest: 12068
-    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 0 元、分 60 期、月供 4,264 元、利息 12,068 元、活动期 2025-12-01 至 2027-04-02
+    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 0 元、分 60 期、月供 4,264 元、利息 12,068 元、活动期 2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-750-4wd-max-s6
     name: 限时优惠费率 年费率2.49%
@@ -509,11 +522,12 @@ models:
       m: 20823
     tail: 0
     interest: 6071
-    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 0 元、分 12 期、月供 20,823 元、利息 6,071 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 0 元、分 12 期、月供 20,823 元、利息 6,071 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-750-4wd-max-s7
     name: 限时优惠费率 年费率2.49%
     down: 0
@@ -524,11 +538,12 @@ models:
       m: 10664
     tail: 0
     interest: 12141
-    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 0 元、分 24 期、月供 10,664 元、利息 12,141 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 0 元、分 24 期、月供 10,664 元、利息 12,141 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-750-4wd-max-s8
     name: 限时优惠费率 年费率2.49%
     down: 0
@@ -539,11 +554,12 @@ models:
       m: 7278
     tail: 0
     interest: 18212
-    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 0 元、分 36 期、月供 7,278 元、利息 18,212 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 0 元、分 36 期、月供 7,278 元、利息 18,212 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-750-4wd-max-s9
     name: 限时优惠费率 年费率2.49%
     down: 0
@@ -554,11 +570,12 @@ models:
       m: 5585
     tail: 0
     interest: 24282
-    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 0 元、分 48 期、月供 5,585 元、利息 24,282 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 0 元、分 48 期、月供 5,585 元、利息 24,282 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-750-4wd-max-s10
     name: 限时优惠费率 年费率2.49%
     down: 0
@@ -569,15 +586,17 @@ models:
       m: 4569
     tail: 0
     interest: 30353
-    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 0 元、分 60 期、月供 4,569 元、利息 30,353 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：750 四驱 Max 全国建议零售价 243,800 元、首付 0 元、分 60 期、月供 4,569 元、利息 30,353 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   cltc_source: https://www.xiaopeng.com/P7N/configuration.html
   cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）
 - id: xpeng-p7-750-4wd-pengyi-ultra
   model: P7 750 四驱鹏翼 Ultra
+  trim: 750 四驱鹏翼 Ultra
   powertrain: 纯电
   price: 301800
   list_price: 301800
@@ -616,10 +635,10 @@ models:
       m: 575
     tail: 150900
     interest: 6896
-    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 150,900 元、分 12 期、月供 575 元、利息 6,896 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 150,900 元、分 12 期、月供 575 元、利息 6,896 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-750-4wd-pengyi-ultra-s2
     name: 5050灵活尾款
@@ -631,10 +650,10 @@ models:
       m: 594
     tail: 150900
     interest: 14245
-    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 150,900 元、分 24 期、月供 594 元、利息 14,245 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 150,900 元、分 24 期、月供 594 元、利息 14,245 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-750-4wd-pengyi-ultra-s3
     name: 3年0息
@@ -646,10 +665,10 @@ models:
       m: 8383
     tail: 0
     interest: 0
-    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 0 元、分 36 期、月供 8,383 元、利息 0 元、活动期 2025-12-01 至 2027-04-02
+    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 0 元、分 36 期、月供 8,383 元、利息 0 元、活动期 2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-750-4wd-pengyi-ultra-s4
     name: 5年期前3年免息
@@ -664,10 +683,10 @@ models:
       m: 5656
     tail: 0
     interest: 15030
-    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 0 元、分 60 期、月供 5,656 元、利息 15,030 元、活动期 2025-12-01 至 2027-04-02
+    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 0 元、分 60 期、月供 5,656 元、利息 15,030 元、活动期 2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-750-4wd-pengyi-ultra-s5
     name: 5年低息
@@ -679,10 +698,10 @@ models:
       m: 5279
     tail: 0
     interest: 14939
-    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 0 元、分 60 期、月供 5,279 元、利息 14,939 元、活动期 2025-12-01 至 2027-04-02
+    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 0 元、分 60 期、月供 5,279 元、利息 14,939 元、活动期 2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-p7-750-4wd-pengyi-ultra-s6
     name: 限时优惠费率 年费率2.49%
@@ -694,11 +713,12 @@ models:
       m: 25776
     tail: 0
     interest: 7515
-    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 0 元、分 12 期、月供 25,776 元、利息 7,515 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 0 元、分 12 期、月供 25,776 元、利息 7,515 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-750-4wd-pengyi-ultra-s7
     name: 限时优惠费率 年费率2.49%
     down: 0
@@ -709,11 +729,12 @@ models:
       m: 13201
     tail: 0
     interest: 15030
-    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 0 元、分 24 期、月供 13,201 元、利息 15,030 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 0 元、分 24 期、月供 13,201 元、利息 15,030 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-750-4wd-pengyi-ultra-s8
     name: 限时优惠费率 年费率2.49%
     down: 0
@@ -724,11 +745,12 @@ models:
       m: 9010
     tail: 0
     interest: 22544
-    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 0 元、分 36 期、月供 9,010 元、利息 22,544 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 0 元、分 36 期、月供 9,010 元、利息 22,544 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-750-4wd-pengyi-ultra-s9
     name: 限时优惠费率 年费率2.49%
     down: 0
@@ -739,11 +761,12 @@ models:
       m: 6914
     tail: 0
     interest: 30059
-    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 0 元、分 48 期、月供 6,914 元、利息 30,059 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 0 元、分 48 期、月供 6,914 元、利息 30,059 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   - id: xpeng-p7-750-4wd-pengyi-ultra-s10
     name: 限时优惠费率 年费率2.49%
     down: 0
@@ -754,10 +777,11 @@ models:
       m: 5656
     tail: 0
     interest: 37574
-    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 0 元、分 60 期、月供 5,656 元、利息 37,574 元、活动期 2025-02-20 至 2027-04-02
+    note: 官网金融计算器：750 四驱鹏翼 Ultra 全国建议零售价 301,800 元、首付 0 元、分 60 期、月供 5,656 元、利息 37,574 元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.49
   cltc_source: https://www.xiaopeng.com/P7N/configuration.html
   cltc_note: 官网参数配置页 CLTC 综合工况电能消耗量（kWh/100km）

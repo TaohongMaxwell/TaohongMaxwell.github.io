@@ -20,6 +20,7 @@ charger_source: https://www.lixiang.com/help/detail/65.html
 models:
 - id: li-i9-home
   model: 全新理想i9 Home版
+  trim: Home版
   powertrain: 纯电
   price: 369800
   list_price: 369800

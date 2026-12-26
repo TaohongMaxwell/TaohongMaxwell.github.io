@@ -23,6 +23,7 @@ repair_economy_source: https://www.ciasi.org.cn/products/show-1018.html
 models:
 - id: li-l9-livis
   model: 全新理想L9 Livis版
+  trim: Livis版
   powertrain: 增程
   price: 509800
   list_price: 509800
@@ -91,6 +92,7 @@ models:
     verify_status: official
 - id: li-l9-ultra
   model: 全新理想L9 Ultra版
+  trim: Ultra版
   powertrain: 增程
   price: 459800
   list_price: 459800

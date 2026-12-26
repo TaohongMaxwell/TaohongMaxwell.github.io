@@ -23,6 +23,7 @@ repair_economy_source: https://www.ciasi.org.cn/products/show-996.html
 models:
 - id: li-i8-awd
   model: 理想i8 四驱高性能版
+  trim: 四驱高性能版
   powertrain: 纯电
   price: 339800
   list_price: 339800
@@ -93,6 +94,7 @@ models:
     verify_status: official
 - id: li-i8-rwd
   model: 理想i8 后驱长续航版
+  trim: 后驱长续航版
   powertrain: 纯电
   price: 309800
   list_price: 309800

@@ -16,6 +16,7 @@ repair_economy_source: https://www.ciasi.org.cn/products/show-925.html
 models:
 - id: tesla-model-3-rwd
   model: Model 3 后轮驱动版
+  trim: 后轮驱动版
   powertrain: 纯电
   price: 225500
   list_price: 235500
@@ -82,6 +83,7 @@ models:
     verify_status: official
 - id: tesla-model-3-lr
   model: Model 3 长续航后轮驱动版
+  trim: 长续航后轮驱动版
   powertrain: 纯电
   price: 249500
   list_price: 259500
@@ -133,6 +135,7 @@ models:
     verify_status: official
 - id: tesla-model-3-lr-awd
   model: Model 3 长续航全轮驱动版
+  trim: 长续航全轮驱动版
   powertrain: 纯电
   price: 275500
   list_price: 285500
@@ -186,6 +189,7 @@ models:
     verify_status: official
 - id: tesla-model-3-perf
   model: Model 3 高性能全轮驱动版
+  trim: 高性能全轮驱动版
   powertrain: 纯电
   price: 339500
   list_price: 339500

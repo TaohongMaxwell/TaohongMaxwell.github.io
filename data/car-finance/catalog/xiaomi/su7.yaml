@@ -16,6 +16,7 @@ repair_economy_source: https://www.ciasi.org.cn/products/show-881.html
 models:
 - id: xiaomi-su7-std
   model: SU7 标准版
+  trim: 标准版
   powertrain: 纯电
   price: 219900
   list_price: 219900
@@ -85,6 +86,7 @@ models:
     verify_status: media
 - id: xiaomi-su7-pro
   model: SU7 Pro
+  trim: Pro
   powertrain: 纯电
   price: 249900
   list_price: 249900
@@ -139,6 +141,7 @@ models:
     verify_status: official
 - id: xiaomi-su7-max
   model: SU7 Max
+  trim: Max
   powertrain: 纯电
   price: 303900
   list_price: 303900

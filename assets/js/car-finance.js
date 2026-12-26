@@ -592,23 +592,29 @@ function series() {
 
 // 排序由数据访问层完成：品牌顺序 = brands 数组顺序 → 车系文件 order → 配置价格升序
 
-// 数据过期提示：多数方案活动截止日早于本地当天时，显示顶部提示条，并把浮窗导航的数据更新日胶囊标红
-(function initStaleNotice() {
-  if (!DATA.valid_until) return;
+// 数据过期提示：已选车型当前方案的截止日早于本地当天 → 提示条列出过期款数（最早截止日）；
+// 否则若全库众数截止日 DATA.valid_until 已过 → 显示「多数方案活动截止日已过」；同时把浮窗导航的数据更新日胶囊标红
+function updateStaleNotice() {
   const d = new Date(), pad = n => String(n).padStart(2, '0');
   const today = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
-  if (today <= DATA.valid_until) return;
+  const expiredSel = state.selected.map(id => {
+    const m = byId(id); const sc = m ? schemeOf(m, id) : null;
+    return sc && sc.valid_until && sc.valid_until < today ? sc.valid_until : '';
+  }).filter(Boolean).sort();
+  const staleAll = !!DATA.valid_until && today > DATA.valid_until;
   const el = document.getElementById('staleNotice');
-  if (el) {
-    el.textContent = `数据更新于 ${DATA.snapshot_date}，多数方案活动截止日 ${DATA.valid_until} 已过，实际方案与价格以品牌官网为准。`;
-    el.hidden = false;
-  }
   const snap = document.getElementById('cfcSnap');
-  if (snap) {
-    snap.classList.add('expired');
-    snap.title = `已过期：数据更新于 ${DATA.snapshot_date}，多数方案活动截止日 ${DATA.valid_until} 已过，实际方案与价格以品牌官网为准`;
+  if (!expiredSel.length && !staleAll) {
+    if (el) el.hidden = true;
+    if (snap) snap.classList.remove('expired');
+    return;
   }
-})();
+  const msg = expiredSel.length
+    ? `已选车型中 ${expiredSel.length} 款当前方案的活动截止日已过（最早 ${expiredSel[0]}），数据更新于 ${DATA.snapshot_date}，实际方案与价格以品牌官网为准。`
+    : `数据更新于 ${DATA.snapshot_date}，多数方案活动截止日 ${DATA.valid_until} 已过，实际方案与价格以品牌官网为准。`;
+  if (el) { el.textContent = msg; el.hidden = false; }
+  if (snap) { snap.classList.add('expired'); snap.title = '已过期：' + msg; }
+}
 
 function toggleModel(id) {
   if (state.selected.includes(id)) {
@@ -784,6 +790,7 @@ function pickSeriesOf(m) {
   return s.startsWith(b) ? s : `${b} ${s}`;
 }
 function pickTrimOf(m) {
+  if (typeof m.trim === 'string' && m.trim) return m.trim;
   const s = String(m.series || '').trim(), mdl = String(m.model || '').trim();
   if (!s || !mdl) return mdl;
   let t = '';
@@ -845,7 +852,7 @@ function renderPicks() {
       ['首付', yuan(sc.down)],
       ['月供（首期）', yuan(monthlyLoan(sc, 1))],
       ['期数', sc.term + ' 期'],
-      ['总利息', sc.interest == null ? '无' : yuan(sc.interest)],
+      ['总利息', sc.interest == null ? '未公布' : yuan(sc.interest)],
       ['尾款', sc.tail ? yuan(sc.tail) : '无']
     ];
     if (m._batteryMonthly) stats.push(['电池租用', yuan(m._batteryMonthly) + '/月']);
@@ -1600,7 +1607,7 @@ function renderTables() {
     ['贷款期数', r => r.term + ' 期', null],
     ['月供（首期）', r => y(r.monthly), 'monthly'],
     ['总利息', r => r.interest == null ? '未公布' : y(r.interest), 'interest'],
-    ['尾款', r => r.tail ? y(r.tail) : '—', null],
+    ['尾款', r => r.tail ? y(r.tail) : '无', null],
     ['__group__', '二、政策与权益（官网金融 / 权益页）'],
     ['金融活动有效期', r => v(m(r), 'policy_period'), null],
     ['下订 / 提车截止日', r => v(m(r), 'policy_deadline'), null],
@@ -1631,7 +1638,7 @@ function renderTables() {
     ['轴距 mm', r => m(r).wheelbase_mm != null ? m(r).wheelbase_mm : '未核实', null],
     ['整备质量 kg', r => fmtCurbKg(m(r).curb_kg), null],
     ['后备厢容积 L', r => v(m(r), 'trunk'), null],
-    ['官方指导价', r => r.listPrice ? y(r.listPrice) : '—', 'listPrice'],
+    ['官方指导价', r => r.listPrice ? y(r.listPrice) : '未核实', 'listPrice'],
     ['权益后裸车价', r => y(r.price), 'price'],
     ['上市时间', r => v(m(r), 'launch'), null],
     ['CLTC 纯电续航 km', r => r.rangeKm != null ? r.rangeKm : '未核实', null],
@@ -1675,7 +1682,7 @@ function setView(v) {
   renderChart();
   saveViewState();
 }
-function renderAll() { renderFilters(); renderPicks(); renderChart(); saveCfg(); saveSelectionState(); }
+function renderAll() { renderFilters(); renderPicks(); renderChart(); saveCfg(); saveSelectionState(); updateStaleNotice(); }
 
 document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => { setView(b.dataset.view); saveViewState(); });
 // 纵轴刻度：线性 / 纵轴分段（仅每月成本）/ 对数（全部视图）
@@ -1878,8 +1885,10 @@ window.addEventListener('resize', () => {
     if (on) a.setAttribute('aria-current', 'step'); else a.removeAttribute('aria-current');
   });
   let ticking = false;
+  let lockId = null, lockTimer = 0; // 点击导航后锁定高亮到目标（滚动期间不被途经区块抢走），滚动结束后释放
   const update = () => {
     ticking = false;
+    if (lockId) { setActive(lockId); return; }
     // 区块顶边进入吸顶导航下方约 36px 即视为当前区块；滚过最后一个导航区块（数据与口径说明 / 附录）后取消高亮
     const offset = nav.getBoundingClientRect().height + 36;
     let cur = null;
@@ -1888,17 +1897,22 @@ window.addEventListener('resize', () => {
     if (!cur && window.scrollY < 80) cur = secs[0];
     setActive(cur ? cur.id : null);
   };
+  const releaseLock = () => { if (!lockId) return; lockId = null; clearTimeout(lockTimer); lockTimer = 0; update(); };
   const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
+  window.addEventListener('scrollend', releaseLock, { passive: true });
   links.forEach(a => a.addEventListener('click', e => {
     const target = document.getElementById(a.dataset.nav);
     if (!target) return;
     e.preventDefault();
     const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    setActive(a.dataset.nav); // 点击即高亮目标步骤
+    lockId = a.dataset.nav;
+    clearTimeout(lockTimer);
+    lockTimer = setTimeout(releaseLock, 1000); // 兜底：无 scrollend 或无需滚动时释放
     target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
     if (history.replaceState) history.replaceState(null, '', '#' + a.dataset.nav);
-    setActive(a.dataset.nav);
   }));
   update();
 })();

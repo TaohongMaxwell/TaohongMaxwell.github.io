@@ -7,7 +7,7 @@ spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: 32
 sales: 6037
-policy_period: 2025-05-20 至 2027-04-02
+policy_period: 2025-05-20 至 2027-04-01
 policy_deadline: 2026-12-31（官网金融页：以定金支付时间为准）
 down_rule: 0 首付起（融资额 5 万元起），首付比例以计算器当期为准
 terms: 2年0息 / 3年期前2年免息 / 3-5年低息（36/48/60期）/ 5050灵活尾款 / 融易购Plus年付尾款 / 限时优惠费率 年费率2.79%
@@ -20,6 +20,7 @@ charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
 models:
 - id: xpeng-mona-m03
   model: M03 540 长续航 Plus
+  trim: 540 长续航 Plus
   powertrain: 纯电
   price: 119800
   list_price: 119800
@@ -59,10 +60,10 @@ models:
       m: 4992
     tail: 0
     interest: 0
-    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 24 期、月供 4,992 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 24 期、月供 4,992 元、利息 0 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-s2
     name: 3年期前2年免息
@@ -77,10 +78,10 @@ models:
       m: 3606
     tail: 0
     interest: 3342
-    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 36 期、月供 3,606 元、利息 3,342 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 36 期、月供 3,606 元、利息 3,342 元、活动期 2025-12-01 至 2027-04-01（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-s3
     name: 3-5年低息
@@ -92,10 +93,10 @@ models:
       m: 3421
     tail: 0
     interest: 3342
-    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 36 期、月供 3,421 元、利息 3,342 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 36 期、月供 3,421 元、利息 3,342 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-s4
     name: 3-5年低息
@@ -107,10 +108,10 @@ models:
       m: 2636
     tail: 0
     interest: 6709
-    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 48 期、月供 2,636 元、利息 6,709 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 48 期、月供 2,636 元、利息 6,709 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-s5
     name: 3-5年低息
@@ -122,10 +123,10 @@ models:
       m: 2163
     tail: 0
     interest: 10003
-    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 60 期、月供 2,163 元、利息 10,003 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 60 期、月供 2,163 元、利息 10,003 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-s6
     name: 融易购Plus年付尾款
@@ -164,10 +165,10 @@ models:
       m: 24239
     tail: 0
     interest: 10027
-    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 60 期、月供 24,239 元、利息 10,027 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 60 期、月供 24,239 元、利息 10,027 元、活动期 2026-09-16 至 2026-12-31（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-01-01'
+    valid_until: '2026-12-31'
     verify_status: official
   - id: xpeng-mona-m03-s7
     name: 限时优惠费率 年费率2.79%
@@ -179,11 +180,12 @@ models:
       m: 10262
     tail: 0
     interest: 3342
-    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 12 期、月供 10,262 元、利息 3,342 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 12 期、月供 10,262 元、利息 3,342 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-s8
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -194,11 +196,12 @@ models:
       m: 5270
     tail: 0
     interest: 6685
-    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 24 期、月供 5,270 元、利息 6,685 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 24 期、月供 5,270 元、利息 6,685 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-s9
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -209,11 +212,12 @@ models:
       m: 3606
     tail: 0
     interest: 10027
-    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 36 期、月供 3,606 元、利息 10,027 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 36 期、月供 3,606 元、利息 10,027 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-s10
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -224,11 +228,12 @@ models:
       m: 2774
     tail: 0
     interest: 13370
-    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 48 期、月供 2,774 元、利息 13,370 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 48 期、月供 2,774 元、利息 13,370 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-s11
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -239,11 +244,12 @@ models:
       m: 2275
     tail: 0
     interest: 16712
-    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 60 期、月供 2,275 元、利息 16,712 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 0 元、分 60 期、月供 2,275 元、利息 16,712 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-s12
     name: 5050灵活尾款
     down: 59900
@@ -254,10 +260,10 @@ models:
       m: 255
     tail: 59900
     interest: 3061
-    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 59,900 元、分 12 期、月供 255 元、利息 3,061 元、活动期 2025-05-20 至 2027-04-02、尾款 59,900 元
+    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 59,900 元、分 12 期、月供 255 元、利息 3,061 元、活动期 2025-05-20 至 2027-04-01、尾款 59,900 元
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-s13
     name: 5050灵活尾款
@@ -269,13 +275,14 @@ models:
       m: 263
     tail: 59900
     interest: 6301
-    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 59,900 元、分 24 期、月供 263 元、利息 6,301 元、活动期 2025-05-20 至 2027-04-02、尾款 59,900 元
+    note: 官网金融计算器：540 长续航 Plus 全国建议零售价 119,800 元、首付 59,900 元、分 24 期、月供 263 元、利息 6,301 元、活动期 2025-05-20 至 2027-04-01、尾款 59,900 元
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
 - id: xpeng-mona-m03-640-plus
   model: M03 640 超长续航 Plus
+  trim: 640 超长续航 Plus
   powertrain: 纯电
   price: 129800
   list_price: 129800
@@ -315,10 +322,10 @@ models:
       m: 5408
     tail: 0
     interest: 0
-    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 24 期、月供 5,408 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 24 期、月供 5,408 元、利息 0 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-640-plus-s2
     name: 3年期前2年免息
@@ -333,10 +340,10 @@ models:
       m: 3907
     tail: 0
     interest: 3621
-    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 36 期、月供 3,907 元、利息 3,621 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 36 期、月供 3,907 元、利息 3,621 元、活动期 2025-12-01 至 2027-04-01（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-640-plus-s3
     name: 3-5年低息
@@ -348,10 +355,10 @@ models:
       m: 3706
     tail: 0
     interest: 3621
-    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 36 期、月供 3,706 元、利息 3,621 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 36 期、月供 3,706 元、利息 3,621 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-640-plus-s4
     name: 3-5年低息
@@ -363,10 +370,10 @@ models:
       m: 2856
     tail: 0
     interest: 7269
-    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 48 期、月供 2,856 元、利息 7,269 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 48 期、月供 2,856 元、利息 7,269 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-640-plus-s5
     name: 3-5年低息
@@ -378,10 +385,10 @@ models:
       m: 2344
     tail: 0
     interest: 10838
-    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 60 期、月供 2,344 元、利息 10,838 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 60 期、月供 2,344 元、利息 10,838 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-640-plus-s6
     name: 融易购Plus年付尾款
@@ -420,10 +427,10 @@ models:
       m: 26262
     tail: 0
     interest: 10864
-    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 60 期、月供 26,262 元、利息 10,864 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 60 期、月供 26,262 元、利息 10,864 元、活动期 2026-09-16 至 2026-12-31（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-01-01'
+    valid_until: '2026-12-31'
     verify_status: official
   - id: xpeng-mona-m03-640-plus-s7
     name: 限时优惠费率 年费率2.79%
@@ -435,11 +442,12 @@ models:
       m: 11118
     tail: 0
     interest: 3621
-    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 12 期、月供 11,118 元、利息 3,621 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 12 期、月供 11,118 元、利息 3,621 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-640-plus-s8
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -450,11 +458,12 @@ models:
       m: 5710
     tail: 0
     interest: 7243
-    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 24 期、月供 5,710 元、利息 7,243 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 24 期、月供 5,710 元、利息 7,243 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-640-plus-s9
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -465,11 +474,12 @@ models:
       m: 3907
     tail: 0
     interest: 10864
-    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 36 期、月供 3,907 元、利息 10,864 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 36 期、月供 3,907 元、利息 10,864 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-640-plus-s10
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -480,11 +490,12 @@ models:
       m: 3006
     tail: 0
     interest: 14486
-    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 48 期、月供 3,006 元、利息 14,486 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 48 期、月供 3,006 元、利息 14,486 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-640-plus-s11
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -495,11 +506,12 @@ models:
       m: 2465
     tail: 0
     interest: 18107
-    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 60 期、月供 2,465 元、利息 18,107 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 0 元、分 60 期、月供 2,465 元、利息 18,107 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-640-plus-s12
     name: 5050灵活尾款
     down: 64900
@@ -510,10 +522,10 @@ models:
       m: 276
     tail: 64900
     interest: 3316
-    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 64,900 元、分 12 期、月供 276 元、利息 3,316 元、活动期 2025-05-20 至 2027-04-02、尾款 64,900 元
+    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 64,900 元、分 12 期、月供 276 元、利息 3,316 元、活动期 2025-05-20 至 2027-04-01、尾款 64,900 元
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-640-plus-s13
     name: 5050灵活尾款
@@ -525,13 +537,14 @@ models:
       m: 284
     tail: 64900
     interest: 6827
-    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 64,900 元、分 24 期、月供 284 元、利息 6,827 元、活动期 2025-05-20 至 2027-04-02、尾款 64,900 元
+    note: 官网金融计算器：640 超长续航 Plus 全国建议零售价 129,800 元、首付 64,900 元、分 24 期、月供 284 元、利息 6,827 元、活动期 2025-05-20 至 2027-04-01、尾款 64,900 元
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
 - id: xpeng-mona-m03-510-max
   model: M03 510 长续航 Max
+  trim: 510 长续航 Max
   powertrain: 纯电
   price: 129800
   list_price: 129800
@@ -571,10 +584,10 @@ models:
       m: 5408
     tail: 0
     interest: 0
-    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 24 期、月供 5,408 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 24 期、月供 5,408 元、利息 0 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-510-max-s2
     name: 3年期前2年免息
@@ -589,10 +602,10 @@ models:
       m: 3907
     tail: 0
     interest: 3621
-    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 36 期、月供 3,907 元、利息 3,621 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 36 期、月供 3,907 元、利息 3,621 元、活动期 2025-12-01 至 2027-04-01（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-510-max-s3
     name: 3-5年低息
@@ -604,10 +617,10 @@ models:
       m: 3706
     tail: 0
     interest: 3621
-    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 36 期、月供 3,706 元、利息 3,621 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 36 期、月供 3,706 元、利息 3,621 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-510-max-s4
     name: 3-5年低息
@@ -619,10 +632,10 @@ models:
       m: 2856
     tail: 0
     interest: 7269
-    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 48 期、月供 2,856 元、利息 7,269 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 48 期、月供 2,856 元、利息 7,269 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-510-max-s5
     name: 3-5年低息
@@ -634,10 +647,10 @@ models:
       m: 2344
     tail: 0
     interest: 10838
-    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 60 期、月供 2,344 元、利息 10,838 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 60 期、月供 2,344 元、利息 10,838 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-510-max-s6
     name: 融易购Plus年付尾款
@@ -676,10 +689,10 @@ models:
       m: 26262
     tail: 0
     interest: 10864
-    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 60 期、月供 26,262 元、利息 10,864 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 60 期、月供 26,262 元、利息 10,864 元、活动期 2026-09-16 至 2026-12-31（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-01-01'
+    valid_until: '2026-12-31'
     verify_status: official
   - id: xpeng-mona-m03-510-max-s7
     name: 限时优惠费率 年费率2.79%
@@ -691,11 +704,12 @@ models:
       m: 11118
     tail: 0
     interest: 3621
-    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 12 期、月供 11,118 元、利息 3,621 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 12 期、月供 11,118 元、利息 3,621 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-510-max-s8
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -706,11 +720,12 @@ models:
       m: 5710
     tail: 0
     interest: 7243
-    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 24 期、月供 5,710 元、利息 7,243 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 24 期、月供 5,710 元、利息 7,243 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-510-max-s9
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -721,11 +736,12 @@ models:
       m: 3907
     tail: 0
     interest: 10864
-    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 36 期、月供 3,907 元、利息 10,864 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 36 期、月供 3,907 元、利息 10,864 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-510-max-s10
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -736,11 +752,12 @@ models:
       m: 3006
     tail: 0
     interest: 14486
-    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 48 期、月供 3,006 元、利息 14,486 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 48 期、月供 3,006 元、利息 14,486 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-510-max-s11
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -751,11 +768,12 @@ models:
       m: 2465
     tail: 0
     interest: 18107
-    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 60 期、月供 2,465 元、利息 18,107 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 0 元、分 60 期、月供 2,465 元、利息 18,107 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-510-max-s12
     name: 5050灵活尾款
     down: 64900
@@ -766,10 +784,10 @@ models:
       m: 276
     tail: 64900
     interest: 3316
-    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 64,900 元、分 12 期、月供 276 元、利息 3,316 元、活动期 2025-05-20 至 2027-04-02、尾款 64,900 元
+    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 64,900 元、分 12 期、月供 276 元、利息 3,316 元、活动期 2025-05-20 至 2027-04-01、尾款 64,900 元
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-510-max-s13
     name: 5050灵活尾款
@@ -781,13 +799,14 @@ models:
       m: 284
     tail: 64900
     interest: 6827
-    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 64,900 元、分 24 期、月供 284 元、利息 6,827 元、活动期 2025-05-20 至 2027-04-02、尾款 64,900 元
+    note: 官网金融计算器：510 长续航 Max 全国建议零售价 129,800 元、首付 64,900 元、分 24 期、月供 284 元、利息 6,827 元、活动期 2025-05-20 至 2027-04-01、尾款 64,900 元
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
 - id: xpeng-mona-m03-610-max
   model: M03 610 超长续航 Max
+  trim: 610 超长续航 Max
   powertrain: 纯电
   price: 139800
   list_price: 139800
@@ -827,10 +846,10 @@ models:
       m: 5825
     tail: 0
     interest: 0
-    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 24 期、月供 5,825 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 24 期、月供 5,825 元、利息 0 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-610-max-s2
     name: 3年期前2年免息
@@ -845,10 +864,10 @@ models:
       m: 4208
     tail: 0
     interest: 3900
-    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 36 期、月供 4,208 元、利息 3,900 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 36 期、月供 4,208 元、利息 3,900 元、活动期 2025-12-01 至 2027-04-01（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-610-max-s3
     name: 3-5年低息
@@ -860,10 +879,10 @@ models:
       m: 3992
     tail: 0
     interest: 3900
-    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 36 期、月供 3,992 元、利息 3,900 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 36 期、月供 3,992 元、利息 3,900 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-610-max-s4
     name: 3-5年低息
@@ -875,10 +894,10 @@ models:
       m: 3076
     tail: 0
     interest: 7829
-    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 48 期、月供 3,076 元、利息 7,829 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 48 期、月供 3,076 元、利息 7,829 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-610-max-s5
     name: 3-5年低息
@@ -890,10 +909,10 @@ models:
       m: 2525
     tail: 0
     interest: 11673
-    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 60 期、月供 2,525 元、利息 11,673 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 60 期、月供 2,525 元、利息 11,673 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-610-max-s6
     name: 融易购Plus年付尾款
@@ -932,10 +951,10 @@ models:
       m: 28285
     tail: 0
     interest: 11701
-    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 60 期、月供 28,285 元、利息 11,701 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 60 期、月供 28,285 元、利息 11,701 元、活动期 2026-09-16 至 2026-12-31（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-01-01'
+    valid_until: '2026-12-31'
     verify_status: official
   - id: xpeng-mona-m03-610-max-s7
     name: 限时优惠费率 年费率2.79%
@@ -947,11 +966,12 @@ models:
       m: 11975
     tail: 0
     interest: 3900
-    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 12 期、月供 11,975 元、利息 3,900 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 12 期、月供 11,975 元、利息 3,900 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-610-max-s8
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -962,11 +982,12 @@ models:
       m: 6150
     tail: 0
     interest: 7801
-    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 24 期、月供 6,150 元、利息 7,801 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 24 期、月供 6,150 元、利息 7,801 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-610-max-s9
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -977,11 +998,12 @@ models:
       m: 4208
     tail: 0
     interest: 11701
-    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 36 期、月供 4,208 元、利息 11,701 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 36 期、月供 4,208 元、利息 11,701 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-610-max-s10
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -992,11 +1014,12 @@ models:
       m: 3238
     tail: 0
     interest: 15602
-    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 48 期、月供 3,238 元、利息 15,602 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 48 期、月供 3,238 元、利息 15,602 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-610-max-s11
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -1007,11 +1030,12 @@ models:
       m: 2655
     tail: 0
     interest: 19502
-    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 60 期、月供 2,655 元、利息 19,502 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 0 元、分 60 期、月供 2,655 元、利息 19,502 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-610-max-s12
     name: 5050灵活尾款
     down: 69900
@@ -1022,10 +1046,10 @@ models:
       m: 298
     tail: 69900
     interest: 3572
-    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 69,900 元、分 12 期、月供 298 元、利息 3,572 元、活动期 2025-05-20 至 2027-04-02、尾款 69,900 元
+    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 69,900 元、分 12 期、月供 298 元、利息 3,572 元、活动期 2025-05-20 至 2027-04-01、尾款 69,900 元
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-610-max-s13
     name: 5050灵活尾款
@@ -1037,13 +1061,14 @@ models:
       m: 306
     tail: 69900
     interest: 7353
-    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 69,900 元、分 24 期、月供 306 元、利息 7,353 元、活动期 2025-05-20 至 2027-04-02、尾款 69,900 元
+    note: 官网金融计算器：610 超长续航 Max 全国建议零售价 139,800 元、首付 69,900 元、分 24 期、月供 306 元、利息 7,353 元、活动期 2025-05-20 至 2027-04-01、尾款 69,900 元
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
 - id: xpeng-mona-m03-510-ultra-se
   model: M03 510 长续航 Ultra SE
+  trim: 510 长续航 Ultra SE
   powertrain: 纯电
   price: 141800
   list_price: 141800
@@ -1083,10 +1108,10 @@ models:
       m: 5908
     tail: 0
     interest: 0
-    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 24 期、月供 5,908 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 24 期、月供 5,908 元、利息 0 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-510-ultra-se-s2
     name: 3年期前2年免息
@@ -1101,10 +1126,10 @@ models:
       m: 4269
     tail: 0
     interest: 3956
-    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 36 期、月供 4,269 元、利息 3,956 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 36 期、月供 4,269 元、利息 3,956 元、活动期 2025-12-01 至 2027-04-01（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-510-ultra-se-s3
     name: 3-5年低息
@@ -1116,10 +1141,10 @@ models:
       m: 4049
     tail: 0
     interest: 3956
-    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 36 期、月供 4,049 元、利息 3,956 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 36 期、月供 4,049 元、利息 3,956 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-510-ultra-se-s4
     name: 3-5年低息
@@ -1131,10 +1156,10 @@ models:
       m: 3120
     tail: 0
     interest: 7941
-    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 48 期、月供 3,120 元、利息 7,941 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 48 期、月供 3,120 元、利息 7,941 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-510-ultra-se-s5
     name: 3-5年低息
@@ -1146,10 +1171,10 @@ models:
       m: 2561
     tail: 0
     interest: 11840
-    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 60 期、月供 2,561 元、利息 11,840 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 60 期、月供 2,561 元、利息 11,840 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-510-ultra-se-s6
     name: 融易购Plus年付尾款
@@ -1188,10 +1213,10 @@ models:
       m: 28690
     tail: 0
     interest: 11869
-    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 60 期、月供 28,690 元、利息 11,869 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 60 期、月供 28,690 元、利息 11,869 元、活动期 2026-09-16 至 2026-12-31（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-01-01'
+    valid_until: '2026-12-31'
     verify_status: official
   - id: xpeng-mona-m03-510-ultra-se-s7
     name: 限时优惠费率 年费率2.79%
@@ -1203,11 +1228,12 @@ models:
       m: 12146
     tail: 0
     interest: 3956
-    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 12 期、月供 12,146 元、利息 3,956 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 12 期、月供 12,146 元、利息 3,956 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-510-ultra-se-s8
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -1218,11 +1244,12 @@ models:
       m: 6238
     tail: 0
     interest: 7912
-    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 24 期、月供 6,238 元、利息 7,912 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 24 期、月供 6,238 元、利息 7,912 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-510-ultra-se-s9
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -1233,11 +1260,12 @@ models:
       m: 4269
     tail: 0
     interest: 11869
-    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 36 期、月供 4,269 元、利息 11,869 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 36 期、月供 4,269 元、利息 11,869 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-510-ultra-se-s10
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -1248,11 +1276,12 @@ models:
       m: 3284
     tail: 0
     interest: 15825
-    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 48 期、月供 3,284 元、利息 15,825 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 48 期、月供 3,284 元、利息 15,825 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-510-ultra-se-s11
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -1263,11 +1292,12 @@ models:
       m: 2693
     tail: 0
     interest: 19781
-    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 60 期、月供 2,693 元、利息 19,781 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 0 元、分 60 期、月供 2,693 元、利息 19,781 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-510-ultra-se-s12
     name: 5050灵活尾款
     down: 70900
@@ -1278,10 +1308,10 @@ models:
       m: 302
     tail: 70900
     interest: 3623
-    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 70,900 元、分 12 期、月供 302 元、利息 3,623 元、活动期 2025-05-20 至 2027-04-02、尾款 70,900 元
+    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 70,900 元、分 12 期、月供 302 元、利息 3,623 元、活动期 2025-05-20 至 2027-04-01、尾款 70,900 元
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-510-ultra-se-s13
     name: 5050灵活尾款
@@ -1293,13 +1323,14 @@ models:
       m: 311
     tail: 70900
     interest: 7459
-    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 70,900 元、分 24 期、月供 311 元、利息 7,459 元、活动期 2025-05-20 至 2027-04-02、尾款 70,900 元
+    note: 官网金融计算器：510 长续航 Ultra SE 全国建议零售价 141,800 元、首付 70,900 元、分 24 期、月供 311 元、利息 7,459 元、活动期 2025-05-20 至 2027-04-01、尾款 70,900 元
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
 - id: xpeng-mona-m03-610-ultra-se
   model: M03 610 超长续航 Ultra SE
+  trim: 610 超长续航 Ultra SE
   powertrain: 纯电
   price: 151800
   list_price: 151800
@@ -1339,10 +1370,10 @@ models:
       m: 6325
     tail: 0
     interest: 0
-    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 24 期、月供 6,325 元、利息 0 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 24 期、月供 6,325 元、利息 0 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-610-ultra-se-s2
     name: 3年期前2年免息
@@ -1357,10 +1388,10 @@ models:
       m: 4570
     tail: 0
     interest: 4235
-    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 36 期、月供 4,570 元、利息 4,235 元、活动期 2025-12-01 至 2027-04-02（分段月供）
+    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 36 期、月供 4,570 元、利息 4,235 元、活动期 2025-12-01 至 2027-04-01（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-610-ultra-se-s3
     name: 3-5年低息
@@ -1372,10 +1403,10 @@ models:
       m: 4334
     tail: 0
     interest: 4235
-    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 36 期、月供 4,334 元、利息 4,235 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 36 期、月供 4,334 元、利息 4,235 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-610-ultra-se-s4
     name: 3-5年低息
@@ -1387,10 +1418,10 @@ models:
       m: 3340
     tail: 0
     interest: 8501
-    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 48 期、月供 3,340 元、利息 8,501 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 48 期、月供 3,340 元、利息 8,501 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-610-ultra-se-s5
     name: 3-5年低息
@@ -1402,10 +1433,10 @@ models:
       m: 2741
     tail: 0
     interest: 12675
-    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 60 期、月供 2,741 元、利息 12,675 元、活动期 2025-08-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 60 期、月供 2,741 元、利息 12,675 元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-610-ultra-se-s6
     name: 融易购Plus年付尾款
@@ -1444,10 +1475,10 @@ models:
       m: 30713
     tail: 0
     interest: 12706
-    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 60 期、月供 30,713 元、利息 12,706 元、活动期 2026-09-16 至 2027-01-01（分段月供）
+    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 60 期、月供 30,713 元、利息 12,706 元、活动期 2026-09-16 至 2026-12-31（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-01-01'
+    valid_until: '2026-12-31'
     verify_status: official
   - id: xpeng-mona-m03-610-ultra-se-s7
     name: 限时优惠费率 年费率2.79%
@@ -1459,11 +1490,12 @@ models:
       m: 13003
     tail: 0
     interest: 4235
-    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 12 期、月供 13,003 元、利息 4,235 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 12 期、月供 13,003 元、利息 4,235 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-610-ultra-se-s8
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -1474,11 +1506,12 @@ models:
       m: 6678
     tail: 0
     interest: 8470
-    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 24 期、月供 6,678 元、利息 8,470 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 24 期、月供 6,678 元、利息 8,470 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-610-ultra-se-s9
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -1489,11 +1522,12 @@ models:
       m: 4570
     tail: 0
     interest: 12706
-    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 36 期、月供 4,570 元、利息 12,706 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 36 期、月供 4,570 元、利息 12,706 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-610-ultra-se-s10
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -1504,11 +1538,12 @@ models:
       m: 3515
     tail: 0
     interest: 16941
-    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 48 期、月供 3,515 元、利息 16,941 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 48 期、月供 3,515 元、利息 16,941 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-610-ultra-se-s11
     name: 限时优惠费率 年费率2.79%
     down: 0
@@ -1519,11 +1554,12 @@ models:
       m: 2883
     tail: 0
     interest: 21176
-    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 60 期、月供 2,883 元、利息 21,176 元、活动期 2025-05-20 至 2027-04-02
+    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 0 元、分 60 期、月供 2,883 元、利息 21,176 元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
+    annual_rate: 2.79
   - id: xpeng-mona-m03-610-ultra-se-s12
     name: 5050灵活尾款
     down: 75900
@@ -1534,10 +1570,10 @@ models:
       m: 323
     tail: 75900
     interest: 3878
-    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 75,900 元、分 12 期、月供 323 元、利息 3,878 元、活动期 2025-05-20 至 2027-04-02、尾款 75,900 元
+    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 75,900 元、分 12 期、月供 323 元、利息 3,878 元、活动期 2025-05-20 至 2027-04-01、尾款 75,900 元
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official
   - id: xpeng-mona-m03-610-ultra-se-s13
     name: 5050灵活尾款
@@ -1549,8 +1585,8 @@ models:
       m: 333
     tail: 75900
     interest: 7985
-    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 75,900 元、分 24 期、月供 333 元、利息 7,985 元、活动期 2025-05-20 至 2027-04-02、尾款 75,900 元
+    note: 官网金融计算器：610 超长续航 Ultra SE 全国建议零售价 151,800 元、首付 75,900 元、分 24 期、月供 333 元、利息 7,985 元、活动期 2025-05-20 至 2027-04-01、尾款 75,900 元
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
     collected_at: '2026-12-26'
-    valid_until: '2027-04-02'
+    valid_until: '2027-04-01'
     verify_status: official

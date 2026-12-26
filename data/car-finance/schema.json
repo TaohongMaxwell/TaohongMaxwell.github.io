@@ -85,7 +85,8 @@
       ],
       "fields": {
         "id": {"type": "slug", "required": true, "desc": "全库唯一、永不复用"},
-        "model": {"type": "string", "required": true, "nonempty": true, "desc": "配置显示名"},
+        "model": {"type": "string", "required": true, "nonempty": true, "desc": "配置显示名（系列名 + 配置名）"},
+        "trim": {"type": "string", "required": true, "nonempty": true, "desc": "配置名（不含系列前缀，如 702 Max / 后轮驱动版）；卡片第二行与配置筛选展示用"},
         "powertrain": {"type": "enum", "required": true, "enum": ["纯电", "增程", "插混"]},
         "price": {"type": "integer", "required": true, "gt": 0, "unit": "元", "desc": "官方权益后裸车价"},
         "list_price": {"type": "integer", "required": true, "gt": 0, "unit": "元", "desc": "官方指导价，须 >= price"},
@@ -126,6 +127,7 @@
         "phases": {"type": "array", "required": true, "item": {"entity": "phase"}, "nonempty_items": true},
         "tail": {"type": "integer", "required": true, "min": 0, "unit": "元"},
         "interest": {"type": "number", "required": true, "nullable": true, "min": 0, "unit": "元"},
+        "annual_rate": {"type": "number", "required": false, "nullable": true, "min": 0, "unit": "%", "desc": "官方方案名中标称的年费率（原样数值，如 2.49）；未标称或未公布为 null"},
         "note": {"type": "string", "required": true},
         "source": {"type": "https_url", "required": true},
         "collected_at": {"type": "date", "required": true},

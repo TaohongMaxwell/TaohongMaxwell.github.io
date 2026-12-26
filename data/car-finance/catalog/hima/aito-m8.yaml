@@ -23,6 +23,7 @@ repair_economy_source: https://www.ciasi.org.cn/products/show-1008.html
 models:
 - id: aito-m8-erev-max6
   model: 问界 新M8 增程后驱 Max 六座版
+  trim: 增程后驱 Max 六座版
   powertrain: 增程
   price: 389800
   list_price: 389800

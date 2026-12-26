@@ -23,6 +23,7 @@ repair_economy_source: https://www.ciasi.org.cn/products/show-1006.html
 models:
 - id: li-i6-rwd
   model: i6 后轮驱动版
+  trim: 后轮驱动版
   powertrain: 纯电
   price: 239800
   list_price: 249800
@@ -65,6 +66,7 @@ models:
     collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
+    annual_rate: 1.99
   - id: i6-15
     name: 1.99% 15%首付
     down: 35970
@@ -80,6 +82,7 @@ models:
     collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
+    annual_rate: 1.99
   - id: i6-suihuan
     name: 随心还
     down: 39800

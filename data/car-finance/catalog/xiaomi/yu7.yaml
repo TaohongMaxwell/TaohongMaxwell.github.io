@@ -16,6 +16,7 @@ repair_economy_source: https://www.ciasi.org.cn/products/show-1012.html
 models:
 - id: xiaomi-yu7-std
   model: YU7 标准版
+  trim: 标准版
   powertrain: 纯电
   price: 233500
   list_price: 233500
@@ -85,6 +86,7 @@ models:
     verify_status: media
 - id: xiaomi-yu7-lr
   model: YU7 长续航版
+  trim: 长续航版
   powertrain: 纯电
   price: 253500
   list_price: 253500
@@ -141,6 +143,7 @@ models:
     verify_status: official
 - id: xiaomi-yu7-pro
   model: YU7 Pro
+  trim: Pro
   powertrain: 纯电
   price: 279900
   list_price: 279900
@@ -197,6 +200,7 @@ models:
     verify_status: official
 - id: xiaomi-yu7-max
   model: YU7 Max
+  trim: Max
   powertrain: 纯电
   price: 329900
   list_price: 329900
@@ -253,6 +257,7 @@ models:
     verify_status: official
 - id: xiaomi-yu7-gt
   model: YU7 GT
+  trim: GT
   powertrain: 纯电
   price: 389900
   list_price: 389900

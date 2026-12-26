@@ -20,6 +20,7 @@ charger_source: https://www.xiaomiev.com/charge
 models:
 - id: xiaomi-su7-ultra
   model: SU7 Ultra
+  trim: SU7 Ultra
   powertrain: 纯电
   price: 529900
   list_price: 529900
@@ -66,6 +67,7 @@ models:
     verify_status: official
 - id: xiaomi-su7-ultra-track
   model: SU7 Ultra + 赛道专业套装
+  trim: 赛道专业套装
   powertrain: 纯电
   price: 629900
   list_price: 629900
@@ -112,6 +114,7 @@ models:
     verify_status: official
 - id: xiaomi-su7-ultra-nb
   model: SU7 Ultra 纽北限量版
+  trim: 纽北限量版
   powertrain: 纯电
   price: 814900
   list_price: 814900

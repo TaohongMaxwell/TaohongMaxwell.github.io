@@ -20,6 +20,7 @@ charger_source: https://www.leapmotor.com/C10.html
 models:
 - id: leapmotor-c10-660
   model: C10 660 智享版
+  trim: 660 智享版
   powertrain: 纯电
   price: 131300
   list_price: 132800

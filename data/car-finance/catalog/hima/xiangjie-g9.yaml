@@ -1,0 +1,500 @@
+id: xiangjie-g9
+name: 享界 G9
+order: 12
+spec_url: https://hima.auto/xiangjie/g9/configuration/
+finance_url: https://hima.auto/financing-calculator/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2027-01-04
+policy_deadline: 2027-01-04 前完成大定（定金）
+down_rule: 0首付起
+terms: 1–5年期（优惠费率0首付）
+benefits: 优惠费率年费率2.49%（近似年化利率4.57%–4.72%）；鸿蒙智行不收取金融服务费
+exclusive: 活动时间以官网最新通知为准；详情咨询华为商城在线客服或用户中心
+banks: 中国银行/招商银行/交通银行/浦发银行/平安银行/广发银行/微众银行
+subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
+charger_benefit: 充电桩为选装（官网配置表「充电桩 ○」），需单独购买
+charger_source: https://hima.auto/xiangjie/g9/configuration/
+models:
+- id: hima-xiangjie-g9-g9-rev-maxplus-6
+  model: 享界 G9 六座版 增程 Max+
+  trim: 六座版 增程 Max+
+  powertrain: 增程
+  price: 439800
+  list_price: 439800
+  cltc_kwh_100km: null
+  range_km: 310
+  battery: 磷酸铁锂电池
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5377
+    width: 2050
+    height: 1897
+  wheelbase_mm: 3160
+  curb_kg:
+    min: 2949
+    max: 2949
+  trunk: 370-1198L
+  launch: null
+  battery_kwh: 56
+  platform: 华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前160kW+后277kW
+  charge: 15 分钟（20%–80%）· 慢充6.5h
+  accel_s: 5.4
+  top_speed_kmh: 220
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND 卓越系列 · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-g9-g9-rev-maxplus-6-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 8243
+    tail: 0
+    interest: 54755
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款439,800、年费率2.49%、利息54,755、预计月供8,243；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-g9-g9-rev-ultra-6
+  model: 享界 G9 六座版 增程 Ultra
+  trim: 六座版 增程 Ultra
+  powertrain: 增程
+  price: 499800
+  list_price: 499800
+  cltc_kwh_100km: null
+  range_km: 400
+  battery: 三元锂电池
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5377
+    width: 2050
+    height: 1897
+  wheelbase_mm: 3160
+  curb_kg:
+    min: 3062
+    max: 3062
+  trunk: 370-1198L
+  launch: null
+  battery_kwh: 75.4
+  platform: 华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前160kW+后277kW
+  charge: 15 分钟（20%–80%）· 慢充9h
+  accel_s: 5.3
+  top_speed_kmh: 220
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND 卓越系列 · 7.1.4音响 2080W · 二排零重力座椅
+  schemes:
+  - id: hima-xiangjie-g9-g9-rev-ultra-6-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 9367
+    tail: 0
+    interest: 62225
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款499,800、年费率2.49%、利息62,225、预计月供9,367；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-g9-g9-rev-ultra-plus-6
+  model: 享界 G9 六座版 增程 Ultra+
+  trim: 六座版 增程 Ultra+
+  powertrain: 增程
+  price: 549800
+  list_price: 549800
+  cltc_kwh_100km: null
+  range_km: 400
+  battery: 三元锂电池
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5377
+    width: 2050
+    height: 1897
+  wheelbase_mm: 3160
+  curb_kg:
+    min: 3062
+    max: 3062
+  trunk: 370-1198L
+  launch: null
+  battery_kwh: 75.4
+  platform: 华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前160kW+后277kW
+  charge: 15 分钟（20%–80%）· 慢充9h
+  accel_s: 5.3
+  top_speed_kmh: 220
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND 卓越系列 · 7.1.4音响 2080W · 二排零重力座椅
+  schemes:
+  - id: hima-xiangjie-g9-g9-rev-ultra-plus-6-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 10304
+    tail: 0
+    interest: 68450
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款549,800、年费率2.49%、利息68,450、预计月供10,304；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-g9-g9-ev-ultra-6
+  model: 享界 G9 六座版 纯电 Ultra
+  trim: 六座版 纯电 Ultra
+  powertrain: 纯电
+  price: 499800
+  list_price: 499800
+  cltc_kwh_100km: null
+  range_km: 701
+  battery: 三元锂电池
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5377
+    width: 2050
+    height: 1897
+  wheelbase_mm: 3160
+  curb_kg:
+    min: 3030
+    max: 3030
+  trunk: 370-1198L
+  launch: null
+  battery_kwh: 120
+  platform: 华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前160kW+后277kW
+  charge: 15 分钟（30%–80%）· 慢充14h
+  accel_s: 4.7
+  top_speed_kmh: 220
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND 卓越系列 · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-g9-g9-ev-ultra-6-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 9367
+    tail: 0
+    interest: 62225
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款499,800、年费率2.49%、利息62,225、预计月供9,367；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-g9-g9-ev-ultra-plus-6
+  model: 享界 G9 六座版 纯电 Ultra+
+  trim: 六座版 纯电 Ultra+
+  powertrain: 纯电
+  price: 549800
+  list_price: 549800
+  cltc_kwh_100km: null
+  range_km: 701
+  battery: 三元锂电池
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5377
+    width: 2050
+    height: 1897
+  wheelbase_mm: 3160
+  curb_kg:
+    min: 3030
+    max: 3030
+  trunk: 370-1198L
+  launch: null
+  battery_kwh: 120
+  platform: 华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前160kW+后277kW
+  charge: 15 分钟（30%–80%）· 慢充14h
+  accel_s: 4.7
+  top_speed_kmh: 220
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND 卓越系列 · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-g9-g9-ev-ultra-plus-6-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 10304
+    tail: 0
+    interest: 68450
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款549,800、年费率2.49%、利息68,450、预计月供10,304；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-g9-g9-rev-maxplus-5
+  model: 享界 G9 五座版 增程 Max+
+  trim: 五座版 增程 Max+
+  powertrain: 增程
+  price: 429800
+  list_price: 429800
+  cltc_kwh_100km: null
+  range_km: 310
+  battery: 磷酸铁锂电池
+  level: 大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5377
+    width: 2050
+    height: 1897
+  wheelbase_mm: 3160
+  curb_kg:
+    min: 2919
+    max: 2919
+  trunk: 978-2058L
+  launch: null
+  battery_kwh: 56
+  platform: 华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前160kW+后277kW
+  charge: 15 分钟（20%–80%）· 慢充6.5h
+  accel_s: 5.3
+  top_speed_kmh: 220
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND 卓越系列 · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-g9-g9-rev-maxplus-5-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 8055
+    tail: 0
+    interest: 53510
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款429,800、年费率2.49%、利息53,510、预计月供8,055；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-g9-g9-rev-ultra-5
+  model: 享界 G9 五座版 增程 Ultra
+  trim: 五座版 增程 Ultra
+  powertrain: 增程
+  price: 479800
+  list_price: 479800
+  cltc_kwh_100km: null
+  range_km: 405
+  battery: 三元锂电池
+  level: 大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5377
+    width: 2050
+    height: 1897
+  wheelbase_mm: 3160
+  curb_kg:
+    min: 2978
+    max: 2978
+  trunk: 978-2058L
+  launch: null
+  battery_kwh: 75.4
+  platform: 华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前160kW+后277kW
+  charge: 15 分钟（20%–80%）· 慢充9h
+  accel_s: 5.1
+  top_speed_kmh: 220
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND 卓越系列 · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-g9-g9-rev-ultra-5-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 8992
+    tail: 0
+    interest: 59735
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款479,800、年费率2.49%、利息59,735、预计月供8,992；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-g9-g9-rev-ultra-plus-5
+  model: 享界 G9 五座版 增程 Ultra+
+  trim: 五座版 增程 Ultra+
+  powertrain: 增程
+  price: 529800
+  list_price: 529800
+  cltc_kwh_100km: null
+  range_km: 405
+  battery: 三元锂电池
+  level: 大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5377
+    width: 2050
+    height: 1897
+  wheelbase_mm: 3160
+  curb_kg:
+    min: 2978
+    max: 2978
+  trunk: 978-2058L
+  launch: null
+  battery_kwh: 75.4
+  platform: 华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前160kW+后277kW
+  charge: 15 分钟（20%–80%）· 慢充9h
+  accel_s: 5.1
+  top_speed_kmh: 220
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND 卓越系列 · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-g9-g9-rev-ultra-plus-5-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 9929
+    tail: 0
+    interest: 65960
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款529,800、年费率2.49%、利息65,960、预计月供9,929；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-g9-g9-ev-ultra-5
+  model: 享界 G9 五座版 纯电 Ultra
+  trim: 五座版 纯电 Ultra
+  powertrain: 纯电
+  price: 479800
+  list_price: 479800
+  cltc_kwh_100km: null
+  range_km: 728
+  battery: 三元锂电池
+  level: 大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5377
+    width: 2050
+    height: 1897
+  wheelbase_mm: 3160
+  curb_kg:
+    min: 2848
+    max: 2848
+  trunk: 978-2058L
+  launch: null
+  battery_kwh: 120
+  platform: 华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前160kW+后277kW
+  charge: 15 分钟（30%–80%）· 慢充14h
+  accel_s: 4.6
+  top_speed_kmh: 220
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND 卓越系列 · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-g9-g9-ev-ultra-5-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 8992
+    tail: 0
+    interest: 59735
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款479,800、年费率2.49%、利息59,735、预计月供8,992；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-g9-g9-ev-ultra-plus-5
+  model: 享界 G9 五座版 纯电 Ultra+
+  trim: 五座版 纯电 Ultra+
+  powertrain: 纯电
+  price: 529800
+  list_price: 529800
+  cltc_kwh_100km: null
+  range_km: 701
+  battery: 三元锂电池
+  level: 大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5377
+    width: 2050
+    height: 1897
+  wheelbase_mm: 3160
+  curb_kg:
+    min: 2944
+    max: 2944
+  trunk: 978-2058L
+  launch: null
+  battery_kwh: 120
+  platform: 华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前160kW+后277kW
+  charge: 15 分钟（30%–80%）· 慢充14h
+  accel_s: 4.6
+  top_speed_kmh: 220
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND 卓越系列 · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-g9-g9-ev-ultra-plus-5-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 9929
+    tail: 0
+    interest: 65960
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款529,800、年费率2.49%、利息65,960、预计月供9,929；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official

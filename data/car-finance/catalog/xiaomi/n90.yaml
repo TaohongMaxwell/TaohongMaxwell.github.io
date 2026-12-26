@@ -1,0 +1,120 @@
+id: n90
+name: 澎程N90
+order: 4
+spec_url: https://www.xiaomiev.com/skynomad/n90
+finance_url: https://afs.airstarfinance.net/af-installments/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: 2026-12-31 24:00 前下定
+down_rule: 首付 4.99 万元起（限时5年低息）
+terms: 60期（限时5年低息）
+benefits: 限时5年低息 年化费率1.99%（近似年化利率3.8%）
+exclusive: null
+banks: 小米官方合作金融机构（以 APP 为准）
+subsidy: 以小米汽车 APP 与金融机构审核为准
+charger_benefit: null
+charger_source: null
+models:
+- id: xiaomi-n90-max
+  model: 澎程N90 Max
+  trim: Max
+  powertrain: 增程
+  price: 269900
+  list_price: 269900
+  cltc_kwh_100km: null
+  cltc_source: https://www.xiaomiev.com/skynomad/n90
+  cltc_note: 官网营销页：76kWh 三元锂小米龙甲电池、CLTC 纯电续航 464km、15分钟最长补能 CLTC 285km
+  range_km: 464
+  battery: 76kWh 三元锂 小米龙甲电池
+  level: 大型SUV
+  body: 5门7座SUV
+  seats: 7
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: 577L（最大扩展 1831L）
+  launch: null
+  battery_kwh: 76
+  platform: null
+  drive: 双电机四驱 310kW
+  charge: 15min 补能285km（CLTC）
+  accel_s: 5.9
+  top_speed_kmh: 190
+  warranty: null
+  adas: 激光雷达（官网：鹅卵石激光雷达）
+  cockpit: 小米澎湃智能座舱
+  extra_specs:
+    combined_range_km: 1705（CLTC 综合续航，官网营销页）
+    fuel_tank_l: 60
+    ext_battery_loss_l_100km: 6.26（亏电油耗，官网营销页）
+    curb_source: 工信部第409批公告（2026-07-10 公示），媒体转述口径
+  schemes:
+  - id: xiaomi-n90-max-s1
+    name: 限时5年低息
+    down: 49900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4032
+    tail: 0
+    interest: null
+    annual_rate: 1.99
+    note: 小米汽车金融试算器（官网入口 afs.airstarfinance.net）：N90 Max 售价269,900、首付49,900（19%）、融资220,000、60期月供4,032、年化费率1.99%（近似年化利率3.8%）；官方未单独公布总利息；方案有效期2026-12-01至2026-12-31
+    source: https://afs.airstarfinance.net/af-installments/
+    collected_at: '2026-12-26'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: xiaomi-n90-max-explore
+  model: 澎程N90 Max 探索版
+  trim: Max 探索版
+  powertrain: 增程
+  price: 299900
+  list_price: 299900
+  cltc_kwh_100km: null
+  cltc_source: https://www.xiaomiev.com/skynomad/n90
+  cltc_note: 官网营销页：76kWh 三元锂小米龙甲电池、CLTC 纯电续航 464km、15分钟最长补能 CLTC 285km
+  range_km: 464
+  battery: 76kWh 三元锂 小米龙甲电池
+  level: 大型SUV
+  body: 5门7座SUV
+  seats: 7
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: 577L（最大扩展 1831L）
+  launch: null
+  battery_kwh: 76
+  platform: null
+  drive: 双电机四驱 310kW
+  charge: 15min 补能285km（CLTC）
+  accel_s: 5.9
+  top_speed_kmh: 190
+  warranty: null
+  adas: 激光雷达（官网：鹅卵石激光雷达）
+  cockpit: 小米澎湃智能座舱
+  extra_specs:
+    combined_range_km: 1705（CLTC 综合续航，官网营销页）
+    fuel_tank_l: 60
+    ext_battery_loss_l_100km: 6.26（亏电油耗，官网营销页）
+    curb_source: 工信部第409批公告（2026-07-10 公示），媒体转述口径
+  schemes:
+  - id: xiaomi-n90-max-explore-s1
+    name: 限时5年低息
+    down: 49900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4581
+    tail: 0
+    interest: null
+    annual_rate: 1.99
+    note: 小米汽车金融试算器（官网入口 afs.airstarfinance.net）：N90 Max 探索版售价299,900、首付49,900、融资250,000、60期月供4,581、年化费率1.99%（近似年化利率3.8%）；官方未单独公布总利息；方案有效期2026-12-01至2026-12-31
+    source: https://afs.airstarfinance.net/af-installments/
+    collected_at: '2026-12-26'
+    valid_until: '2026-12-31'
+    verify_status: official

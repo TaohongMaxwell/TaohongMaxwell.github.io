@@ -1,0 +1,580 @@
+id: aito-m7
+name: 问界 新M7
+order: 2
+finance_url: https://hima.auto/wenjie/financing-calculator/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2027-01-04
+policy_deadline: 2027-01-04 前完成大定（定金）
+down_rule: 0首付起（0首付起：在应付购车尾款金额内最低首付金额为0元，不含已付定金及尾款权益）
+terms: 1–5年期（优惠费率0首付）/ 弹性贷款（5-0-5、3-4-3、2-5-3）/ 融资租赁（直接租赁、售后回租）
+benefits: 优惠费率：0首付起，1-5年期，年费率2.49%（近似年化利率4.57%–4.72%）；鸿蒙智行不收取任何金融服务费
+exclusive: 活动时间以官网最新通知为准；详情咨询华为商城在线客服、鸿蒙智行用户中心、AITO用户中心、华为授权体验店
+banks: 工商银行/农业银行/中国银行/浦发银行/平安银行/广发银行/微众银行
+subsidy: 指定金融机构办理个人汽车消费贷款及信用卡专项分期，最高享5000元消费贴息（财金〔2026〕1号、财金〔2026〕71号；财政贴息政策期限2025-09-01至2026-12-31）
+charger_benefit: 充电桩为选装配置（官网配置页「充电桩」行标 ○），需单独购买 7kW 交流充电桩或 11kW 直流充电桩
+spec_url: https://aito.auto/model/m7-new/configuration/
+charger_source: https://aito.auto/model/m7-new/configuration/
+models:
+- id: aito-m7-re-max-rwd
+  model: 问界 新M7 增程 Max 后驱版 五座版
+  trim: 增程 Max 后驱版 五座版
+  powertrain: 增程
+  price: 289800
+  list_price: 289800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 350
+  battery: 磷酸铁锂电池 · 宁德时代
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5080
+    width: 1999
+    height: 1780
+  wheelbase_mm: 3030
+  curb_kg:
+    min: 2675
+    max: 2740
+  trunk: 二排可对折，957 L~2252 L
+  launch: null
+  battery_kwh: 56
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0 平台
+  drive: 单电机后驱 后：227
+  charge: 快充：15 分钟（20%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ●
+  schemes: []
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+- id: aito-m7-re-max-awd
+  model: 问界 新M7 增程 Max 四驱版 五座版
+  trim: 增程 Max 四驱版 五座版
+  powertrain: 增程
+  price: 309800
+  list_price: 309800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 330
+  battery: 磷酸铁锂电池 · 宁德时代
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5080
+    width: 1999
+    height: 1780
+  wheelbase_mm: 3030
+  curb_kg:
+    min: 2675
+    max: 2740
+  trunk: 二排可对折，957 L~2252 L
+  launch: null
+  battery_kwh: 56
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0 平台
+  drive: 双电机四驱 前：170/后：227
+  charge: 快充：15 分钟（20%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ●
+  schemes: []
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+- id: aito-m7-re-ultra-rwd
+  model: 问界 新M7 增程 Ultra 后驱版 五座版
+  trim: 增程 Ultra 后驱版 五座版
+  powertrain: 增程
+  price: 329800
+  list_price: 329800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 350
+  battery: 磷酸铁锂电池 · 宁德时代
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5080
+    width: 1999
+    height: 1780
+  wheelbase_mm: 3030
+  curb_kg:
+    min: 2675
+    max: 2740
+  trunk: 二排可对折，957 L~2252 L
+  launch: null
+  battery_kwh: 56
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0 平台
+  drive: 单电机后驱 后：227
+  charge: 快充：15 分钟（20%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ●
+  schemes: []
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+- id: aito-m7-re-ultra-awd
+  model: 问界 新M7 增程 Ultra 四驱版 五座版
+  trim: 增程 Ultra 四驱版 五座版
+  powertrain: 增程
+  price: 349800
+  list_price: 349800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 330
+  battery: 磷酸铁锂电池 · 宁德时代
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5080
+    width: 1999
+    height: 1780
+  wheelbase_mm: 3030
+  curb_kg:
+    min: 2675
+    max: 2740
+  trunk: 二排可对折，957 L~2252 L
+  launch: null
+  battery_kwh: 56
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0 平台
+  drive: 双电机四驱 前：170/后：227
+  charge: 快充：15 分钟（20%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ●
+  schemes: []
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+- id: aito-m7-ev-max-rwd
+  model: 问界 新M7 纯电 Max 后驱版 五座版
+  trim: 纯电 Max 后驱版 五座版
+  powertrain: 纯电
+  price: 309800
+  list_price: 309800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 715
+  battery: 三元锂电池 · 宁德时代
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5080
+    width: 1999
+    height: 1780
+  wheelbase_mm: 3030
+  curb_kg:
+    min: 2545
+    max: 2660
+  trunk: 二排可对折，957 L~2252 L
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0 平台
+  drive: 单电机后驱 后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ●
+  schemes: []
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+- id: aito-m7-ev-max-awd
+  model: 问界 新M7 纯电 Max 四驱版 五座版
+  trim: 纯电 Max 四驱版 五座版
+  powertrain: 纯电
+  price: 329800
+  list_price: 329800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 661
+  battery: 三元锂电池 · 宁德时代
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5080
+    width: 1999
+    height: 1780
+  wheelbase_mm: 3030
+  curb_kg:
+    min: 2545
+    max: 2660
+  trunk: 二排可对折，957 L~2252 L
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0 平台
+  drive: 双电机四驱 前：160/后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 增强版
+  cockpit: ● · ●
+  schemes: []
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+- id: aito-m7-ev-ultra-rwd
+  model: 问界 新M7 纯电 Ultra 后驱版 五座版
+  trim: 纯电 Ultra 后驱版 五座版
+  powertrain: 纯电
+  price: 349800
+  list_price: 349800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 681
+  battery: 三元锂电池 · 宁德时代
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5080
+    width: 1999
+    height: 1780
+  wheelbase_mm: 3030
+  curb_kg:
+    min: 2545
+    max: 2660
+  trunk: 二排可对折，957 L~2252 L
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0 平台
+  drive: 单电机后驱 后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ●
+  schemes: []
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+- id: aito-m7-ev-ultra-awd
+  model: 问界 新M7 纯电 Ultra 四驱版 五座版
+  trim: 纯电 Ultra 四驱版 五座版
+  powertrain: 纯电
+  price: 369800
+  list_price: 369800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 636
+  battery: 三元锂电池 · 宁德时代
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5080
+    width: 1999
+    height: 1780
+  wheelbase_mm: 3030
+  curb_kg:
+    min: 2545
+    max: 2660
+  trunk: 二排可对折，957 L~2252 L
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0 平台
+  drive: 双电机四驱 前：160/后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ●
+  schemes: []
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+- id: aito-m7-re-max-rwd6
+  model: 问界 新M7 增程 Max 后驱版 六座版
+  trim: 增程 Max 后驱版 六座版
+  powertrain: 增程
+  price: 309800
+  list_price: 309800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 350
+  battery: 磷酸铁锂电池 · 宁德时代
+  level: 中大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5080
+    width: 1999
+    height: 1780
+  wheelbase_mm: 3030
+  curb_kg:
+    min: 2740
+    max: 2805
+  trunk: 三排可对折，370 L~1194 L
+  launch: null
+  battery_kwh: 56
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0 平台
+  drive: 单电机后驱 后：227
+  charge: 快充：15 分钟（20%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ●
+  schemes: []
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+- id: aito-m7-re-max-awd6
+  model: 问界 新M7 增程 Max 四驱版 六座版
+  trim: 增程 Max 四驱版 六座版
+  powertrain: 增程
+  price: 329800
+  list_price: 329800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 330
+  battery: 磷酸铁锂电池 · 宁德时代
+  level: 中大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5080
+    width: 1999
+    height: 1780
+  wheelbase_mm: 3030
+  curb_kg:
+    min: 2740
+    max: 2805
+  trunk: 三排可对折，370 L~1194 L
+  launch: null
+  battery_kwh: 56
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0 平台
+  drive: 双电机四驱 前：170/后：227
+  charge: 快充：15 分钟（20%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ●
+  schemes: []
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+- id: aito-m7-re-ultra-rwd6
+  model: 问界 新M7 增程 Ultra 后驱版 六座版
+  trim: 增程 Ultra 后驱版 六座版
+  powertrain: 增程
+  price: 349800
+  list_price: 349800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 350
+  battery: 磷酸铁锂电池 · 宁德时代
+  level: 中大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5080
+    width: 1999
+    height: 1780
+  wheelbase_mm: 3030
+  curb_kg:
+    min: 2740
+    max: 2805
+  trunk: 三排可对折，370 L~1194 L
+  launch: null
+  battery_kwh: 56
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0 平台
+  drive: 单电机后驱 后：227
+  charge: 快充：15 分钟（20%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ●
+  schemes: []
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+- id: aito-m7-re-ultra-awd6
+  model: 问界 新M7 增程 Ultra 四驱版 六座版
+  trim: 增程 Ultra 四驱版 六座版
+  powertrain: 增程
+  price: 369800
+  list_price: 369800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 330
+  battery: 磷酸铁锂电池 · 宁德时代
+  level: 中大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5080
+    width: 1999
+    height: 1780
+  wheelbase_mm: 3030
+  curb_kg:
+    min: 2740
+    max: 2805
+  trunk: 三排可对折，370 L~1194 L
+  launch: null
+  battery_kwh: 56
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0 平台
+  drive: 双电机四驱 前：170/后：227
+  charge: 快充：15 分钟（20%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ●
+  schemes: []
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+- id: aito-m7-ev-max-rwd6
+  model: 问界 新M7 纯电 Max 后驱版 六座版
+  trim: 纯电 Max 后驱版 六座版
+  powertrain: 纯电
+  price: 329800
+  list_price: 329800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 715
+  battery: 三元锂电池 · 宁德时代
+  level: 中大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5080
+    width: 1999
+    height: 1780
+  wheelbase_mm: 3030
+  curb_kg:
+    min: 2545
+    max: 2715
+  trunk: 三排可对折，370 L~1194 L
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0 平台
+  drive: 单电机后驱 后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ●
+  schemes: []
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+- id: aito-m7-ev-max-awd6
+  model: 问界 新M7 纯电 Max 四驱版 六座版
+  trim: 纯电 Max 四驱版 六座版
+  powertrain: 纯电
+  price: 349800
+  list_price: 349800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 661
+  battery: 三元锂电池 · 宁德时代
+  level: 中大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5080
+    width: 1999
+    height: 1780
+  wheelbase_mm: 3030
+  curb_kg:
+    min: 2545
+    max: 2715
+  trunk: 三排可对折，370 L~1194 L
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0 平台
+  drive: 双电机四驱 前：160/后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ●
+  schemes: []
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+- id: aito-m7-ev-ultra-rwd6
+  model: 问界 新M7 纯电 Ultra 后驱版 六座版
+  trim: 纯电 Ultra 后驱版 六座版
+  powertrain: 纯电
+  price: 369800
+  list_price: 369800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 681
+  battery: 三元锂电池 · 宁德时代
+  level: 中大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5080
+    width: 1999
+    height: 1780
+  wheelbase_mm: 3030
+  curb_kg:
+    min: 2545
+    max: 2715
+  trunk: 三排可对折，370 L~1194 L
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0 平台
+  drive: 单电机后驱 后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ●
+  schemes: []
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+- id: aito-m7-ev-ultra-awd6
+  model: 问界 新M7 纯电 Ultra 四驱版 六座版
+  trim: 纯电 Ultra 四驱版 六座版
+  powertrain: 纯电
+  price: 389800
+  list_price: 389800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 636
+  battery: 三元锂电池 · 宁德时代
+  level: 中大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5080
+    width: 1999
+    height: 1780
+  wheelbase_mm: 3030
+  curb_kg:
+    min: 2545
+    max: 2715
+  trunk: 三排可对折，370 L~1194 L
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0 平台
+  drive: 双电机四驱 前：160/后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ●
+  schemes: []
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核

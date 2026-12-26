@@ -1,35 +1,37 @@
 id: aito-m8
 name: 问界 新M8
-order: 0
-spec_url: https://hima.auto/wenjie/m8/configuration
+order: 3
 finance_url: https://hima.auto/wenjie/financing-calculator/
 spec_verify_status: official
-spec_collected_at: '2026-12-24'
-res_default: 38
+spec_collected_at: '2026-12-26'
+res_default: null
 sales: null
 policy_period: 2026-12-01 至 2027-01-04
-policy_deadline: 2027-01-04 前完成大定
-down_rule: 0首付起
-terms: 1–5年期（优惠费率0首付）/ 弹性贷款 / 融资租赁
-benefits: 优惠费率年费率2.49%（近似年化利率4.57%–4.72%）；鸿蒙智行不收取金融服务费
-exclusive: 活动时间以官网最新通知为准；详情咨询华为商城在线客服或用户中心
-banks: 工行/农行/中行/浦发/平安/广发/微众
-subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
-charger_benefit: 非标配，需单独购买 7kW 交流充电桩或 11kW 直流充电桩
-charger_source: https://aito.auto/model/m8/configuration/
+policy_deadline: 2027-01-04 前完成大定（定金）
+down_rule: 0首付起（0首付起：在应付购车尾款金额内最低首付金额为0元，不含已付定金及尾款权益）
+terms: 1–5年期（优惠费率0首付）/ 弹性贷款（5-0-5、3-4-3、2-5-3）/ 融资租赁（直接租赁、售后回租）
+benefits: 优惠费率：0首付起，1-5年期，年费率2.49%（近似年化利率4.57%–4.72%）；鸿蒙智行不收取任何金融服务费
+exclusive: 活动时间以官网最新通知为准；详情咨询华为商城在线客服、鸿蒙智行用户中心、AITO用户中心、华为授权体验店
+banks: 工商银行/农业银行/中国银行/浦发银行/平安银行/广发银行/微众银行
+subsidy: 指定金融机构办理个人汽车消费贷款及信用卡专项分期，最高享5000元消费贴息（财金〔2026〕1号、财金〔2026〕71号；财政贴息政策期限2025-09-01至2026-12-31）
+charger_benefit: 充电桩为选装配置（官网配置页「充电桩」行标 ○），需单独购买 7kW 交流充电桩或 11kW 直流充电桩
 repair_economy: G
 repair_economy_basis: C-IASI 2025 年测评车型第四次结果发布（2026-05-28 公布）· 被测 2025 款 增程 Max 版 37kWh 6 座版
 repair_economy_source: https://www.ciasi.org.cn/products/show-1008.html
+spec_url: https://aito.auto/model/m8/configuration/
+charger_source: https://aito.auto/model/m8/configuration/
 models:
 - id: aito-m8-erev-max6
-  model: 问界 新M8 增程后驱 Max 六座版
-  trim: 增程后驱 Max 六座版
+  model: 问界 新M8 增程 后驱 Max 六座版
+  trim: 增程 后驱 Max 六座版
   powertrain: 增程
   price: 389800
   list_price: 389800
   cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
   range_km: 340
-  battery: 56kWh 磷酸铁锂 · 宁德时代
+  battery: 磷酸铁锂电池 · 宁德时代
   level: 大型SUV
   body: 5门6座SUV
   seats: 6
@@ -41,19 +43,19 @@ models:
   curb_kg:
     min: 2725
     max: 2905
-  trunk: 416-1347L
-  launch: '2026-11-13'
+  trunk: 三排可对折，416 L ~ 1347 L
+  launch: null
   battery_kwh: 56
-  platform: 800V（华为巨鲸电池平台3.0）
-  drive: 后置后轮驱动 227kW
-  charge: 20–80% 15min
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0平台
+  drive: 后驱 后：227
+  charge: 快充：15 分钟（20%-80%）
   accel_s: null
   top_speed_kmh: 200
-  warranty: 整车4年/10万公里（以官方为准）
-  adas: 华为乾崑智驾 ADS 5 · 1激光雷达+3固态激光雷达
-  cockpit: 鸿蒙座舱 · 12.3英寸仪表+17.2英寸中控+17.2英寸副驾屏
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ● · ●
   schemes:
-  - id: m8-0down60
+  - id: aito-m8-erev-max6-s1
     name: 优惠费率 0首付60期
     down: 0
     term: 60
@@ -63,8 +65,659 @@ models:
       m: 7306
     tail: 0
     interest: 48530
-    note: 官网金融计算器：0首付、贷款389,800、年费率2.49%、利息48,530、预计月供7,306；增程车型能源费未计入本页纯电模型
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款389800元、总利息48530元、预计月供7306元；鸿蒙智行不收取金融服务费
     source: https://hima.auto/wenjie/financing-calculator/
-    collected_at: '2026-12-24'
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m8-re-maxplus-awd6
+  model: 问界 新M8 增程 四驱 Max+ 六座版
+  trim: 增程 四驱 Max+ 六座版
+  powertrain: 增程
+  price: 419800
+  list_price: 419800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 320
+  battery: 磷酸铁锂电池 · 宁德时代
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5190
+    width: 1999
+    height: 1795
+  wheelbase_mm: 3105
+  curb_kg:
+    min: 2725
+    max: 2905
+  trunk: 三排可对折，416 L ~ 1347 L
+  launch: null
+  battery_kwh: 56
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0平台
+  drive: 双电机四驱 前：170/后：227
+  charge: 快充：15 分钟（20%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m8-re-maxplus-awd6-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 7868
+    tail: 0
+    interest: 52265
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款419800元、总利息52265元、预计月供7868元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m8-re-ultra-awd6
+  model: 问界 新M8 增程 四驱 Ultra 六座版
+  trim: 增程 四驱 Ultra 六座版
+  powertrain: 增程
+  price: 469800
+  list_price: 469800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 320
+  battery: 磷酸铁锂电池 · 宁德时代
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5190
+    width: 1999
+    height: 1795
+  wheelbase_mm: 3105
+  curb_kg:
+    min: 2725
+    max: 2905
+  trunk: 三排可对折，416 L ~ 1347 L
+  launch: null
+  battery_kwh: 56
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0平台
+  drive: 双电机四驱 前：170/后：227
+  charge: 快充：15 分钟（20%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m8-re-ultra-awd6-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 8805
+    tail: 0
+    interest: 58490
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款469800元、总利息58490元、预计月供8805元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m8-ev-maxplus-rwd6
+  model: 问界 新M8 纯电 后驱 Max+ 六座版
+  trim: 纯电 后驱 Max+ 六座版
+  powertrain: 纯电
+  price: 419800
+  list_price: 419800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 675
+  battery: 三元锂电池 · 宁德时代
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5190
+    width: 1999
+    height: 1795
+  wheelbase_mm: 3105
+  curb_kg:
+    min: 2685
+    max: 2915
+  trunk: 三排可对折，416 L ~ 1347 L
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0平台
+  drive: 后驱 后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m8-ev-maxplus-rwd6-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 7868
+    tail: 0
+    interest: 52265
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款419800元、总利息52265元、预计月供7868元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m8-ev-maxplus-awd6
+  model: 问界 新M8 纯电 四驱 Max+ 六座版
+  trim: 纯电 四驱 Max+ 六座版
+  powertrain: 纯电
+  price: 439800
+  list_price: 439800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 652
+  battery: 三元锂电池 · 宁德时代
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5190
+    width: 1999
+    height: 1795
+  wheelbase_mm: 3105
+  curb_kg:
+    min: 2685
+    max: 2915
+  trunk: 三排可对折，416 L ~ 1347 L
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0平台
+  drive: 双电机四驱 前：160/后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m8-ev-maxplus-awd6-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 8243
+    tail: 0
+    interest: 54755
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款439800元、总利息54755元、预计月供8243元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m8-ev-ultra-rwd6
+  model: 问界 新M8 纯电 后驱 Ultra 六座版
+  trim: 纯电 后驱 Ultra 六座版
+  powertrain: 纯电
+  price: 469800
+  list_price: 469800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 800
+  battery: 三元锂电池 · 宁德时代
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5190
+    width: 1999
+    height: 1795
+  wheelbase_mm: 3105
+  curb_kg:
+    min: 2685
+    max: 2915
+  trunk: 三排可对折，416 L ~ 1347 L
+  launch: null
+  battery_kwh: 120
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0平台
+  drive: 后驱 后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m8-ev-ultra-rwd6-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 8805
+    tail: 0
+    interest: 58490
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款469800元、总利息58490元、预计月供8805元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m8-ev-ultra-awd6
+  model: 问界 新M8 纯电 四驱 Ultra 六座版
+  trim: 纯电 四驱 Ultra 六座版
+  powertrain: 纯电
+  price: 489800
+  list_price: 489800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 735
+  battery: 三元锂电池 · 宁德时代
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5190
+    width: 1999
+    height: 1795
+  wheelbase_mm: 3105
+  curb_kg:
+    min: 2685
+    max: 2915
+  trunk: 三排可对折，416 L ~ 1347 L
+  launch: null
+  battery_kwh: 120
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0平台
+  drive: 双电机四驱 前：160/后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m8-ev-ultra-awd6-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 9180
+    tail: 0
+    interest: 60980
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款489800元、总利息60980元、预计月供9180元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m8-re-max-rwd5
+  model: 问界 新M8 增程 后驱 Max 五座版
+  trim: 增程 后驱 Max 五座版
+  powertrain: 增程
+  price: 379800
+  list_price: 379800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 340
+  battery: 磷酸铁锂电池 · 宁德时代
+  level: 大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5190
+    width: 1999
+    height: 1795
+  wheelbase_mm: 3105
+  curb_kg:
+    min: 2725
+    max: 2840
+  trunk: 二排可对折，1086 L ~ 2460 L
+  launch: null
+  battery_kwh: 56
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0平台
+  drive: 后驱 后：227
+  charge: 快充：15 分钟（20%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m8-re-max-rwd5-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 7118
+    tail: 0
+    interest: 47285
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款379800元、总利息47285元、预计月供7118元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m8-re-maxplus-awd5
+  model: 问界 新M8 增程 四驱 Max+ 五座版
+  trim: 增程 四驱 Max+ 五座版
+  powertrain: 增程
+  price: 399800
+  list_price: 399800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 320
+  battery: 磷酸铁锂电池 · 宁德时代
+  level: 大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5190
+    width: 1999
+    height: 1795
+  wheelbase_mm: 3105
+  curb_kg:
+    min: 2725
+    max: 2840
+  trunk: 二排可对折，1086 L ~ 2460 L
+  launch: null
+  battery_kwh: 56
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0平台
+  drive: 双电机四驱 前：170/后：227
+  charge: 快充：15 分钟（20%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m8-re-maxplus-awd5-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 7493
+    tail: 0
+    interest: 49775
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款399800元、总利息49775元、预计月供7493元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m8-re-ultra-awd5
+  model: 问界 新M8 增程 四驱 Ultra 五座版
+  trim: 增程 四驱 Ultra 五座版
+  powertrain: 增程
+  price: 449800
+  list_price: 449800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 320
+  battery: 磷酸铁锂电池 · 宁德时代
+  level: 大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5190
+    width: 1999
+    height: 1795
+  wheelbase_mm: 3105
+  curb_kg:
+    min: 2725
+    max: 2840
+  trunk: 二排可对折，1086 L ~ 2460 L
+  launch: null
+  battery_kwh: 56
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0平台
+  drive: 双电机四驱 前：170/后：227
+  charge: 快充：15 分钟（20%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m8-re-ultra-awd5-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 8430
+    tail: 0
+    interest: 56000
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款449800元、总利息56000元、预计月供8430元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m8-ev-maxplus-rwd5
+  model: 问界 新M8 纯电 后驱 Max+ 五座版
+  trim: 纯电 后驱 Max+ 五座版
+  powertrain: 纯电
+  price: 399800
+  list_price: 399800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 708
+  battery: 三元锂电池 · 宁德时代
+  level: 大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5190
+    width: 1999
+    height: 1795
+  wheelbase_mm: 3105
+  curb_kg:
+    min: 2585
+    max: 2840
+  trunk: 二排可对折，1086 L ~ 2460 L
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0平台
+  drive: 后驱 后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m8-ev-maxplus-rwd5-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 7493
+    tail: 0
+    interest: 49775
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款399800元、总利息49775元、预计月供7493元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m8-ev-maxplus-awd5
+  model: 问界 新M8 纯电 四驱 Max+ 五座版
+  trim: 纯电 四驱 Max+ 五座版
+  powertrain: 纯电
+  price: 419800
+  list_price: 419800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 652
+  battery: 三元锂电池 · 宁德时代
+  level: 大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5190
+    width: 1999
+    height: 1795
+  wheelbase_mm: 3105
+  curb_kg:
+    min: 2585
+    max: 2840
+  trunk: 二排可对折，1086 L ~ 2460 L
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0平台
+  drive: 双电机四驱 前：160/后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m8-ev-maxplus-awd5-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 7868
+    tail: 0
+    interest: 52265
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款419800元、总利息52265元、预计月供7868元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m8-ev-ultra-rwd5
+  model: 问界 新M8 纯电 后驱 Ultra 五座版
+  trim: 纯电 后驱 Ultra 五座版
+  powertrain: 纯电
+  price: 449800
+  list_price: 449800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 800
+  battery: 三元锂电池 · 宁德时代
+  level: 大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5190
+    width: 1999
+    height: 1795
+  wheelbase_mm: 3105
+  curb_kg:
+    min: 2585
+    max: 2840
+  trunk: 二排可对折，1086 L ~ 2460 L
+  launch: null
+  battery_kwh: 120
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0平台
+  drive: 后驱 后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m8-ev-ultra-rwd5-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 8430
+    tail: 0
+    interest: 56000
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款449800元、总利息56000元、预计月供8430元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m8-ev-ultra-awd5
+  model: 问界 新M8 纯电 四驱 Ultra 五座版
+  trim: 纯电 四驱 Ultra 五座版
+  powertrain: 纯电
+  price: 469800
+  list_price: 469800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 735
+  battery: 三元锂电池 · 宁德时代
+  level: 大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5190
+    width: 1999
+    height: 1795
+  wheelbase_mm: 3105
+  curb_kg:
+    min: 2585
+    max: 2840
+  trunk: 二排可对折，1086 L ~ 2460 L
+  launch: null
+  battery_kwh: 120
+  platform: 华为巨鲸电池 800 V 高压电池平台 3.0平台
+  drive: 双电机四驱 前：160/后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m8-ev-ultra-awd5-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 8805
+    tail: 0
+    interest: 58490
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款469800元、总利息58490元、预计月供8805元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
     valid_until: '2027-01-04'
     verify_status: official

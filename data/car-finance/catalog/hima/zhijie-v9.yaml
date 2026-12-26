@@ -1,0 +1,212 @@
+id: zhijie-v9
+name: 智界 V9
+order: 9
+spec_url: https://hima.auto/zhijie/v9/configuration/
+finance_url: https://hima.auto/financing-calculator/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2027-01-04
+policy_deadline: 2027-01-04 前完成大定（定金）
+down_rule: 0首付起
+terms: 1–5年期（优惠费率0首付）
+benefits: 优惠费率年费率2.49%（近似年化利率4.57%–4.72%）；鸿蒙智行不收取金融服务费
+exclusive: 活动时间以官网最新通知为准；详情咨询华为商城在线客服或用户中心
+banks: 中国银行/招商银行/交通银行/浦发银行/平安银行/广发银行/微众银行
+subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
+charger_benefit: 充电桩为选装（官网配置表「充电桩 ○」），需单独购买
+charger_source: https://hima.auto/zhijie/v9/configuration/
+models:
+- id: hima-zhijie-v9-v9-max
+  model: 智界 V9 Max
+  trim: Max
+  powertrain: 增程
+  price: 389800
+  list_price: 389800
+  cltc_kwh_100km: null
+  range_km: 305
+  battery: 三元锂电池
+  level: 大型MPV
+  body: 5门7座MPV（2+2+3）
+  seats: 7
+  size_mm:
+    length: 5359
+    width: 2009
+    height: 1879
+  wheelbase_mm: 3250
+  curb_kg:
+    min: 2790
+    max: 2790
+  trunk: null
+  launch: null
+  battery_kwh: 53.4
+  platform: 增程（1.5T 四缸增程器 · 60L 高压油箱）
+  drive: 后置后驱 227kW
+  charge: 15 min（20%–80%）
+  accel_s: 9.3
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 高阶版 · 1激光雷达+3固态激光雷达
+  cockpit: 鸿蒙座舱 · 前排2+二排2+三排2 共4个50W无线快充
+  schemes:
+  - id: hima-zhijie-v9-v9-max-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 7306
+    tail: 0
+    interest: 48530
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款389,800、年费率2.49%、利息48,530、预计月供7,306；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-zhijie-v9-v9-maxplus
+  model: 智界 V9 Max+
+  trim: Max+
+  powertrain: 增程
+  price: 429800
+  list_price: 429800
+  cltc_kwh_100km: null
+  range_km: 285
+  battery: 三元锂电池
+  level: 大型MPV
+  body: 5门7座MPV（2+2+3）
+  seats: 7
+  size_mm:
+    length: 5359
+    width: 2009
+    height: 1859
+  wheelbase_mm: 3250
+  curb_kg:
+    min: 2870
+    max: 2870
+  trunk: null
+  launch: null
+  battery_kwh: 53.4
+  platform: 增程（1.5T 四缸增程器 · 60L 高压油箱）
+  drive: 双电机四驱 前155kW+后227kW
+  charge: 15 min（20%–80%）
+  accel_s: 5.9
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 高阶版 · 1激光雷达+3固态激光雷达
+  cockpit: 鸿蒙座舱 · 前排2+二排2+三排2 共4个50W无线快充
+  schemes:
+  - id: hima-zhijie-v9-v9-maxplus-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 8055
+    tail: 0
+    interest: 53510
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款429,800、年费率2.49%、利息53,510、预计月供8,055；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-zhijie-v9-v9-ultra
+  model: 智界 V9 Ultra
+  trim: Ultra
+  powertrain: 增程
+  price: 459800
+  list_price: 459800
+  cltc_kwh_100km: null
+  range_km: 285
+  battery: 三元锂电池
+  level: 大型MPV
+  body: 5门7座MPV（2+2+3）
+  seats: 7
+  size_mm:
+    length: 5359
+    width: 2009
+    height: 1859
+  wheelbase_mm: 3250
+  curb_kg:
+    min: 2940
+    max: 2940
+  trunk: null
+  launch: null
+  battery_kwh: 53.4
+  platform: 增程（1.5T 四缸增程器 · 60L 高压油箱）
+  drive: 双电机四驱 前155kW+后227kW
+  charge: 15 min（20%–80%）
+  accel_s: 5.9
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 高阶版 · 1激光雷达+3固态激光雷达
+  cockpit: 鸿蒙座舱 · 前排2+二排2+三排2 共4个50W无线快充
+  schemes:
+  - id: hima-zhijie-v9-v9-ultra-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 8617
+    tail: 0
+    interest: 57245
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款459,800、年费率2.49%、利息57,245、预计月供8,617；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-zhijie-v9-v9-ultra-plus
+  model: 智界 V9 Ultra+
+  trim: Ultra+
+  powertrain: 增程
+  price: 519800
+  list_price: 519800
+  cltc_kwh_100km: null
+  range_km: 285
+  battery: 三元锂电池
+  level: 大型MPV
+  body: 5门7座MPV（2+2+3）
+  seats: 7
+  size_mm:
+    length: 5359
+    width: 2009
+    height: 1859
+  wheelbase_mm: 3250
+  curb_kg:
+    min: 2940
+    max: 2940
+  trunk: null
+  launch: null
+  battery_kwh: 53.4
+  platform: 增程（1.5T 四缸增程器 · 60L 高压油箱）
+  drive: 双电机四驱 前155kW+后227kW
+  charge: 15 min（20%–80%）
+  accel_s: 5.9
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 高阶版 · 1激光雷达+3固态激光雷达
+  cockpit: 鸿蒙座舱 · 前排2+二排2+三排2 共4个50W无线快充 · 二排尊享双零重力座椅（选装）
+  schemes:
+  - id: hima-zhijie-v9-v9-ultra-plus-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 9742
+    tail: 0
+    interest: 64715
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款519,800、年费率2.49%、利息64,715、预计月供9,742；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official

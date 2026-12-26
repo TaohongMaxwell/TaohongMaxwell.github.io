@@ -1,0 +1,91 @@
+id: n70
+name: 澎程N70
+order: 3
+spec_url: https://www.xiaomiev.com/skynomad/n70
+finance_url: https://afs.airstarfinance.net/af-installments/
+spec_verify_status: media
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: 小米官方合作金融机构（以 APP 为准）
+subsidy: 以小米汽车 APP 与金融机构审核为准
+charger_benefit: null
+charger_source: null
+models:
+- id: xiaomi-n70-pro
+  model: 澎程N70 Pro
+  trim: Pro
+  powertrain: 增程
+  price: 209900
+  list_price: 209900
+  cltc_kwh_100km: null
+  range_km: null
+  battery: 52kWh 磷酸铁锂 小米龙甲电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4960
+    width: 1998
+    height: 1785
+  wheelbase_mm: 2950
+  curb_kg: null
+  trunk: 1203L（最大扩展 2425L）
+  launch: null
+  battery_kwh: 52
+  platform: null
+  drive: 前置前驱 210kW
+  charge: 20–80% 18min
+  accel_s: 7.9
+  top_speed_kmh: 190
+  warranty: null
+  adas: 激光雷达（官网：鹅卵石激光雷达）
+  cockpit: 小米澎湃智能座舱
+  extra_specs:
+    cltc_range_km: 351（媒体口径，官网参数页未公布）
+    combined_range_km: null
+    fuel_tank_l: 60
+    ext_battery_loss_l_100km: null
+  schemes: []
+  finance_note: 官网金融试算器（afs.airstarfinance.net）限时优惠方案试算当前车型列表仅提供澎程 N90 系列（N90 Max / N90 Max 探索版），N70 系列未在试算器中，官网未公开 N70 逐配置官方月供；2027-01-04 刷新时复核
+- id: xiaomi-n70-max
+  model: 澎程N70 Max
+  trim: Max
+  powertrain: 增程
+  price: 239900
+  list_price: 239900
+  cltc_kwh_100km: null
+  range_km: null
+  battery: 76kWh 三元锂 小米龙甲电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4960
+    width: 1998
+    height: 1765
+  wheelbase_mm: 2950
+  curb_kg: null
+  trunk: 1203L（最大扩展 2425L）
+  launch: null
+  battery_kwh: 76
+  platform: null
+  drive: 双电机四驱 310kW
+  charge: 15min 补能310km（CLTC）
+  accel_s: 5.5
+  top_speed_kmh: 190
+  warranty: null
+  adas: 激光雷达（官网：鹅卵石激光雷达）
+  cockpit: 小米澎湃智能座舱
+  extra_specs:
+    cltc_range_km: 505（媒体口径，官网参数页未公布）
+    combined_range_km: 1461（媒体口径）
+    fuel_tank_l: 60
+  schemes: []
+  finance_note: 官网金融试算器（afs.airstarfinance.net）限时优惠方案试算当前车型列表仅提供澎程 N90 系列（N90 Max / N90 Max 探索版），N70 系列未在试算器中，官网未公开 N70 逐配置官方月供；2027-01-04 刷新时复核

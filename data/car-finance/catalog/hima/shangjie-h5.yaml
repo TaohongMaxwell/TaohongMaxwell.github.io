@@ -1,0 +1,302 @@
+id: shangjie-h5
+name: 尚界 H5
+order: 18
+spec_url: https://hima.auto/shangjie/h5/configuration/
+finance_url: https://hima.auto/financing-calculator/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2027-01-04
+policy_deadline: 2027-01-04 前完成大定
+down_rule: 0首付起（限时低息）/ 首付4.99万元起（5免2）
+terms: 1–5年期（限时低息）/ 5年期（5免2）
+benefits: 限时5免2：首付4.99万元起，5年期，前2年年费率0%，后3年年费率3%（中国银行/浦发银行/平安银行/广发银行）；限时低息：0首付起，1-5年期，年费率1.99%（中国银行/招商银行/交通银行/浦发银行/平安银行/广发银行/微众银行）；鸿蒙智行不收取金融服务费
+exclusive: null
+banks: 中国银行/招商银行/交通银行/浦发银行/平安银行/广发银行/微众银行
+subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
+charger_benefit: 非标配，需单独购买 7 kW 交流充电桩或者 11 kW 直流充电桩
+charger_source: https://hima.auto/shangjie/h5/configuration/
+models:
+- id: shangjie-h5-pro-ev
+  model: 尚界 H5 纯电 Pro
+  trim: 纯电 Pro
+  powertrain: 纯电
+  price: 165800
+  list_price: 165800
+  cltc_kwh_100km: null
+  range_km: 535
+  battery: 磷酸铁锂电池（宁德时代）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4780
+    width: 1910
+    height: 1657
+  wheelbase_mm: 2840
+  curb_kg: 1985
+  trunk: 601–1837L
+  launch: null
+  battery_kwh: 64.6
+  platform: 400V
+  drive: 单电机后驱 永磁同步 150kW
+  charge: null
+  accel_s: 7.9
+  top_speed_kmh: 190
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 基础版
+  cockpit: 15.6英寸 2k 中控屏 + 10.25英寸仪表屏
+  schemes:
+  - id: shangjie-h5-pro-ev-s1
+    name: 限时低息（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3038
+    tail: 0
+    interest: 16497
+    annual_rate: 1.99
+    note: 官网金融计算器：0首付、贷款165800、年费率1.99%、利息16497、预计月供3038；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null
+- id: shangjie-h5-pro-ev-long
+  model: 尚界 H5 纯电 Pro 长续航版
+  trim: 纯电 Pro 长续航版
+  powertrain: 纯电
+  price: 179800
+  list_price: 179800
+  cltc_kwh_100km: null
+  range_km: 655
+  battery: 三元锂电池（宁德时代）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4780
+    width: 1910
+    height: 1657
+  wheelbase_mm: 2840
+  curb_kg: 1960
+  trunk: 601–1837L
+  launch: null
+  battery_kwh: 80
+  platform: 400V
+  drive: 单电机后驱 永磁同步 180kW
+  charge: null
+  accel_s: 7.3
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 基础版
+  cockpit: 15.6英寸 2k 中控屏 + 10.25英寸仪表屏
+  schemes:
+  - id: shangjie-h5-pro-ev-long-s1
+    name: 限时低息（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3295
+    tail: 0
+    interest: 17890
+    annual_rate: 1.99
+    note: 官网金融计算器：0首付、贷款179800、年费率1.99%、利息17890、预计月供3295；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null
+- id: shangjie-h5-maxplus-ev
+  model: 尚界 H5 纯电 Max+
+  trim: 纯电 Max+
+  powertrain: 纯电
+  price: 185800
+  list_price: 185800
+  cltc_kwh_100km: null
+  range_km: 525
+  battery: 磷酸铁锂电池（宁德时代）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4780
+    width: 1910
+    height: 1657
+  wheelbase_mm: 2840
+  curb_kg: 1985
+  trunk: 601–1837L
+  launch: null
+  battery_kwh: 64.6
+  platform: 400V
+  drive: 单电机后驱 永磁同步 150kW
+  charge: null
+  accel_s: 7.9
+  top_speed_kmh: 190
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 基础版
+  cockpit: 15.6英寸 2k 中控屏 + 10.25英寸仪表屏
+  schemes:
+  - id: shangjie-h5-maxplus-ev-s1
+    name: 限时低息（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3405
+    tail: 0
+    interest: 18487
+    annual_rate: 1.99
+    note: 官网金融计算器：0首付、贷款185800、年费率1.99%、利息18487、预计月供3405；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null
+- id: shangjie-h5-maxplus-ev-long
+  model: 尚界 H5 纯电 Max+ 长续航版
+  trim: 纯电 Max+ 长续航版
+  powertrain: 纯电
+  price: 199800
+  list_price: 199800
+  cltc_kwh_100km: null
+  range_km: 640
+  battery: 三元锂电池（宁德时代）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4780
+    width: 1910
+    height: 1657
+  wheelbase_mm: 2840
+  curb_kg: 1960
+  trunk: 601–1837L
+  launch: null
+  battery_kwh: 80
+  platform: 400V
+  drive: 单电机后驱 永磁同步 180kW
+  charge: null
+  accel_s: 7.3
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 基础版
+  cockpit: 15.6英寸 2k 中控屏 + 10.25英寸仪表屏
+  schemes:
+  - id: shangjie-h5-maxplus-ev-long-s1
+    name: 限时低息（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3661
+    tail: 0
+    interest: 19880
+    annual_rate: 1.99
+    note: 官网金融计算器：0首付、贷款199800、年费率1.99%、利息19880、预计月供3661；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null
+- id: shangjie-h5-pro-erev
+  model: 尚界 H5 增程 Pro
+  trim: 增程 Pro
+  powertrain: 增程
+  price: 159800
+  list_price: 159800
+  cltc_kwh_100km: null
+  range_km: 235
+  battery: 磷酸铁锂电池（宁德时代）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4780
+    width: 1910
+    height: 1657
+  wheelbase_mm: 2840
+  curb_kg: 2000
+  trunk: 593 L~1829 L（二排可对折）
+  launch: null
+  battery_kwh: 32.6
+  platform: 400V
+  drive: 单电机后驱 永磁同步 150kW
+  charge: null
+  accel_s: 7.8
+  top_speed_kmh: 180
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 基础版
+  cockpit: 15.6英寸 2k 中控屏 + 10.25英寸仪表屏
+  schemes:
+  - id: shangjie-h5-pro-erev-s1
+    name: 限时低息（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2928
+    tail: 0
+    interest: 15900
+    annual_rate: 1.99
+    note: 官网金融计算器：0首付、贷款159800、年费率1.99%、利息15900、预计月供2928；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null
+- id: shangjie-h5-maxplus-erev
+  model: 尚界 H5 增程 Max+
+  trim: 增程 Max+
+  powertrain: 增程
+  price: 179800
+  list_price: 179800
+  cltc_kwh_100km: null
+  range_km: 235
+  battery: 磷酸铁锂电池（宁德时代）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4780
+    width: 1910
+    height: 1657
+  wheelbase_mm: 2840
+  curb_kg: 2000
+  trunk: 593 L~1829 L（二排可对折）
+  launch: null
+  battery_kwh: 32.6
+  platform: 400V
+  drive: 单电机后驱 永磁同步 150kW
+  charge: null
+  accel_s: 7.8
+  top_speed_kmh: 180
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版（1 个 192 线激光雷达）
+  cockpit: 15.6英寸 2k 中控屏 + 10.25英寸仪表屏
+  schemes:
+  - id: shangjie-h5-maxplus-erev-s1
+    name: 限时低息（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3295
+    tail: 0
+    interest: 17890
+    annual_rate: 1.99
+    note: 官网金融计算器：0首付、贷款179800、年费率1.99%、利息17890、预计月供3295；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null

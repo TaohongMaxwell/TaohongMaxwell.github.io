@@ -3,7 +3,7 @@ name: Model 3
 order: 0
 spec_url: https://www.tesla.cn/model3/design?financeModalTab=finance_options
 spec_verify_status: official
-spec_collected_at: '2026-12-24'
+spec_collected_at: '2026-12-26'
 sales: 19252
 policy_period: 2026-10-30 至 2026-12-31
 policy_deadline: 2026-12-31 前下订并提车
@@ -195,24 +195,24 @@ models:
   list_price: 339500
   cltc_kwh_100km: 14.2
   cltc_source: https://www.jisuepc.com/announce/TSL7000BEVBA5/1942584
-  cltc_note: 工信部公告 TSL7000BEVBA5（备案 GD20250818091710001）：647km 档 14.2kWh/100km（另有 670km 档 13.7）；一鹿有车参数页一致
+  cltc_note: 工信部公告 TSL7000BEVBA5（备案 GD20250818091710001）：647km 档 14.2kWh/100km（另有 670km 档 13.7）；一鹿有车参数页一致；2026-12-26 订正：工信部公告第 383 批批复整备质量 1,851kg，储能装置为三元锂离子电池（单体生产企业：爱尔集新能源（南京）有限公司）
   range_km: 647
   battery: null
   level: 中型车
   body: 4门5座三厢车
   seats: 5
   size_mm:
-    length: 4720
+    length: 4724
     width: 1848
-    height: 1442
+    height: 1430
   wheelbase_mm: 2875
-  curb_kg: 1921
+  curb_kg: 1851
   trunk: 682L
   launch: '2026-10-01'
-  battery_kwh: 62.5
+  battery_kwh: null
   platform: null
   drive: 双电机全轮驱动 460马力
-  charge: 快充功率 170kW
+  charge: null
   accel_s: 3.1
   top_speed_kmh: 261
   warranty: 整车4年/8万公里 · 三电8年/16万公里
@@ -224,7 +224,7 @@ models:
   terms: 标准贷款 60 期（年化费率 2.50%）
   benefits: 不享限时尾款立减与0息特惠
   exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
-  banks: 招行/平安/微众/建行/交行/中行/浦发/中信/易鑫
+  banks: 招行/平安/微众/建行/交行/中行/中信/浦发/易鑫
   schemes:
   - id: t3perf-std
     name: 标准贷款

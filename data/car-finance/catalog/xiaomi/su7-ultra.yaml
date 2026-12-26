@@ -1,10 +1,10 @@
 id: su7-ultra
 name: SU7 Ultra
 order: 1
-spec_url: https://www.xiaomiev.com/xiaomi/ultra
+spec_url: https://www.xiaomiev.com/car-config?car_type=SU7Ultra
 finance_url: https://afs.airstarfinance.net/af-installments/
 spec_verify_status: official
-spec_collected_at: '2026-12-24'
+spec_collected_at: '2026-12-26'
 res_default: 38
 sales: null
 policy_period: 2026-12-01 至 2026-12-31
@@ -26,29 +26,31 @@ models:
   list_price: 529900
   cltc_kwh_100km: 16.5
   cltc_source: https://www.jisuepc.com/announce/XMA7000MBEVA6/2134819
-  cltc_note: 工信部公告 XMA7000MBEVA6（备案 GD20241213133810003）：630km 档 16.5kWh/100km；官网参数表无电耗项，一页电车/车300 参数页一致
-  range_km: null
-  battery: 73kWh 磷酸铁锂 · 宁德时代(中州时代)
+  cltc_note: 工信部公告 XMA7000MBEVA6（备案 GD20241213133810003）：630km 档 16.5kWh/100km；官网参数表无电耗项，一页电车/车300 参数页一致；2026-12-26 订正：官网对比 API（version 36）口径为三电机 1138kW、93.7kWh 三元锂电池、CLTC 630km、整备质量 2375/2380kg（工信部第三十八批减免购置税目录，媒体转述）
+  range_km: 630
+  battery: 93.7kWh 三元锂电池
   level: 中大型车
   body: 4门5座三厢车
   seats: 5
   size_mm:
-    length: 4997
-    width: 1963
-    height: 1460
+    length: 5070
+    width: 1970
+    height: 1465
   wheelbase_mm: 3000
-  curb_kg: 2055
-  trunk: 493L + 前备厢105L
+  curb_kg:
+    min: 2375
+    max: 2380
+  trunk: 454L + 前备厢105L
   launch: '2026-03-19'
-  battery_kwh: 73
-  platform: 752V
-  drive: 后置后轮驱动 235kW
-  charge: 10–80% 20min
-  accel_s: 5.28
-  top_speed_kmh: 240
+  battery_kwh: 93.7
+  platform: null
+  drive: 三电机全轮驱动 1138kW
+  charge: 快充 10–80% 11min · 5.2C
+  accel_s: 1.98
+  top_speed_kmh: 350
   warranty: 整车5年/10万公里 · 三电8年/16万公里
-  adas: Xiaomi HAD · Thor 700TOPS · 1激光雷达
-  cockpit: 第三代骁龙8 · 16.1英寸3K
+  adas: Xiaomi HAD · NVIDIA DRIVE Orin×2 508TOPS · 1激光雷达
+  cockpit: 骁龙8295 · 16.1英寸3K + 7.1英寸翻转仪表 + 56英寸HUD
   schemes:
   - id: u-ultra
     name: 限时5年0息
@@ -65,53 +67,6 @@ models:
     collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
-- id: xiaomi-su7-ultra-track
-  model: SU7 Ultra + 赛道专业套装
-  trim: 赛道专业套装
-  powertrain: 纯电
-  price: 629900
-  list_price: 629900
-  cltc_kwh_100km: 19.4
-  cltc_source: https://www.jisuepc.com/announce/XMA7000MBEVA6/2134819
-  cltc_note: 工信部公告 XMA7000MBEVA6：520km 配置口径 19.4kWh/100km（官方未逐配置公布电耗，一页电车同 520km 口径 19.4，待复核）
-  range_km: null
-  battery: 73kWh 磷酸铁锂 · 宁德时代(中州时代)
-  level: 中大型车
-  body: 4门5座三厢车
-  seats: 5
-  size_mm:
-    length: 4997
-    width: 1963
-    height: 1460
-  wheelbase_mm: 3000
-  curb_kg: 2055
-  trunk: 493L + 前备厢105L
-  launch: '2026-03-19'
-  battery_kwh: 73
-  platform: 752V
-  drive: 后置后轮驱动 235kW
-  charge: 10–80% 20min
-  accel_s: 5.28
-  top_speed_kmh: 240
-  warranty: 整车5年/10万公里 · 三电8年/16万公里
-  adas: Xiaomi HAD · Thor 700TOPS · 1激光雷达
-  cockpit: 第三代骁龙8 · 16.1英寸3K
-  schemes:
-  - id: u-track
-    name: 限时5年0息
-    down: 199900
-    term: 60
-    phases:
-    - from: 1
-      to: 60
-      m: 7167
-    tail: 0
-    interest: 0
-    note: 小米汽车金融试算器：首付199,900、融资430000、60期0息、月供7167
-    source: https://afs.airstarfinance.net/af-installments/
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
-    verify_status: official
 - id: xiaomi-su7-ultra-nb
   model: SU7 Ultra 纽北限量版
   trim: 纽北限量版
@@ -120,29 +75,31 @@ models:
   list_price: 814900
   cltc_kwh_100km: 19.4
   cltc_source: https://www.jisuepc.com/announce/XMA7000MBEVA6/2134819
-  cltc_note: 工信部公告 XMA7000MBEVA6（备案 GD20241213133810002）：520km 档 19.4kWh/100km；官网参数表/一页电车参数页一致（官网无电耗项）
-  range_km: null
-  battery: 73kWh 磷酸铁锂 · 宁德时代(中州时代)
+  cltc_note: 工信部公告 XMA7000MBEVA6（备案 GD20241213133810002）：520km 档 19.4kWh/100km；官网参数表/一页电车参数页一致（官网无电耗项）；2026-12-26 订正：官网对比 API（version 36）口径为三电机 1138kW、93.7kWh 三元锂电池、CLTC 520km、整备质量 2375/2380kg（工信部第三十八批减免购置税目录，媒体转述）
+  range_km: 520
+  battery: 93.7kWh 三元锂电池
   level: 中大型车
-  body: 4门5座三厢车
-  seats: 5
+  body: 4门2座三厢车
+  seats: 2
   size_mm:
-    length: 4997
-    width: 1963
-    height: 1460
+    length: 5115
+    width: 1970
+    height: 1465
   wheelbase_mm: 3000
-  curb_kg: 2055
-  trunk: 493L + 前备厢105L
+  curb_kg:
+    min: 2375
+    max: 2380
+  trunk: 454L
   launch: '2026-03-19'
-  battery_kwh: 73
-  platform: 752V
-  drive: 后置后轮驱动 235kW
-  charge: 10–80% 20min
-  accel_s: 5.28
-  top_speed_kmh: 240
+  battery_kwh: 93.7
+  platform: null
+  drive: 三电机全轮驱动 1138kW
+  charge: 快充 10–80% 11min · 5.2C
+  accel_s: 1.98
+  top_speed_kmh: 350
   warranty: 整车5年/10万公里 · 三电8年/16万公里
-  adas: Xiaomi HAD · Thor 700TOPS · 1激光雷达
-  cockpit: 第三代骁龙8 · 16.1英寸3K
+  adas: Xiaomi HAD · NVIDIA DRIVE Orin×2 508TOPS · 1激光雷达
+  cockpit: 骁龙8295 · 16.1英寸3K + 7.1英寸翻转仪表 + 56英寸HUD
   schemes:
   - id: u-nb
     name: 限时5年0息
@@ -159,3 +116,5 @@ models:
     collected_at: '2026-12-24'
     valid_until: '2026-12-31'
     verify_status: official
+  extra_specs:
+    官方配置: 钢制防滚架（半幅）+移除后排座椅；赛车座椅

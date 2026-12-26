@@ -1,0 +1,416 @@
+id: aito-m6
+name: 问界 M6
+order: 1
+finance_url: https://hima.auto/wenjie/financing-calculator/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2027-01-04
+policy_deadline: 2027-01-04 前完成大定（定金）
+down_rule: 限时3年0息或5免3：首付6.98万元起（1-3年期，年费率0%）；5年期前3年年费率0%、后2年年费率2.99%
+terms: 1–5年期（优惠费率0首付）/ 弹性贷款（5-0-5、3-4-3、2-5-3）/ 融资租赁（直接租赁、售后回租）
+benefits: 限时3年0息或5免3（问界 M6：首付6.98万元起，1-3年期年费率0%；5年期前3年0%、后2年2.99%，服务机构农业银行/中国银行/浦发银行/平安银行）；优惠费率：0首付起，1-5年期，年费率2.49%；鸿蒙智行不收取任何金融服务费
+exclusive: 活动时间以官网最新通知为准；详情咨询华为商城在线客服、鸿蒙智行用户中心、AITO用户中心、华为授权体验店
+banks: 优惠费率：工商银行/农业银行/中国银行/浦发银行/平安银行/广发银行/微众银行；3年0息：农业银行/中国银行/浦发银行/平安银行
+subsidy: 指定金融机构办理个人汽车消费贷款及信用卡专项分期，最高享5000元消费贴息（财金〔2026〕1号、财金〔2026〕71号；财政贴息政策期限2025-09-01至2026-12-31）
+charger_benefit: 充电桩为选装配置（官网配置页「充电桩」行标 ○），需单独购买 7kW 交流充电桩或 11kW 直流充电桩
+spec_url: https://aito.auto/model/m6/configuration/
+charger_source: https://aito.auto/model/m6/configuration/
+models:
+- id: aito-m6-re-max
+  model: 问界 M6 增程 Max
+  trim: 增程 Max
+  powertrain: 增程
+  price: 239800
+  list_price: 239800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 235
+  battery: 磷酸铁锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4960
+    width: 1985
+    height: 1736
+  wheelbase_mm: 2950
+  curb_kg: 2545
+  trunk: (二排可对折，860 - 2114 L)
+  launch: null
+  battery_kwh: 37
+  platform: 400 V
+  drive: 双电机四驱 前：165/后：180
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: 5.2
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 增强版
+  cockpit: ●
+  schemes:
+  - id: aito-m6-re-max-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4494
+    tail: 0
+    interest: 29855
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款239800元、总利息29855元、预计月供4494元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m6-re-maxplus-long
+  model: 问界 M6 增程 Max+ 长续航版
+  trim: 增程 Max+ 长续航版
+  powertrain: 增程
+  price: 259800
+  list_price: 259800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 355
+  battery: 三元锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4960
+    width: 1985
+    height: 1736
+  wheelbase_mm: 2950
+  curb_kg:
+    min: 2445
+    max: 2490
+  trunk: (二排可对折，860 - 2114 L)
+  launch: null
+  battery_kwh: 53.4
+  platform: 400 V
+  drive: 单电机后驱 后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: 7.8
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 高阶版
+  cockpit: ●
+  schemes:
+  - id: aito-m6-re-maxplus-long-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4869
+    tail: 0
+    interest: 32345
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款259800元、总利息32345元、预计月供4869元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m6-re-maxplus
+  model: 问界 M6 增程 Max+
+  trim: 增程 Max+
+  powertrain: 增程
+  price: 259800
+  list_price: 259800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 235
+  battery: 磷酸铁锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4960
+    width: 1985
+    height: 1736
+  wheelbase_mm: 2950
+  curb_kg: 2545
+  trunk: (二排可对折，860 - 2114 L)
+  launch: null
+  battery_kwh: 37
+  platform: 400 V
+  drive: 双电机四驱 前：165/后：180
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: 5.2
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 高阶版
+  cockpit: ●
+  schemes:
+  - id: aito-m6-re-maxplus-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4869
+    tail: 0
+    interest: 32345
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款259800元、总利息32345元、预计月供4869元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m6-re-ultra
+  model: 问界 M6 增程 Ultra
+  trim: 增程 Ultra
+  powertrain: 增程
+  price: 279800
+  list_price: 279800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 355
+  battery: 三元锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4960
+    width: 1985
+    height: 1736
+  wheelbase_mm: 2950
+  curb_kg:
+    min: 2520
+    max: 2565
+  trunk: (二排可对折，860 - 2114 L)
+  launch: null
+  battery_kwh: 53.4
+  platform: 400 V
+  drive: 双电机四驱 前：165/后：180
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: 5.2
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 高阶版
+  cockpit: ●
+  schemes:
+  - id: aito-m6-re-ultra-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5244
+    tail: 0
+    interest: 34835
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款279800元、总利息34835元、预计月供5244元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m6-ev-max
+  model: 问界 M6 纯电 Max
+  trim: 纯电 Max
+  powertrain: 纯电
+  price: 229800
+  list_price: 229800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 602
+  battery: 磷酸铁锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4960
+    width: 1985
+    height: 1736
+  wheelbase_mm: 2950
+  curb_kg:
+    min: 2445
+    max: 2510
+  trunk: (二排可对折，882 - 2136 L)
+  launch: null
+  battery_kwh: 81
+  platform: 800 V
+  drive: 单电机后驱 后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: 7.5
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 增强版
+  cockpit: ●
+  schemes:
+  - id: aito-m6-ev-max-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4307
+    tail: 0
+    interest: 28610
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款229800元、总利息28610元、预计月供4307元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m6-ev-maxplus
+  model: 问界 M6 纯电 Max+
+  trim: 纯电 Max+
+  powertrain: 纯电
+  price: 249800
+  list_price: 249800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 630
+  battery: 磷酸铁锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4960
+    width: 1985
+    height: 1736
+  wheelbase_mm: 2950
+  curb_kg:
+    min: 2445
+    max: 2510
+  trunk: (二排可对折，882 - 2136 L)
+  launch: null
+  battery_kwh: 81
+  platform: 800 V
+  drive: 单电机后驱 后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: 7.5
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 高阶版
+  cockpit: ●
+  schemes:
+  - id: aito-m6-ev-maxplus-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4682
+    tail: 0
+    interest: 31100
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款249800元、总利息31100元、预计月供4682元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m6-ev-maxplus-long
+  model: 问界 M6 纯电 Max+ 长续航版
+  trim: 纯电 Max+ 长续航版
+  powertrain: 纯电
+  price: 279800
+  list_price: 279800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 760
+  battery: 三元锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4960
+    width: 1985
+    height: 1736
+  wheelbase_mm: 2950
+  curb_kg:
+    min: 2395
+    max: 2460
+  trunk: (二排可对折，882 - 2136 L)
+  launch: null
+  battery_kwh: 100
+  platform: 800 V
+  drive: 单电机后驱 后：227
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: 7.3
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 高阶版
+  cockpit: ●
+  schemes:
+  - id: aito-m6-ev-maxplus-long-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5244
+    tail: 0
+    interest: 34835
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款279800元、总利息34835元、预计月供5244元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m6-ev-ultra
+  model: 问界 M6 纯电 Ultra
+  trim: 纯电 Ultra
+  powertrain: 纯电
+  price: 299800
+  list_price: 299800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 705
+  battery: 三元锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4960
+    width: 1985
+    height: 1736
+  wheelbase_mm: 2950
+  curb_kg:
+    min: 2515
+    max: 2565
+  trunk: (二排可对折，882 - 2136 L)
+  launch: null
+  battery_kwh: 100
+  platform: 800 V
+  drive: 双电机四驱 前：160/后：180
+  charge: 快充：15 分钟（30%-80%）
+  accel_s: 5.2
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾® ADS 高阶版
+  cockpit: ●
+  schemes:
+  - id: aito-m6-ev-ultra-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5619
+    tail: 0
+    interest: 37325
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款299800元、总利息37325元、预计月供5619元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official

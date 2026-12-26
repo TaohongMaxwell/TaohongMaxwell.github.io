@@ -1,0 +1,251 @@
+id: d19
+name: D19
+order: 9
+spec_url: https://cn.leapmotor.com/parameter-pk-web.html?carTypeId=17
+finance_url: https://cn.leapmotor.com/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+sales: null
+res_default: null
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: leapmotor-d19-620ze-6
+  model: D19 620智尊版 六座
+  trim: 620智尊版 六座
+  powertrain: 纯电
+  price: 239800
+  list_price: 239800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 620
+  battery: 99.6kWh · 磷酸铁锂 · 宁德时代
+  level: 大型SUV
+  body: 5门6座
+  seats: 6
+  size_mm:
+    length: 5252
+    width: 1995
+    height: 1780
+  wheelbase_mm: 3110
+  curb_kg: 2730
+  trunk: 337L + 前备厢176L
+  launch: null
+  battery_kwh: 99.6
+  platform: 1000V
+  drive: 双电机四驱 410kW
+  charge: 30–80% 15分钟
+  accel_s: 4.9
+  top_speed_kmh: 180
+  warranty: 整车终身质保（限首任车主且非营运） · 三电终身质保（限首任车主且非营运）
+  adas: Leapmotor Pilot 组合驾驶辅助 · 激光雷达 ×1
+  cockpit: SA8797 · 17.3英寸
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-d19-720ze-6
+  model: D19 720智尊版 六座
+  trim: 720智尊版 六座
+  powertrain: 纯电
+  price: 249800
+  list_price: 249800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 720
+  battery: 115kWh · 磷酸铁锂+三元锂 · 宁德时代
+  level: 大型SUV
+  body: 5门6座
+  seats: 6
+  size_mm:
+    length: 5252
+    width: 1995
+    height: 1780
+  wheelbase_mm: 3110
+  curb_kg: 2730
+  trunk: 337L + 前备厢176L
+  launch: null
+  battery_kwh: 115
+  platform: 1000V
+  drive: 双电机四驱 410kW
+  charge: 30–80% 15分钟
+  accel_s: 4.93
+  top_speed_kmh: 180
+  warranty: 整车终身质保（限首任车主且非营运） · 三电终身质保（限首任车主且非营运）
+  adas: Leapmotor Pilot 组合驾驶辅助 · 激光雷达 ×1
+  cockpit: SA8797 · 17.3英寸
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-d19-720ze-7
+  model: D19 720智尊版 七座
+  trim: 720智尊版 七座
+  powertrain: 纯电
+  price: 249800
+  list_price: 249800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 720
+  battery: 115kWh · 磷酸铁锂+三元锂 · 宁德时代
+  level: 大型SUV
+  body: 5门7座
+  seats: 7
+  size_mm:
+    length: 5252
+    width: 1995
+    height: 1780
+  wheelbase_mm: 3110
+  curb_kg: 2760
+  trunk: 337L + 前备厢176L
+  launch: null
+  battery_kwh: 115
+  platform: 1000V
+  drive: 双电机四驱 410kW
+  charge: 30–80% 15分钟
+  accel_s: 4.93
+  top_speed_kmh: 180
+  warranty: 整车终身质保（限首任车主且非营运） · 三电终身质保（限首任车主且非营运）
+  adas: Leapmotor Pilot 组合驾驶辅助 · 激光雷达 ×1
+  cockpit: SA8797 · 17.3英寸
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-d19-680tri-6
+  model: D19 680三电机性能版 六座
+  trim: 680三电机性能版 六座
+  powertrain: 纯电
+  price: 269800
+  list_price: 269800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 680
+  battery: 115kWh · 磷酸铁锂+三元锂 · 宁德时代
+  level: 大型SUV
+  body: 5门6座
+  seats: 6
+  size_mm:
+    length: 5252
+    width: 1995
+    height: 1780
+  wheelbase_mm: 3110
+  curb_kg: 2780
+  trunk: 337L + 前备厢176L
+  launch: null
+  battery_kwh: 115
+  platform: 1000V
+  drive: 三电机四驱 540kW
+  charge: 30–80% 15分钟
+  accel_s: 3.94
+  top_speed_kmh: 200
+  warranty: 整车终身质保（限首任车主且非营运） · 三电终身质保（限首任车主且非营运）
+  adas: Leapmotor Pilot 组合驾驶辅助 · 激光雷达 ×1
+  cockpit: SA8797 · 17.3英寸
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-d19-400-6
+  model: D19 400尊享版 六座
+  trim: 400尊享版 六座
+  powertrain: 增程
+  price: 219800
+  list_price: 219800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 400
+  battery: 63.7kWh · 磷酸铁锂 · 宁德时代
+  level: 大型SUV
+  body: 5门6座
+  seats: 6
+  size_mm:
+    length: 5252
+    width: 1995
+    height: 1800
+  wheelbase_mm: 3110
+  curb_kg: 2635
+  trunk: 337L
+  launch: null
+  battery_kwh: 63.7
+  platform: 800V
+  drive: 双电机四驱 300kW
+  charge: 30–80% 15分钟
+  accel_s: 6
+  top_speed_kmh: 180
+  warranty: 整车终身质保（限首任车主且非营运） · 三电终身质保（限首任车主且非营运）
+  adas: Leapmotor Pilot 组合驾驶辅助 · 激光雷达 ×1
+  cockpit: SA8797 · 17.3英寸
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-d19-500ze-6
+  model: D19 500智尊版 六座
+  trim: 500智尊版 六座
+  powertrain: 增程
+  price: 239800
+  list_price: 239800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 500
+  battery: 80.3kWh · 磷酸铁锂 · 宁德时代
+  level: 大型SUV
+  body: 5门6座
+  seats: 6
+  size_mm:
+    length: 5252
+    width: 1995
+    height: 1780
+  wheelbase_mm: 3110
+  curb_kg: 2740
+  trunk: 337L
+  launch: null
+  battery_kwh: 80.3
+  platform: 800V
+  drive: 双电机四驱 300kW
+  charge: 30–80% 15分钟
+  accel_s: 6
+  top_speed_kmh: 180
+  warranty: 整车终身质保（限首任车主且非营运） · 三电终身质保（限首任车主且非营运）
+  adas: Leapmotor Pilot 组合驾驶辅助 · 激光雷达 ×1
+  cockpit: SA8797 · 17.3英寸
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-d19-500ze-7
+  model: D19 500智尊版 七座
+  trim: 500智尊版 七座
+  powertrain: 增程
+  price: 239800
+  list_price: 239800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 500
+  battery: 80.3kWh · 磷酸铁锂 · 宁德时代
+  level: 大型SUV
+  body: 5门7座
+  seats: 7
+  size_mm:
+    length: 5252
+    width: 1995
+    height: 1780
+  wheelbase_mm: 3110
+  curb_kg: 2770
+  trunk: 337L
+  launch: null
+  battery_kwh: 80.3
+  platform: 800V
+  drive: 双电机四驱 300kW
+  charge: 30–80% 15分钟
+  accel_s: 6
+  top_speed_kmh: 180
+  warranty: 整车终身质保（限首任车主且非营运） · 三电终身质保（限首任车主且非营运）
+  adas: Leapmotor Pilot 组合驾驶辅助 · 激光雷达 ×1
+  cockpit: SA8797 · 17.3英寸
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核

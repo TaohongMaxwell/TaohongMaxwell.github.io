@@ -1,10 +1,10 @@
 id: l6
 name: 理想L6
 order: 4
-spec_url: https://www.lixiang.com/
+spec_url: https://www.lixiang.com/l6
 finance_url: https://www.lixiang.com/mall/one/calc.html
 spec_verify_status: official
-spec_collected_at: '2026-12-24'
+spec_collected_at: '2026-12-26'
 res_default: 38
 sales: 7826
 policy_period: 2026-12-01 至 2026-12-31
@@ -28,25 +28,30 @@ models:
   price: 249800
   list_price: 249800
   cltc_kwh_100km: null
-  range_km: null
-  battery: null
-  level: null
-  body: null
-  seats: null
-  size_mm: null
-  wheelbase_mm: null
+  cltc_source: https://www.lixiang.com/l6
+  cltc_note: 官网 L6 产品页：CLTC 纯电续航 300km、综合续航 1250km
+  range_km: 300
+  battery: 51kWh 磷酸铁锂超充电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4935
+    width: 1960
+    height: 1735
+  wheelbase_mm: 2920
   curb_kg: null
   trunk: null
   launch: null
-  battery_kwh: null
+  battery_kwh: 51
   platform: null
   drive: null
-  charge: null
-  accel_s: null
+  charge: 峰值充电功率 260kW
+  accel_s: 4.8
   top_speed_kmh: null
-  warranty: null
-  adas: null
-  cockpit: null
+  warranty: 整车5年/10万公里 · 三电8年/16万公里
+  adas: 马赫VLA · 马赫M100 1280TOPS · 激光雷达
+  cockpit: 全景屏 · 21英寸4K娱乐屏
   schemes:
   - id: li-l6-ultra-suihuan
     name: 随心还

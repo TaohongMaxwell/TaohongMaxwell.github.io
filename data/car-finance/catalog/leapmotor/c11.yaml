@@ -1,0 +1,185 @@
+id: c11
+name: C11
+order: 7
+spec_url: https://cn.leapmotor.com/parameter-pk-web.html?carTypeId=3
+finance_url: https://cn.leapmotor.com/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+sales: null
+res_default: null
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: leapmotor-c11-640
+  model: C11 640智享版
+  trim: 640智享版
+  powertrain: 纯电
+  price: 143800
+  list_price: 143800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 640
+  battery: 81.9kWh · 磷酸铁锂
+  level: 中型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4780
+    width: 1905
+    height: 1658
+  wheelbase_mm: 2930
+  curb_kg: 2110
+  trunk: 537-1203L
+  launch: null
+  battery_kwh: 81.9
+  platform: 800V
+  drive: 后置后驱 220kW
+  charge: 30–80% 16分钟
+  accel_s: 6.1
+  top_speed_kmh: 190
+  warranty: 整车终身质保(限首任车主且非营运) · 首任车主（非营运）三电终身质保
+  adas: Leapmotor Pilot 组合驾驶辅助
+  cockpit: SA8295P · 17.3英寸3K
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-c11-640lidar
+  model: C11 640激光雷达版
+  trim: 640激光雷达版
+  powertrain: 纯电
+  price: 149800
+  list_price: 149800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 640
+  battery: 81.9kWh · 磷酸铁锂
+  level: 中型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4780
+    width: 1905
+    height: 1658
+  wheelbase_mm: 2930
+  curb_kg: 2110
+  trunk: 537-1203L
+  launch: null
+  battery_kwh: 81.9
+  platform: 800V
+  drive: 后置后驱 220kW
+  charge: 30–80% 16分钟
+  accel_s: 6.1
+  top_speed_kmh: 190
+  warranty: 整车终身质保（限首任车主且非营运） · 首任车主（非营运）三电终身质保
+  adas: Leapmotor Pilot 组合驾驶辅助 · 激光雷达 ×1
+  cockpit: SA8295P · 17.3英寸3K
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-c11-640lidarze
+  model: C11 640激光雷达智尊版
+  trim: 640激光雷达智尊版
+  powertrain: 纯电
+  price: 159800
+  list_price: 159800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 640
+  battery: 81.9kWh · 磷酸铁锂
+  level: 中型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4780
+    width: 1905
+    height: 1658
+  wheelbase_mm: 2930
+  curb_kg: 2110
+  trunk: 537-1203L
+  launch: null
+  battery_kwh: 81.9
+  platform: 800V
+  drive: 后置后驱 220kW
+  charge: 30–80% 16分钟
+  accel_s: 6.1
+  top_speed_kmh: 190
+  warranty: 整车终身质保（限首任车主且非营运） · 首任车主（非营运）三电终身质保
+  adas: Leapmotor Pilot 组合驾驶辅助 · 激光雷达 ×1
+  cockpit: SA8295P · 17.3英寸3K
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-c11-300lidar
+  model: C11 300激光雷达版
+  trim: 300激光雷达版
+  powertrain: 增程
+  price: 143800
+  list_price: 143800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 300
+  battery: 41.7kWh · 磷酸铁锂
+  level: 中型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4780
+    width: 1905
+    height: 1658
+  wheelbase_mm: 2930
+  curb_kg: 2090
+  trunk: 485-1151L
+  launch: null
+  battery_kwh: 41.7
+  platform: null
+  drive: 后置后驱 200kW
+  charge: 30–80% 18分钟
+  accel_s: 7.6
+  top_speed_kmh: 170
+  warranty: 整车终身质保（限首任车主且非营运） · 首任车主（非营运）三电终身质保
+  adas: Leapmotor Pilot 组合驾驶辅助 · 激光雷达 ×1
+  cockpit: SA8295P · 17.3英寸3K
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-c11-300lidarze
+  model: C11 300激光雷达智尊版
+  trim: 300激光雷达智尊版
+  powertrain: 增程
+  price: 153800
+  list_price: 153800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 300
+  battery: 41.7kWh · 磷酸铁锂
+  level: 中型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4780
+    width: 1905
+    height: 1658
+  wheelbase_mm: 2930
+  curb_kg: 2090
+  trunk: 485-1151L
+  launch: null
+  battery_kwh: 41.7
+  platform: null
+  drive: 后置后驱 200kW
+  charge: 30–80% 18分钟
+  accel_s: 7.6
+  top_speed_kmh: 170
+  warranty: 整车终身质保（限首任车主且非营运） · 首任车主（非营运）三电终身质保
+  adas: Leapmotor Pilot 组合驾驶辅助 · 激光雷达 ×1
+  cockpit: SA8295P · 17.3英寸3K
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核

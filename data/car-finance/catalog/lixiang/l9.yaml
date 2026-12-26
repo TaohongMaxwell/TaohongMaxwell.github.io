@@ -1,10 +1,10 @@
 id: l9
 name: 理想L9
 order: 6
-spec_url: https://www.lixiang.com/
+spec_url: https://www.lixiang.com/l9
 finance_url: https://www.lixiang.com/mall/one/calc.html
 spec_verify_status: official
-spec_collected_at: '2026-12-24'
+spec_collected_at: '2026-12-26'
 res_default: 38
 sales: null
 policy_period: 2026-12-01 至 2026-12-31
@@ -28,25 +28,30 @@ models:
   price: 509800
   list_price: 509800
   cltc_kwh_100km: null
-  range_km: null
-  battery: null
-  level: null
-  body: null
-  seats: null
-  size_mm: null
-  wheelbase_mm: null
+  cltc_source: https://www.lixiang.com/l9
+  cltc_note: 官网 L9 产品页：CLTC 纯电续航 420km、综合续航 1650km
+  range_km: 420
+  battery: 72.7kWh 增程电池
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5255
+    width: 2000
+    height: 1810
+  wheelbase_mm: 3125
   curb_kg: null
   trunk: null
   launch: null
-  battery_kwh: null
+  battery_kwh: 72.7
   platform: null
   drive: null
   charge: null
   accel_s: null
   top_speed_kmh: null
-  warranty: null
-  adas: null
-  cockpit: null
+  warranty: 整车5年/10万公里 · 三电8年/16万公里
+  adas: 马赫VLA · 马赫M100 1280TOPS · 激光雷达
+  cockpit: 全景屏 · 21英寸4K滑移屏
   schemes:
   - id: li-l9-livis-suihuan
     name: 随心还
@@ -97,25 +102,30 @@ models:
   price: 459800
   list_price: 459800
   cltc_kwh_100km: null
-  range_km: null
-  battery: null
-  level: null
-  body: null
-  seats: null
-  size_mm: null
-  wheelbase_mm: null
+  cltc_source: https://www.lixiang.com/l9
+  cltc_note: 官网 L9 产品页：CLTC 纯电续航 420km、综合续航 1650km
+  range_km: 420
+  battery: 72.7kWh 增程电池
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5255
+    width: 2000
+    height: 1810
+  wheelbase_mm: 3125
   curb_kg: null
   trunk: null
   launch: null
-  battery_kwh: null
+  battery_kwh: 72.7
   platform: null
   drive: null
   charge: null
   accel_s: null
   top_speed_kmh: null
-  warranty: null
-  adas: null
-  cockpit: null
+  warranty: 整车5年/10万公里 · 三电8年/16万公里
+  adas: 马赫VLA · 马赫M100 1280TOPS · 激光雷达
+  cockpit: 全景屏 · 21英寸4K滑移屏
   schemes:
   - id: li-l9-ultra-suihuan
     name: 随心还

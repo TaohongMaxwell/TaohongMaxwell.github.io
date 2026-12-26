@@ -1,34 +1,24 @@
 id: c10
 name: C10
-order: 0
+order: 8
 spec_url: https://cn.leapmotor.com/parameter-pk-web.html?carTypeId=10
 finance_url: https://cn.leapmotor.com/
 spec_verify_status: official
-spec_collected_at: '2026-12-24'
-res_default: 30
-sales: 13409
-policy_period: 2026-12-01 至 2026-12-31
-policy_deadline: 2026-12-31 24:00 前定购
-down_rule: 最低 0 首付；8万2年0息需首付 51,300 元
-terms: 至高8万2年0息 / 最低0首付至高5年超长贷
-benefits: 12月限时专项权益1,500元、交强险补贴950元、5,000元选装基金、免费7kW充电桩
-exclusive: 金融礼与部分选装礼按门店规则叠加
-banks: 零跑官方合作金融机构（以门店为准）
-subsidy: 以零跑官方金融礼与门店审核为准
-charger_benefit: 免费 7kW 充电桩（12 月限时权益，价值 2,680 元，不含安装）
-charger_source: https://www.leapmotor.com/C10.html
+spec_collected_at: '2026-12-26'
 models:
 - id: leapmotor-c10-660
-  model: C10 660 智享版
-  trim: 660 智享版
+  model: C10 660智享版
+  trim: 660智享版
   powertrain: 纯电
-  price: 131300
+  price: 132800
   list_price: 132800
-  cltc_kwh_100km: 13.8
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
   range_km: 660
-  battery: 81.9kWh 磷酸铁锂 · 中创新航/亿纬动力/国轩高科
+  battery: 81.9kWh · 磷酸铁锂
   level: 中型SUV
-  body: 5门5座SUV
+  body: 5门5座
   seats: 5
   size_mm:
     length: 4749
@@ -37,29 +27,126 @@ models:
   wheelbase_mm: 2825
   curb_kg: 2040
   trunk: 510-1809L
-  launch: '2026-06-16'
+  launch: null
   battery_kwh: 81.9
   platform: 800V
-  drive: 后置后轮驱动 230kW
-  charge: 30–80% 约16min
+  drive: 后置后驱 230kW
+  charge: 30–80% 16分钟
   accel_s: 6.02
   top_speed_kmh: 190
-  warranty: 整车4年/12万公里 · 首任非营运整车与三电终身质保
+  warranty: 整车终身质保（限首任车主且非营运） · 首任车主（非营运）三电终身质保
   adas: Leapmotor Pilot 组合驾驶辅助
-  cockpit: 高通骁龙8295P · 17.3英寸中控
-  schemes:
-  - id: c10-8w2y
-    name: 8万2年0息
-    down: 51300
-    term: 24
-    phases:
-    - from: 1
-      to: 24
-      m: 3333
-    tail: 0
-    interest: 0
-    note: 官方金融礼至高8万2年0息；指导价132,800，权益后131,300
-    source: https://cn.leapmotor.com/
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
-    verify_status: official
+  cockpit: SA8295P · 17.3英寸3K
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-c10-660lidar
+  model: C10 660激光雷达版
+  trim: 660激光雷达版
+  powertrain: 纯电
+  price: 142800
+  list_price: 142800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 660
+  battery: 81.9kWh · 磷酸铁锂
+  level: 中型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4749
+    width: 1900
+    height: 1680
+  wheelbase_mm: 2825
+  curb_kg: 2040
+  trunk: 510-1809L
+  launch: null
+  battery_kwh: 81.9
+  platform: 800V
+  drive: 后置后驱 230kW
+  charge: 30–80% 16分钟
+  accel_s: 6.02
+  top_speed_kmh: 190
+  warranty: 整车终身质保（限首任车主且非营运） · 首任车主（非营运）三电终身质保
+  adas: Leapmotor Pilot 组合驾驶辅助 · 激光雷达 ×1
+  cockpit: SA8295P · 17.3英寸3K
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-c10-290
+  model: C10 290智享版
+  trim: 290智享版
+  powertrain: 增程
+  price: 125800
+  list_price: 125800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 290
+  battery: 38.7kWh · 磷酸铁锂
+  level: 中型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4749
+    width: 1900
+    height: 1680
+  wheelbase_mm: 2825
+  curb_kg: 1995
+  trunk: 510-1809L
+  launch: null
+  battery_kwh: 38.7
+  platform: null
+  drive: 后置后驱 200kW
+  charge: 30–80% 16分钟
+  accel_s: 7.38
+  top_speed_kmh: 180
+  warranty: 整车终身质保（限首任车主且非营运） · 首任车主（非营运）三电终身质保
+  adas: Leapmotor Pilot 组合驾驶辅助
+  cockpit: SA8295P · 17.3英寸3K
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-c10-290lidar
+  model: C10 290激光雷达版
+  trim: 290激光雷达版
+  powertrain: 增程
+  price: 135800
+  list_price: 135800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 290
+  battery: 38.7kWh · 磷酸铁锂
+  level: 中型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4749
+    width: 1900
+    height: 1680
+  wheelbase_mm: 2825
+  curb_kg: 1995
+  trunk: 510-1809L
+  launch: null
+  battery_kwh: 38.7
+  platform: null
+  drive: 后置后驱 200kW
+  charge: 30–80% 16分钟
+  accel_s: 7.38
+  top_speed_kmh: 180
+  warranty: 整车终身质保(限首任车主且非营运) · 首任车主(非营运)三电终身质保
+  adas: Leapmotor Pilot 组合驾驶辅助 · 激光雷达 ×1
+  cockpit: SA8295P · 17.3英寸3K
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+res_default: 30
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: 零跑官方合作金融机构（以门店为准）
+subsidy: 以零跑官方金融礼与门店审核为准
+charger_benefit: 免费 7kW 充电桩（12 月限时权益，价值 2,680 元，不含安装）
+charger_source: https://www.leapmotor.com/C10.html
+sales: 13409

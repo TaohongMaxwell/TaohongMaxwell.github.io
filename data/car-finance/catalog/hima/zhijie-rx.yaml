@@ -1,0 +1,308 @@
+id: zhijie-rx
+name: 智界 RX
+order: 8
+spec_url: https://hima.auto/zhijie/rx/configuration/
+finance_url: https://hima.auto/financing-calculator/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2027-01-04
+policy_deadline: 2027-01-04 前完成大定（定金）
+down_rule: 0首付起
+terms: 1–5年期（优惠费率0首付）/ 限时低息0首付（年费率1.79%）
+benefits: 优惠费率年费率2.49%（近似年化利率4.57%–4.72%）；限时低息年费率1.79%；鸿蒙智行不收取金融服务费
+exclusive: 活动时间以官网最新通知为准；详情咨询华为商城在线客服或用户中心
+banks: 中国银行/招商银行/交通银行/浦发银行/平安银行/广发银行/微众银行
+subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
+charger_benefit: 充电桩为选装（官网配置表「充电桩 ○」），需单独购买
+charger_source: https://hima.auto/zhijie/rx/configuration/
+models:
+- id: hima-zhijie-rx-rx-max
+  model: 智界 RX Max
+  trim: Max
+  powertrain: 纯电
+  price: 259800
+  list_price: 259800
+  cltc_kwh_100km: null
+  range_km: 672
+  battery: 磷酸铁锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5020
+    width: 2007
+    height: 1600
+  wheelbase_mm: 3000
+  curb_kg:
+    min: 2285
+    max: 2285
+  trunk: null
+  launch: null
+  battery_kwh: 81
+  platform: 华为巨鲸800V高压电池平台（含电池黑匣子）
+  drive: 后置后驱 277kW
+  charge: 15 分钟（30%–80%）
+  accel_s: 5.6
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 增强版
+  cockpit: 鸿蒙座舱
+  schemes:
+  - id: hima-zhijie-rx-rx-max-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4869
+    tail: 0
+    interest: 32345
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款259,800、年费率2.49%、利息32,345、预计月供4,869；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-zhijie-rx-rx-max-long
+  model: 智界 RX Max 长续航版
+  trim: Max 长续航版
+  powertrain: 纯电
+  price: 289800
+  list_price: 289800
+  cltc_kwh_100km: null
+  range_km: 822
+  battery: 三元锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5020
+    width: 2007
+    height: 1600
+  wheelbase_mm: 3000
+  curb_kg:
+    min: 2250
+    max: 2250
+  trunk: null
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸800V高压电池平台（含电池黑匣子）
+  drive: 后置后驱 277kW
+  charge: 15 分钟（30%–80%）
+  accel_s: 5.6
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 增强版
+  cockpit: 鸿蒙座舱
+  schemes:
+  - id: hima-zhijie-rx-rx-max-long-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5431
+    tail: 0
+    interest: 36080
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款289,800、年费率2.49%、利息36,080、预计月供5,431；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-zhijie-rx-rx-ultra
+  model: 智界 RX Ultra
+  trim: Ultra
+  powertrain: 纯电
+  price: 319800
+  list_price: 319800
+  cltc_kwh_100km: null
+  range_km: 702
+  battery: 磷酸铁锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5020
+    width: 2007
+    height: 1585
+  wheelbase_mm: 3000
+  curb_kg:
+    min: 2285
+    max: 2285
+  trunk: null
+  launch: null
+  battery_kwh: 81
+  platform: 华为巨鲸800V高压电池平台（含电池黑匣子）
+  drive: 后置后驱 277kW
+  charge: 15 分钟（30%–80%）
+  accel_s: 5.6
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱
+  schemes:
+  - id: hima-zhijie-rx-rx-ultra-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5994
+    tail: 0
+    interest: 39815
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款319,800、年费率2.49%、利息39,815、预计月供5,994；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-zhijie-rx-rx-ultra-long
+  model: 智界 RX Ultra 长续航版
+  trim: Ultra 长续航版
+  powertrain: 纯电
+  price: 349800
+  list_price: 349800
+  cltc_kwh_100km: null
+  range_km: 852
+  battery: 三元锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5020
+    width: 2007
+    height: 1585
+  wheelbase_mm: 3000
+  curb_kg:
+    min: 2250
+    max: 2250
+  trunk: null
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸800V高压电池平台（含电池黑匣子）
+  drive: 后置后驱 277kW
+  charge: 15 分钟（30%–80%）
+  accel_s: 5.6
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱
+  schemes:
+  - id: hima-zhijie-rx-rx-ultra-long-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6556
+    tail: 0
+    interest: 43550
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款349,800、年费率2.49%、利息43,550、预计月供6,556；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-zhijie-rx-rx-ultra-awd
+  model: 智界 RX Ultra 四驱版
+  trim: Ultra 四驱版
+  powertrain: 纯电
+  price: 369800
+  list_price: 369800
+  cltc_kwh_100km: null
+  range_km: 753
+  battery: 三元锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5020
+    width: 2007
+    height: 1585
+  wheelbase_mm: 3000
+  curb_kg:
+    min: 2400
+    max: 2400
+  trunk: null
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸800V高压电池平台（含电池黑匣子）
+  drive: 双电机四驱 前160kW+后277kW
+  charge: 15 分钟（30%–80%）
+  accel_s: 3.6
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱
+  schemes:
+  - id: hima-zhijie-rx-rx-ultra-awd-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6931
+    tail: 0
+    interest: 46040
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款369,800、年费率2.49%、利息46,040、预计月供6,931；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-zhijie-rx-rx-ultra-plus
+  model: 智界 RX Ultra+
+  trim: Ultra+
+  powertrain: 纯电
+  price: 389800
+  list_price: 389800
+  cltc_kwh_100km: null
+  range_km: 700
+  battery: 三元锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5020
+    width: 2007
+    height: 1585
+  wheelbase_mm: 3000
+  curb_kg:
+    min: 2400
+    max: 2400
+  trunk: null
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸800V高压电池平台（含电池黑匣子）
+  drive: 双电机四驱 前160kW+后277kW
+  charge: 15 分钟（30%–80%）
+  accel_s: 3.6
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱
+  schemes:
+  - id: hima-zhijie-rx-rx-ultra-plus-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 7306
+    tail: 0
+    interest: 48530
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款389,800、年费率2.49%、利息48,530、预计月供7,306；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official

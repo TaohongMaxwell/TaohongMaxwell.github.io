@@ -1,0 +1,212 @@
+id: xiangjie-s9t
+name: 享界 S9T
+order: 11
+spec_url: https://hima.auto/xiangjie/s9t/configuration/
+finance_url: https://hima.auto/financing-calculator/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2027-01-04
+policy_deadline: 2027-01-04 前完成大定（定金）
+down_rule: 0首付起
+terms: 1–5年期（限时低息0首付）
+benefits: 限时低息年费率1.99%（近似年化利率约3.7%–3.9%）；鸿蒙智行不收取金融服务费
+exclusive: 活动时间以官网最新通知为准；详情咨询华为商城在线客服或用户中心
+banks: 中国银行/招商银行/交通银行/浦发银行/平安银行/广发银行/微众银行
+subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
+charger_benefit: 充电桩为选装（官网配置表「充电桩 ○」），需单独购买
+charger_source: https://hima.auto/xiangjie/s9t/configuration/
+models:
+- id: hima-xiangjie-s9t-s9t-rev-max
+  model: 享界 S9T 增程 Max
+  trim: 增程 Max
+  powertrain: 增程
+  price: 319800
+  list_price: 319800
+  cltc_kwh_100km: null
+  range_km: 251
+  battery: 磷酸铁锂/三元锂电池（可选）
+  level: 中大型旅行车
+  body: 5门5座旅行车
+  seats: 5
+  size_mm:
+    length: 5160
+    width: 2005
+    height: 1492
+  wheelbase_mm: 3050
+  curb_kg:
+    min: 2354
+    max: 2354
+  trunk: 729-1677L
+  launch: null
+  battery_kwh: 37
+  platform: 增程（1.5T 四缸增程器 · 52L 油箱）
+  drive: 后置后驱 227kW
+  charge: 15 分钟（20%–80%）
+  accel_s: 7.32
+  top_speed_kmh: 204
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版 · 1个896线双光路图像级激光雷达+3个固态激光雷达
+  cockpit: 鸿蒙座舱 · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-s9t-s9t-rev-max-s1
+    name: 限时低息（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5860
+    tail: 0
+    interest: 31820
+    annual_rate: 1.99
+    note: 官网金融计算器：0首付、贷款319,800、年费率1.99%（限时低息口径）、利息31,820、预计月供5,860；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-s9t-s9t-rev-ultra
+  model: 享界 S9T 增程 Ultra
+  trim: 增程 Ultra
+  powertrain: 增程
+  price: 359800
+  list_price: 359800
+  cltc_kwh_100km: null
+  range_km: 354
+  battery: 三元锂电池
+  level: 中大型旅行车
+  body: 5门5座旅行车
+  seats: 5
+  size_mm:
+    length: 5160
+    width: 2005
+    height: 1492
+  wheelbase_mm: 3050
+  curb_kg:
+    min: 2388
+    max: 2388
+  trunk: 729-1677L
+  launch: null
+  battery_kwh: 53.4
+  platform: 增程（1.5T 四缸增程器 · 52L 油箱）
+  drive: 后置后驱 227kW
+  charge: 15 分钟（20%–80%）
+  accel_s: 7.04
+  top_speed_kmh: 202
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版 · 1个896线双光路图像级激光雷达+3个固态激光雷达
+  cockpit: 鸿蒙座舱 · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-s9t-s9t-rev-ultra-s1
+    name: 限时低息（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6593
+    tail: 0
+    interest: 35800
+    annual_rate: 1.99
+    note: 官网金融计算器：0首付、贷款359,800、年费率1.99%（限时低息口径）、利息35,800、预计月供6,593；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-s9t-s9t-ev-max
+  model: 享界 S9T 纯电 Max
+  trim: 纯电 Max
+  powertrain: 纯电
+  price: 339800
+  list_price: 339800
+  cltc_kwh_100km: null
+  range_km: 801
+  battery: 三元锂电池
+  level: 中大型旅行车
+  body: 5门5座旅行车
+  seats: 5
+  size_mm:
+    length: 5160
+    width: 2005
+    height: 1492
+  wheelbase_mm: 3050
+  curb_kg:
+    min: 2302
+    max: 2302
+  trunk: 729-1677L
+  launch: null
+  battery_kwh: 100
+  platform: 800V 高压平台
+  drive: 后置后驱 227kW（可选双电机四驱）
+  charge: 15 分钟（30%–80%）
+  accel_s: 5.92
+  top_speed_kmh: 210
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版 · 1个896线双光路图像级激光雷达+3个固态激光雷达
+  cockpit: 鸿蒙座舱 · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-s9t-s9t-ev-max-s1
+    name: 限时低息（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6227
+    tail: 0
+    interest: 33810
+    annual_rate: 1.99
+    note: 官网金融计算器：0首付、贷款339,800、年费率1.99%（限时低息口径）、利息33,810、预计月供6,227；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-s9t-s9t-ev-ultra
+  model: 享界 S9T 纯电 Ultra
+  trim: 纯电 Ultra
+  powertrain: 纯电
+  price: 379800
+  list_price: 379800
+  cltc_kwh_100km: null
+  range_km: 701
+  battery: 三元锂电池
+  level: 中大型旅行车
+  body: 5门5座旅行车
+  seats: 5
+  size_mm:
+    length: 5160
+    width: 2005
+    height: 1492
+  wheelbase_mm: 3050
+  curb_kg:
+    min: 2437
+    max: 2437
+  trunk: 729-1677L
+  launch: null
+  battery_kwh: 100
+  platform: 800V 高压平台
+  drive: 双电机四驱 前158kW+后227kW
+  charge: 15 分钟（30%–80%）
+  accel_s: 3.95
+  top_speed_kmh: 210
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版 · 1个896线双光路图像级激光雷达+3个固态激光雷达
+  cockpit: 鸿蒙座舱 · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-s9t-s9t-ev-ultra-s1
+    name: 限时低息（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6960
+    tail: 0
+    interest: 37790
+    annual_rate: 1.99
+    note: 官网金融计算器：0首付、贷款379,800、年费率1.99%（限时低息口径）、利息37,790、预计月供6,960；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official

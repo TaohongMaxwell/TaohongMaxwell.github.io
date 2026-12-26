@@ -1,10 +1,10 @@
 id: i9
 name: 理想i9
 order: 2
-spec_url: https://www.lixiang.com/
+spec_url: https://www.lixiang.com/i9
 finance_url: https://www.lixiang.com/mall/one/calc.html
 spec_verify_status: official
-spec_collected_at: '2026-12-24'
+spec_collected_at: '2026-12-26'
 res_default: 38
 sales: null
 policy_period: 2026-12-01 至 2026-12-31
@@ -26,26 +26,29 @@ models:
   list_price: 369800
   cltc_kwh_100km: 15.1
   cltc_source: https://www.lixiang.com/i9
-  cltc_note: 理想官网 i9 产品页 / 新闻稿：705km（21 寸）、CLTC 百公里能耗 15.1 千瓦时
-  range_km: null
-  battery: null
-  level: null
-  body: null
-  seats: null
-  size_mm: null
-  wheelbase_mm: null
+  cltc_note: 理想官网 i9 产品页 / 新闻稿：705km（21 寸）、CLTC 百公里能耗 15.1 千瓦时；19 寸轮毂 CLTC 680km
+  range_km: 705
+  battery: 5C超充电池
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5225
+    width: 1970
+    height: 1752
+  wheelbase_mm: 3168
   curb_kg: null
   trunk: null
   launch: null
   battery_kwh: null
-  platform: null
+  platform: 800V
   drive: null
-  charge: null
+  charge: 10分钟补能500km（5C）
   accel_s: null
   top_speed_kmh: null
-  warranty: null
-  adas: null
-  cockpit: null
+  warranty: 整车5年/10万公里 · 三电8年/16万公里
+  adas: 马赫VLA · 马赫M100 1280TOPS · 激光雷达
+  cockpit: 全景屏 · 21英寸滑移屏
   schemes:
   - id: li-i9-home-suihuan
     name: 随心还

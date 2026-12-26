@@ -1,0 +1,212 @@
+id: aito-m9-ultimate
+name: 问界 M9 Ultimate
+order: 5
+finance_url: https://hima.auto/wenjie/financing-calculator/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2027-01-04
+policy_deadline: 2027-01-04 前完成大定（定金）
+down_rule: 0首付起（0首付起：在应付购车尾款金额内最低首付金额为0元，不含已付定金及尾款权益）
+terms: 1–5年期（优惠费率0首付）/ 弹性贷款（5-0-5、3-4-3、2-5-3）/ 融资租赁（直接租赁、售后回租）
+benefits: 优惠费率：0首付起，1-5年期，年费率2.49%（近似年化利率4.57%–4.72%）；鸿蒙智行不收取任何金融服务费
+exclusive: 活动时间以官网最新通知为准；详情咨询华为商城在线客服、鸿蒙智行用户中心、AITO用户中心、华为授权体验店
+banks: 工商银行/农业银行/中国银行/浦发银行/平安银行/广发银行/微众银行
+subsidy: 指定金融机构办理个人汽车消费贷款及信用卡专项分期，最高享5000元消费贴息（财金〔2026〕1号、财金〔2026〕71号；财政贴息政策期限2025-09-01至2026-12-31）
+charger_benefit: 充电桩为选装配置（官网配置页「充电桩」行标 ○），需单独购买 7kW 交流充电桩或 11kW 直流充电桩
+spec_url: https://aito.auto/model/m9-new/configuration/
+charger_source: https://aito.auto/model/m9-new/configuration/
+models:
+- id: aito-m9u-re-ultimate6
+  model: 问界 M9 Ultimate 增程 Ultimate 六座版
+  trim: 增程 Ultimate 六座版
+  powertrain: 增程
+  price: 659800
+  list_price: 659800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 375
+  battery: 三元锂电池
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5402
+    width: 2026
+    height: 1845
+  wheelbase_mm: 3236
+  curb_kg: 3200
+  trunk: '三排可前后移动/对折 434~1500 L'
+  launch: null
+  battery_kwh: 75.4
+  platform: 华为巨鲸 800V 高压电池平台 3.0
+  drive: 三电机四驱 前：220/后：222 + 222
+  charge: 快充：15 分钟（20% ~ 80%） 慢充：9h（20% ~ 90%）
+  accel_s: 3.99
+  top_speed_kmh: 251
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m9u-re-ultimate6-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 12366
+    tail: 0
+    interest: 82145
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款659800元、总利息82145元、预计月供12366元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m9u-ev-ultimate6
+  model: 问界 M9 Ultimate 纯电 Ultimate 六座版
+  trim: 纯电 Ultimate 六座版
+  powertrain: 纯电
+  price: 659800
+  list_price: 659800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 700
+  battery: 三元锂电池
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5402
+    width: 2026
+    height: 1845
+  wheelbase_mm: 3236
+  curb_kg: 3105
+  trunk: '三排可前后移动/对折 434~1500 L'
+  launch: null
+  battery_kwh: 120
+  platform: 华为巨鲸 800V 高压电池平台 3.0
+  drive: 双电机四驱 前：220/后：277
+  charge: 快充：15 分钟（30% ~ 80%） 慢充：14h（20% ~ 90%）
+  accel_s: 4.9
+  top_speed_kmh: 220
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m9u-ev-ultimate6-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 12366
+    tail: 0
+    interest: 82145
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款659800元、总利息82145元、预计月供12366元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m9u-re-ultimate5
+  model: 问界 M9 Ultimate 增程 Ultimate 五座版
+  trim: 增程 Ultimate 五座版
+  powertrain: 增程
+  price: 649800
+  list_price: 649800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 375
+  battery: 三元锂电池
+  level: 大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5402
+    width: 2026
+    height: 1845
+  wheelbase_mm: 3236
+  curb_kg: 3200
+  trunk: '二排不可对折 789 L'
+  launch: null
+  battery_kwh: 75.4
+  platform: 华为巨鲸 800V 高压电池平台 3.0
+  drive: 三电机四驱 前：220/后：222 + 222
+  charge: 快充：15 分钟（20% ~ 80%） 慢充：9h（20% ~ 90%）
+  accel_s: 3.99
+  top_speed_kmh: 251
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m9u-re-ultimate5-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 12178
+    tail: 0
+    interest: 80900
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款649800元、总利息80900元、预计月供12178元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: aito-m9u-ev-ultimate5
+  model: 问界 M9 Ultimate 纯电 Ultimate 五座版
+  trim: 纯电 Ultimate 五座版
+  powertrain: 纯电
+  price: 649800
+  list_price: 649800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 700
+  battery: 三元锂电池
+  level: 大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5402
+    width: 2026
+    height: 1845
+  wheelbase_mm: 3236
+  curb_kg: 3105
+  trunk: '二排不可对折 789 L'
+  launch: null
+  battery_kwh: 120
+  platform: 华为巨鲸 800V 高压电池平台 3.0
+  drive: 双电机四驱 前：220/后：277
+  charge: 快充：15 分钟（30% ~ 80%） 慢充：14h（20% ~ 90%）
+  accel_s: 4.9
+  top_speed_kmh: 220
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: ● · ● · ●
+  schemes:
+  - id: aito-m9u-ev-ultimate5-s1
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 12178
+    tail: 0
+    interest: 80900
+    annual_rate: 2.49
+    note: 官网金融计算器试算（优惠费率0首付·60期·年费率2.49%）：首付0元、贷款649800元、总利息80900元、预计月供12178元；鸿蒙智行不收取金融服务费
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official

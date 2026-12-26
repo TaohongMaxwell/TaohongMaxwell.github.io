@@ -1,0 +1,362 @@
+id: xiangjie-v8
+name: 享界 V8
+order: 13
+spec_url: https://hima.auto/xiangjie/v8/configuration/
+finance_url: https://hima.auto/financing-calculator/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2027-01-04
+policy_deadline: 2027-01-04 前完成大定（定金）
+down_rule: 0首付起
+terms: 1–5年期（优惠费率0首付）/ 5免2（首付7.99万起，前2年0%后3年2.49%）
+benefits: 优惠费率年费率2.49%（近似年化利率4.57%–4.72%）；鸿蒙智行不收取金融服务费
+exclusive: 活动时间以官网最新通知为准；详情咨询华为商城在线客服或用户中心
+banks: 中国银行/浦发银行/平安银行/广发银行
+subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
+charger_benefit: 充电桩为选装（官网配置表「充电桩 ○」），需单独购买
+charger_source: https://hima.auto/xiangjie/v8/configuration/
+models:
+- id: hima-xiangjie-v8-v8-rev-max
+  model: 享界 V8 增程 Max
+  trim: 增程 Max
+  powertrain: 增程
+  price: 319800
+  list_price: 319800
+  cltc_kwh_100km: null
+  range_km: 355
+  battery: 磷酸铁锂电池
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5335
+    width: 2005
+    height: 1825
+  wheelbase_mm: 3250
+  curb_kg:
+    min: 2810
+    max: 2810
+  trunk: 674-1552L
+  launch: null
+  battery_kwh: 56
+  platform: 增程 · 华为巨鲸800V高压电池平台
+  drive: 后置后驱 227kW
+  charge: 15 分钟（20%–80%）· 慢充6.5h
+  accel_s: 8.4
+  top_speed_kmh: 203
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 增强版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND · 7.1音响 1000W
+  schemes:
+  - id: hima-xiangjie-v8-v8-rev-max-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5994
+    tail: 0
+    interest: 39815
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款319,800、年费率2.49%、利息39,815、预计月供5,994；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-v8-v8-rev-maxplus
+  model: 享界 V8 增程 Max+
+  trim: 增程 Max+
+  powertrain: 增程
+  price: 349800
+  list_price: 349800
+  cltc_kwh_100km: null
+  range_km: 330
+  battery: 磷酸铁锂电池
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5335
+    width: 2005
+    height: 1805
+  wheelbase_mm: 3250
+  curb_kg:
+    min: 2895
+    max: 2895
+  trunk: 674-1552L
+  launch: null
+  battery_kwh: 56
+  platform: 增程 · 华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前160kW+后227kW
+  charge: 15 分钟（20%–80%）· 慢充6.5h
+  accel_s: 5.9
+  top_speed_kmh: 215
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 增强版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-v8-v8-rev-maxplus-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6556
+    tail: 0
+    interest: 43550
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款349,800、年费率2.49%、利息43,550、预计月供6,556；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-v8-v8-rev-ultra
+  model: 享界 V8 增程 Ultra
+  trim: 增程 Ultra
+  powertrain: 增程
+  price: 359800
+  list_price: 359800
+  cltc_kwh_100km: null
+  range_km: 355
+  battery: 磷酸铁锂电池/三元锂电池（可选）
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5335
+    width: 2005
+    height: 1825
+  wheelbase_mm: 3250
+  curb_kg:
+    min: 2810
+    max: 2810
+  trunk: 674-1552L
+  launch: null
+  battery_kwh: 56
+  platform: 增程 · 华为巨鲸800V高压电池平台
+  drive: 后置后驱 227kW
+  charge: 15 分钟（20%–80%）· 慢充6.5h
+  accel_s: 8.4
+  top_speed_kmh: 203
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-v8-v8-rev-ultra-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6743
+    tail: 0
+    interest: 44795
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款359,800、年费率2.49%、利息44,795、预计月供6,743；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-v8-v8-rev-ultra-plus
+  model: 享界 V8 增程 Ultra+
+  trim: 增程 Ultra+
+  powertrain: 增程
+  price: 399800
+  list_price: 399800
+  cltc_kwh_100km: null
+  range_km: 330
+  battery: 磷酸铁锂电池/三元锂电池（可选 75.4kWh）
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5335
+    width: 2005
+    height: 1805
+  wheelbase_mm: 3250
+  curb_kg:
+    min: 2925
+    max: 2925
+  trunk: 674-1552L
+  launch: null
+  battery_kwh: 56
+  platform: 增程 · 华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前160kW+后227kW
+  charge: 15 分钟（20%–80%）· 慢充6.5h
+  accel_s: 5.9
+  top_speed_kmh: 215
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-v8-v8-rev-ultra-plus-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 7493
+    tail: 0
+    interest: 49775
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款399,800、年费率2.49%、利息49,775、预计月供7,493；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-v8-v8-ev-max
+  model: 享界 V8 纯电 Max
+  trim: 纯电 Max
+  powertrain: 纯电
+  price: 349800
+  list_price: 349800
+  cltc_kwh_100km: 16.1
+  cltc_source: https://hima.auto/xiangjie/v8/configuration/
+  cltc_note: 官网配置页「百公里耗电量（kwh/100km）CLTC」行
+  range_km: 830
+  battery: 三元锂电池
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5335
+    width: 2005
+    height: 1825
+  wheelbase_mm: 3250
+  curb_kg:
+    min: 2760
+    max: 2760
+  trunk: 674-1552L
+  launch: null
+  battery_kwh: 120
+  platform: 华为巨鲸800V高压电池平台
+  drive: 后置后驱 227kW
+  charge: 15 分钟（30%–80%）· 慢充14h
+  accel_s: 8.4
+  top_speed_kmh: 215
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 增强版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND · 7.1音响 1000W
+  schemes:
+  - id: hima-xiangjie-v8-v8-ev-max-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6556
+    tail: 0
+    interest: 43550
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款349,800、年费率2.49%、利息43,550、预计月供6,556；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-v8-v8-ev-ultra
+  model: 享界 V8 纯电 Ultra
+  trim: 纯电 Ultra
+  powertrain: 纯电
+  price: 389800
+  list_price: 389800
+  cltc_kwh_100km: 16.1
+  cltc_source: https://hima.auto/xiangjie/v8/configuration/
+  cltc_note: 官网配置页「百公里耗电量（kwh/100km）CLTC」行
+  range_km: 830
+  battery: 三元锂电池
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5335
+    width: 2005
+    height: 1825
+  wheelbase_mm: 3250
+  curb_kg:
+    min: 2760
+    max: 2760
+  trunk: 674-1552L
+  launch: null
+  battery_kwh: 120
+  platform: 华为巨鲸800V高压电池平台
+  drive: 后置后驱 227kW
+  charge: 15 分钟（30%–80%）· 慢充14h
+  accel_s: 8.4
+  top_speed_kmh: 215
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-v8-v8-ev-ultra-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 7306
+    tail: 0
+    interest: 48530
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款389,800、年费率2.49%、利息48,530、预计月供7,306；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-xiangjie-v8-v8-ev-ultra-plus
+  model: 享界 V8 纯电 Ultra+
+  trim: 纯电 Ultra+
+  powertrain: 纯电
+  price: 429800
+  list_price: 429800
+  cltc_kwh_100km: 17.2
+  cltc_source: https://hima.auto/xiangjie/v8/configuration/
+  cltc_note: 官网配置页「百公里耗电量（kwh/100km）CLTC」行
+  range_km: 775
+  battery: 三元锂电池
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5335
+    width: 2005
+    height: 1805
+  wheelbase_mm: 3250
+  curb_kg:
+    min: 2895
+    max: 2895
+  trunk: 674-1552L
+  launch: null
+  battery_kwh: 120
+  platform: 华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前160kW+后227kW
+  charge: 15 分钟（30%–80%）· 慢充14h
+  accel_s: 4.93
+  top_speed_kmh: 215
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版
+  cockpit: 鸿蒙座舱 · HUAWEI SOUND · 7.1.4音响 2080W
+  schemes:
+  - id: hima-xiangjie-v8-v8-ev-ultra-plus-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 8055
+    tail: 0
+    interest: 53510
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款429,800、年费率2.49%、利息53,510、预计月供8,055；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official

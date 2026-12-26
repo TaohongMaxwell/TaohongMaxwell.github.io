@@ -1,0 +1,212 @@
+id: zhijie-r7
+name: 智界 R7
+order: 7
+spec_url: https://hima.auto/zhijie/r7/configuration/
+finance_url: https://hima.auto/financing-calculator/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2027-01-04
+policy_deadline: 2027-01-04 前完成大定（定金）
+down_rule: 0首付起
+terms: 1–5年期（优惠费率0首付）/ 限时低息0首付 / 5免2（前2年0%后3年2.49%，首付4.99万起）
+benefits: 优惠费率年费率2.49%（近似年化利率4.57%–4.72%）；限时低息年费率1.79%–1.99%；鸿蒙智行不收取金融服务费
+exclusive: 活动时间以官网最新通知为准；详情咨询华为商城在线客服或用户中心
+banks: 中国银行/招商银行/交通银行/浦发银行/平安银行/广发银行/微众银行
+subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
+charger_benefit: 充电桩为选装（官网配置表「充电桩 ○」），需单独购买
+charger_source: https://hima.auto/zhijie/r7/configuration/
+models:
+- id: hima-zhijie-r7-r7-ev-max
+  model: 智界 R7 纯电 Max
+  trim: 纯电 Max
+  powertrain: 纯电
+  price: 239800
+  list_price: 239800
+  cltc_kwh_100km: null
+  range_km: 705
+  battery: 磷酸铁锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4982
+    width: 1981
+    height: 1650
+  wheelbase_mm: 2950
+  curb_kg:
+    min: 2275
+    max: 2275
+  trunk: null
+  launch: null
+  battery_kwh: 81
+  platform: 华为巨鲸800V高压电池平台
+  drive: 后置后驱 227kW
+  charge: 15 min（30%–80%）
+  accel_s: 7.2
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 增强版 · 1个共光路舱内激光雷达
+  cockpit: 鸿蒙座舱 · 17.2英寸中控副驾双联屏 + 8.88英寸仪表
+  schemes:
+  - id: hima-zhijie-r7-r7-ev-max-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4494
+    tail: 0
+    interest: 29855
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款239,800、年费率2.49%、利息29,855、预计月供4,494；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-zhijie-r7-r7-ev-maxplus
+  model: 智界 R7 纯电 Max+
+  trim: 纯电 Max+
+  powertrain: 纯电
+  price: 259800
+  list_price: 259800
+  cltc_kwh_100km: null
+  range_km: 705
+  battery: 磷酸铁锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4982
+    width: 1981
+    height: 1650
+  wheelbase_mm: 2950
+  curb_kg:
+    min: 2275
+    max: 2275
+  trunk: null
+  launch: null
+  battery_kwh: 81
+  platform: 华为巨鲸800V高压电池平台
+  drive: 后置后驱 227kW
+  charge: 15 min（30%–80%）
+  accel_s: 7.2
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版 · 1个896线双光路图像级激光雷达+1个固态激光雷达
+  cockpit: 鸿蒙座舱 · 17.2英寸中控副驾双联屏 + 8.88英寸仪表
+  schemes:
+  - id: hima-zhijie-r7-r7-ev-maxplus-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4869
+    tail: 0
+    interest: 32345
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款259,800、年费率2.49%、利息32,345、预计月供4,869；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-zhijie-r7-r7-ev-maxplus-long
+  model: 智界 R7 纯电 Max+ 长续航
+  trim: 纯电 Max+ 长续航
+  powertrain: 纯电
+  price: 289800
+  list_price: 289800
+  cltc_kwh_100km: null
+  range_km: 855
+  battery: 三元锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4982
+    width: 1981
+    height: 1650
+  wheelbase_mm: 2950
+  curb_kg:
+    min: 2220
+    max: 2220
+  trunk: null
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸800V高压电池平台
+  drive: 后置后驱 227kW
+  charge: 15 min（30%–80%）
+  accel_s: 7.0
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版 · 1个896线双光路图像级激光雷达+1个固态激光雷达
+  cockpit: 鸿蒙座舱 · 17.2英寸中控副驾双联屏 + 8.88英寸仪表
+  schemes:
+  - id: hima-zhijie-r7-r7-ev-maxplus-long-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5431
+    tail: 0
+    interest: 36080
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款289,800、年费率2.49%、利息36,080、预计月供5,431；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+- id: hima-zhijie-r7-r7-ev-ultra
+  model: 智界 R7 纯电 Ultra
+  trim: 纯电 Ultra
+  powertrain: 纯电
+  price: 319800
+  list_price: 319800
+  cltc_kwh_100km: null
+  range_km: 785
+  battery: 三元锂电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4982
+    width: 1981
+    height: 1634
+  wheelbase_mm: 2950
+  curb_kg:
+    min: 2340
+    max: 2340
+  trunk: null
+  launch: null
+  battery_kwh: 100
+  platform: 华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前150kW+后227kW
+  charge: 15 min（30%–80%）
+  accel_s: 4.4
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版 · 1个896线双光路图像级激光雷达+1个固态激光雷达
+  cockpit: 鸿蒙座舱 · 17.2英寸中控副驾双联屏 + 8.88英寸仪表
+  schemes:
+  - id: hima-zhijie-r7-r7-ev-ultra-s1
+    name: 优惠费率（0首付） 60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5994
+    tail: 0
+    interest: 39815
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款319,800、年费率2.49%、利息39,815、预计月供5,994；活动期 2026-12-01 至 2027-01-04（以官网最新通知为准）
+    source: https://hima.auto/zhijie/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official

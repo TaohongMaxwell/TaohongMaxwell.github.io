@@ -22,10 +22,10 @@ brands:
   - xiaomiev.com
   - airstarfinance.net
   link_label: 小米汽车官网
-  expected_configs: 15
+  expected_configs: 14
   expected_configs_basis: exact
   audited_at: '2026-12-26'
-  note: paramComparison API（curl）返回 SU7 / YU7 / SU7 Ultra 全字段；探针见 SU7 Ultra 对比 API 当前列 2 款、澎程 N70/N90 参数价格需 showroom 交互，在售配置数待 Phase 1 复核；金融试算器当前仅展示 N90 系列（trial API 可读），SU7 / YU7 入口待复核。
+  note: paramComparison API（curl）返回 SU7 / YU7 / SU7 Ultra 全字段；SU7 Ultra 在售 2 款（赛道专业套装为选装组，非独立 SKU），澎程 N70/N90 各 2 款在售；共 14 款 exact（2026-12-26 Phase 2）；金融试算器当前仅展示 N90 系列。
 - id: lixiang
   name: 理想
   status: active
@@ -62,10 +62,10 @@ brands:
   - leapmotor.com
   - leapmotor.cn
   link_label: 零跑汽车官网
-  expected_configs: 59
-  expected_configs_basis: approx
+  expected_configs: 55
+  expected_configs_basis: exact
   audited_at: '2026-12-26'
-  note: getcartypes 接口 15 条 = 10 车系 exact；参数页 Playwright 全字段可得；官网无公开网页金融试算器 → 接入时 schemes 空 + finance_note；各车系配置数待逐项核对。
+  note: getcartypes 接口 15 tid = 10 车系；queryVersionsByCarTypeAndYear 实调 55 款 exact（2026-12-26 Phase 2）；参数页接口全字段可得；官网无公开网页金融试算器 → schemes 空 + finance_note。
 - id: zeekr
   name: 极氪
   status: active
@@ -89,10 +89,10 @@ brands:
   domains:
   - hima.auto
   link_label: 鸿蒙智行官网
-  expected_configs: 124
+  expected_configs: 121
   expected_configs_basis: exact
   audited_at: '2026-12-26'
-  note: 配置页 SSR + mapping JSON + queryLoanSetting 接口返回全品牌 275 条价格与 120 条官方费率结构（无逐配置月供，需驱动试算器 DOM 或空 schemes）；在售配置数按 2026-12-25 盘点 124，Phase 1 按官网在售口径复核；aito.auto 路径注意 m8（非 m8-new）。
+  note: 配置页 SSR + mapping JSON + queryLoanSetting 接口；2026-12-26 Phase 2 在售 121 款 = 问界 53 + 智界 17 + 享界 25 + 尊界 12 + 尚界 14（另有 3 款经典版：M7×2、M8×1，不计入）；全品牌试算器 hima.auto/financing-calculator/ 可出逐配置官方月供（问界用 /wenjie/ 试算器）；上述活动期以 loaninstruction 页 2026-12-01 至 2027-01-04 为准。
 - id: nio
   name: 蔚来
   status: blocked

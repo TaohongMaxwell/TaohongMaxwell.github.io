@@ -1,10 +1,10 @@
 id: i8
 name: 理想i8
 order: 1
-spec_url: https://www.lixiang.com/
+spec_url: https://www.lixiang.com/i8
 finance_url: https://www.lixiang.com/mall/one/calc.html
 spec_verify_status: official
-spec_collected_at: '2026-12-24'
+spec_collected_at: '2026-12-26'
 res_default: 38
 sales: null
 policy_period: 2026-12-01 至 2026-12-31
@@ -31,23 +31,27 @@ models:
   cltc_source: https://www.lixiang.com/news/136.html
   cltc_note: 理想官网新闻稿（2025-07-29 上市，CLTC 720km）：百公里能耗最低至 14.8kWh
   range_km: null
-  battery: null
-  level: null
-  body: null
-  seats: null
+  battery: 三元锂5C超充电池
+  level: 中大型SUV
+  body: 5门6座SUV
+  seats: 6
   size_mm: null
+  extra_specs:
+    length_mm: 5085
+    width_mm: 1960
+    height_mm: null
   wheelbase_mm: null
   curb_kg: null
   trunk: null
   launch: null
   battery_kwh: null
-  platform: null
-  drive: null
-  charge: null
-  accel_s: null
+  platform: 800V
+  drive: 双电机智能四驱
+  charge: 10分钟补能500km（5C）
+  accel_s: 4.5
   top_speed_kmh: null
-  warranty: null
-  adas: null
+  warranty: 整车5年/10万公里 · 三电8年/16万公里
+  adas: 理想AD Max辅助驾驶系统 · 激光雷达
   cockpit: null
   schemes:
   - id: li-i8-awd-suihuan
@@ -101,24 +105,28 @@ models:
   cltc_kwh_100km: 13.6
   cltc_source: https://www.lixiang.com/i8
   cltc_note: 理想官网 i8 产品页：后驱版 CLTC 780km、百公里能耗低至 13.6 千瓦时
-  range_km: null
-  battery: null
-  level: null
-  body: null
-  seats: null
+  range_km: 780
+  battery: 三元锂5C超充电池
+  level: 中大型SUV
+  body: 5门6座SUV
+  seats: 6
   size_mm: null
+  extra_specs:
+    length_mm: 5085
+    width_mm: 1960
+    height_mm: null
   wheelbase_mm: null
   curb_kg: null
   trunk: null
   launch: null
   battery_kwh: null
-  platform: null
-  drive: null
-  charge: null
+  platform: 800V
+  drive: 后置后驱
+  charge: 10分钟补能500km（5C）
   accel_s: null
   top_speed_kmh: null
-  warranty: null
-  adas: null
+  warranty: 整车5年/10万公里 · 三电8年/16万公里
+  adas: 理想AD Max辅助驾驶系统 · 激光雷达
   cockpit: null
   schemes:
   - id: li-i8-rwd-suihuan

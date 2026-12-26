@@ -1,0 +1,161 @@
+id: zunjie-v800
+name: 尊界 V800
+order: 17
+spec_url: https://hima.auto/zunjie/v800/configuration/
+finance_url: https://hima.auto/financing-calculator/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2027-01-04
+policy_deadline: 2027-01-04 前完成大定
+down_rule: 0首付起
+terms: 1–5年期（优惠费率0首付）
+benefits: 优惠费率年费率2.49%（尊界全系，0首付起，1-5年期；年化利率约4.57%–4.72%）；鸿蒙智行不收取金融服务费
+exclusive: null
+banks: 中国银行/招商银行/交通银行/浦发银行/平安银行/微众银行
+subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
+charger_benefit: 非标配，需单独购买 7 kW 交流充电桩
+charger_source: https://hima.auto/zunjie/v800/configuration/
+models:
+- id: zunjie-v800-zunxiang
+  model: 尊界 V800 尊享版
+  trim: 尊享版
+  powertrain: 增程
+  price: 766000
+  list_price: 766000
+  cltc_kwh_100km: null
+  range_km: 340
+  battery: 三元锂电池（65kWh，6C）
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5495
+    width: 2006
+    height: 1850
+  wheelbase_mm: 3430
+  curb_kg: 3120
+  trunk: null
+  launch: null
+  battery_kwh: 65
+  platform: 全新一代华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前160kW后230kW
+  charge: 快充10.5分钟（10%-80%） 慢充7小时（20%-90%）
+  accel_s: 5.7
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版（1个896线双光路图像级激光雷达+4个高精度固态激光雷达+1个共光路舱内激光雷达）
+  cockpit: 12.3英寸液晶仪表盘 + 17.2英寸中控屏
+  schemes:
+  - id: zunjie-v800-zunxiang-s1
+    name: 优惠费率（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 14356
+    tail: 0
+    interest: 95367
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款766000、年费率2.49%、利息95367、预计月供14356；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null
+- id: zunjie-v800-zunxing
+  model: 尊界 V800 行政版
+  trim: 行政版
+  powertrain: 增程
+  price: 866000
+  list_price: 866000
+  cltc_kwh_100km: null
+  range_km: 330
+  battery: 三元锂电池（65kWh，6C）
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5495
+    width: 2006
+    height: 1850
+  wheelbase_mm: 3430
+  curb_kg: 3190
+  trunk: null
+  launch: null
+  battery_kwh: 65
+  platform: 全新一代华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前160kW后230kW
+  charge: 快充10.5分钟（10%-80%） 慢充7小时（20%-90%）
+  accel_s: 5.7
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版（1个896线双光路图像级激光雷达+4个高精度固态激光雷达+1个共光路舱内激光雷达）
+  cockpit: null
+  schemes:
+  - id: zunjie-v800-zunxing-s1
+    name: 优惠费率（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 16230
+    tail: 0
+    interest: 107817
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款866000、年费率2.49%、利息107817、预计月供16230；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null
+- id: zunjie-v800-linghang
+  model: 尊界 V800 领航版
+  trim: 领航版
+  powertrain: 增程
+  price: 1016000
+  list_price: 1016000
+  cltc_kwh_100km: null
+  range_km: 330
+  battery: 三元锂电池（65kWh，6C）
+  level: 大型MPV
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5495
+    width: 2006
+    height: 1850
+  wheelbase_mm: 3430
+  curb_kg: 3190
+  trunk: null
+  launch: null
+  battery_kwh: 65
+  platform: 全新一代华为巨鲸800V高压电池平台
+  drive: 双电机四驱 前160kW后230kW
+  charge: 快充10.5分钟（10%-80%） 慢充7小时（20%-90%）
+  accel_s: 5.7
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版（1个896线双光路图像级激光雷达+4个高精度固态激光雷达+1个共光路舱内激光雷达）
+  cockpit: null
+  schemes:
+  - id: zunjie-v800-linghang-s1
+    name: 优惠费率（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 19042
+    tail: 0
+    interest: 126492
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款1016000、年费率2.49%、利息126492、预计月供19042；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null

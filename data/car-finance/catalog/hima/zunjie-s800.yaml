@@ -1,0 +1,302 @@
+id: zunjie-s800
+name: 尊界 S800
+order: 14
+spec_url: https://hima.auto/zunjie/s800/configuration/
+finance_url: https://hima.auto/financing-calculator/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2027-01-04
+policy_deadline: 2027-01-04 前完成大定
+down_rule: 0首付起
+terms: 1–5年期（优惠费率0首付）
+benefits: 优惠费率年费率2.49%（尊界全系，0首付起，1-5年期；年化利率约4.57%–4.72%）；鸿蒙智行不收取金融服务费
+exclusive: null
+banks: 中国银行/招商银行/交通银行/浦发银行/平安银行/微众银行
+subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
+charger_benefit: 非标配，需单独购买 7 kW 交流充电桩
+charger_source: https://hima.auto/zunjie/s800/configuration/
+models:
+- id: zunjie-s800-ev-zunxiang
+  model: 尊界 S800 纯电星辉尊享版
+  trim: 纯电星辉尊享版
+  powertrain: 纯电
+  price: 728000
+  list_price: 728000
+  cltc_kwh_100km: null
+  range_km: 670
+  battery: 三元锂电池
+  level: 大型轿车
+  body: 4门5座三厢轿车
+  seats: 5
+  size_mm:
+    length: 5480
+    width: 2000
+    height: 1542
+  wheelbase_mm: 3370
+  curb_kg: 2604
+  trunk: 438L
+  launch: null
+  battery_kwh: 97
+  platform: 华为"巨鲸"800V高压电池平台
+  drive: 双电机四驱 前160kW后230kW
+  charge: 快充12分钟（10%-80%） 慢充11小时（20%-90%）
+  accel_s: 4.3
+  top_speed_kmh: 210
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版（1个896线双光路图像级激光雷达+3个高精度固态激光雷达）
+  cockpit: 12.3英寸液晶仪表盘 + 15.6英寸中控屏
+  schemes:
+  - id: zunjie-s800-ev-zunxiang-s1
+    name: 优惠费率（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 13644
+    tail: 0
+    interest: 90636
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款728000、年费率2.49%、利息90636、预计月供13644；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null
+- id: zunjie-s800-erev-zunxiang
+  model: 尊界 S800 增程星辉尊享版
+  trim: 增程星辉尊享版
+  powertrain: 增程
+  price: 728000
+  list_price: 728000
+  cltc_kwh_100km: null
+  range_km: 400
+  battery: 三元锂电池
+  level: 大型轿车
+  body: 4门5座三厢轿车
+  seats: 5
+  size_mm:
+    length: 5480
+    width: 2000
+    height: 1542
+  wheelbase_mm: 3370
+  curb_kg: 2770
+  trunk: 438L
+  launch: null
+  battery_kwh: 65
+  platform: 华为"巨鲸"800V高压电池平台
+  drive: 双电机四驱 前160kW后230kW
+  charge: 快充10.5分钟（10%-80%） 慢充7小时（20%-90%）
+  accel_s: 4.9
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版（1个896线双光路图像级激光雷达+3个高精度固态激光雷达）
+  cockpit: null
+  schemes:
+  - id: zunjie-s800-erev-zunxiang-s1
+    name: 优惠费率（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 13644
+    tail: 0
+    interest: 90636
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款728000、年费率2.49%、利息90636、预计月供13644；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null
+- id: zunjie-s800-erev-xiaoyao-zunxiang
+  model: 尊界 S800 增程星耀尊享版
+  trim: 增程星耀尊享版
+  powertrain: 增程
+  price: 808000
+  list_price: 808000
+  cltc_kwh_100km: null
+  range_km: 365
+  battery: 三元锂电池
+  level: 大型轿车
+  body: 4门5座三厢轿车
+  seats: 5
+  size_mm:
+    length: 5480
+    width: 2000
+    height: 1542
+  wheelbase_mm: 3370
+  curb_kg: 2822
+  trunk: 438L
+  launch: null
+  battery_kwh: 65
+  platform: 华为"巨鲸"800V高压电池平台
+  drive: 三电机四驱 前160kW后475kW
+  charge: 快充10.5分钟（10%-80%） 慢充7小时（20%-90%）
+  accel_s: 4.6
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版（1个896线双光路图像级激光雷达+3个高精度固态激光雷达）
+  cockpit: null
+  schemes:
+  - id: zunjie-s800-erev-xiaoyao-zunxiang-s1
+    name: 优惠费率（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 15143
+    tail: 0
+    interest: 100596
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款808000、年费率2.49%、利息100596、预计月供15143；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null
+- id: zunjie-s800-ev-zunxing
+  model: 尊界 S800 纯电星辉行政版
+  trim: 纯电星辉行政版
+  powertrain: 纯电
+  price: 838000
+  list_price: 838000
+  cltc_kwh_100km: null
+  range_km: 650
+  battery: 三元锂电池
+  level: 大型轿车
+  body: 4门4座三厢轿车
+  seats: 4
+  size_mm:
+    length: 5480
+    width: 2000
+    height: 1542
+  wheelbase_mm: 3370
+  curb_kg: 2685
+  trunk: 445L
+  launch: null
+  battery_kwh: 97
+  platform: 华为"巨鲸"800V高压电池平台
+  drive: 双电机四驱 前160kW后230kW
+  charge: 快充12分钟（10%-80%） 慢充11小时（20%-90%）
+  accel_s: 4.5
+  top_speed_kmh: 210
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版（1个896线双光路图像级激光雷达+3个高精度固态激光雷达）
+  cockpit: null
+  schemes:
+  - id: zunjie-s800-ev-zunxing-s1
+    name: 优惠费率（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 15706
+    tail: 0
+    interest: 104331
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款838000、年费率2.49%、利息104331、预计月供15706；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null
+- id: zunjie-s800-erev-zunxing
+  model: 尊界 S800 增程星辉行政版
+  trim: 增程星辉行政版
+  powertrain: 增程
+  price: 838000
+  list_price: 838000
+  cltc_kwh_100km: null
+  range_km: 400
+  battery: 三元锂电池
+  level: 大型轿车
+  body: 4门4座三厢轿车
+  seats: 4
+  size_mm:
+    length: 5480
+    width: 2000
+    height: 1542
+  wheelbase_mm: 3370
+  curb_kg: 2770
+  trunk: 445L
+  launch: null
+  battery_kwh: 65
+  platform: 华为"巨鲸"800V高压电池平台
+  drive: 双电机四驱 前160kW后230kW
+  charge: 快充10.5分钟（10%-80%） 慢充7小时（20%-90%）
+  accel_s: 4.9
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版（1个896线双光路图像级激光雷达+3个高精度固态激光雷达）
+  cockpit: null
+  schemes:
+  - id: zunjie-s800-erev-zunxing-s1
+    name: 优惠费率（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 15706
+    tail: 0
+    interest: 104331
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款838000、年费率2.49%、利息104331、预计月供15706；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null
+- id: zunjie-s800-erev-xiaoyao-zunxing
+  model: 尊界 S800 增程星耀行政版
+  trim: 增程星耀行政版
+  powertrain: 增程
+  price: 1018000
+  list_price: 1018000
+  cltc_kwh_100km: null
+  range_km: 340
+  battery: 三元锂电池
+  level: 大型轿车
+  body: 4门4座三厢轿车
+  seats: 4
+  size_mm:
+    length: 5480
+    width: 2000
+    height: 1542
+  wheelbase_mm: 3370
+  curb_kg: 2851
+  trunk: 445L
+  launch: null
+  battery_kwh: 65
+  platform: 华为"巨鲸"800V高压电池平台
+  drive: 三电机四驱 前160kW后475kW
+  charge: 快充10.5分钟（10%-80%） 慢充7小时（20%-90%）
+  accel_s: 4.7
+  top_speed_kmh: 200
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版（1个896线双光路图像级激光雷达+3个高精度固态激光雷达）
+  cockpit: null
+  schemes:
+  - id: zunjie-s800-erev-xiaoyao-zunxing-s1
+    name: 优惠费率（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 19079
+    tail: 0
+    interest: 126741
+    annual_rate: 2.49
+    note: 官网金融计算器：0首付、贷款1018000、年费率2.49%、利息126741、预计月供19079；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null

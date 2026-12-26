@@ -1,0 +1,185 @@
+id: a10
+name: A10
+order: 1
+spec_url: https://cn.leapmotor.com/parameter-pk-web.html?carTypeId=20
+finance_url: https://cn.leapmotor.com/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+sales: null
+res_default: null
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: leapmotor-a10-505s
+  model: A10 505S
+  trim: 505S
+  powertrain: 纯电
+  price: 92800
+  list_price: 92800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 505
+  battery: 53kWh · 磷酸铁锂
+  level: 小型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4270
+    width: 1810
+    height: 1635
+  wheelbase_mm: 2605
+  curb_kg: 1460
+  trunk: 602-1549L
+  launch: null
+  battery_kwh: 53
+  platform: null
+  drive: 前置前驱 90kW
+  charge: 30–80% 16分钟
+  accel_s: 10.6
+  top_speed_kmh: 160
+  warranty: 整车终身质保（限首任车主且非营运） · 三电终身质保（限首任车主且非营运）
+  adas: Leapmotor Pilot 组合驾驶辅助 · 激光雷达 等效128线×1
+  cockpit: SA8295P · 14.6英寸（2.5K）
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-a10-505lidar
+  model: A10 505激光雷达版
+  trim: 505激光雷达版
+  powertrain: 纯电
+  price: 86800
+  list_price: 86800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 505
+  battery: 53kWh · 磷酸铁锂
+  level: 小型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4270
+    width: 1810
+    height: 1635
+  wheelbase_mm: 2605
+  curb_kg: 1460
+  trunk: 602-1549L
+  launch: null
+  battery_kwh: 53
+  platform: null
+  drive: 前置前驱 90kW
+  charge: 30–80% 16分钟
+  accel_s: 10.6
+  top_speed_kmh: 160
+  warranty: 整车终身质保（限首任车主且非营运） · 三电终身质保（限首任车主且非营运）
+  adas: Leapmotor Pilot 组合驾驶辅助 · 激光雷达 等效128线×1
+  cockpit: SA8295P · 14.6英寸（2.5K）
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-a10-505yue
+  model: A10 505悦享版
+  trim: 505悦享版
+  powertrain: 纯电
+  price: 76800
+  list_price: 76800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 505
+  battery: 53kWh · 磷酸铁锂
+  level: 小型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4270
+    width: 1810
+    height: 1635
+  wheelbase_mm: 2605
+  curb_kg: 1460
+  trunk: 602-1549L
+  launch: null
+  battery_kwh: 53
+  platform: null
+  drive: 前置前驱 90kW
+  charge: 30–80% 16分钟
+  accel_s: 10.6
+  top_speed_kmh: 160
+  warranty: 整车终身质保（限首任车主且非营运） · 三电终身质保（限首任车主且非营运）
+  adas: Leapmotor Pilot 组合驾驶辅助
+  cockpit: SA8155P · 14.6英寸（2.5K）
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-a10-403yue
+  model: A10 403悦享版
+  trim: 403悦享版
+  powertrain: 纯电
+  price: 69800
+  list_price: 69800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 403
+  battery: 39.8kWh · 磷酸铁锂
+  level: 小型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4270
+    width: 1810
+    height: 1635
+  wheelbase_mm: 2605
+  curb_kg: 1360
+  trunk: 602-1549L
+  launch: null
+  battery_kwh: 39.8
+  platform: null
+  drive: 前置前驱 70kW
+  charge: 30–80% 30分钟
+  accel_s: 12.2
+  top_speed_kmh: 160
+  warranty: 整车终身质保（限首任车主且非营运） · 三电终身质保（限首任车主且非营运）
+  adas: Leapmotor Pilot 组合驾驶辅助
+  cockpit: SA8155P · 14.6英寸（2.5K）
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+- id: leapmotor-a10-403shu
+  model: A10 403舒享版
+  trim: 403舒享版
+  powertrain: 纯电
+  price: 65800
+  list_price: 65800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 403
+  battery: 39.8kWh · 磷酸铁锂
+  level: 小型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4270
+    width: 1810
+    height: 1635
+  wheelbase_mm: 2605
+  curb_kg: 1360
+  trunk: 602-1549L
+  launch: null
+  battery_kwh: 39.8
+  platform: null
+  drive: 前置前驱 70kW
+  charge: 30–80% 30分钟
+  accel_s: 12.2
+  top_speed_kmh: 160
+  warranty: 整车终身质保（限首任车主且非营运） · 三电终身质保（限首任车主且非营运）
+  adas: Leapmotor Pilot 组合驾驶辅助
+  cockpit: SA8155P · 14.6英寸（2.5K）
+  schemes: []
+  finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核

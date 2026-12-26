@@ -1,8 +1,9 @@
 id: model-y
 name: Model Y
 order: 1
+spec_url: https://www.tesla.cn/modely/design?financeModalTab=finance_options&financeProduct=loan
 spec_verify_status: official
-spec_collected_at: '2026-12-24'
+spec_collected_at: '2026-12-26'
 res_default: 38
 sales: 35339
 policy_period: 2026-10-30 至 2026-12-31
@@ -43,7 +44,6 @@ models:
   warranty: 整车4年/8万公里 · 三电8年/16万公里
   adas: 特斯拉辅助驾驶 · AI 4 720TOPS
   cockpit: AMD Ryzen · 16英寸2K
-  spec_url: https://www.tesla.cn/modely/design?financeModalTab=finance_options&financeProduct=loan
   finance_url: https://www.tesla.cn/support/tesla-financing
   down_rule: 首付 39,900 元起
   terms: 1–5 年 0 息 / 5 年 0 息弹性
@@ -110,13 +110,12 @@ models:
   warranty: 整车4年/8万公里 · 电池8年/19.2万公里
   adas: 特斯拉辅助驾驶 · AI 4 720TOPS
   cockpit: AMD Ryzen · 16英寸2K
-  spec_url: https://www.tesla.cn/modely/design?financeModalTab=finance_options&financeProduct=loan
   finance_url: https://www.tesla.cn/support/tesla-financing
   down_rule: 首付 59,900 元起
   terms: 1–5 年 0 息 / 5 年 0 息弹性
   benefits: 限时尾款立减 4,000 元
   exclusive: 仅适用于未上牌车辆
-  banks: 招行/平安/微众/建行/中信/中行/易鑫
+  banks: 招行/平安/微众/建行/交行/中行/中信/浦发/易鑫
   schemes:
   - id: tyl-norm
     name: 5年0息常规
@@ -177,7 +176,6 @@ models:
   warranty: 整车4年/8万公里 · 三电8年/16万公里
   adas: 特斯拉辅助驾驶 · AI 4 720TOPS
   cockpit: AMD Ryzen · 16英寸2K
-  spec_url: https://www.tesla.cn/modely/design?financeModalTab=finance_options
   finance_url: https://www.tesla.cn/support/tesla-financing
   down_rule: 首付 39,900 元起
   terms: 1–5 年 0 息 / 5 年 0 息弹性
@@ -229,7 +227,6 @@ models:
   warranty: 整车4年/8万公里 · 三电8年/16万公里
   adas: 特斯拉辅助驾驶 · AI 4 720TOPS
   cockpit: AMD Ryzen · 16英寸2K
-  spec_url: https://www.tesla.cn/modely/design?financeModalTab=finance_options
   finance_url: https://www.tesla.cn/support/tesla-financing
   down_rule: 首付 39,900 元起
   terms: 1–5 年 0 息 / 5 年 0 息弹性
@@ -260,9 +257,9 @@ models:
   list_price: 369000
   cltc_kwh_100km: 14.0
   cltc_source: https://www.yoojia.com/article/9753574844510463624.html
-  cltc_note: 工信部能源消耗量标识（备案 GD20260824154310001，TSL6480BEVBA6）：续驶里程 659km、电能消耗量 14.0kWh/100km；有驾/58车/HugeAuto 参数页一致
+  cltc_note: 工信部能源消耗量标识（备案 GD20260824154310001，TSL6480BEVBA6）：续驶里程 659km、电能消耗量 14.0kWh/100km；2026-12-26 订正：有驾文章援引标识原文：整备质量 2,027kg、78.4kWh 三元锂电池、前后双电机 176kW+291kW（综合 467kW）
   range_km: 659
-  battery: null
+  battery: 78.4kWh 三元锂
   level: 中型SUV
   body: 5门5座SUV
   seats: 5
@@ -271,13 +268,13 @@ models:
     width: 1920
     height: 1624
   wheelbase_mm: 2890
-  curb_kg: 1921
+  curb_kg: 2027
   trunk: 822-2022L + 前备厢116L
   launch: '2026-10-01'
-  battery_kwh: 62.5
+  battery_kwh: 78.4
   platform: null
   drive: 双电机全轮驱动 467kW
-  charge: 快充功率 170kW
+  charge: null
   accel_s: 3.5
   top_speed_kmh: 250
   warranty: 整车4年/8万公里 · 三电8年/16万公里
@@ -289,7 +286,7 @@ models:
   terms: 标准贷款 60 期（年化费率 2.50%）
   benefits: 不享限时尾款立减与0息特惠
   exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
-  banks: 招行/平安/微众/建行/交行/中行/浦发/中信/易鑫
+  banks: 招行/平安/微众/建行/交行/中行/中信/浦发/易鑫
   schemes:
   - id: typerf-std
     name: 标准贷款 2.50%

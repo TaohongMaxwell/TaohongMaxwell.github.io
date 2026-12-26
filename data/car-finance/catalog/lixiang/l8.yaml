@@ -1,10 +1,10 @@
 id: l8
 name: 理想L8
 order: 5
-spec_url: https://www.lixiang.com/
+spec_url: https://www.lixiang.com/l8
 finance_url: https://www.lixiang.com/mall/one/calc.html
 spec_verify_status: official
-spec_collected_at: '2026-12-24'
+spec_collected_at: '2026-12-26'
 res_default: 38
 sales: null
 policy_period: 2026-12-01 至 2026-12-31
@@ -28,25 +28,30 @@ models:
   price: 369800
   list_price: 369800
   cltc_kwh_100km: null
-  range_km: null
-  battery: null
-  level: null
-  body: null
-  seats: null
-  size_mm: null
-  wheelbase_mm: null
+  cltc_source: https://www.lixiang.com/l8
+  cltc_note: 官网 L8 产品页：CLTC 纯电续航 430km、综合续航 1670km
+  range_km: 430
+  battery: 72.7kWh 增程电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5135
+    width: 2000
+    height: 1800
+  wheelbase_mm: 3045
   curb_kg: null
   trunk: null
   launch: null
-  battery_kwh: null
+  battery_kwh: 72.7
   platform: null
   drive: null
   charge: null
-  accel_s: null
+  accel_s: 4.8
   top_speed_kmh: null
-  warranty: null
-  adas: null
-  cockpit: null
+  warranty: 整车5年/10万公里 · 三电8年/16万公里
+  adas: 马赫VLA · 马赫M100 1280TOPS · 激光雷达
+  cockpit: 全景屏 · 21英寸4K滑移屏
   schemes:
   - id: li-l8-ultra-suihuan
     name: 随心还
@@ -97,25 +102,30 @@ models:
   price: 429800
   list_price: 429800
   cltc_kwh_100km: null
-  range_km: null
-  battery: null
-  level: null
-  body: null
-  seats: null
-  size_mm: null
-  wheelbase_mm: null
+  cltc_source: https://www.lixiang.com/l8
+  cltc_note: 官网 L8 产品页：CLTC 纯电续航 430km、综合续航 1670km
+  range_km: 430
+  battery: 72.7kWh 增程电池
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5135
+    width: 2000
+    height: 1800
+  wheelbase_mm: 3045
   curb_kg: null
   trunk: null
   launch: null
-  battery_kwh: null
+  battery_kwh: 72.7
   platform: null
   drive: null
   charge: null
-  accel_s: null
+  accel_s: 4.8
   top_speed_kmh: null
-  warranty: null
-  adas: null
-  cockpit: null
+  warranty: 整车5年/10万公里 · 三电8年/16万公里
+  adas: 马赫VLA · 马赫M100 1280TOPS · 激光雷达
+  cockpit: 全景屏 · 21英寸4K滑移屏
   schemes:
   - id: li-l8-livis-suihuan
     name: 随心还

@@ -1,0 +1,257 @@
+id: shangjie-z7t
+name: 尚界 Z7T
+order: 20
+spec_url: https://hima.auto/shangjie/z7-z7t/configuration/
+finance_url: https://hima.auto/financing-calculator/
+spec_verify_status: official
+spec_collected_at: '2026-12-26'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2027-01-04
+policy_deadline: 2027-01-04 前完成大定
+down_rule: 0首付起（限时低息）/ 首付7.99万元起（5免2）
+terms: 1–5年期（限时低息）/ 5年期（5免2）
+benefits: 限时5免2：首付7.99万元起，5年期，前2年年费率0%，后3年年费率3%（中国银行/浦发银行/广发银行）；限时低息：0首付起，1-5年期，年费率1.99%（中国银行/招商银行/交通银行/浦发银行/平安银行/广发银行/微众银行）；鸿蒙智行不收取金融服务费
+exclusive: null
+banks: 中国银行/招商银行/交通银行/浦发银行/平安银行/广发银行/微众银行
+subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
+charger_benefit: 非标配，需单独购买 7 kW 交流充电桩
+charger_source: https://hima.auto/shangjie/z7-z7t/configuration/
+models:
+- id: shangjie-z7t-max
+  model: 尚界 Z7T Max
+  trim: Max
+  powertrain: 纯电
+  price: 229800
+  list_price: 229800
+  cltc_kwh_100km: null
+  range_km: 712
+  battery: 磷酸铁锂电池
+  level: 中大型轿车
+  body: 5门5座猎装车
+  seats: 5
+  size_mm:
+    length: 5036
+    width: 1976
+    height: 1465
+  wheelbase_mm: 3000
+  curb_kg: 2275
+  trunk: 565-1611 L（二排可放倒）
+  launch: null
+  battery_kwh: 81
+  platform: 800V（华为巨鲸电池平台）
+  drive: 单电机后驱 永磁同步 后264kW
+  charge: 快充15分钟（30%-80%）
+  accel_s: 5.47
+  top_speed_kmh: 220
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版 + 1 个 896 线双光路图像级激光雷达 + 1 个高精度固态激光雷达
+  cockpit: 15.6英寸中控随动屏 + 8.88英寸液晶仪表盘
+  schemes:
+  - id: shangjie-z7t-max-s1
+    name: 限时低息（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4211
+    tail: 0
+    interest: 22865
+    annual_rate: 1.99
+    note: 官网金融计算器：0首付、贷款229800、年费率1.99%、利息22865、预计月供4211；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null
+- id: shangjie-z7t-maxplus
+  model: 尚界 Z7T Max+
+  trim: Max+
+  powertrain: 纯电
+  price: 259800
+  list_price: 259800
+  cltc_kwh_100km: null
+  range_km: 873
+  battery: 三元锂电池
+  level: 中大型轿车
+  body: 5门5座猎装车
+  seats: 5
+  size_mm:
+    length: 5036
+    width: 1976
+    height: 1465
+  wheelbase_mm: 3000
+  curb_kg: 2225
+  trunk: 565-1611 L（二排可放倒）
+  launch: null
+  battery_kwh: 100
+  platform: 800V（华为巨鲸电池平台）
+  drive: 单电机后驱 永磁同步 后264kW
+  charge: 快充15分钟（30%-80%）
+  accel_s: 5.47
+  top_speed_kmh: 220
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版 + 1 个 896 线双光路图像级激光雷达 + 1 个高精度固态激光雷达
+  cockpit: 15.6英寸中控随动屏 + 8.88英寸液晶仪表盘
+  schemes:
+  - id: shangjie-z7t-maxplus-s1
+    name: 限时低息（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4761
+    tail: 0
+    interest: 25850
+    annual_rate: 1.99
+    note: 官网金融计算器：0首付、贷款259800、年费率1.99%、利息25850、预计月供4761；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null
+- id: shangjie-z7t-ultra
+  model: 尚界 Z7T Ultra
+  trim: Ultra
+  powertrain: 纯电
+  price: 309800
+  list_price: 309800
+  cltc_kwh_100km: null
+  range_km: 776
+  battery: 三元锂电池
+  level: 中大型轿车
+  body: 5门5座猎装车
+  seats: 5
+  size_mm:
+    length: 5036
+    width: 1976
+    height: 1465
+  wheelbase_mm: 3000
+  curb_kg: 2315
+  trunk: 565-1611 L（二排可放倒）
+  launch: null
+  battery_kwh: 100
+  platform: 800V（华为巨鲸电池平台）
+  drive: 双电机四驱 前170kW后264kW
+  charge: 快充15分钟（30%-80%）
+  accel_s: 3.44
+  top_speed_kmh: 242
+  extra_specs:
+    最高车速官方原文: 239/242
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版 + 1 个 896 线双光路图像级激光雷达 + 1 个高精度固态激光雷达
+  cockpit: 15.6英寸中控随动屏 + 8.88英寸液晶仪表盘
+  schemes:
+  - id: shangjie-z7t-ultra-s1
+    name: 限时低息（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5677
+    tail: 0
+    interest: 30825
+    annual_rate: 1.99
+    note: 官网金融计算器：0首付、贷款309800、年费率1.99%、利息30825、预计月供5677；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null
+- id: shangjie-z7t-maxplus-xingye
+  model: 尚界 Z7T Max+ 星野套装
+  trim: Max+ 星野套装
+  powertrain: 纯电
+  price: 274800
+  list_price: 274800
+  cltc_kwh_100km: null
+  range_km: 818
+  battery: 三元锂电池
+  level: 中大型轿车
+  body: 5门5座猎装车
+  seats: 5
+  size_mm:
+    length: 5036
+    width: 1985
+    height: 1475
+  wheelbase_mm: 3000
+  curb_kg: 2240
+  trunk: 565-1611 L（二排可放倒）
+  launch: null
+  battery_kwh: 100
+  platform: 800V（华为巨鲸电池平台）
+  drive: 单电机后驱 永磁同步 后264kW
+  charge: 快充15分钟（30%-80%）
+  accel_s: 5.47
+  top_speed_kmh: 220
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版 + 1 个 896 线双光路图像级激光雷达 + 1 个高精度固态激光雷达
+  cockpit: 15.6英寸中控随动屏 + 8.88英寸液晶仪表盘
+  schemes:
+  - id: shangjie-z7t-maxplus-xingye-s1
+    name: 限时低息（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5036
+    tail: 0
+    interest: 27343
+    annual_rate: 1.99
+    note: 官网金融计算器：0首付、贷款274800、年费率1.99%、利息27343、预计月供5036；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null
+- id: shangjie-z7t-ultra-xingye
+  model: 尚界 Z7T Ultra 星野套装
+  trim: Ultra 星野套装
+  powertrain: 纯电
+  price: 319800
+  list_price: 319800
+  cltc_kwh_100km: null
+  range_km: 776
+  battery: 三元锂电池
+  level: 中大型轿车
+  body: 5门5座猎装车
+  seats: 5
+  size_mm:
+    length: 5036
+    width: 1985
+    height: 1475
+  wheelbase_mm: 3000
+  curb_kg: 2315
+  trunk: 565-1611 L（二排可放倒）
+  launch: null
+  battery_kwh: 100
+  platform: 800V（华为巨鲸电池平台）
+  drive: 双电机四驱 前170kW后264kW
+  charge: 快充15分钟（30%-80%）
+  accel_s: 3.44
+  top_speed_kmh: 239
+  warranty: null
+  adas: 华为乾崑智驾 ADS 5 高阶版 + 1 个 896 线双光路图像级激光雷达 + 1 个高精度固态激光雷达
+  cockpit: 15.6英寸中控随动屏 + 8.88英寸液晶仪表盘
+  schemes:
+  - id: shangjie-z7t-ultra-xingye-s1
+    name: 限时低息（0首付）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5860
+    tail: 0
+    interest: 31820
+    annual_rate: 1.99
+    note: 官网金融计算器：0首付、贷款319800、年费率1.99%、利息31820、预计月供5860；活动期 2026-12-01 至 2027-01-04
+    source: https://hima.auto/financing-calculator/
+    collected_at: '2026-12-26'
+    valid_until: '2027-01-04'
+    verify_status: official
+  finance_note: null

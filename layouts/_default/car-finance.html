@@ -1,16 +1,19 @@
 {{- define "main" -}}
-{{- $cf := index hugo.Data "car-finance" -}}
-{{- if not $cf -}}{{ errorf "car-finance: data/car-finance.yaml 缺失或为空" }}{{- end -}}
-<div class="cfc-page">
+{{- /*
+  本模板不读取数据：数据由同目录 index.json（layouts/_default/car-finance.json 生成）提供，
+  前端脚本 assets/js/car-finance-data.js 运行时请求后渲染（快照日、页脚日期、国标政策表、车型 / 方案）。
+*/ -}}
+<div class="cfc-page" data-api="{{ .RelPermalink }}index.json">
   <div class="wrap">
     <div class="stale" id="staleNotice" hidden></div>
+    <div class="cfc-datastate" id="cfcDataState" role="status" aria-live="polite">数据加载中…</div>
     <div class="topbar">
       <h1><a href="{{ .RelPermalink }}" title="返回本页（刷新）">{{ .Title }}</a></h1>
       <button type="button" class="cfc-theme" id="cfcThemeToggle" aria-label="切换明暗主题" aria-pressed="false" title="切换到暗色主题">
         <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
       </button>
-      <span class="topbar-meta muted" id="meta">数据快照 {{ $cf.snapshot_date }}</span>
+      <span class="topbar-meta muted" id="meta">数据快照 <span id="metaDate">—</span></span>
       <a class="homebtn" href="{{ "/" | relLangURL }}">博客主页</a>
     </div>
 
@@ -22,7 +25,7 @@
       <a href="#sec-tables" data-nav="sec-tables"><span class="num">04</span>参数对比</a>
       <a href="#sec-policy" data-nav="sec-policy"><span class="num">05</span>国标政策</a>
       <a href="#sec-appendix" data-nav="sec-appendix"><span class="num">06</span>购车附录</a>
-      <span class="snap" id="cfcSnap" title="车型价格与金融方案的数据快照日：{{ $cf.snapshot_date }}"><span class="snap-tag">已过期</span><span class="snap-body">数据快照 {{ $cf.snapshot_date }}</span></span>
+      <span class="snap" id="cfcSnap" title="车型价格与金融方案的数据快照日"><span class="snap-tag">已过期</span><span class="snap-body">数据快照 <span id="snapDate">—</span></span></span>
     </nav>
 
     <section id="sec-fixed">
@@ -461,7 +464,7 @@
       <h2>5. 国标政策</h2>
       <div class="muted">下表整理与买车决策直接相关的强制性国家标准与政策（核验日 2026-12-24）；执行时间、过渡期以市场监管总局、工信部正式文本为准。点击来源查看原文。</div>
       <details class="fold">
-        <summary>国标与政策一览（{{ len $cf.policies }} 条）</summary>
+        <summary>国标与政策一览（<span id="policyCount">—</span> 条）</summary>
         <div class="polwrap">
         <table class="poltable">
           <colgroup>
@@ -477,18 +480,7 @@
               <th>来源</th>
             </tr>
           </thead>
-          <tbody>
-            {{- range sort $cf.policies "order" }}
-            <tr>
-              <td><span class="poltag {{ .status_key }}">{{ .status }}</span></td>
-              <td class="polcode">{{ .code }}</td>
-              <td class="poltitle"><b>{{ .title }}</b><br><span class="polwhat">{{ .what }}</span></td>
-              <td>{{ .when }}</td>
-              <td class="polimpact">{{ .impact }}</td>
-              <td class="polsrc">{{- range .sources }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}</a>{{- end }}</td>
-            </tr>
-            {{- end }}
-          </tbody>
+          <tbody id="policyBody"><tr><td colspan="6" class="muted">数据加载中…</td></tr></tbody>
         </table>
         </div>
       </details>
@@ -553,7 +545,7 @@
 
     <footer class="sitefoot">
       <div><b>数据参考来源：</b>各品牌官方网站（特斯拉、小米汽车、理想汽车、小鹏汽车、零跑汽车、极氪、鸿蒙智行等）。具体来源链接见各车型卡片「来源」与参数对比表；仅取公开参数与金融数字，不复制第三方表格、文案或图片。</div>
-      <div><b>免责声明：</b>数据为 {{ $cf.snapshot_date }} 核验快照，多数活动截止 {{ $cf.valid_until }}。所有方案均来自公开渠道并逐条标注来源（「媒体转述」表示该方案据媒体报道，最终以品牌官方为准），不做任何推算；实际价格、贴息资格与还款计划以品牌 APP、官网及金融机构审核为准。固定开销与残值率为本地假设，仅保存在浏览器，不随公开数据发布；其中续航达成率按地区与出行习惯给出参考估算，电价、保养/修车/洗车、轮胎均摊为常见口径估算，保险费为按统一保险公司估算的预估值，不是实际报价或缴费记录（默认按年实缴展示，可切换平摊到每月）；购置税按 2026–2027 年新能源汽车减半征收口径估算，实际以税务部门和购车发票为准。</div>
+      <div><b>免责声明：</b>数据为 <span id="footSnapDate">—</span> 核验快照，多数活动截止 <span id="footValidUntil">—</span>。所有方案均来自公开渠道并逐条标注来源（「媒体转述」表示该方案据媒体报道，最终以品牌官方为准），不做任何推算；实际价格、贴息资格与还款计划以品牌 APP、官网及金融机构审核为准。固定开销与残值率为本地假设，仅保存在浏览器，不随公开数据发布；其中续航达成率按地区与出行习惯给出参考估算，电价、保养/修车/洗车、轮胎均摊为常见口径估算，保险费为按统一保险公司估算的预估值，不是实际报价或缴费记录（默认按年实缴展示，可切换平摊到每月）；购置税按 2026–2027 年新能源汽车减半征收口径估算，实际以税务部门和购车发票为准。</div>
       <div>本站与各汽车品牌无隶属关系，所有商标归各自权利人所有。页面内容仅供决策参考，不构成购车或贷款建议。国标与政策信息为编辑整理，不构成法律意见，具体执行以官方发布文本为准。</div>
       <div><b>反馈：</b>对页面、数据或交互有建议，欢迎提交 <a href="https://github.com/TaohongMaxwell/TaohongMaxwell.github.io/issues" target="_blank" rel="noopener">Issue</a>。</div>
     </footer>
@@ -561,5 +553,4 @@
   <div id="tip"></div>
 </div>
 
-<script id="scheme-data" type="application/json">{{ dict "models" $cf.models "snapshot_date" $cf.snapshot_date "valid_until" $cf.valid_until | jsonify | safeJS }}</script>
 {{- end -}}

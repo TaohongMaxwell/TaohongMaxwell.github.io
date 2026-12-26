@@ -480,3 +480,10 @@ html[data-theme="dark"] .cfc-page .cfc-theme .icon-moon { display: none; }
     .cfc-page .selfcheck-fields .field:last-child { grid-column: 1 / -1; }
 }
 .cfc-page .muted a { color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; }
+
+/* 数据 API 加载 / 失败重试状态条（页面运行时请求同目录 index.json；见 layouts/_default/car-finance.json） */
+.cfc-page .cfc-datastate { margin: 0 0 12px; padding: 8px 12px; border-radius: var(--cfc-radius); border: 1px solid rgba(127,127,127,.28); background: var(--cfc-card); color: var(--cfc-ink); font-size: 12px; line-height: 1.7; }
+.cfc-page .cfc-datastate[hidden] { display: none; }
+.cfc-page .cfc-datastate.error { background: var(--cfc-warnbg); border-color: var(--cfc-warnline); }
+.cfc-page .cfc-retry { margin-left: 6px; padding: 2px 10px; font-size: 12px; border-radius: 6px; border: 1px solid var(--cfc-warnline); background: var(--cfc-card); color: var(--cfc-ink); cursor: pointer; }
+.cfc-page .cfc-retry:focus-visible { outline: 2px solid var(--cfc-accent); outline-offset: 2px; }

@@ -1,0 +1,94 @@
+id: g6
+name: G6
+order: 3
+spec_url: https://www.xiaopeng.com/G6_2026/configuration.html
+finance_url: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+spec_verify_status: official
+spec_collected_at: '2026-12-24'
+res_default: 32
+sales: 308
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: 2026-12-31（以定金支付时间为准）
+down_rule: 0 首付起，首付比例 0–71% 可调
+terms: 2年0息 / 3年期前2年免息 / 3-5年低息 / 5年期前2年免息
+benefits: 8,000 元购车补贴（权益价）；贴息方案或 3,000 元选装抵扣券二选一
+exclusive: 贴息方案与 3,000 元选装抵扣券互斥；0 息不适用国家贴息
+banks: 小鹏融租/中行/平安/建行/中信/民生/招行/交行/浦发/兴业/工行/农行/广发/上海银行
+subsidy: 低息方案指定银行可享国家贴息（财金〔2026〕1号）
+charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
+charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
+models:
+- id: xpeng-g6-625
+  model: G6 625 科技版
+  powertrain: 纯电
+  price: 168800
+  list_price: 176800
+  cltc_kwh_100km: 12.5
+  range_km: 625
+  battery: 68.5kWh 磷酸铁锂(5C) · 中创新航
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4758
+    width: 1920
+    height: 1650
+  wheelbase_mm: 2890
+  curb_kg: 2030
+  trunk: 647-1752L
+  launch: '2026-01-08'
+  battery_kwh: 68.5
+  platform: 800V SiC
+  drive: 后置后轮驱动 218kW
+  charge: 10–80% 12min · 382kW
+  accel_s: 6.4
+  top_speed_kmh: 202
+  warranty: 整车5年/12万公里
+  adas: 小鹏图灵AI智驾 · 图灵芯片 750TOPS
+  cockpit: MT8676 · 15.6英寸中控 + 10.25英寸仪表
+  schemes:
+  - id: g6-2y
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 7033
+    tail: 0
+    interest: 0
+    note: 0首付起；官方首付比例可调0–71%
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: g6-48
+    name: 3-5年低息48期
+    down: 0
+    term: 48
+    phases:
+    - from: 1
+      to: 48
+      m: 3693
+    tail: 0
+    interest: 8440
+    note: 48期等额，年化约2.41%
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: g6-60
+    name: 3-5年低息60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3025
+    tail: 0
+    interest: 12660
+    note: 60期等额，年化约2.88%
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official

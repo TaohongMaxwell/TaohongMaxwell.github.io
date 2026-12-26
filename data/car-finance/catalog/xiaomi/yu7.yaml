@@ -1,0 +1,301 @@
+id: yu7
+name: YU7
+order: 2
+spec_url: https://www.xiaomiev.com/car-config?car_type=YU7
+finance_url: https://afs.airstarfinance.net/af-installments/
+spec_verify_status: official
+spec_collected_at: '2026-12-24'
+res_default: 38
+sales: 9105
+policy_period: 2026-12-01 至 2026-12-31
+charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）
+charger_source: https://www.xiaomiev.com/charge
+models:
+- id: xiaomi-yu7-std
+  model: YU7 标准版
+  powertrain: 纯电
+  price: 233500
+  list_price: 233500
+  cltc_kwh_100km: 12.9
+  range_km: 643
+  battery: 73kWh 磷酸铁锂 · 宁德时代(中州/江苏时代)
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4999
+    width: 1996
+    height: 1608
+  wheelbase_mm: 3000
+  curb_kg: 2200
+  trunk: 678-1758L + 前备厢141L
+  launch: '2026-05-21'
+  battery_kwh: 73
+  platform: 800V
+  drive: 后置后轮驱动 235kW
+  charge: 10–80% 20min
+  accel_s: 5.9
+  top_speed_kmh: 220
+  warranty: 整车5年/10万公里 · 三电8年/16万公里
+  adas: Xiaomi HAD · Thor 700TOPS · 1激光雷达
+  cockpit: 第三代骁龙8 · 16.1英寸3K + 天际屏
+  policy_deadline: 2026-12-31 24:00 前下定
+  down_rule: 首付 7.99 万元起
+  terms: 3年0息 / 5年分期3年0息 / 限时金融5年
+  benefits: 3年0息 / 限时金融 / 5年分期3年0息 / 6,000元保险补贴（四选一）
+  exclusive: 四项权益四选一；靛石绿新配色限时免费
+  banks: 小米官方合作金融机构（以 APP 为准）
+  subsidy: 以小米汽车 APP 与金融机构审核为准
+  schemes:
+  - id: yu7-5m3
+    name: 限时5免3
+    down: 79900
+    term: 60
+    phases:
+    - from: 1
+      to: 36
+      m: 2560
+    - from: 37
+      to: 60
+      m: 2815
+    tail: 0
+    interest: null
+    note: 小米汽车金融试算器：首付79,900、融资153,600；前36期2,560、后24期2,815（前3年0息，后2年年费率1.99%）；官方未单独公布总利息
+    source: https://afs.airstarfinance.net/af-installments/
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: yu7-3y
+    name: 3年0息
+    down: 79900
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4267
+    tail: 0
+    interest: 0
+    note: 36期；另有现车限时金融（前2年0息月供1727起、尾款5万），后段月供未公布故不单列；本方案为媒体转述，2026-12-24 复核仍无法从公开渠道查证，以小米汽车 APP 与官方门店为准
+    source: https://www.12365auto.com/xcdg/20261202/580218.shtml
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: media
+- id: xiaomi-yu7-lr
+  model: YU7 长续航版
+  powertrain: 纯电
+  price: 253500
+  list_price: 253500
+  cltc_kwh_100km: 13.3
+  cltc_source: https://www.jisuepc.com/announce/XMA6500LBEVR3/2045673
+  cltc_note: 工信部公告 XMA6500LBEVR3（备案 GD20250424101810001）：835km 档 13.3kWh/100km；官网参数表无电耗项，车300/瓜子参数页一致
+  range_km: 835
+  battery: 96.3kWh 磷酸铁锂 · 宁德时代
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4999
+    width: 1996
+    height: 1600
+  wheelbase_mm: 3000
+  curb_kg: 2055
+  trunk: 678L + 前备厢141L
+  launch: '2026-03-19'
+  battery_kwh: 96.3
+  platform: 800V
+  drive: 后置后轮驱动 235kW
+  charge: 10–80% 21min
+  accel_s: 5.88
+  top_speed_kmh: 240
+  warranty: 整车5年/10万公里 · 关键零部件8年/16万公里
+  adas: Xiaomi HAD · NVIDIA Thor 700TOPS · 1激光雷达
+  cockpit: 第三代骁龙8 · 16.1英寸中控
+  policy_deadline: 2026-12-31 24:00 前下订
+  down_rule: 首付 79,900 元起
+  terms: 限时5免3（60期）
+  benefits: 前3年0息、后2年年费率1.99%（近似年化利率3.8%）
+  exclusive: 现车专享金融方案与6,000元保险补贴不可同享
+  banks: 建行/交行/工行/邮储/农行/中行/招行/平安/中信/微众等
+  subsidy: 以金融机构审核为准
+  schemes:
+  - id: xiaomi-yu7-lr-5m3
+    name: 限时5免3
+    down: 79900
+    term: 60
+    phases:
+    - from: 1
+      to: 36
+      m: 2893
+    - from: 37
+      to: 60
+      m: 3181
+    tail: 0
+    interest: null
+    note: 小米汽车金融试算器：首付79900、融资173600；前36期2893、后24期3181（前3年0息，后2年年费率1.99%）；官方未单独公布总利息
+    source: https://afs.airstarfinance.net/af-installments/
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: xiaomi-yu7-pro
+  model: YU7 Pro
+  powertrain: 纯电
+  price: 279900
+  list_price: 279900
+  cltc_kwh_100km: 14.4
+  cltc_source: https://www.jisuepc.com/announce/XMA6500LBEVA5/2061409
+  cltc_note: 工信部公告 XMA6500LBEVA5（备案 GD20250710091710004）：770km 档 14.4kWh/100km；58车参数页一致（官网无电耗项）
+  range_km: 770
+  battery: 96.3kWh 磷酸铁锂 · 宁德时代
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4999
+    width: 1996
+    height: 1600
+  wheelbase_mm: 3000
+  curb_kg: 2055
+  trunk: 678L + 前备厢141L
+  launch: '2026-03-19'
+  battery_kwh: 96.3
+  platform: 800V
+  drive: 双电机全轮驱动 365kW
+  charge: 10–80% 21min
+  accel_s: 4.27
+  top_speed_kmh: 240
+  warranty: 整车5年/10万公里 · 关键零部件8年/16万公里
+  adas: Xiaomi HAD · NVIDIA Thor 700TOPS · 1激光雷达
+  cockpit: 第三代骁龙8 · 16.1英寸中控
+  policy_deadline: 2026-12-31 24:00 前下订
+  down_rule: 首付 79,900 元起
+  terms: 限时5免3（60期）
+  benefits: 前3年0息、后2年年费率1.99%（近似年化利率3.8%）
+  exclusive: 现车专享金融方案与6,000元保险补贴不可同享
+  banks: 建行/交行/工行/邮储/农行/中行/招行/平安/中信/微众等
+  subsidy: 以金融机构审核为准
+  schemes:
+  - id: xiaomi-yu7-pro-5m3
+    name: 限时5免3
+    down: 79900
+    term: 60
+    phases:
+    - from: 1
+      to: 36
+      m: 3333
+    - from: 37
+      to: 60
+      m: 3665
+    tail: 0
+    interest: null
+    note: 小米汽车金融试算器：首付79900、融资200000；前36期3333、后24期3665（前3年0息，后2年年费率1.99%）；官方未单独公布总利息
+    source: https://afs.airstarfinance.net/af-installments/
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: xiaomi-yu7-max
+  model: YU7 Max
+  powertrain: 纯电
+  price: 329900
+  list_price: 329900
+  cltc_kwh_100km: 14.8
+  cltc_source: https://www.jisuepc.com/announce/XMA6500LBEVA1/2134898
+  cltc_note: 工信部公告 XMA6500LBEVA1（备案 GD20250121232010001）：760km 档 14.8kWh/100km；车300/瓜子参数页一致（官网无电耗项）
+  range_km: 760
+  battery: 101.7kWh 三元锂 · 宁德时代
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4999
+    width: 1996
+    height: 1600
+  wheelbase_mm: 3000
+  curb_kg: 2055
+  trunk: 678L + 前备厢141L
+  launch: '2026-03-19'
+  battery_kwh: 101.7
+  platform: 800V
+  drive: 双电机全轮驱动 508kW
+  charge: 10–80% 12min
+  accel_s: 3.23
+  top_speed_kmh: 253
+  warranty: 整车5年/10万公里 · 关键零部件8年/16万公里
+  adas: Xiaomi HAD · NVIDIA Thor 700TOPS · 1激光雷达
+  cockpit: 第三代骁龙8 · 16.1英寸中控
+  policy_deadline: 2026-12-31 24:00 前下订
+  down_rule: 首付 79,900 元起
+  terms: 限时5免3（60期）
+  benefits: 前3年0息、后2年年费率1.99%（近似年化利率3.8%）
+  exclusive: 现车专享金融方案与6,000元保险补贴不可同享
+  banks: 建行/交行/工行/邮储/农行/中行/招行/平安/中信/微众等
+  subsidy: 以金融机构审核为准
+  schemes:
+  - id: xiaomi-yu7-max-5m3
+    name: 限时5免3
+    down: 79900
+    term: 60
+    phases:
+    - from: 1
+      to: 36
+      m: 4167
+    - from: 37
+      to: 60
+      m: 4581
+    tail: 0
+    interest: null
+    note: 小米汽车金融试算器：首付79900、融资250000；前36期4167、后24期4581（前3年0息，后2年年费率1.99%）；官方未单独公布总利息
+    source: https://afs.airstarfinance.net/af-installments/
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: xiaomi-yu7-gt
+  model: YU7 GT
+  powertrain: 纯电
+  price: 389900
+  list_price: 389900
+  cltc_kwh_100km: 15.9
+  range_km: 705
+  battery: 101.7kWh 三元锂 · 宁德时代(江苏时代)
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5015
+    width: 2007
+    height: 1597
+  wheelbase_mm: 3000
+  curb_kg: 2460
+  trunk: 678L + 前备厢141L
+  launch: '2026-03-19'
+  battery_kwh: 101.7
+  platform: 897V
+  drive: 双电机全轮驱动 738kW
+  charge: 10–80% 12min · 5.2C
+  accel_s: 2.92
+  top_speed_kmh: 300
+  warranty: 整车5年/10万公里 · 关键零部件8年/16万公里
+  adas: Xiaomi HAD · NVIDIA Thor 700TOPS · 1激光雷达
+  cockpit: 第三代骁龙8 · 16.1英寸中控
+  policy_deadline: 2026-12-31 24:00 前下订
+  down_rule: 首付 49,900 元起
+  terms: 限时5年低息（至高60期）
+  benefits: 年化费率1.99%（近似年化利率3.65%–3.80%），可叠加6,000元保险补贴
+  exclusive: 现车专享金融方案与6,000元保险补贴不可同享
+  banks: 建行/交行/工行/邮储/农行/中行/招行/平安/中信/微众等
+  subsidy: 以金融机构审核为准
+  schemes:
+  - id: yu7gt-5y
+    name: 限时5年低息
+    down: 49900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 6231
+    tail: 0
+    interest: null
+    note: 小米汽车金融试算器：首付49,900、融资340,000、60期、月供6,231、年化费率1.99%（近似年化利率3.8%）；官方未单独公布总利息
+    source: https://afs.airstarfinance.net/af-installments/
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official

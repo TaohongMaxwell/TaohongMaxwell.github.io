@@ -1,0 +1,236 @@
+id: model-3
+name: Model 3
+order: 0
+spec_url: https://www.tesla.cn/model3/design?financeModalTab=finance_options
+spec_verify_status: official
+spec_collected_at: '2026-12-24'
+sales: 19252
+policy_period: 2026-10-30 至 2026-12-31
+policy_deadline: 2026-12-31 前下订并提车
+subsidy: 0 息方案不适用国家贴息
+charger_benefit: 不含；需另行购买（官方商城第三代家庭充电桩单相版 ¥2,599 起，40 米安装服务包 ¥4,599 起）
+charger_source: https://shop.tesla.cn/category/charging
+models:
+- id: tesla-model-3-rwd
+  model: Model 3 后轮驱动版
+  powertrain: 纯电
+  price: 225500
+  list_price: 235500
+  cltc_kwh_100km: 11.2
+  range_km: 634
+  battery: 62.5kWh 磷酸铁锂 · 宁德时代
+  level: 中型车
+  body: 4门5座三厢车
+  seats: 5
+  size_mm:
+    length: 4720
+    width: 1848
+    height: 1442
+  wheelbase_mm: 2875
+  curb_kg: null
+  trunk: 594L + 前备厢
+  launch: '2026-10-01'
+  battery_kwh: 62.5
+  platform: null
+  drive: 后置后轮驱动 194kW
+  charge: null
+  accel_s: 6.1
+  top_speed_kmh: 200
+  warranty: 整车4年/8万公里 · 三电8年/16万公里
+  adas: 特斯拉辅助驾驶 · AI 4 720TOPS
+  cockpit: AMD Ryzen · 16英寸2K
+  finance_url: https://www.tesla.cn/support/tesla-financing
+  res_default: 40
+  down_rule: 首付 39,900 元起
+  terms: 1–5 年 0 息 / 5 年 0 息弹性
+  benefits: 限时尾款立减 10,000 元 + 车漆选装福利 8,000 元
+  exclusive: 仅适用于未上牌车辆
+  banks: 招行/平安/微众/建行/交行/中行/中信/浦发/易鑫
+  schemes:
+  - id: t3-norm
+    name: 5年0息常规
+    down: 39900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3094
+    tail: 0
+    interest: 0
+    note: 60期等额，无尾款
+    source: https://www.tesla.cn/support/tesla-financing
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: t3-flex
+    name: 5年0息弹性
+    down: 39900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2429
+    tail: 39900
+    interest: 0
+    note: 第60个月尾款39,900
+    source: https://www.tesla.cn/support/tesla-financing
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: tesla-model-3-lr
+  model: Model 3 长续航后轮驱动版
+  powertrain: 纯电
+  price: 249500
+  list_price: 259500
+  cltc_kwh_100km: 11.2
+  range_km: 830
+  battery: 78.4kWh 三元锂 · LG
+  level: 中型车
+  body: 4门5座三厢车
+  seats: 5
+  size_mm:
+    length: 4720
+    width: 1848
+    height: 1442
+  wheelbase_mm: 2875
+  curb_kg: null
+  trunk: 594L + 前备厢
+  launch: '2026-10-01'
+  battery_kwh: 78.4
+  platform: null
+  drive: 后置后轮驱动 225kW
+  charge: 快充功率 250kW
+  accel_s: 5.6
+  top_speed_kmh: 201
+  warranty: 整车4年/8万公里 · 三电8年/19.2万公里
+  adas: 特斯拉辅助驾驶 · AI 4 720TOPS
+  cockpit: AMD Ryzen · 16英寸2K
+  finance_url: https://www.tesla.cn/support/tesla-financing
+  res_default: 40
+  down_rule: 首付 39,900 元起
+  terms: 1–5 年 0 息 / 5 年 0 息弹性
+  benefits: 限时尾款立减 10,000 元
+  exclusive: 仅适用于未上牌车辆
+  banks: 招行/平安/微众/建行/交行/中行/中信/浦发/易鑫
+  schemes:
+  - id: t3lr-norm
+    name: 5年0息常规
+    down: 39900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3494
+    tail: 0
+    interest: 0
+    note: 官方金融页示例口径，60期等额无尾款
+    source: https://www.tesla.cn/support/tesla-financing
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: tesla-model-3-lr-awd
+  model: Model 3 长续航全轮驱动版
+  powertrain: 纯电
+  price: 275500
+  list_price: 285500
+  cltc_kwh_100km: 12.1
+  cltc_source: https://www.jisuepc.com/announce/TSL7000BEVBA4/1910954
+  cltc_note: 工信部公告 TSL7000BEVBA4（备案 GD20260910163310001）：753km 档 12.1kWh/100km（19 寸 738km 档为 12.4）；一鹿有车参数页一致
+  range_km: 753
+  battery: 78.4kWh 三元锂 · LG
+  level: 中型车
+  body: 4门5座三厢车
+  seats: 5
+  size_mm:
+    length: 4720
+    width: 1848
+    height: 1442
+  wheelbase_mm: 2875
+  curb_kg: 1823
+  trunk: 682L
+  launch: '2026-10-01'
+  battery_kwh: 78.4
+  platform: null
+  drive: 双电机全轮驱动 370kW
+  charge: 快充功率 250kW
+  accel_s: 3.8
+  top_speed_kmh: 200
+  warranty: 整车4年/8万公里 · 三电8年/19.2万公里
+  adas: 特斯拉辅助驾驶 · AI 4 720TOPS
+  cockpit: AMD Ryzen · 16英寸2K
+  finance_url: https://www.tesla.cn/support/tesla-financing
+  res_default: 38
+  down_rule: 首付 39,900 元起
+  terms: 1–5 年 0 息 / 5 年 0 息弹性
+  benefits: 限时尾款立减 10,000 元
+  exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
+  banks: 招行/平安/微众/建行/交行/中行/浦发/中信/易鑫
+  schemes:
+  - id: t3lra-norm
+    name: 5年0息常规
+    down: 39900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3927
+    tail: 0
+    interest: 0
+    note: 官网设计页：车辆价格275,500、按首付39,900、60期0息计算
+    source: https://www.tesla.cn/model3/design?financeModalTab=finance_options
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: tesla-model-3-perf
+  model: Model 3 高性能全轮驱动版
+  powertrain: 纯电
+  price: 339500
+  list_price: 339500
+  cltc_kwh_100km: 14.2
+  cltc_source: https://www.jisuepc.com/announce/TSL7000BEVBA5/1942584
+  cltc_note: 工信部公告 TSL7000BEVBA5（备案 GD20250818091710001）：647km 档 14.2kWh/100km（另有 670km 档 13.7）；一鹿有车参数页一致
+  range_km: 647
+  battery: null
+  level: 中型车
+  body: 4门5座三厢车
+  seats: 5
+  size_mm:
+    length: 4720
+    width: 1848
+    height: 1442
+  wheelbase_mm: 2875
+  curb_kg: 1921
+  trunk: 682L
+  launch: '2026-10-01'
+  battery_kwh: 62.5
+  platform: null
+  drive: 双电机全轮驱动 460马力
+  charge: 快充功率 170kW
+  accel_s: 3.1
+  top_speed_kmh: 261
+  warranty: 整车4年/8万公里 · 三电8年/16万公里
+  adas: 特斯拉辅助驾驶 · AI 4 720TOPS
+  cockpit: AMD Ryzen · 16英寸2K
+  finance_url: https://tesla.cn/financing-calculator
+  res_default: 38
+  down_rule: 首付 15%（50,925 元）
+  terms: 标准贷款 60 期（年化费率 2.50%）
+  benefits: 不享限时尾款立减与0息特惠
+  exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
+  banks: 招行/平安/微众/建行/交行/中行/浦发/中信/易鑫
+  schemes:
+  - id: t3perf-std
+    name: 标准贷款
+    down: 50925
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5411
+    tail: 0
+    interest: null
+    note: 官网金融计算器：车辆价格339,500、首付15%即50,925、贷款288,575、60期、月供5,411、年化费率2.50%（折合年化利率4.73%）；不享受0息特惠；官方未单独公布总利息
+    source: https://tesla.cn/financing-calculator
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official

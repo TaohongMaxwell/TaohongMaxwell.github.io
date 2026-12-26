@@ -1,0 +1,66 @@
+id: aito-m8
+name: 问界 新M8
+order: 0
+spec_url: https://hima.auto/wenjie/m8/configuration
+finance_url: https://hima.auto/wenjie/financing-calculator/
+spec_verify_status: official
+spec_collected_at: '2026-12-24'
+res_default: 38
+sales: null
+policy_period: 2026-12-01 至 2027-01-04
+policy_deadline: 2027-01-04 前完成大定
+down_rule: 0首付起
+terms: 1–5年期（优惠费率0首付）/ 弹性贷款 / 融资租赁
+benefits: 优惠费率年费率2.49%（近似年化利率4.57%–4.72%）；鸿蒙智行不收取金融服务费
+exclusive: 活动时间以官网最新通知为准；详情咨询华为商城在线客服或用户中心
+banks: 工行/农行/中行/浦发/平安/广发/微众
+subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
+charger_benefit: 非标配，需单独购买 7kW 交流充电桩或 11kW 直流充电桩
+charger_source: https://aito.auto/model/m8/configuration/
+models:
+- id: aito-m8-erev-max6
+  model: 问界 新M8 增程后驱 Max 六座版
+  powertrain: 增程
+  price: 389800
+  list_price: 389800
+  cltc_kwh_100km: null
+  range_km: 340
+  battery: 56kWh 磷酸铁锂 · 宁德时代
+  level: 大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5190
+    width: 1999
+    height: 1795
+  wheelbase_mm: 3105
+  curb_kg:
+    min: 2725
+    max: 2905
+  trunk: 416-1347L
+  launch: '2026-11-13'
+  battery_kwh: 56
+  platform: 800V（华为巨鲸电池平台3.0）
+  drive: 后置后轮驱动 227kW
+  charge: 20–80% 15min
+  accel_s: null
+  top_speed_kmh: 200
+  warranty: 整车4年/10万公里（以官方为准）
+  adas: 华为乾崑智驾 ADS 5 · 1激光雷达+3固态激光雷达
+  cockpit: 鸿蒙座舱 · 12.3英寸仪表+17.2英寸中控+17.2英寸副驾屏
+  schemes:
+  - id: m8-0down60
+    name: 优惠费率 0首付60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 7306
+    tail: 0
+    interest: 48530
+    note: 官网金融计算器：0首付、贷款389,800、年费率2.49%、利息48,530、预计月供7,306；增程车型能源费未计入本页纯电模型
+    source: https://hima.auto/wenjie/financing-calculator/
+    collected_at: '2026-12-24'
+    valid_until: '2027-01-04'
+    verify_status: official

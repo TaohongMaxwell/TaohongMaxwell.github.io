@@ -1,4 +1,6 @@
 {{ if eq .Layout "car-finance" }}
+{{ $carFinanceData := resources.Get "js/car-finance-data.js" | minify | fingerprint }}
+<script src="{{ $carFinanceData.RelPermalink }}" integrity="{{ $carFinanceData.Data.Integrity }}" defer></script>
 {{ $carFinance := resources.Get "js/car-finance.js" | minify | fingerprint }}
 <script src="{{ $carFinance.RelPermalink }}" integrity="{{ $carFinance.Data.Integrity }}" defer></script>
 {{ end }}

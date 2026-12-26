@@ -1,0 +1,300 @@
+id: model-y
+name: Model Y
+order: 1
+spec_verify_status: official
+spec_collected_at: '2026-12-24'
+res_default: 38
+sales: 35339
+policy_period: 2026-10-30 至 2026-12-31
+policy_deadline: 2026-12-31 前下订并提车
+subsidy: 0 息方案不适用国家贴息
+charger_benefit: 不含；需另行购买（官方商城第三代家庭充电桩单相版 ¥2,599 起，40 米安装服务包 ¥4,599 起）
+charger_source: https://shop.tesla.cn/category/charging
+models:
+- id: tesla-model-y-rwd
+  model: Model Y 后轮驱动版
+  powertrain: 纯电
+  price: 259500
+  list_price: 263500
+  cltc_kwh_100km: 11.9
+  range_km: 593
+  battery: 62.5kWh 磷酸铁锂 · 宁德时代
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4797
+    width: 1920
+    height: 1624
+  wheelbase_mm: 2890
+  curb_kg: 1921
+  trunk: 822-2022L + 前备厢116L
+  launch: '2026-10-01'
+  battery_kwh: 62.5
+  platform: null
+  drive: 后置后轮驱动 220kW
+  charge: 快充功率 170kW
+  accel_s: 5.9
+  top_speed_kmh: 201
+  warranty: 整车4年/8万公里 · 三电8年/16万公里
+  adas: 特斯拉辅助驾驶 · AI 4 720TOPS
+  cockpit: AMD Ryzen · 16英寸2K
+  spec_url: https://www.tesla.cn/modely/design?financeModalTab=finance_options&financeProduct=loan
+  finance_url: https://www.tesla.cn/support/tesla-financing
+  down_rule: 首付 39,900 元起
+  terms: 1–5 年 0 息 / 5 年 0 息弹性
+  benefits: 限时尾款立减 4,000 元
+  exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
+  banks: 招行/平安/微众/建行/交行/中行/中信/浦发/易鑫
+  schemes:
+  - id: ty-norm
+    name: 5年0息常规
+    down: 39900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3660
+    tail: 0
+    interest: 0
+    note: 60期等额，无尾款
+    source: https://www.tesla.cn/modely/design?financeModalTab=finance_options&financeProduct=loan
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: ty-flex
+    name: 5年0息弹性
+    down: 39900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2995
+    tail: 39900
+    interest: 0
+    note: 第60个月尾款39,900
+    source: https://www.tesla.cn/modely/design?financeModalTab=finance_options&financeProduct=loan
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: tesla-model-y-l
+  model: Model Y L 长续航全轮驱动版
+  powertrain: 纯电
+  price: 335000
+  list_price: 339000
+  cltc_kwh_100km: 12.4
+  range_km: 751
+  battery: 82kWh 三元锂 · LG
+  level: 中大型SUV
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 4976
+    width: 1920
+    height: 1668
+  wheelbase_mm: 3040
+  curb_kg: 2088
+  trunk: 420-2423L + 前备厢116L
+  launch: 2026-10
+  battery_kwh: 82
+  platform: 400V
+  drive: 双电机四驱 374kW
+  charge: 快充功率 250kW
+  accel_s: 4.5
+  top_speed_kmh: 201
+  warranty: 整车4年/8万公里 · 电池8年/19.2万公里
+  adas: 特斯拉辅助驾驶 · AI 4 720TOPS
+  cockpit: AMD Ryzen · 16英寸2K
+  spec_url: https://www.tesla.cn/modely/design?financeModalTab=finance_options&financeProduct=loan
+  finance_url: https://www.tesla.cn/support/tesla-financing
+  down_rule: 首付 59,900 元起
+  terms: 1–5 年 0 息 / 5 年 0 息弹性
+  benefits: 限时尾款立减 4,000 元
+  exclusive: 仅适用于未上牌车辆
+  banks: 招行/平安/微众/建行/中信/中行/易鑫
+  schemes:
+  - id: tyl-norm
+    name: 5年0息常规
+    down: 59900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4585
+    tail: 0
+    interest: 0
+    note: 60期等额，无尾款
+    source: https://www.tesla.cn/support/tesla-financing
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: tyl-flex
+    name: 5年0息弹性
+    down: 59900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3920
+    tail: 39900
+    interest: 0
+    note: 第60个月尾款39,900
+    source: https://www.tesla.cn/support/tesla-financing
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: tesla-model-y-lr-rwd
+  model: Model Y 长续航后轮驱动版
+  powertrain: 纯电
+  price: 284500
+  list_price: 288500
+  cltc_kwh_100km: 11.2
+  range_km: 821
+  battery: 78.4kWh 三元锂 · LG
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4797
+    width: 1920
+    height: 1624
+  wheelbase_mm: 2890
+  curb_kg: 1891
+  trunk: 822-2022L + 前备厢116L
+  launch: '2026-10-01'
+  battery_kwh: 78.4
+  platform: null
+  drive: 后置后轮驱动 225kW
+  charge: 快充功率 170kW
+  accel_s: 5.6
+  top_speed_kmh: 201
+  warranty: 整车4年/8万公里 · 三电8年/16万公里
+  adas: 特斯拉辅助驾驶 · AI 4 720TOPS
+  cockpit: AMD Ryzen · 16英寸2K
+  spec_url: https://www.tesla.cn/modely/design?financeModalTab=finance_options
+  finance_url: https://www.tesla.cn/support/tesla-financing
+  down_rule: 首付 39,900 元起
+  terms: 1–5 年 0 息 / 5 年 0 息弹性
+  benefits: 限时尾款立减 4,000 元（Model Y）或 10,000 元（Model 3）
+  exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
+  banks: 招行/平安/微众/建行/交行/中行/浦发/中信/易鑫
+  schemes:
+  - id: tylr-norm
+    name: 5年0息常规
+    down: 39900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4077
+    tail: 0
+    interest: 0
+    note: 官网设计页：车辆价格284,500、按首付39,900、60期0息计算
+    source: https://www.tesla.cn/modely/design?financeModalTab=finance_options
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: tesla-model-y-lr-awd
+  model: Model Y 长续航全轮驱动版
+  powertrain: 纯电
+  price: 309500
+  list_price: 313500
+  cltc_kwh_100km: 12.2
+  range_km: 750
+  battery: 78.4kWh 三元锂 · LG
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4797
+    width: 1920
+    height: 1624
+  wheelbase_mm: 2890
+  curb_kg: 1992
+  trunk: 822-2022L + 前备厢116L
+  launch: '2026-10-01'
+  battery_kwh: 78.4
+  platform: null
+  drive: 双电机全轮驱动 370kW
+  charge: 快充功率 170kW
+  accel_s: 4.3
+  top_speed_kmh: 201
+  warranty: 整车4年/8万公里 · 三电8年/16万公里
+  adas: 特斯拉辅助驾驶 · AI 4 720TOPS
+  cockpit: AMD Ryzen · 16英寸2K
+  spec_url: https://www.tesla.cn/modely/design?financeModalTab=finance_options
+  finance_url: https://www.tesla.cn/support/tesla-financing
+  down_rule: 首付 39,900 元起
+  terms: 1–5 年 0 息 / 5 年 0 息弹性
+  benefits: 限时尾款立减 4,000 元（Model Y）或 10,000 元（Model 3）
+  exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
+  banks: 招行/平安/微众/建行/交行/中行/浦发/中信/易鑫
+  schemes:
+  - id: tyla-norm
+    name: 5年0息常规
+    down: 39900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4494
+    tail: 0
+    interest: 0
+    note: 官网设计页：车辆价格309,500、按首付39,900、60期0息计算
+    source: https://www.tesla.cn/modely/design?financeModalTab=finance_options
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: tesla-model-y-perf
+  model: Model Y 高性能全轮驱动版
+  powertrain: 纯电
+  price: 369000
+  list_price: 369000
+  cltc_kwh_100km: 14.0
+  cltc_source: https://www.yoojia.com/article/9753574844510463624.html
+  cltc_note: 工信部能源消耗量标识（备案 GD20260824154310001，TSL6480BEVBA6）：续驶里程 659km、电能消耗量 14.0kWh/100km；有驾/58车/HugeAuto 参数页一致
+  range_km: 659
+  battery: null
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4797
+    width: 1920
+    height: 1624
+  wheelbase_mm: 2890
+  curb_kg: 1921
+  trunk: 822-2022L + 前备厢116L
+  launch: '2026-10-01'
+  battery_kwh: 62.5
+  platform: null
+  drive: 双电机全轮驱动 467kW
+  charge: 快充功率 170kW
+  accel_s: 3.5
+  top_speed_kmh: 250
+  warranty: 整车4年/8万公里 · 三电8年/16万公里
+  adas: 特斯拉辅助驾驶 · AI 4 720TOPS
+  cockpit: AMD Ryzen · 16英寸2K
+  spec_url: https://www.tesla.cn/modely/design?financeModalTab=finance_options
+  finance_url: https://tesla.cn/financing-calculator
+  down_rule: 首付 55,350 元（15%）
+  terms: 标准贷款 60 期（年化费率 2.50%）
+  benefits: 不享限时尾款立减与0息特惠
+  exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
+  banks: 招行/平安/微众/建行/交行/中行/浦发/中信/易鑫
+  schemes:
+  - id: typerf-std
+    name: 标准贷款 2.50%
+    down: 55350
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5881
+    tail: 0
+    interest: null
+    note: 官网金融计算器：首付15% 55,350、60期、年化费率2.50%（折合年化利率4.73%）；不享受0息特惠；官方未单独公布总利息
+    source: https://tesla.cn/financing-calculator
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official

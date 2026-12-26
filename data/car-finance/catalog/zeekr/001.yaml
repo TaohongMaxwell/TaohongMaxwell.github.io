@@ -1,0 +1,67 @@
+id: '001'
+name: 极氪001
+order: 0
+spec_url: https://www.zeekr.com/
+finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
+spec_verify_status: official
+spec_collected_at: '2026-12-24'
+res_default: 38
+sales: null
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: 2026-12-31（以官网计算器当期政策为准）
+down_rule: 首付20%起（0%–80%可调）
+terms: 限时特惠5免2（固定60期）/ 常规分期 / 尾款产品 / 直租方案
+benefits: 1–24期年化费率0%，25–60期年化费率2.99%（折合年化利率5.88%）
+exclusive: 详见官网金融计算器温馨提示
+banks: 工行/中行/建行/交行/邮储/招行/兴业/中信/浦发/广发/上海银行/微众/吉致汽金/智慧租赁/天下达租赁
+subsidy: 以金融机构实际审核为准
+charger_benefit: 需选装：7kW 智能家充桩套餐（10 米）限时优惠价 2,999 元（原价 5,199 元）
+charger_source: https://www.zeekr.com/
+models:
+- id: zeekr-001-max
+  model: 焕新极氪001 Max版
+  powertrain: 纯电
+  price: 269800
+  list_price: 269800
+  cltc_kwh_100km: 13.9
+  range_km: 810
+  battery: 103kWh 三元锂（麒麟电池）· 宁德时代（时代吉利）
+  level: 中大型车
+  body: 5门5座掀背车
+  seats: 5
+  size_mm:
+    length: 4977
+    width: 1999
+    height: 1545
+  wheelbase_mm: 3005
+  curb_kg: 2235
+  trunk: 740-2144L + 前备厢31L
+  launch: '2025-10-11'
+  battery_kwh: 103
+  platform: 900V
+  drive: 后置后轮驱动 370kW
+  charge: 10–80% 约10min
+  accel_s: 4.98
+  top_speed_kmh: 280
+  warranty: 整车4年/10万公里 · 首任非营运整车6年/15万公里 · 三电8年/20万公里
+  adas: 千里浩瀚 H7 · 1激光雷达
+  cockpit: null
+  schemes:
+  - id: z001-5m2
+    name: 限时特惠 5免2
+    down: 53960
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 3597
+    - from: 25
+      to: 60
+      m: 4135
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价269,800、首付20%即53,960、融资215,840；前24期月供3,597、后36期月供4,135；官方未单独公布总利息
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official

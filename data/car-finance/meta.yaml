@@ -1,0 +1,18 @@
+schema_version: 2
+snapshot_date: '2026-12-25'
+valid_until: '2026-12-31'
+sales_month: 2026-11
+sales_source: 乘联分会 2026-11 零售销量（易车榜 / 上海汽车报整理，车系口径）；小鹏分车型来自车主之家 2026-11 销量页（车系口径）
+source_sites:
+- domains:
+  - aito.auto
+  label: 问界官网
+- domains:
+  - jisuepc.com
+  label: 工信部公告查询
+- domains:
+  - yoojia.com
+  label: 有驾
+- domains:
+  - 12365auto.com
+  label: 媒体报道

@@ -1,0 +1,64 @@
+id: g9l
+name: G9L
+order: 0
+spec_url: https://www.xiaopeng.com/g9l/configuration.html
+finance_url: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+spec_verify_status: official
+spec_collected_at: '2026-12-24'
+res_default: 32
+sales: 3585
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: 2026-12-31（以定金支付时间为准）
+down_rule: 0 首付起，首付比例 0–79% 可调
+terms: 2年0息 / 3年期前2年免息 / 3-5年低息 / 融易购Plus
+benefits: 上市限时售价 231,800 元；贴息方案与 40,000 积分或 5,000 元选装抵扣券二选一
+exclusive: 0 息方案不适用国家贴息
+banks: 小鹏融租/中行/平安/建行/中信/民生/招行/交行/浦发/兴业/工行/农行/广发/上海银行
+subsidy: 低息方案指定银行可享国家贴息（财金〔2026〕1号）
+charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
+charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
+models:
+- id: xpeng-g9l-702
+  model: G9L 702 后轮驱动版
+  powertrain: 纯电
+  price: 241800
+  list_price: 241800
+  cltc_kwh_100km: 14.9
+  range_km: 702
+  battery: 91.9kWh 磷酸铁锂(5C) · 中创新航
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5120
+    width: 1999
+    height: 1782
+  wheelbase_mm: 3100
+  curb_kg: 2600
+  trunk: 1152L(含230L下沉) + 前备厢109L
+  launch: '2026-09-17'
+  battery_kwh: 91.9
+  platform: 800V
+  drive: 后置后轮驱动 270kW
+  charge: 10–80% 约10.7min
+  accel_s: 6.8
+  top_speed_kmh: 200
+  warranty: 整车5年/12万公里
+  adas: 小鹏图灵AI智驾 · 图灵芯片 750TOPS
+  cockpit: 17.3英寸中控 + 88英寸AR-HUD
+  schemes:
+  - id: g9l-2y
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 10075
+    tail: 0
+    interest: 0
+    note: 官网金融计算器结果：融资金额241,800，月还款额10,075
+    source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official

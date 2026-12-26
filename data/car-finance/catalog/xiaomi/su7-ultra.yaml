@@ -1,0 +1,158 @@
+id: su7-ultra
+name: SU7 Ultra
+order: 1
+spec_url: https://www.xiaomiev.com/xiaomi/ultra
+finance_url: https://afs.airstarfinance.net/af-installments/
+spec_verify_status: official
+spec_collected_at: '2026-12-24'
+res_default: 38
+sales: null
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: 2026-12-31 24:00 前下订
+down_rule: 首付 199,900 元起
+terms: 限时5年0息（60期）
+benefits: 限时0息
+exclusive: 现车专享金融方案与6,000元保险补贴不可同享
+banks: 建行/交行/工行/邮储/农行/中行/招行/平安/中信/微众等
+subsidy: 以金融机构审核为准
+charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）
+charger_source: https://www.xiaomiev.com/charge
+models:
+- id: xiaomi-su7-ultra
+  model: SU7 Ultra
+  powertrain: 纯电
+  price: 529900
+  list_price: 529900
+  cltc_kwh_100km: 16.5
+  cltc_source: https://www.jisuepc.com/announce/XMA7000MBEVA6/2134819
+  cltc_note: 工信部公告 XMA7000MBEVA6（备案 GD20241213133810003）：630km 档 16.5kWh/100km；官网参数表无电耗项，一页电车/车300 参数页一致
+  range_km: null
+  battery: 73kWh 磷酸铁锂 · 宁德时代(中州时代)
+  level: 中大型车
+  body: 4门5座三厢车
+  seats: 5
+  size_mm:
+    length: 4997
+    width: 1963
+    height: 1460
+  wheelbase_mm: 3000
+  curb_kg: 2055
+  trunk: 493L + 前备厢105L
+  launch: '2026-03-19'
+  battery_kwh: 73
+  platform: 752V
+  drive: 后置后轮驱动 235kW
+  charge: 10–80% 20min
+  accel_s: 5.28
+  top_speed_kmh: 240
+  warranty: 整车5年/10万公里 · 三电8年/16万公里
+  adas: Xiaomi HAD · Thor 700TOPS · 1激光雷达
+  cockpit: 第三代骁龙8 · 16.1英寸3K
+  schemes:
+  - id: u-ultra
+    name: 限时5年0息
+    down: 199900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 5500
+    tail: 0
+    interest: 0
+    note: 小米汽车金融试算器：首付199,900、融资330000、60期0息、月供5500
+    source: https://afs.airstarfinance.net/af-installments/
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: xiaomi-su7-ultra-track
+  model: SU7 Ultra + 赛道专业套装
+  powertrain: 纯电
+  price: 629900
+  list_price: 629900
+  cltc_kwh_100km: 19.4
+  cltc_source: https://www.jisuepc.com/announce/XMA7000MBEVA6/2134819
+  cltc_note: 工信部公告 XMA7000MBEVA6：520km 配置口径 19.4kWh/100km（官方未逐配置公布电耗，一页电车同 520km 口径 19.4，待复核）
+  range_km: null
+  battery: 73kWh 磷酸铁锂 · 宁德时代(中州时代)
+  level: 中大型车
+  body: 4门5座三厢车
+  seats: 5
+  size_mm:
+    length: 4997
+    width: 1963
+    height: 1460
+  wheelbase_mm: 3000
+  curb_kg: 2055
+  trunk: 493L + 前备厢105L
+  launch: '2026-03-19'
+  battery_kwh: 73
+  platform: 752V
+  drive: 后置后轮驱动 235kW
+  charge: 10–80% 20min
+  accel_s: 5.28
+  top_speed_kmh: 240
+  warranty: 整车5年/10万公里 · 三电8年/16万公里
+  adas: Xiaomi HAD · Thor 700TOPS · 1激光雷达
+  cockpit: 第三代骁龙8 · 16.1英寸3K
+  schemes:
+  - id: u-track
+    name: 限时5年0息
+    down: 199900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 7167
+    tail: 0
+    interest: 0
+    note: 小米汽车金融试算器：首付199,900、融资430000、60期0息、月供7167
+    source: https://afs.airstarfinance.net/af-installments/
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: xiaomi-su7-ultra-nb
+  model: SU7 Ultra 纽北限量版
+  powertrain: 纯电
+  price: 814900
+  list_price: 814900
+  cltc_kwh_100km: 19.4
+  cltc_source: https://www.jisuepc.com/announce/XMA7000MBEVA6/2134819
+  cltc_note: 工信部公告 XMA7000MBEVA6（备案 GD20241213133810002）：520km 档 19.4kWh/100km；官网参数表/一页电车参数页一致（官网无电耗项）
+  range_km: null
+  battery: 73kWh 磷酸铁锂 · 宁德时代(中州时代)
+  level: 中大型车
+  body: 4门5座三厢车
+  seats: 5
+  size_mm:
+    length: 4997
+    width: 1963
+    height: 1460
+  wheelbase_mm: 3000
+  curb_kg: 2055
+  trunk: 493L + 前备厢105L
+  launch: '2026-03-19'
+  battery_kwh: 73
+  platform: 752V
+  drive: 后置后轮驱动 235kW
+  charge: 10–80% 20min
+  accel_s: 5.28
+  top_speed_kmh: 240
+  warranty: 整车5年/10万公里 · 三电8年/16万公里
+  adas: Xiaomi HAD · Thor 700TOPS · 1激光雷达
+  cockpit: 第三代骁龙8 · 16.1英寸3K
+  schemes:
+  - id: u-nb
+    name: 限时5年0息
+    down: 199900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 10250
+    tail: 0
+    interest: 0
+    note: 小米汽车金融试算器：首付199,900、融资615000、60期0息、月供10250
+    source: https://afs.airstarfinance.net/af-installments/
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official

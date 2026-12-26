@@ -1,0 +1,168 @@
+id: mona-l03
+name: MONA L03
+order: 1
+spec_url: https://www.xiaopeng.com/L03/configuration.html
+finance_url: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+spec_verify_status: official
+spec_collected_at: '2026-12-24'
+res_default: 35
+sales: 15693
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: 2026-12-31（以定金支付时间为准）
+down_rule: 0 首付起
+terms: 2年0息 / 3-5年低息（36/60期）
+benefits: 2年0息、3年期前2年免息、3-5年低息、融易购Plus 方案与 30,000 商城积分二选一
+exclusive: 金融方案与 30,000 商城积分二选一
+banks: 小鹏融资租赁/中国银行/平安银行/建设银行/中信银行/民生银行/招商银行/交通银行/浦发银行/兴业银行/工商银行/农业银行/广发银行/上海银行
+subsidy: 低息方案指定银行可享国家贴息（财金〔2026〕1号）
+charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
+charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
+models:
+- id: xpeng-l03-625-max
+  model: MONA L03 625 Max
+  powertrain: 纯电
+  price: 144800
+  list_price: 144800
+  cltc_kwh_100km: 12.4
+  range_km: 625
+  battery: 69kWh 磷酸铁锂（3C 超充）· 中创新航
+  level: 紧凑型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4650
+    width: 1920
+    height: 1600
+  wheelbase_mm: 2850
+  curb_kg: 1920
+  trunk: 539-1640L + 前备厢102L
+  launch: '2026-07-16'
+  battery_kwh: 69
+  platform: null
+  drive: 后置后驱 183kW/280N·m
+  charge: 10–80% ≥19.1min（3C）
+  accel_s: 6.6
+  top_speed_kmh: 180
+  warranty: 整车5年/12万公里 · 三电8年/16万公里
+  adas: 小鹏图灵AI智驾 · 图灵芯片 750TOPS
+  cockpit: MT8676 · 15.6英寸中控
+  schemes:
+  - id: l03max-2y
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6033
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：L03 625 Max 全国建议零售价 144,800、0 首付、24 期、月供 6,033、利息 0
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: l03max-36
+    name: 3-5年低息36期
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4134
+    tail: 0
+    interest: 4040
+    note: 官网金融计算器：0 首付、36 期、月供 4,134、利息 4,040、年化费率 0.93%
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: l03max-60
+    name: 3-5年低息60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2615
+    tail: 0
+    interest: 12091
+    note: 官网金融计算器：0 首付、60 期、月供 2,615、利息 12,091、年化费率 1.67%
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: xpeng-l03-625-ultra-se
+  model: MONA L03 625 Ultra SE
+  powertrain: 纯电
+  price: 156800
+  list_price: 156800
+  cltc_kwh_100km: 12.4
+  range_km: 625
+  battery: 69kWh 磷酸铁锂（3C 超充）· 中创新航
+  level: 紧凑型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4650
+    width: 1920
+    height: 1600
+  wheelbase_mm: 2850
+  curb_kg: null
+  trunk: 539-1640L + 前备厢102L
+  launch: '2026-07-16'
+  battery_kwh: 69
+  platform: null
+  drive: 后置后驱 183kW/280N·m
+  charge: 10–80% ≥19.1min（3C）
+  accel_s: 6.6
+  top_speed_kmh: 180
+  warranty: 整车5年/12万公里 · 三电8年/16万公里
+  adas: 小鹏图灵AI智驾 · 图灵芯片 1500TOPS
+  cockpit: MT8676 · 15.6英寸中控
+  schemes:
+  - id: l03ultra-2y
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 6533
+    tail: 0
+    interest: 0
+    note: 官网金融计算器：L03 625 Ultra SE 全国建议零售价 156,800、0 首付、24 期、月供 6,533、利息 0
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: l03ultra-36
+    name: 3-5年低息36期
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 4477
+    tail: 0
+    interest: 4375
+    note: 官网金融计算器：0 首付、36 期、月供 4,477、利息 4,375、年化费率 0.93%
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: l03ultra-60
+    name: 3-5年低息60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2832
+    tail: 0
+    interest: 13093
+    note: 官网金融计算器：0 首付、60 期、月供 2,832、利息 13,093、年化费率 1.67%
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official

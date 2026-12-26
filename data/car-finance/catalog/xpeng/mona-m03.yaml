@@ -1,0 +1,94 @@
+id: mona-m03
+name: MONA M03
+order: 2
+spec_url: https://www.xiaopeng.com/m03_2026/configuration.html
+finance_url: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+spec_verify_status: official
+spec_collected_at: '2026-12-24'
+res_default: 32
+sales: 6037
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: 2026-12-31（以定金支付时间为准）
+down_rule: 0 首付起，首付比例 0–71% 可调
+terms: 2年0息 / 3年期前2年免息 / 3-5年低息 / 融易购Plus
+benefits: 30,000 积分或每年1000度电卡×3
+exclusive: 贴息方案与 30,000 积分、电卡三选一；0 息不适用国家贴息
+banks: 小鹏融租/中行/平安/建行/中信/民生/招行/交行/浦发/兴业/工行/农行/广发/上海银行
+subsidy: 低息方案指定银行可享国家贴息（财金〔2026〕1号）
+charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
+charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
+models:
+- id: xpeng-mona-m03
+  model: MONA M03 540 长续航版
+  powertrain: 纯电
+  price: 119800
+  list_price: 119800
+  cltc_kwh_100km: 10.8
+  range_km: 540
+  battery: 51.8kWh 磷酸铁锂 · 弗迪
+  level: 紧凑型车
+  body: 5门5座掀背车
+  seats: 5
+  size_mm:
+    length: 4785
+    width: 1896
+    height: 1445
+  wheelbase_mm: 2815
+  curb_kg: 1675
+  trunk: 600-1600L
+  launch: '2026-04-02'
+  battery_kwh: 51.8
+  platform: null
+  drive: 前置前驱 160kW
+  charge: 30–80% 26min
+  accel_s: 7.4
+  top_speed_kmh: 170
+  warranty: 整车5年/12万公里
+  adas: 基础辅助驾驶（本配置无图灵芯片）
+  cockpit: MT8676 · 15.6英寸中控
+  schemes:
+  - id: m03-2y
+    name: 2年0息
+    down: 0
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 4992
+    tail: 0
+    interest: 0
+    note: 24期，0首付起
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: m03-36
+    name: 3-5年低息36期
+    down: 0
+    term: 36
+    phases:
+    - from: 1
+      to: 36
+      m: 3421
+    tail: 0
+    interest: 3342
+    note: 36期等额，年化约1.79%
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: m03-60
+    name: 3-5年低息60期
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 2163
+    tail: 0
+    interest: 10003
+    note: 60期等额，年化约3.20%
+    source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official

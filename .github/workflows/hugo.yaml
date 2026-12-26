@@ -77,6 +77,10 @@ jobs:
           key: hugo-${{ github.run_id }}
           restore-keys:
             hugo-
+      - name: Validate car-finance data
+        run: |
+          python -m pip install --quiet pyyaml
+          python scripts/car-finance/verify.py
       - name: Build the site
         run: |
           hugo \
@@ -84,6 +88,9 @@ jobs:
             --minify \
             --baseURL "${{ steps.pages.outputs.base_url }}/" \
             --cacheDir "${{ runner.temp }}/hugo_cache"
+      - name: Verify car-finance API output
+        run: |
+          python scripts/car-finance/check_build.py public
       - name: Cache save
         id: cache-save
         uses: actions/cache/save@v4

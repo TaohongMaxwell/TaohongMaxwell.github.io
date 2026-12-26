@@ -1,0 +1,121 @@
+id: i6
+name: i6
+order: 0
+spec_url: https://www.lixiang.com/i6
+finance_url: https://www.lixiang.com/help/loaninstruction.html
+spec_verify_status: official
+spec_collected_at: '2026-12-24'
+res_default: 38
+sales: 21854
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: 2026-12-31 24:00 前支付定金
+down_rule: 年费率1.99% 0首付起；随心还首付3.98万起
+terms: 1–5 年；随心还 5 年
+benefits: 限时订购 10,000 元现金减免
+exclusive: 复购礼（铂金音响/3万积分）可叠加；首任车主每车限一次
+banks: 中行/建行/交行/农行/招行/平安/中信/微众/东正汽车金融
+subsidy: 理想不收取金融服务费；以金融机构审批为准
+charger_benefit: 以当期购车政策为准：购车权益含家用充电桩时赠 7kW 交流桩及 30 米内基础安装；否则可在官方商城购买 7kW / 20kW 充电桩套包
+charger_source: https://www.lixiang.com/help/detail/65.html
+models:
+- id: li-i6-rwd
+  model: i6 后轮驱动版
+  powertrain: 纯电
+  price: 239800
+  list_price: 249800
+  cltc_kwh_100km: 13.4
+  range_km: 780
+  battery: 96kWh 磷酸铁锂(连山5C) · 中创新航/欣旺达
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4950
+    width: 1935
+    height: 1655
+  wheelbase_mm: 3000
+  curb_kg: 2395
+  trunk: 728L
+  launch: '2026-10-28'
+  battery_kwh: 96
+  platform: 800V
+  drive: 后置后轮驱动 250kW
+  charge: 5C · 10分钟补能约500km
+  accel_s: 6.8
+  top_speed_kmh: 200
+  warranty: 整车5年/10万公里 · 电池8年/16万公里
+  adas: 马赫VLA · 马赫M100 1280TOPS · 1激光雷达
+  cockpit: 高通骁龙8797 · 29英寸6K全景屏
+  schemes:
+  - id: i6-0down
+    name: 1.99% 0首付
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 4395
+    tail: 0
+    interest: 23861
+    note: 年费率1.99%，官方允许0–90%首付可调（本期仅录官方示例档）
+    source: https://www.lixiang.com/help/loaninstruction.html
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: i6-15
+    name: 1.99% 15%首付
+    down: 35970
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3735
+    tail: 0
+    interest: 20281
+    note: 官方示例档，首付越高利息越少
+    source: https://www.lixiang.com/help/loaninstruction.html
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official
+  - id: i6-suihuan
+    name: 随心还
+    down: 39800
+    term: 60
+    phases:
+    - from: 1
+      to: 11
+      m: 633
+    - from: 12
+      to: 12
+      m: 40633
+    - from: 13
+      to: 23
+      m: 507
+    - from: 24
+      to: 24
+      m: 40507
+    - from: 25
+      to: 35
+      m: 380
+    - from: 36
+      to: 36
+      m: 40380
+    - from: 37
+      to: 47
+      m: 253
+    - from: 48
+      to: 48
+      m: 40253
+    - from: 49
+      to: 59
+      m: 127
+    - from: 60
+      to: 60
+      m: 40127
+    tail: 0
+    interest: 22800
+    note: 理想官网金融试算器（2026-12-24 复核，购车价格按权益后 239,800 元，与同车其余方案同基准）：首付39,800、贷款200,000、总利息22,800、年化利率（单利）3.80%，每年前11期只还利息、第12/24/36/48/60期归还当月利息+20%本金；官网页默认购车价为指导价249,800（未减限时现金减免10,000），按指导价试算总利息为23,940；另有网页金融产品标签显示年费率1.99%，与试算明细不一致，以试算明细为准
+    source: https://www.lixiang.com/mall/one/calc.html
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official

@@ -1,0 +1,18 @@
+{{- /*
+  car-finance 数据 API（静态 JSON）：与页面同目录输出 /vibecoding/car-finance/index.json。
+  由 data/car-finance/ 生成；字段契约见 data/car-finance/schema.json 与 _docs/car-finance/02-schema.md「数据 API」。
+  页面模板 car-finance.html 不读数据，前端 JS（car-finance-data.js）运行时请求本文件。
+*/ -}}
+{{- $cf := index hugo.Data "car-finance" -}}
+{{- if not (and $cf $cf.meta $cf.brands $cf.catalog $cf.policies) -}}{{ errorf "car-finance: data/car-finance/ 数据缺失（需要 meta.yaml / brands.yaml / catalog/ / policies.yaml）" }}{{- end -}}
+{{- dict
+  "schema_version" $cf.meta.schema_version
+  "snapshot_date" $cf.meta.snapshot_date
+  "valid_until" $cf.meta.valid_until
+  "sales_month" $cf.meta.sales_month
+  "sales_source" $cf.meta.sales_source
+  "brands" (where $cf.brands.brands "status" "active")
+  "source_sites" ($cf.meta.source_sites | default slice)
+  "catalog" $cf.catalog
+  "policies" (sort $cf.policies.policies "order")
+| jsonify -}}

@@ -1,0 +1,172 @@
+{
+  "schema_version": 2,
+  "format": "cfc-data-manifest/1",
+  "description": "car-finance 发布层数据契约（data/car-finance/）。verify.py 读取本文件驱动字段校验；人读说明见 _docs/car-finance/02-schema.md。缺失值一律 null，数据中不出现字符串「未核实」。",
+  "constants": {
+    "powertrain": ["纯电", "增程", "插混"],
+    "verify_status": ["official", "media"],
+    "brand_status": ["active", "candidate", "blocked", "excluded"],
+    "policy_status_key": ["on", "soon", "policy"]
+  },
+  "entities": {
+    "meta": {
+      "fields": {
+        "schema_version": {"type": "integer", "required": true, "enum": [2]},
+        "snapshot_date": {"type": "date", "required": true, "desc": "最近一次全量核验日"},
+        "valid_until": {"type": "date", "required": true, "desc": "全部方案 valid_until 的众数（并列取早）"},
+        "sales_month": {"type": "string", "required": true, "pattern": "^\\d{4}-\\d{2}$"},
+        "sales_source": {"type": "string", "required": true, "nonempty": true},
+        "source_sites": {"type": "array", "required": true, "item": {"entity": "source_site"}, "desc": "非品牌官网（或需单独标题）的来源域名 → linkTitle 标题"}
+      }
+    },
+    "source_site": {
+      "fields": {
+        "domains": {"type": "array", "required": true, "item": {"type": "string", "nonempty": true}},
+        "label": {"type": "string", "required": true, "nonempty": true}
+      }
+    },
+    "brand": {
+      "fields": {
+        "id": {"type": "slug", "required": true},
+        "name": {"type": "string", "required": true, "nonempty": true},
+        "status": {"type": "enum", "required": true, "enum": ["active", "candidate", "blocked", "excluded"]},
+        "direct_sale": {"type": "boolean", "required": true, "nullable": true, "desc": "是否符合「全国统一售价」口径"},
+        "crawlable": {"type": "boolean", "required": true, "nullable": true, "desc": "官网参数 / 金融数字是否可采集"},
+        "official_url": {"type": "https_url", "required": true, "nullable": true},
+        "domains": {"type": "array", "required": true, "item": {"type": "string", "nonempty": true}, "desc": "链接归属判定与 linkTitle 映射用的域名片段"},
+        "link_label": {"type": "string", "required": false, "nullable": true, "nonempty": true},
+        "expected_configs": {"type": "integer", "required": true, "nullable": true, "gt": 0, "desc": "官网在售配置数（盘点口径）"},
+        "expected_configs_basis": {"type": "enum", "required": true, "nullable": true, "enum": ["exact", "approx"], "desc": "expected_configs 的依据：exact 精确盘点 / approx 约数（页面覆盖率显示「约」）；expected_configs 为 null 时必须为 null"},
+        "audited_at": {"type": "date", "required": true, "nullable": true},
+        "note": {"type": "string", "required": true, "nullable": true}
+      }
+    },
+    "series": {
+      "desc": "catalog/<brand-id>/<series-id>.yaml；车系级共享字段，models[] 同名键可覆盖（见 overridable）。",
+      "overridable": [
+        "spec_url", "finance_url", "res_default", "policy_period", "policy_deadline", "down_rule",
+        "terms", "benefits", "exclusive", "banks", "subsidy", "charger_benefit", "charger_source"
+      ],
+      "fields": {
+        "id": {"type": "slug", "required": true, "desc": "品牌内唯一、永不复用；= 文件名"},
+        "name": {"type": "string", "required": true, "nonempty": true},
+        "order": {"type": "integer", "required": true, "min": 0, "desc": "品牌内官方车系顺序（小到大）"},
+        "spec_url": {"type": "https_url", "required": false, "nullable": true},
+        "finance_url": {"type": "https_url", "required": false, "nullable": true},
+        "spec_verify_status": {"type": "enum", "required": true, "enum": ["official", "media"]},
+        "spec_collected_at": {"type": "date", "required": true},
+        "res_default": {"type": "number", "required": false, "nullable": true, "min": 0, "max": 100},
+        "sales": {"type": "integer", "required": false, "nullable": true, "gt": 0, "desc": "车系月零售销量（辆）"},
+        "policy_period": {"type": "string", "required": false, "nullable": true},
+        "policy_deadline": {"type": "string", "required": false, "nullable": true},
+        "down_rule": {"type": "string", "required": false, "nullable": true},
+        "terms": {"type": "string", "required": false, "nullable": true},
+        "benefits": {"type": "string", "required": false, "nullable": true},
+        "exclusive": {"type": "string", "required": false, "nullable": true},
+        "banks": {"type": "string", "required": false, "nullable": true},
+        "subsidy": {"type": "string", "required": false, "nullable": true},
+        "charger_benefit": {"type": "string", "required": false, "nullable": true},
+        "charger_source": {"type": "https_url", "required": false, "nullable": true}
+      }
+    },
+    "model": {
+      "desc": "车系文件 models[] 中的配置；models 内不允许出现 sales / brand / series / spec_verify_status / spec_collected_at。",
+      "resolved_required": [
+        "id", "model", "powertrain", "price", "list_price", "cltc_kwh_100km", "range_km", "battery",
+        "level", "body", "seats", "size_mm", "wheelbase_mm", "curb_kg", "trunk", "launch", "battery_kwh",
+        "platform", "drive", "charge", "accel_s", "top_speed_kmh", "warranty", "adas", "cockpit",
+        "spec_url", "finance_url", "spec_verify_status", "spec_collected_at", "res_default", "sales",
+        "policy_period", "policy_deadline", "down_rule", "terms", "benefits", "exclusive", "banks",
+        "subsidy", "charger_benefit", "charger_source", "schemes"
+      ],
+      "fields": {
+        "id": {"type": "slug", "required": true, "desc": "全库唯一、永不复用"},
+        "model": {"type": "string", "required": true, "nonempty": true, "desc": "配置显示名"},
+        "powertrain": {"type": "enum", "required": true, "enum": ["纯电", "增程", "插混"]},
+        "price": {"type": "integer", "required": true, "gt": 0, "unit": "元", "desc": "官方权益后裸车价"},
+        "list_price": {"type": "integer", "required": true, "gt": 0, "unit": "元", "desc": "官方指导价，须 >= price"},
+        "cltc_kwh_100km": {"type": "number", "required": true, "nullable": true, "gt": 0, "unit": "kWh/100km", "desc": "CLTC 电耗；不适用 / 未公布为 null（不用 0 占位）"},
+        "cltc_source": {"type": "https_url", "required": false, "nullable": true, "desc": "CLTC 电耗公开来源"},
+        "cltc_note": {"type": "string", "required": false, "nullable": true},
+        "range_km": {"type": "integer", "required": true, "nullable": true, "gt": 0, "unit": "km", "desc": "CLTC 纯电续航"},
+        "battery": {"type": "string", "required": true, "nullable": true, "desc": "电池类型与电芯品牌"},
+        "level": {"type": "string", "required": true, "nullable": true},
+        "body": {"type": "string", "required": true, "nullable": true, "desc": "车身结构（展示「车身结构 / 座位数」行）"},
+        "seats": {"type": "integer", "required": true, "nullable": true, "min": 1, "max": 12, "desc": "座位数；6/7 座筛选用"},
+        "size_mm": {"type": "size_mm", "required": true, "nullable": true, "unit": "mm"},
+        "wheelbase_mm": {"type": "integer", "required": true, "nullable": true, "gt": 0, "unit": "mm"},
+        "curb_kg": {"type": "curb_kg", "required": true, "nullable": true, "unit": "kg", "desc": "整备质量；官方给区间时为 {min, max}"},
+        "trunk": {"type": "string", "required": true, "nullable": true},
+        "launch": {"type": "date_or_month", "required": true, "nullable": true},
+        "battery_kwh": {"type": "number", "required": true, "nullable": true, "gt": 0, "unit": "kWh"},
+        "platform": {"type": "string", "required": true, "nullable": true},
+        "drive": {"type": "string", "required": true, "nullable": true},
+        "charge": {"type": "string", "required": true, "nullable": true},
+        "accel_s": {"type": "number", "required": true, "nullable": true, "gt": 0, "unit": "s", "desc": "0–100km/h 加速"},
+        "top_speed_kmh": {"type": "integer", "required": true, "nullable": true, "gt": 0, "unit": "km/h"},
+        "warranty": {"type": "string", "required": true, "nullable": true},
+        "adas": {"type": "string", "required": true, "nullable": true},
+        "cockpit": {"type": "string", "required": true, "nullable": true},
+        "extra_specs": {"type": "extra_specs", "required": false, "nullable": true, "desc": "官网参数页其余字段（存储层保留，展示层不读）"},
+        "battery_modes": {"type": "array", "required": false, "nullable": true, "item": {"entity": "battery_mode"}, "nonempty_items": true, "desc": "换电车型电池方案（租电 BaaS / 买断电池，数组第一项为默认；当前未使用）"},
+        "schemes": {"type": "array", "required": true, "item": {"entity": "scheme"}, "nonempty_items": true}
+      }
+    },
+    "scheme": {
+      "fields": {
+        "id": {"type": "slug", "required": true},
+        "name": {"type": "string", "required": true, "nonempty": true},
+        "down": {"type": "integer", "required": true, "min": 0, "unit": "元"},
+        "term": {"type": "integer", "required": true, "gt": 0, "unit": "期"},
+        "phases": {"type": "array", "required": true, "item": {"entity": "phase"}, "nonempty_items": true},
+        "tail": {"type": "integer", "required": true, "min": 0, "unit": "元"},
+        "interest": {"type": "number", "required": true, "nullable": true, "min": 0, "unit": "元"},
+        "note": {"type": "string", "required": true},
+        "source": {"type": "https_url", "required": true},
+        "collected_at": {"type": "date", "required": true},
+        "valid_until": {"type": "date", "required": true},
+        "verify_status": {"type": "enum", "required": true, "enum": ["official", "media"]}
+      }
+    },
+    "phase": {
+      "fields": {
+        "from": {"type": "integer", "required": true, "min": 1},
+        "to": {"type": "integer", "required": true, "min": 1},
+        "m": {"type": "integer", "required": true, "min": 0, "unit": "元/月"}
+      }
+    },
+    "battery_mode": {
+      "desc": "换电车型电池方案；price / list_price 覆盖车型价，monthly_fee 为电池租用月费（买断填 0），schemes 不填沿用车型方案。",
+      "fields": {
+        "id": {"type": "slug", "required": true},
+        "name": {"type": "string", "required": true, "nonempty": true},
+        "price": {"type": "integer", "required": true, "gt": 0, "unit": "元"},
+        "list_price": {"type": "integer", "required": false, "nullable": true, "gt": 0, "unit": "元"},
+        "monthly_fee": {"type": "number", "required": true, "min": 0, "unit": "元/月"},
+        "note": {"type": "string", "required": false, "nullable": true},
+        "recommended": {"type": "boolean", "required": false, "nullable": true},
+        "schemes": {"type": "array", "required": false, "nullable": true, "item": {"entity": "scheme"}, "nonempty_items": true}
+      }
+    },
+    "policy": {
+      "fields": {
+        "id": {"type": "slug", "required": true},
+        "order": {"type": "integer", "required": true},
+        "title": {"type": "string", "required": true, "nonempty": true},
+        "code": {"type": "string", "required": true},
+        "status": {"type": "string", "required": true, "nonempty": true},
+        "status_key": {"type": "enum", "required": true, "enum": ["on", "soon", "policy"]},
+        "when": {"type": "string", "required": true},
+        "what": {"type": "string", "required": true},
+        "impact": {"type": "string", "required": true},
+        "sources": {"type": "array", "required": true, "item": {"entity": "policy_source"}, "nonempty_items": true}
+      }
+    },
+    "policy_source": {
+      "fields": {
+        "label": {"type": "string", "required": true, "nonempty": true},
+        "url": {"type": "https_url", "required": true}
+      }
+    }
+  }
+}

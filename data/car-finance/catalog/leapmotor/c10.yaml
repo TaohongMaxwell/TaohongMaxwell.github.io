@@ -1,0 +1,64 @@
+id: c10
+name: C10
+order: 0
+spec_url: https://cn.leapmotor.com/parameter-pk-web.html?carTypeId=10
+finance_url: https://cn.leapmotor.com/
+spec_verify_status: official
+spec_collected_at: '2026-12-24'
+res_default: 30
+sales: 13409
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: 2026-12-31 24:00 前定购
+down_rule: 最低 0 首付；8万2年0息需首付 51,300 元
+terms: 至高8万2年0息 / 最低0首付至高5年超长贷
+benefits: 12月限时专项权益1,500元、交强险补贴950元、5,000元选装基金、免费7kW充电桩
+exclusive: 金融礼与部分选装礼按门店规则叠加
+banks: 零跑官方合作金融机构（以门店为准）
+subsidy: 以零跑官方金融礼与门店审核为准
+charger_benefit: 免费 7kW 充电桩（12 月限时权益，价值 2,680 元，不含安装）
+charger_source: https://www.leapmotor.com/C10.html
+models:
+- id: leapmotor-c10-660
+  model: C10 660 智享版
+  powertrain: 纯电
+  price: 131300
+  list_price: 132800
+  cltc_kwh_100km: 13.8
+  range_km: 660
+  battery: 81.9kWh 磷酸铁锂 · 中创新航/亿纬动力/国轩高科
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4749
+    width: 1900
+    height: 1680
+  wheelbase_mm: 2825
+  curb_kg: 2040
+  trunk: 510-1809L
+  launch: '2026-06-16'
+  battery_kwh: 81.9
+  platform: 800V
+  drive: 后置后轮驱动 230kW
+  charge: 30–80% 约16min
+  accel_s: 6.02
+  top_speed_kmh: 190
+  warranty: 整车4年/12万公里 · 首任非营运整车与三电终身质保
+  adas: Leapmotor Pilot 组合驾驶辅助
+  cockpit: 高通骁龙8295P · 17.3英寸中控
+  schemes:
+  - id: c10-8w2y
+    name: 8万2年0息
+    down: 51300
+    term: 24
+    phases:
+    - from: 1
+      to: 24
+      m: 3333
+    tail: 0
+    interest: 0
+    note: 官方金融礼至高8万2年0息；指导价132,800，权益后131,300
+    source: https://cn.leapmotor.com/
+    collected_at: '2026-12-24'
+    valid_until: '2026-12-31'
+    verify_status: official

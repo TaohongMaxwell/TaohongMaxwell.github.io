@@ -1,0 +1,71 @@
+# 新能源车成本预算 · AI / Agent 使用说明
+
+> 这是 Hong's Site 站内「新能源车成本预算」板块（/vibecoding/car-finance/）的 AI 使用说明，仅供该板块使用，不是全站指引。页面用于对比中国市场上直销新能源乘用车的官方价格、金融方案与 5 年用车成本（官方数据 + 公式估算 + 本机假设）。本文件不展示在页面可视区域，页面页脚只有指向它的链接。
+
+## 数据与接口
+
+- [数据 API（JSON）](https://taohongmaxwell.github.io/vibecoding/car-finance/index.json)：页面唯一数据源，静态 JSON，无需鉴权；顶层字段 `schema_version`（当前 2）、`snapshot_date`、`valid_until`、`sales_month`、`sales_source`、`brands`、`source_sites`、`catalog`、`policies`。
+- [页面（HTML）](https://taohongmaxwell.github.io/vibecoding/car-finance/)：浏览器打开后可交互选择车型、查看图表、手动填写方案、导出结果。
+- 口径与字段人读说明（仓库本地文档，不公网发布）：`_docs/car-finance/02-schema.md`；品牌注册表 / 车系文件结构见 `data/car-finance/schema.json`。
+
+### index.json 结构速查
+
+- `brands[]`：仅 `status: active` 的品牌，数组顺序即页面厂商顺序。字段：`id`、`name`、`domains`、`link_label`、`official_url`、`expected_configs`、`expected_configs_basis`（`exact` / `approx`）、`audited_at`、`note`。
+- `catalog[brandId][seriesId]`：一个车系一个对象（车系共享字段 + `models[]`）：
+  - 车系级：`id`、`name`、`order`、`spec_url`、`finance_url`、`spec_verify_status`、`spec_collected_at`、`res_default`（5 年残值率 %）、`sales`（车系月零售销量，可为 null）、`policy_period`、`policy_deadline`、`down_rule`、`terms`、`benefits`、`exclusive`、`banks`、`subsidy`、`charger_benefit`、`charger_source`；
+  - `models[]` 配置级：`id`（全库唯一）、`model`、`powertrain`（`纯电` / `增程` / `插混`）、`price`（权益后裸车价，元）、`list_price`（官方指导价，元）、`cltc_kwh_100km`（CLTC 电耗，kWh/100km，可为 null）、`range_km`、`battery`、`level`、`body`、`seats`、`size_mm{length,width,height}`、`wheelbase_mm`、`curb_kg`（整数或 `{min,max}`）、`trunk`、`launch`、`battery_kwh`、`platform`、`drive`、`charge`、`accel_s`、`top_speed_kmh`、`warranty`、`adas`、`cockpit`、`cltc_source`、`cltc_note`、`extra_specs`、`finance_note`（无官方金融方案时的说明）、`schemes[]`；某配置与车系级同名字段不同时，配置级字段覆盖车系级。
+  - `schemes[]` 金融方案：`id`、`name`、`down`（首付元）、`term`（期数）、`phases[{from,to,m}]`（连续覆盖第 1..term 期，`m` 为该段月供元）、`tail`（尾款元）、`interest`（官方总利息元，可为 null 表示未公布）、`note`、`source`（官方来源 URL）、`collected_at`、`valid_until`、`verify_status`（`official` 官方 / `media` 媒体转述；`schemes` 可为空数组，此时用 `finance_note` 说明，页面可通过本机手动方案对比）。
+  - 缺失值统一为 `null`（页面显示「未核实」）；价格与金融数字以数据快照日为准，实际以品牌官网为准。
+- `policies[]`：与购车相关的国标与政策（`order`、`title`、`code`、`status`、`when`、`what`、`impact`、`sources[]`）。
+
+## 页面计算口径（复核数字时使用）
+
+- 权益后裸车价 `price`、官方指导价 `list_price`；购置税按 2026–2027 年新能源汽车减半口径：`T = price ÷ 1.13 × 10%`，税额 `= T − min(T/2, 15000)`，上牌费默认 300 元。
+- 保险估算：首年 `price × 2.89%`（提车时一次性）；续保 `price × 2.31% / 年`。按年实缴：第 13、25、37、49… 月各计一次；平摊到每月：续保按 5 年 4 次均摊到 60 个月（`× 4 ÷ 60`）。
+- 月均能源费（仅纯电）：`月里程 × CLTC电耗 ÷ 100 ÷ 续航达成率 × 1.1 × 电价`；增程 / 插混不计能源费。续航达成率按省份档位（城区 / 高速，%）：粤桂琼 80/65；沪苏浙皖闽赣鄂湘渝川黔滇 75/60；京津冀鲁豫陕 70/55；晋蒙辽吉黑甘青宁新藏 65/50；默认上海 75%。
+- 轮胎均摊：`4 × 800 元 ÷ min(40000 km / 月里程, 60 月)`。固定开销默认：家停车 400、公司停车 450、临时停车 50、高速通行 150、保养 50、修车预留 0、洗车 100、电价 1.3 元/度、月里程 1250 km、上牌 300、家充桩 0。
+- 残值：`裸车价 × 残值率`（优先车型 `res_default`，缺失用兜底残值率，默认 35%）；残值按 0 月裸车价 → 60 月匀速折旧。持有成本不扣残值；回血成本 = 截至该月累计支出 + 剩余未还月供与尾款 − 该月残值估算（净支出，不是回血金额）。
+- 预算承受：`建议上限 = 月稳定结余 × (1 − 余量)`；`月供峰值 + 月均养车 ≤ 建议上限` 为可承受，`≤ 月稳定结余` 为偏紧，更高为超预算。页面默认期望月供 5000 元、全款预期支出 250000 元、月稳定结余 6000 元、余量 15%。
+- 5 年总支出 = 60 个月现金流累加；5 年净成本 = 5 年总支出 − 5 年残值；5 年月均现金支出 = 总支出 ÷ 60；5 年全成本月均 = 净成本 ÷ 60。
+
+## 导出结果与复核链接
+
+- 页面「导出 TXT」「导出 JSON」导出的是**核心结果**（不含 48 项全表）：数据元信息（`snapshot_date` / `valid_until` / `schema_version` / API 与 llms.txt 地址 / `reproduce_url`）、本机设定（视图、预算、余量、保险方式、残值率、固定开销输入、续航达成率 / 轮胎 / 保养均摊）、每款已选车型的当前方案（官方 / 媒体 / 手动）、核心结果（提车一次性、5 年总支出、5 年净成本、5 年月均现金支出、5 年全成本月均、月均固定开销、月均能源费、残值率与残值、月供峰值）以及来源链接（官方参数页、官方金融页、方案来源）。
+- `data.reproduce_url`（导出）是复合深链：`https://taohongmaxwell.github.io/vibecoding/car-finance/?s=<base64url(UTF-8 JSON)>`。打开即按同一组状态重新计算并渲染页面，供 AI 或人工在原页面复核。
+- `?s=` 解码后的 JSON：`{ v: 1, selected: [modelId...], schemes: {modelId: schemeId}, battery: {modelId: modeId}, manualByModel: {modelId: [scheme...]}, cfg: {固定开销与地区等输入}, view: { view, scale, insMode, monthlyBudget, totalBudget, showExpect, resRate } }`。手动方案 `id` 以 `manual:` 开头、`verify_status: "manual"`，属于本机输入而非官方数据；页面也会把状态保存在用户本机 localStorage（键 `cfc-selection`、`cfc-manualSchemes`、`cfc-view` 及既有 `cfc-*`）。
+
+## 提示词模板
+
+### 能联网读取 URL 的 Agent 版
+
+```text
+你是新能源汽车购车成本分析助手。请先读取数据源：
+- 数据 API：https://taohongmaxwell.github.io/vibecoding/car-finance/index.json
+- 使用说明与口径：https://taohongmaxwell.github.io/vibecoding/car-finance/llms.txt
+
+规则：
+1. 只使用 index.json 中的字段与上述口径计算/解释，缺失值（null）如实说明，不要编造或推算官方未公布的数据。
+2. 如果用户提供复核链接（?s=... 的页面地址），先打开它并用页面显示的当前方案与核心结果核对，再回答；若与导出文本不一致，以页面复核链接为准。
+3. 用户补充的手动方案（verify_status=manual）要标注「手动填写，非官方数据」，与官方方案分开表述。
+4. 给结论时同时给出车型、方案名、首付/期数/月供分段/尾款/总利息，以及 5 年总支出、5 年净成本、月均等关键数字，并附上官方参数页 / 金融页 / 方案来源链接与数据快照日。
+
+用户需求：{在此填写预算、用车地区、月里程、期望车型或问题}
+```
+
+### 只能接收粘贴文本的 AI 应用版（DeepSeek / 豆包等）
+
+```text
+下面是我从「新能源车成本预算」页面导出的测算结果（包含数据快照、本机设定、每款车当前金融方案、核心结果和复核链接）。请基于这些内容回答我的问题：
+1. 只使用我给的数据，区分「官方数据 / 公式估算 / 本机手动方案（非官方）」；缺失或未公布的信息直接说明，不要猜测。
+2. 需要复核时，请引用其中的「复核本页」链接、数据 API 链接和官方来源链接，方便我打开原页面核对。
+3. 比较车型时列出关键差异（首付、月供、总利息、5 年总支出、5 年净成本、月均成本、残值）并给出适合我的建议与理由。
+
+【粘贴导出的 TXT 或 JSON 全文】
+
+我的问题：{在此填写你的问题}
+```
+
+## 免责声明
+
+- 本站与各汽车品牌无隶属关系，商标归各自权利人所有；数据为公开页面官方数据的快照，存在时效性，实际价格、权益与金融方案以品牌官网、APP 及金融机构审核为准。
+- 页面中的估算（保险、能源费、轮胎、保养、残值、预算承受等）基于上述公式与读者本机假设，不构成购车或贷款建议；国标与政策信息不构成法律意见。

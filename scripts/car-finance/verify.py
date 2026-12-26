@@ -336,6 +336,12 @@ def main():
                 res = dict(shared)
                 res.update(m)
                 mid = m.get("id", "<no-id>")
+                if not isinstance(res.get("schemes"), list):
+                    fail(f"{mwhere} ({mid}): schemes 必须为数组（可为空数组）")
+                elif not res["schemes"]:
+                    note = res.get("finance_note")
+                    if not isinstance(note, str) or not note.strip():
+                        fail(f"{mwhere} ({mid}): schemes 为空时必须填写 finance_note 说明原因")
                 for k in model_schema.get("resolved_required", []):
                     if k not in res:
                         fail(f"{mwhere} ({mid}): 解析后缺少字段 {k}（车系级与配置级都未提供）")
@@ -432,7 +438,7 @@ def main():
     used_series = set()
     ms = [r for _, _, _, r in resolved_models]
     for lo, hi in tiers:
-        tier = [m for m in ms if is_num(m.get("price")) and lo * 10000 <= m["price"] < hi * 10000]
+        tier = [m for m in ms if is_num(m.get("price")) and lo * 10000 <= m["price"] < hi * 10000 and m.get("schemes")]
         groups = {}
         for m in tier:
             key = f"{m.get('brand')}|{m.get('series')}"
@@ -504,7 +510,10 @@ def main():
             if sch and isinstance(sch[0], dict) and sch[0].get("verify_status") != "official":
                 warn(f"{m['id']}: 默认方案 schemes[0] 是 {sch[0].get('verify_status')}（{sch[0].get('id')}），建议官方主推方案排第一")
     cltc_null = sum(1 for m in ms if m.get("cltc_kwh_100km") is None)
+    no_scheme = [m.get("id") for m in ms if not m.get("schemes")]
     ok(f"规模：{len(ms)} 车型 / {len(schemes)} 方案 / {len(active_brands)} 品牌 / {sum(len([f for f in os.listdir(os.path.join(CATALOG, b)) if f.endswith('.yaml')]) for b in active_ids if os.path.isdir(os.path.join(CATALOG, b)))} 车系；powertrain={dict(pt)}；cltc 为空 {cltc_null} 款")
+    if no_scheme:
+        info(f"无官方方案车型 {len(no_scheme)} 款（schemes 为空，已填 finance_note，可由页面手动方案对比）：{', '.join(no_scheme[:20])}{'…' if len(no_scheme) > 20 else ''}")
 
     # ---------- 覆盖率（按品牌 expected_configs，仅提示不计 WARN） ----------
     cov = []

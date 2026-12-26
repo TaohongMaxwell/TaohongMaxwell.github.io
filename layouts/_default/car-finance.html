@@ -401,6 +401,8 @@
         <span class="spacer"></span>
         <button class="pinbtn" id="defaultSelected" type="button" title="按数据库内销量按价位动态选出销冠（10–15 / 15–20 / 20–25 / 25–35 / 35 万以上，同车系不重复），同车系取档内最低价配置；销量随手动刷新更新，不在网页实时获取">默认</button>
         <button class="pinbtn" id="clearSelected" type="button">清空</button>
+        <button class="pinbtn" id="exportTxt" type="button" title="导出当前测算结果（核心结果 + 复核链接 + 官方来源链接）为 TXT，可直接粘贴给 AI 应用">导出 TXT</button>
+        <button class="pinbtn" id="exportJson" type="button" title="导出当前测算结果（核心结果 + 复核链接 + 官方来源链接）为 JSON">导出 JSON</button>
       </div>
       <div class="picks" id="picks"></div>
     </section>
@@ -507,7 +509,7 @@
           <tr><td><span class="poltag soon">估算</span></td><td>购置税与上牌</td><td>2026–2027 年新能源汽车减半征收：全额税额 T = 车价 ÷ 1.13 × 10%，应纳税额 = T − min(T/2, 15000)；上牌费默认 300 元。</td></tr>
           <tr><td><span class="poltag soon">估算</span></td><td>轮胎、保养、残值</td><td>轮胎 = 4 条 × 800 元 ÷ min(4 万公里, 5 年) 换胎周期，按月里程自动均摊；残值 = 5 年后卖车可变现的预计成交价（裸车价 × 残值率），不是贷款余额或额外收益；残值率优先用车型数据（res_default），缺失时才用兜底残值率（默认 35%）；保养、洗车为读者自填的常见口径。</td></tr>
           <tr><td><span class="poltag soon">估算</span></td><td>5 年月均现金支出 / 5 年全成本月均</td><td>5 年总支出 ÷ 60、5 年净成本 ÷ 60，用于和月供、月结余横向对照，不是每月实际扣款。</td></tr>
-          <tr><td><span class="poltag policy">本地假设</span></td><td>固定开销、预算与承受力、购车条件自检</td><td>停车、电价、里程、高速、保养、洗车、修车预留、上牌、家充桩、残值兜底、实际电费 / 实际保费、月稳定结余、余量、自检选项都是你填写的个人参数，只保存在浏览器本地（localStorage），不上传、不随公开数据发布；预算参考线（期望月供 / 全款预期支出）只在本次打开页面期间有效，不写入 localStorage。</td></tr>
+          <tr><td><span class="poltag policy">本地假设</span></td><td>固定开销、预算与承受力、购车条件自检</td><td>停车、电价、里程、高速、保养、洗车、修车预留、上牌、家充桩、残值兜底、实际电费 / 实际保费、月稳定结余、余量、自检选项都是你填写的个人参数，只保存在浏览器本地（localStorage），不上传、不随公开数据发布；已选车型与顺序、每车所选金融方案、手动金融方案库、视图与刻度、期望月供 / 全款预期支出也会保存在本机浏览器，刷新后自动恢复，可在「本机记忆与数据导出」中一键清空。</td></tr>
           <tr><td><span class="poltag policy">本地假设</span></td><td>未计入项目</td><td>事故自费部分、违章罚款、6 年后年检费、贴膜与车内用品、选装配置、提前还款违约金、地方补贴 / 置换补贴等未计入计算结果。</td></tr>
           <tr><td><span class="poltag on">官方</span></td><td>国标与政策</td><td>按市场监管总局、工信部、中国政府网等正式文本整理（核验日 2026-12-24），不构成法律意见，具体执行以官方发布文本为准。</td></tr>
           </tbody>
@@ -541,13 +543,21 @@
           <li><b>发现问题</b>：先拍照录像留证；小问题要求门店出具书面修复承诺与完成时间；严重问题先不签收，按合同与三包规定协商换车/退车。</li>
         </ul>
       </details>
+      <details class="fold">
+        <summary>本机记忆与数据导出</summary>
+        <div class="fold-body">
+          <div class="muted">本页会把你的选择与输入保存在本机浏览器（localStorage，不上传服务器）：已选车型与顺序、每车所选金融方案（含手动方案）、手动方案库、固定开销、视图 / 刻度 / 预期支出 / 保险缴费方式 / 残值率；刷新或重开浏览器会自动恢复，换浏览器、清浏览器数据或换设备不会保留。车型选择区的「导出 TXT / 导出 JSON」会导出当前核心结果、复核链接（打开即还原同一组选择与结果）和官方来源链接，可粘贴给 AI 应用复核。</div>
+          <div><button class="pinbtn" id="resetMemory" type="button">重置本机记忆（清空本机保存的全部内容并恢复默认）</button></div>
+        </div>
+      </details>
     </section>
 
     <footer class="sitefoot">
       <div><b>数据参考来源：</b>各品牌官方网站（特斯拉、小米汽车、理想汽车、小鹏汽车、零跑汽车、极氪、鸿蒙智行等）。具体来源链接见各车型卡片「来源」与参数对比表；仅取公开参数与金融数字，不复制第三方表格、文案或图片。</div>
+      <div><b>llms.txt：</b>给 AI / Agent 读取的数据接口、计算口径与提示词说明，<a href="{{ "vibecoding/car-finance/llms.txt" | relURL }}" target="_blank" rel="noopener">点击查看 llms.txt</a>。</div>
       <div><b>免责声明：</b>数据为 <span id="footSnapDate">—</span> 核验快照，多数活动截止 <span id="footValidUntil">—</span>。所有方案均来自公开渠道并逐条标注来源（「媒体转述」表示该方案据媒体报道，最终以品牌官方为准），不做任何推算；实际价格、贴息资格与还款计划以品牌 APP、官网及金融机构审核为准。固定开销与残值率为本地假设，仅保存在浏览器，不随公开数据发布；其中续航达成率按地区与出行习惯给出参考估算，电价、保养/修车/洗车、轮胎均摊为常见口径估算，保险费为按统一保险公司估算的预估值，不是实际报价或缴费记录（默认按年实缴展示，可切换平摊到每月）；购置税按 2026–2027 年新能源汽车减半征收口径估算，实际以税务部门和购车发票为准。</div>
-      <div>本站与各汽车品牌无隶属关系，所有商标归各自权利人所有。页面内容仅供决策参考，不构成购车或贷款建议。国标与政策信息为编辑整理，不构成法律意见，具体执行以官方发布文本为准。</div>
-      <div><b>反馈：</b>对页面、数据或交互有建议，欢迎提交 <a href="https://github.com/TaohongMaxwell/TaohongMaxwell.github.io/issues" target="_blank" rel="noopener">Issue</a>。</div>
+      <div class="sitefoot-legal"><b>法律声明：</b>本站与各汽车品牌无隶属关系，所有商标归各自权利人所有。页面内容仅供决策参考，不构成购车或贷款建议。国标与政策信息为编辑整理，不构成法律意见，具体执行以官方发布文本为准。手动填写的金融方案仅保存在你的本机浏览器，属非官方数据，不随公开数据发布。</div>
+      <div>对页面、数据或交互有建议，欢迎提交 <a href="https://github.com/TaohongMaxwell/TaohongMaxwell.github.io/issues" target="_blank" rel="noopener">Issue</a>。</div>
     </footer>
   </div>
   <div id="tip"></div>

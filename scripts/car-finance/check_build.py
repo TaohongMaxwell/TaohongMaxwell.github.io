@@ -5,7 +5,8 @@
 
 检查项：
 1. vibecoding/car-finance/index.json 存在且可解析（schema_version=2，brands / catalog / policies 非空）；
-2. vibecoding/car-finance/index.html 不再内联 scheme-data，且带 data-api 指向 index.json。
+2. vibecoding/car-finance/index.html 不再内联 scheme-data，且带 data-api 指向 index.json、带 llms.txt 超链接；
+3. vibecoding/car-finance/llms.txt 存在且非空（板块专用 AI / Agent 使用说明）。
 退出码非 0 表示失败（阻断部署）。
 """
 import json
@@ -47,9 +48,21 @@ else:
         errs.append("index.html 仍含内联 scheme-data（前后端分离未生效）")
     if not re.search(r'data-api=["\']?[^"\'\s>]*index\.json', html):
         errs.append("index.html 缺少 data-api 指向 index.json")
+    if not re.search(r'href=["\']?[^"\'\s>]*llms\.txt', html):
+        errs.append("index.html 缺少 llms.txt 超链接")
+
+LLMS_PATH = os.path.join(BASE, "llms.txt")
+if not os.path.isfile(LLMS_PATH) or os.path.getsize(LLMS_PATH) == 0:
+    errs.append("缺少 vibecoding/car-finance/llms.txt（板块专用 AI 使用说明）")
+else:
+    with open(LLMS_PATH, encoding="utf-8") as f:
+        llms = f.read()
+    for needle in ("index.json", "reproduce_url", "提示词模板"):
+        if needle not in llms:
+            errs.append(f"llms.txt 缺少关键字：{needle}")
 
 if errs:
     for e in errs:
         print("FAIL:", e)
     sys.exit(1)
-print(f"OK: car-finance API {len(data['brands'])} brands / {len(data['policies'])} policies；index.html 无内联数据")
+print(f"OK: car-finance API {len(data['brands'])} brands / {len(data['policies'])} policies；index.html 无内联数据；llms.txt 可用")

@@ -1604,10 +1604,13 @@ function renderParts() {
     el.innerHTML = '<div class="muted parts-empty">暂无可对比车型：请先在「2. 车型选择」中勾选车型。</div>';
     return;
   }
-  const maxV = Math.max(...rows.map(r => r.p.required), bs.cap, 1);
+  // 两条月供参考线：期望月供（用户设置，#budget / state.monthlyBudget）与建议上限（算出 = 月稳定结余 × (1 − 余量)）
+  const expectVal = Number(state.monthlyBudget) || 0;
+  const maxV = Math.max(...rows.map(r => r.p.required), bs.cap, expectVal, 1);
   const scaleMax = maxV * 1.05;
   const pct = v => (v / scaleMax * 100).toFixed(2);
   const capPct = bs.cap > 0 ? Math.min(100, bs.cap / scaleMax * 100) : 0;
+  const expectPct = expectVal > 0 ? Math.min(100, expectVal / scaleMax * 100) : 0;
   const seg = (cls, val, title, label) => val > 0 ? `<span class="pseg ${cls}" style="width:${pct(val)}%" title="${esc(title)}">${label}</span>` : '';
   const park = c.parkHome + c.parkWork + c.parkTemp;
   const fixedTip = `固定开销（不随车型）${yuan(c.parkHome + c.parkWork + c.parkTemp)} 分项：停车 ${yuan(park)} · 高速通行 ${yuan(c.highway)} · 轮胎均摊 ${yuan(c.tire)} · 保养 ${yuan(c.maintFee)} · 修车预留 ${yuan(c.repairFee)} · 洗车 ${yuan(c.washFee)}`;
@@ -1626,6 +1629,7 @@ function renderParts() {
           ${seg('pseg-var', p.variable, varTip, showIn(p.variable, v => yuan(v)))}
         </div>
         ${bs.cap > 0 ? `<span class="parts-cap" style="left:${capPct.toFixed(2)}%" aria-hidden="true"></span>` : ''}
+        ${expectVal > 0 ? `<span class="parts-expect" style="left:${expectPct.toFixed(2)}%" aria-hidden="true"></span>` : ''}
       </div>
       <div class="parts-total"><b>${yuan(p.required)}</b><span class="pick-badge ${r.aff.cls}">${r.aff.status}</span></div>
     </div>`;
@@ -1635,7 +1639,8 @@ function renderParts() {
       <span><i class="pdot pdot-loan"></i>车本身月供</span>
       <span><i class="pdot pdot-fixed"></i>固定开销（不随车型）</span>
       <span><i class="pdot pdot-var"></i>浮动开销（随车型：能源费 + 续保月均 + 电池租用）</span>
-      ${bs.cap > 0 ? `<span class="pcap-legend">┆ 建议上限 ${yuan(bs.cap)}/月</span>` : ''}
+      ${expectVal > 0 ? `<span class="pexpect-legend" title="期望月供 = 你在第 1 区「预算承受」设置的期望月供（图表参考线）">┆ 期望月供 ${yuan(expectVal)}/月（设置）</span>` : ''}
+      ${bs.cap > 0 ? `<span class="pcap-legend" title="建议上限 = 月稳定结余 × (1 − 余量)，由「预算承受」区算出">┆ 建议上限 ${yuan(bs.cap)}/月（算出）</span>` : ''}
     </div>
     <div class="parts-rows">${rowsHtml}</div>
     <div class="muted parts-note">按已选方案的月供峰值 + 当前固定开销与随车型的能源费 / 续保月均 / 电池租用估算；首付、购置税与上牌、首年保险、家充桩（提车一次性）和尾款不计入本图，见车型卡片「查看成本明细」（弹窗）与表 1。</div>`;

@@ -546,8 +546,9 @@ html[data-theme="dark"] .cfc-page { --cfc-p-loan: #60a5fa; --cfc-p-fixed: #34d39
 .cfc-page .pdot-fixed, .cfc-page .pseg-fixed { background: var(--cfc-p-fixed); }
 .cfc-page .pdot-var, .cfc-page .pseg-var { background: var(--cfc-p-var); }
 .cfc-page .pcap-legend { color: var(--cfc-limittext); font-weight: 600; }
+.cfc-page .pexpect-legend { color: var(--cfc-accent); font-weight: 600; }
 .cfc-page .parts-rows { display: flex; flex-direction: column; gap: 8px; }
-.cfc-page .parts-row { display: grid; grid-template-columns: minmax(140px, 230px) minmax(0, 1fr) auto; align-items: center; gap: 10px; }
+.cfc-page .parts-row { display: grid; grid-template-columns: 230px minmax(0, 1fr) 124px; align-items: center; gap: 10px; } /* 固定列宽：各行绘图区等宽，两条月供参考线（期望月供 / 建议上限）与条形才上下对齐 */
 .cfc-page .parts-name { display: flex; align-items: center; flex-wrap: wrap; min-width: 0; font-size: 12.5px; line-height: 1.35; }
 .cfc-page .parts-name .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; margin-right: 6px; }
 .cfc-page .parts-nm { font-weight: 600; overflow-wrap: anywhere; }
@@ -557,7 +558,8 @@ html[data-theme="dark"] .cfc-page { --cfc-p-loan: #60a5fa; --cfc-p-fixed: #34d39
 .cfc-page .pseg { display: block; height: 100%; overflow: hidden; white-space: nowrap; text-align: center; font-size: 10.5px; line-height: 18px; color: var(--cfc-p-segink); font-variant-numeric: tabular-nums; box-sizing: border-box; border-right: 2px solid var(--cfc-card); }
 .cfc-page .pseg:last-child { border-right: 0; }
 .cfc-page .parts-cap { position: absolute; top: -4px; bottom: -4px; width: 0; border-left: 2px dashed var(--cfc-limit); opacity: .85; pointer-events: none; }
-.cfc-page .parts-total { display: flex; align-items: center; gap: 6px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.cfc-page .parts-expect { position: absolute; top: -4px; bottom: -4px; width: 0; border-left: 2px dashed var(--cfc-accent); opacity: .85; pointer-events: none; }
+.cfc-page .parts-total { display: flex; align-items: center; justify-content: flex-end; gap: 6px; white-space: nowrap; font-variant-numeric: tabular-nums; min-width: 0; }
 .cfc-page .parts-total b { font-size: 13px; font-weight: 650; }
 .cfc-page .parts-note { margin-top: 10px; font-size: 11px; line-height: 1.6; }
 .cfc-page .pick-expandrow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }

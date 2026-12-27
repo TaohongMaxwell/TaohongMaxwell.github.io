@@ -81,6 +81,18 @@ function startServer() {
   check('表 1 有 28 行数据且含「每月最低需要」行', info.table1 === 28 && info.hasRequiredRow, `rows=${info.table1} required=${info.hasRequiredRow}`);
   check('表 2 有 24 行数据且含 C-IASI 行', info.table2 === 24 && info.hasCiasi, `rows=${info.table2} ciasi=${info.hasCiasi}`);
   check('对比视图「每月最低需要构成」有 5 行堆叠条', info.partsRows === 5, `partsRows=${info.partsRows}`);
+
+  // 构成图两条月供参考线：期望月供（设置值，取 state.monthlyBudget）与建议上限（算出值），各行同一 x 坐标（固定列宽对齐）
+  const lineInfo = await page.evaluate(() => {
+    const lefts = (s) => [...document.querySelectorAll(s)].map((el) => Math.round(el.getBoundingClientRect().left));
+    const caps = lefts('#partsView .parts-cap');
+    const exps = lefts('#partsView .parts-expect');
+    const bars = lefts('#partsView .parts-bar');
+    const legend = (document.querySelector('#partsView .parts-legend') || {}).textContent || '';
+    const same = (a) => a.length > 0 && new Set(a).size === 1;
+    return { ok: same(caps) && same(exps) && same(bars) && caps.length === exps.length && caps.length === bars.length && /期望月供/.test(legend) && /建议上限/.test(legend), detail: `caps=${[...new Set(caps)].join('/')} exps=${[...new Set(exps)].join('/')} bars=${[...new Set(bars)].join('/')}` };
+  });
+  check('构成图两条月供参考线（期望月供设置值 / 建议上限算出值）且各行对齐', lineInfo.ok, lineInfo.detail);
   check('车型卡片有「查看成本明细」按钮', info.detailBtns === 5, `detailBtns=${info.detailBtns}`);
   check('存在「导出数据」且无 TXT 导出', info.exportBtn && !info.exportTxt, `exportData=${info.exportBtn} exportTxt=${info.exportTxt}`);
   check('存在「隐藏期望月供」按钮', info.toggleExpect, '');

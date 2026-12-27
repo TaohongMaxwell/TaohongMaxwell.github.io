@@ -159,6 +159,35 @@ def check_value(tag, v, spec, where):
                     fail(f"{where}: {tag}.{k} 数组元素只能为标量")
             elif x is not None and not isinstance(x, (str, int, float, bool)):
                 fail(f"{where}: {tag}.{k} 只能为标量或标量数组")
+    elif t == "policy_compliance":
+        if not isinstance(v, dict):
+            fail(f"{where}: {tag} 必须为对象（policy id → 符合状态）")
+            return
+        if not v:
+            fail(f"{where}: {tag} 不能为空对象")
+        for pid, rec in v.items():
+            w = f"{where}.{tag}.{pid}"
+            if not isinstance(pid, str) or not re.fullmatch(r"[a-z0-9][a-z0-9-]*", pid):
+                fail(f"{w}: 键必须为 policy id（小写字母 / 数字 / 连字符）")
+                continue
+            if not isinstance(rec, dict):
+                fail(f"{w}: 必须为对象 {{status, basis, source, verified_at}}")
+                continue
+            for k in rec:
+                if k not in ("status", "basis", "source", "verified_at"):
+                    fail(f"{w}: 未知字段 {k}")
+            for k in ("status", "basis", "verified_at"):
+                if k not in rec:
+                    fail(f"{w}: 缺少字段 {k}")
+            if "status" in rec and rec.get("status") not in ("met", "not_met", "unverified"):
+                fail(f"{w}: status 必须是 met / not_met / unverified 之一，当前 {rec.get('status')!r}")
+            if "basis" in rec and (not isinstance(rec.get("basis"), str) or not rec["basis"].strip()):
+                fail(f"{w}: basis 必须为非空字符串")
+            s = rec.get("source")
+            if s is not None and (not isinstance(s, str) or not s.startswith("https://") or " " in s):
+                fail(f"{w}: source 必须为 https 链接或 null: {s!r}")
+            if "verified_at" in rec and not valid_date(rec.get("verified_at")):
+                fail(f"{w}: verified_at 不是 YYYY-MM-DD 日期: {rec.get('verified_at')!r}")
     elif t == "array":
         if not isinstance(v, list):
             fail(f"{where}: {tag} 必须为数组，当前 {v!r}")
@@ -242,6 +271,8 @@ def main():
 
     # ---------- policies ----------
     pdata = load_yaml(POLICIES)
+    policy_ids = set()
+    compliance_policy_ids = set()
     if not isinstance(pdata, dict) or not isinstance(pdata.get("policies"), list):
         fail("policies.yaml 必须是 {policies: [...]}")
     else:
@@ -253,8 +284,13 @@ def main():
             validate_entity(f"policies.yaml policies[{i}]", pol, E["policy"], "policy")
             if isinstance(pol, dict) and isinstance(pol.get("id"), str):
                 pids.append(pol["id"])
+                policy_ids.add(pol["id"])
+                if pol.get("compliance") is True:
+                    compliance_policy_ids.add(pol["id"])
         if len(pids) != len(set(pids)):
             fail("policies.yaml policy id 有重复")
+    if not compliance_policy_ids:
+        fail("policies.yaml 没有任何 compliance: true 的国标，页面「国标符合数量」会恒为 0")
 
     # ---------- catalog ----------
     if not os.path.isdir(CATALOG):
@@ -373,6 +409,16 @@ def main():
         if is_num(r.get("price")) and is_num(r.get("list_price")) and r["list_price"] < r["price"]:
             fail(f"{mid}: list_price {r['list_price']} 必须 >= price {r['price']}")
         # extra_specs 可选；schemes 业务校验在下方统一做
+        pc = r.get("policy_compliance")
+        if isinstance(pc, dict):
+            for pid in pc:
+                if pid not in policy_ids:
+                    fail(f"{mid}: policy_compliance 引用了 policies.yaml 中不存在的 id {pid!r}")
+                elif pid not in compliance_policy_ids:
+                    fail(f"{mid}: policy_compliance 引用了非国标政策 {pid!r}（policies.yaml 中 compliance 不为 true）")
+    compliance_models = [r.get("id") for _, _, _, r in resolved_models if isinstance(r.get("policy_compliance"), dict)]
+    if compliance_models:
+        info(f"国标符合数据：{len(compliance_models)} 款车型（{', '.join(compliance_models)}）；可判定国标 {len(compliance_policy_ids)} 项")
 
     # 方案校验（与旧版一致的业务规则）
     schemes = [(r, s) for _, _, _, r in resolved_models for s in (r.get("schemes") or []) if isinstance(s, dict)]

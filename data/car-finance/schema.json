@@ -46,7 +46,7 @@
       "overridable": [
         "spec_url", "finance_url", "res_default", "policy_period", "policy_deadline", "down_rule",
         "terms", "benefits", "exclusive", "banks", "subsidy", "charger_benefit", "charger_source",
-        "repair_economy", "repair_economy_basis", "repair_economy_source"
+        "repair_economy", "repair_economy_basis", "repair_economy_source", "policy_compliance"
       ],
       "fields": {
         "id": {"type": "slug", "required": true, "desc": "品牌内唯一、永不复用；= 文件名"},
@@ -70,7 +70,8 @@
         "charger_source": {"type": "https_url", "required": false, "nullable": true},
         "repair_economy": {"type": "enum", "required": false, "nullable": true, "enum": ["G+", "G", "A", "M", "P"], "desc": "C-IASI 耐撞性与维修经济性分指数评级（G+ 优秀+ / G 优秀 / A 良好 / M 一般 / P 较差）；未检索到官方测评记录为 null"},
         "repair_economy_basis": {"type": "string", "required": false, "nullable": true, "desc": "C-IASI 测评批次与被测年款（如 C-IASI 2025 年第三次测评（2026-03 公布）· 2025 款）"},
-        "repair_economy_source": {"type": "https_url", "required": false, "nullable": true, "desc": "评级来源 URL（优先 ciasi.org.cn 官方页面）"}
+        "repair_economy_source": {"type": "https_url", "required": false, "nullable": true, "desc": "评级来源 URL（优先 ciasi.org.cn 官方页面）"},
+        "policy_compliance": {"type": "policy_compliance", "required": false, "desc": "车型 × 国标/政策符合状态映射：{<policy id>: {status: met 符合 / not_met 不符合 / unverified 未核实, basis, source, verified_at}}；键必须是 policies.yaml 中 compliance: true 的 id；缺省（未收录）按未核实处理，不在数据里写 null 占位"}
       }
     },
     "model": {
@@ -159,8 +160,10 @@
       "fields": {
         "id": {"type": "slug", "required": true},
         "order": {"type": "integer", "required": true},
+        "short": {"type": "string", "required": true, "nonempty": true, "desc": "页面紧凑标签（成本明细弹窗的国标胶囊用，如「电池安全」「门把手」）"},
         "title": {"type": "string", "required": true, "nonempty": true},
         "code": {"type": "string", "required": true},
+        "compliance": {"type": "boolean", "required": true, "desc": "是否属于可判定车型符合情况的国家标准：true 计入「国标符合数量」与政策表「已选车型」列；购置税等政策为 false（不参与符合判定）"},
         "status": {"type": "string", "required": true, "nonempty": true},
         "status_key": {"type": "enum", "required": true, "enum": ["on", "soon", "policy"]},
         "when": {"type": "string", "required": true},

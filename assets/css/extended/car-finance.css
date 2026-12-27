@@ -298,13 +298,14 @@ html[data-theme="dark"] .cfc-page .cfc-theme .icon-moon { display: none; }
 .cfc-page .card-note a { color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; }
 /* 国标与政策表（第 5 区） */
 .cfc-page .polwrap { overflow-x: auto; margin-top: 10px; -webkit-overflow-scrolling: touch; }
-.cfc-page .poltable { display: table; table-layout: fixed; border-collapse: collapse; width: 100%; min-width: 1134px; font-size: 12px; word-break: normal; }
-.cfc-page .poltable col.pol-status { width: 84px; }
-.cfc-page .poltable col.pol-code { width: 140px; }
-.cfc-page .poltable col.pol-title { width: 270px; }
-.cfc-page .poltable col.pol-when { width: 200px; }
-.cfc-page .poltable col.pol-impact { width: 300px; }
-.cfc-page .poltable col.pol-src { width: 140px; } /* 六列合计 1134px，1280 笔记本不出横向滚动 */
+.cfc-page .poltable { display: table; table-layout: fixed; border-collapse: collapse; width: 100%; min-width: 1220px; font-size: 12px; word-break: normal; }
+.cfc-page .poltable col.pol-status { width: 80px; }
+.cfc-page .poltable col.pol-models { width: 208px; }
+.cfc-page .poltable col.pol-code { width: 126px; }
+.cfc-page .poltable col.pol-title { width: 244px; }
+.cfc-page .poltable col.pol-when { width: 180px; }
+.cfc-page .poltable col.pol-impact { width: 268px; }
+.cfc-page .poltable col.pol-src { width: 114px; } /* 七列合计 1220px，1280 笔记本不出横向滚动 */
 .cfc-page .poltable th, .cfc-page .poltable td { border: 1px solid var(--cfc-line); padding: 9px 10px; text-align: left; vertical-align: top; white-space: normal; overflow-wrap: anywhere; line-height: 1.65; }
 .cfc-page .poltable thead th { background: var(--cfc-surface); font-weight: 600; font-size: 12px; white-space: nowrap; }
 .cfc-page .poltable tbody tr:hover td { background: var(--cfc-hover); }
@@ -324,6 +325,32 @@ html[data-theme="dark"] .cfc-page .cfc-theme .icon-moon { display: none; }
 .cfc-page .poltable .polimpact { color: var(--cfc-ink); }
 .cfc-page .poltable .polsrc a { display: block; color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; margin-bottom: 4px; font-size: 11.5px; }
 .cfc-page .poltable .polsrc a:last-child { margin-bottom: 0; }
+/* 国标符合：第 5 区顶部卡片 + 政策表「已选车型」列胶囊（符合绿 / 不符合红 / 未核实灰） */
+.cfc-page .polsum { margin: 10px 0 12px; padding: 11px 14px; border: 1px solid var(--cfc-line); border-radius: 10px; background: var(--cfc-card); }
+.cfc-page .polsum-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 6px; font-size: 13px; }
+.cfc-page .polsum-head b { font-size: 14px; }
+.cfc-page .polsum-head .muted { font-size: 11.5px; }
+.cfc-page .polsum-row { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 3px 12px; padding: 6px 0; border-top: 1px dashed var(--cfc-line); font-size: 12.5px; line-height: 1.55; }
+.cfc-page .polsum-name { font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
+.cfc-page .polsum-stat { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px; font-variant-numeric: tabular-nums; }
+.cfc-page .polsum-met { color: var(--cfc-chipselink); font-weight: 700; }
+.cfc-page .polsum-nm { color: var(--cfc-limittext); font-weight: 600; }
+.cfc-page .polsum-un { color: var(--cfc-ink2); }
+.cfc-page .polsum-sep { color: var(--cfc-ink2); }
+.cfc-page .polsum-none { display: inline-block; padding: 1px 8px; border-radius: 999px; background: var(--cfc-surface); border: 1px solid var(--cfc-line); color: var(--cfc-ink2); font-size: 11px; font-weight: 600; }
+.cfc-page .polsum-note { margin-top: 8px; padding-top: 6px; border-top: 1px solid var(--cfc-line); font-size: 11px; line-height: 1.6; }
+.cfc-page .poltable td.polmodels { padding: 7px 8px; font-size: 11px; line-height: 1.5; }
+.cfc-page .polpgroup { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 4px; margin-bottom: 4px; }
+.cfc-page .polpgroup:last-child { margin-bottom: 0; }
+.cfc-page .polplabel { flex: none; padding: 1px 5px; border-radius: 4px; font-size: 10px; font-weight: 700; white-space: nowrap; }
+.cfc-page .polplabel.met { background: var(--cfc-chipsel); color: var(--cfc-chipselink); }
+.cfc-page .polplabel.not_met { background: var(--cfc-limitbg); color: var(--cfc-limittext); border: 1px solid var(--cfc-limitborder); }
+.cfc-page .polplabel.unverified { background: var(--cfc-surface); color: var(--cfc-ink2); border: 1px solid var(--cfc-line); }
+.cfc-page .polpitems { display: flex; flex-wrap: wrap; gap: 3px 4px; min-width: 0; }
+.cfc-page .polpill { display: inline-block; max-width: 100%; padding: 1px 6px; border-radius: 999px; font-size: 10.5px; font-weight: 600; line-height: 1.55; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; vertical-align: middle; }
+.cfc-page .polpill.met { background: var(--cfc-chipsel); color: var(--cfc-chipselink); }
+.cfc-page .polpill.not_met { background: var(--cfc-limitbg); color: var(--cfc-limittext); border: 1px solid var(--cfc-limitborder); }
+.cfc-page .polpill.unverified { background: var(--cfc-surface); color: var(--cfc-ink2); border: 1px solid var(--cfc-line); }
 /* 数据与口径说明表（附录前） */
 .cfc-page .asekey { margin-top: 8px; }
 .cfc-page .asekey .poltag { margin: 0 2px; }
@@ -631,10 +658,23 @@ html[data-theme="dark"] .cfc-page { --cfc-p-loan: #60a5fa; --cfc-p-fixed: #34d39
 .cfc-page .pm-callout { margin-top: 8px; padding: 8px 10px; border-radius: 8px; background: var(--cfc-warnbg); border: 1px solid var(--cfc-warnline); color: var(--cfc-ink); font-size: 12px; line-height: 1.6; }
 .cfc-page .pm-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; border-top: 1px solid var(--cfc-line); padding-top: 10px; }
 .cfc-page .pm-foot-note { flex: 1 1 220px; font-size: 11px; line-height: 1.55; }
+/* 成本明细弹窗「4 国标符合」段 */
+.cfc-page .pm-polsum { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 6px; font-size: 12.5px; line-height: 1.5; }
+.cfc-page .pm-polsum .muted { font-size: 11px; }
+.cfc-page .pm-polpills { display: flex; flex-wrap: wrap; gap: 4px 5px; }
+.cfc-page .pm-polpills .polpill { font-size: 11px; }
+.cfc-page .pm-polfold { margin-top: 8px; font-size: 11.5px; }
+.cfc-page .pm-polfold summary { cursor: pointer; color: var(--cfc-link); font-weight: 600; }
+.cfc-page .pm-pollist { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 5px; }
+.cfc-page .pm-pollist li { padding-top: 5px; border-top: 1px dashed var(--cfc-line); line-height: 1.55; }
+.cfc-page .pm-pollist .polpill { margin-right: 4px; }
+.cfc-page .pm-polbasis { color: var(--cfc-ink2); overflow-wrap: anywhere; }
 @media (max-width: 640px) {
     .cfc-page .parts-row { grid-template-columns: minmax(0, 1fr) auto; row-gap: 3px; }
     .cfc-page .parts-plot { grid-column: 1 / -1; grid-row: 2; }
     .cfc-page .pickpanel { padding: 14px; width: 97vw; max-height: 94vh; }
     .cfc-page .pm-parts { grid-template-columns: 1fr; }
     .cfc-page .pm-big { font-size: 26px; }
+    .cfc-page .polsum { padding: 9px 10px; }
+    .cfc-page .polsum-row { flex-direction: column; align-items: flex-start; gap: 2px; }
 }

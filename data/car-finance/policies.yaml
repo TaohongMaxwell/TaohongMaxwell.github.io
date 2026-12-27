@@ -1,8 +1,10 @@
 policies:
 - id: battery-safety
   order: 4
+  short: 电池安全
   title: 动力电池安全新国标：热失控后要求不起火、不爆炸
   code: GB 38031—2025
+  compliance: true
   status: 已实施
   status_key: 'on'
   when: 2026-07-01 起新申请型式批准的车型须符合；已获批在售车型过渡期至 2027-07-01
@@ -17,8 +19,10 @@ policies:
     url: https://www.qlwb.com.cn/detail/28004128.html
 - id: door-handle
   order: 5
+  short: 门把手
   title: 车门把手新国标：必须保留机械释放，全隐藏式电动把手受约束
   code: GB 48001—2026
+  compliance: true
   status: 即将实施
   status_key: soon
   when: 2027-01-01 起新申请型式批准车型执行（手部操作空间要求 2028-01-01 起）；已获批车型 2029-01-01 前达标
@@ -33,8 +37,10 @@ policies:
     url: https://www.cnr.cn/2013qcpd/2015xc/20261209/t20261209_527897793.shtml
 - id: physical-controls
   order: 7
+  short: 实体按键
   title: 实体按键新国标：转向灯、挡位、喇叭等关键功能必须保留实体操纵件
   code: GB 4094—2026
+  compliance: true
   status: 即将实施
   status_key: soon
   when: 新申请型式批准车型 2027-07-01 起执行（实体操纵件、AEB 标志、车道偏离预警标志三项要求 2028-07-01 起）；已获批车型 2029-01-01 起执行
@@ -47,8 +53,10 @@ policies:
     url: https://www.12365auto.com/news/20261217/581174.shtml
 - id: single-pedal
   order: 2
+  short: 单踏板
   title: 单踏板模式新国标：出厂默认不得「松油门即刹停」
   code: GB 21670—2025
+  compliance: true
   status: 分步实施
   status_key: 'on'
   when: 新申请型式批准车型大部分要求 2026-01-01 起；单踏板相关条款 2027-01-01 起；已获批在售车型 2027-01-01 起整体执行
@@ -61,8 +69,10 @@ policies:
     url: https://www.cnr.cn/2013qcpd/2015xc/20261209/t20261209_527897793.shtml
 - id: energy-consumption
   order: 1
+  short: 电耗限值
   title: 电动汽车电耗限值强制国标：不达标不能进购置税减免目录
   code: GB 36980.1—2025
+  compliance: true
   status: 已实施
   status_key: 'on'
   when: 2026-01-01 起新申请型式批准纯电乘用车执行；已获批车型过渡期至 2028-01-01
@@ -75,8 +85,10 @@ policies:
     url: https://www.miit.gov.cn/jgsj/zbys/gzdt/art/2025/art_24420ee139384a429886a8199cb11424.html
 - id: purchase-tax
   order: 3
+  short: 购置税
   title: 新能源汽车购置税：2026–2027 年减半征收，减税额上限 1.5 万元
   code: 财政部 税务总局 工信部公告 2023 年第 10 号
+  compliance: false
   status: 执行中
   status_key: policy
   when: 2026-01-01 至 2027-12-31 期间开票的新能源乘用车
@@ -89,8 +101,10 @@ policies:
     url: https://www.miit.gov.cn/jgsj/zbys/gzdt/art/2025/art_24420ee139384a429886a8199cb11424.html
 - id: driver-assistance
   order: 6
+  short: L2 智驾
   title: L2 组合驾驶辅助强制国标：划定三类系统边界，要求驾驶员监测与数据记录
   code: GB 47955—2026
+  compliance: true
   status: 即将实施
   status_key: soon
   when: 2027-01-01 起实施（新申请型式批准车型；已获批在售车型的过渡安排以官方后续解读为准）
@@ -103,8 +117,10 @@ policies:
     url: https://www.cnr.cn/2013qcpd/2015xc/20261209/t20261209_527897793.shtml
 - id: aeb
   order: 8
+  short: AEB
   title: AEB 强制国标：自动紧急制动将从「卖点配置」变为轻型车准入要求
   code: GB 39901—2025
+  compliance: true
   status: 即将实施
   status_key: soon
   when: 2028-01-01 起实施
@@ -113,3 +129,81 @@ policies:
   sources:
   - label: 国家标准全文公开系统
     url: https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=DDE21A4549963A4DF9428F3D7DAB651D
+- id: ev-safety
+  order: 9
+  short: 一键断电
+  title: 电动汽车安全新国标：首次强制物理「一键断电」装置
+  code: GB 18384—2025
+  compliance: true
+  status: 分步实施
+  status_key: 'on'
+  when: 新申请型式批准车型 2026-07-01 起；已获批在产车型 2027-07-01 起
+  what: 首次强制物理「一键断电」装置（静止非充放电状态下，一个动作切断高压回路）；新增整车刮底（35 km/h、150 mm 半球）、维修断开装置、涉水 150 mm 等要求。
+  impact: 2027-07-01 后生产的存量在产车型才强制；2026-07 记者走访时多数在售车尚未配物理断电按钮。2027 年上半年买车要逐项书面确认，或等 2027-07-01 后生产。
+  sources:
+  - label: 央广网转中国消费者报（2026-01-18）
+    url: https://www.cnr.cn/2013qcpd/2015xc/20260118/t20260118_527497241.shtml
+  - label: 凤凰网汽车（2026-07-01）
+    url: https://auto.ifeng.com/c/8uOwlm0iIxs
+- id: vehicle-safety
+  order: 10
+  short: GB 7258
+  title: 机动车运行安全技术条件：2027-07-01 起新生产乘用车须满足 AEBS、ESC、默认加速与动能回收等要求
+  code: GB 7258—2026
+  compliance: true
+  status: 即将实施
+  status_key: soon
+  when: 2027-07-01 起新生产乘用车执行（以生产日期计）；此前生产的存量车不追溯
+  what: 乘用车强制 AEBS、ESC；默认 0–100 km/h 加速时间 ≥5 s；默认动能回收 ≤1 m/s² 且不刹停；新能源载客汽车踏板误踩加速抑制；碰撞后动力切断（气囊展开或 150 ms 内 Δv≥25 km/h）；电池热事件监测与声光报警；L2 须有激活条件确认、手眼脱离检测、运行异常检测；行驶 >10 km/h 关闭驾驶侧娱乐影像 / 游戏。
+  impact: 2027-07-01 后生产才适用，之前生产的存量车不追溯；它是 2027-07-01 分水岭的组成部分，把「生产日期」当硬门槛最稳。
+  sources:
+  - label: 市场监管总局（2026-08-31）
+    url: https://www.samr.gov.cn/xw/sj/art/2026/art_9b2b3fa425e3461e8dc3bd270b410ceb.html
+  - label: 安车检测（2026-09-10）
+    url: https://www.anche.cn/news/industry/90251.html
+- id: ecall
+  order: 11
+  short: eCall
+  title: 车载事故紧急呼叫系统（eCall）：物理 SOS 按键与碰撞自动触发成为强制要求
+  code: GB 45672—2025
+  compliance: true
+  status: 即将实施
+  status_key: soon
+  when: 新申请型式批准车型 2027-07-01 起；已获批在产车型 2028-07-01 起（实施日起第 13 个月）
+  what: 要求配备物理 SOS 按键；正面 / 侧面 / 后部碰撞自动触发呼叫（翻滚非强制）；北斗优先定位；至少支持 4G 全频段。
+  impact: 2027 年新申报车型须满足；现阶段选车可确认是否标配 eCall 与物理 SOS 键。
+  sources:
+  - label: 中汽研标准解读
+    url: https://www.catarc.ac.cn/mobile/detail/0a852800f62c48b1a8b58d7f2347a626
+- id: crash-safety
+  order: 12
+  short: 碰撞安全
+  title: 侧碰与后碰安全新国标：碰撞壁障加重，强化电池包与后排乘员保护
+  code: GB 20071—2025 / GB 20072—2024
+  compliance: true
+  status: 即将实施
+  status_key: soon
+  when: 新申请型式批准车型 2026-07-01 起；已获批在产车型过渡期至 2028-07-01
+  what: GB 20071—2025 侧碰移动壁障由 950 kg 提高到 1400 kg，并强化电池包侧向挤压防护；GB 20072—2024 后碰台车由 1100 kg 提高到 1400 kg，新增高压安全、车门及门锁、乘员撤离、危险警告信号灯、驾驶员位置假人。
+  impact: 2027 年买到的车大概率仍是旧版侧碰 / 后碰要求，2028-07-01 才对存量在产车型强制。
+  sources:
+  - label: 工信部装备工业发展中心（2026-06-22）
+    url: https://www.miit-eidc.org.cn/art/2026/6/22/art_1657_12509.html
+  - label: 工信部装备工业发展中心（2025-10-27）
+    url: https://www.miit-eidc.org.cn/art/2025/10/27/art_1657_11783.html
+- id: cybersecurity
+  order: 13
+  short: 信息安全
+  title: 整车信息安全与软件升级新国标：OTA 需安全、可追溯
+  code: GB 44495—2024 / GB 44496—2024
+  compliance: true
+  status: 即将实施
+  status_key: soon
+  when: 新申报车型 2026-07-01 起；已获批在产车型 2028-01-01 起
+  what: GB 44495—2024 对整车信息安全提出要求（外部连接、通信、软件升级、数据安全）；GB 44496—2024 要求汽车软件升级（OTA）安全、可追溯。
+  impact: 对 2027 年选车不构成车型间差异，2028-01-01 起对存量在产车型强制。
+  sources:
+  - label: 工信部装备工业发展中心（2026-06-22）
+    url: https://www.miit-eidc.org.cn/art/2026/6/22/art_1657_12509.html
+  - label: 工信部装备工业发展中心（2025-10-27）
+    url: https://www.miit-eidc.org.cn/art/2025/10/27/art_1657_11783.html

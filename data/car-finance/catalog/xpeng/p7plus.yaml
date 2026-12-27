@@ -49,6 +49,62 @@ models:
   warranty: 整车5年/12万公里
   adas: 小鹏图灵AI智驾（NGP）· 图灵AI芯片 1颗
   cockpit: MT8676 · 15.6英寸中控 + 8.8英寸仪表 + 全场景HUD
+  policy_compliance:
+    battery-safety:
+      status: met
+      basis: 小鹏 2025-05 官方名单含 P7+（不分年款）；2026 款称热失控后 24 h 不起火
+      source: https://www.cqn.com.cn/auto/content/2025-05/19/content_9105879.htm
+      verified_at: '2026-12-27'
+    door-handle:
+      status: not_met
+      basis: 隐藏式电动门把手（有机械开门冗余），不满足 GB 48001 外把手 60×25×20 mm 手部操作空间；存量车过渡期可卖到 2029-01-01
+      source: null
+      verified_at: '2026-12-27'
+    driver-assistance:
+      status: unverified
+      basis: 有 1 颗 DMS 摄像头；未见 GB 47955—2026 认证声明
+      source: null
+      verified_at: '2026-12-27'
+    physical-controls:
+      status: met
+      basis: 怀挡 + 拨杆 + SOS + 紧急下电实体键
+      source: null
+      verified_at: '2026-12-27'
+    single-pedal:
+      status: met
+      basis: 默认非单踏板刹停，符合 GB 21670—2025 制动默认条款
+      source: null
+      verified_at: '2026-12-27'
+    aeb:
+      status: met
+      basis: 已配备 AEB
+      source: null
+      verified_at: '2026-12-27'
+    ev-safety:
+      status: unverified
+      basis: SOS 旁有「紧急下电开关」（长按），但 2026-07 门店称无外露物理一键断电，是否满足 GB 18384—2025 高压物理断开待以公告为准
+      source: https://www.hntv.tv/cfzxgj/article/1/2072259227642593281
+      verified_at: '2026-12-27'
+    vehicle-safety:
+      status: unverified
+      basis: 2027-07-01 起新生产车强制，存量不追溯；0–100 km/h 6.9 s，AEB / ESC 标配，误踩加速抑制未见公开确认
+      source: https://www.samr.gov.cn/xw/sj/art/2026/art_9b2b3fa425e3461e8dc3bd270b410ceb.html
+      verified_at: '2026-12-27'
+    ecall:
+      status: met
+      basis: 有实体 SOS 按键
+      source: null
+      verified_at: '2026-12-27'
+    crash-safety:
+      status: unverified
+      basis: GB 20071—2025 / GB 20072—2024 对存量在产车型 2028-07-01 起强制，2027 年购车未到节点
+      source: null
+      verified_at: '2026-12-27'
+    cybersecurity:
+      status: unverified
+      basis: GB 44495—2024 / GB 44496—2024 对存量在产车型 2028-01-01 起强制，2027 年购车未到节点
+      source: null
+      verified_at: '2026-12-27'
   schemes:
   - id: xpeng-p7plus-1550-max-tech-s1
     name: 2年0息

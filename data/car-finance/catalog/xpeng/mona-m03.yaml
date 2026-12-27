@@ -1424,6 +1424,62 @@ models:
   warranty: 整车5年/12万公里
   adas: 小鹏图灵AI智驾 · 图灵芯片 2颗
   cockpit: MT8676 · 15.6英寸中控
+  policy_compliance:
+    battery-safety:
+      status: met
+      basis: 小鹏 2025-05 官方名单含 MONA M03（不分年款），称提前满足动力电池新国标
+      source: https://www.cqn.com.cn/auto/content/2025-05/19/content_9105879.htm
+      verified_at: '2026-12-27'
+    door-handle:
+      status: not_met
+      basis: 隐藏式门把手（2026 款仍隐藏），不满足 GB 48001 外把手 60×25×20 mm 手部操作空间；存量车过渡期可卖到 2029-01-01
+      source: null
+      verified_at: '2026-12-27'
+    driver-assistance:
+      status: unverified
+      basis: 有 DMS；未见 GB 47955—2026 认证声明
+      source: null
+      verified_at: '2026-12-27'
+    physical-controls:
+      status: met
+      basis: 怀挡 + 拨杆 + 实体双闪 + SOS 实体键
+      source: null
+      verified_at: '2026-12-27'
+    single-pedal:
+      status: met
+      basis: 默认非单踏板刹停，符合 GB 21670—2025 制动默认条款
+      source: null
+      verified_at: '2026-12-27'
+    aeb:
+      status: met
+      basis: 已配备 AEB
+      source: null
+      verified_at: '2026-12-27'
+    ev-safety:
+      status: unverified
+      basis: 2026-07 门店称 M03 / L03 无外露物理一键断电；是否满足 GB 18384—2025 高压物理断开待以公告为准
+      source: https://www.hntv.tv/cfzxgj/article/1/2072259227642593281
+      verified_at: '2026-12-27'
+    vehicle-safety:
+      status: unverified
+      basis: 2027-07-01 起新生产车强制，存量不追溯；0–100 km/h 7.4 s，AEB / ESC 标配，误踩加速抑制未见公开确认
+      source: https://www.samr.gov.cn/xw/sj/art/2026/art_9b2b3fa425e3461e8dc3bd270b410ceb.html
+      verified_at: '2026-12-27'
+    ecall:
+      status: met
+      basis: 有实体 SOS 按键
+      source: null
+      verified_at: '2026-12-27'
+    crash-safety:
+      status: unverified
+      basis: GB 20071—2025 / GB 20072—2024 对存量在产车型 2028-07-01 起强制，2027 年购车未到节点
+      source: null
+      verified_at: '2026-12-27'
+    cybersecurity:
+      status: unverified
+      basis: GB 44495—2024 / GB 44496—2024 对存量在产车型 2028-01-01 起强制，2027 年购车未到节点
+      source: null
+      verified_at: '2026-12-27'
   schemes:
   - id: xpeng-mona-m03-610-ultra-se-s1
     name: 2年0息

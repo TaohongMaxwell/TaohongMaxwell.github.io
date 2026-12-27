@@ -50,6 +50,62 @@ models:
   exclusive: 四项权益四选一，不可叠加
   banks: 小米官方合作金融机构（以 APP 为准）
   subsidy: 以小米汽车 APP 与金融机构审核为准
+  policy_compliance:
+    battery-safety:
+      status: met
+      basis: 小米称 SU7 / YU7 均达 2025 电池新国标；新一代 SU7 电池系统 55℃ 满电单电芯热失控不扩散、不起火不爆炸
+      source: https://36kr.com/p/3507564398468230
+      verified_at: '2026-12-27'
+    door-handle:
+      status: met
+      basis: 车外机械拉手 + 三重冗余（三路供电 + 备份电源 + 四门应急机械拉手），小米称 100% 符合 GB 48001、提前一年
+      source: https://tech.gmw.cn/2026-03/20/content_38659616.htm
+      verified_at: '2026-12-27'
+    driver-assistance:
+      status: unverified
+      basis: 方向盘监控摄像头 + 疲劳监测；起草单位；未见 GB 47955—2026 认证声明
+      source: null
+      verified_at: '2026-12-27'
+    physical-controls:
+      status: met
+      basis: 怀挡 + 转向灯 / 雨刮拨杆 + 中控物理按键模块 + 启停按键 + SOS 实体键
+      source: null
+      verified_at: '2026-12-27'
+    single-pedal:
+      status: met
+      basis: 默认非单踏板刹停，符合 GB 21670—2025 制动默认条款
+      source: null
+      verified_at: '2026-12-27'
+    aeb:
+      status: met
+      basis: 已配备 AEB
+      source: null
+      verified_at: '2026-12-27'
+    ev-safety:
+      status: unverified
+      basis: 有实体启停按键 + 屏幕「关闭整车电源」；未见物理高压断电装置公开声明
+      source: null
+      verified_at: '2026-12-27'
+    vehicle-safety:
+      status: unverified
+      basis: 2027-07-01 起新生产车强制，存量不追溯；0–100 km/h 5.28 s，AEB / ESC 标配，误踩加速抑制未见公开确认
+      source: https://www.samr.gov.cn/xw/sj/art/2026/art_9b2b3fa425e3461e8dc3bd270b410ceb.html
+      verified_at: '2026-12-27'
+    ecall:
+      status: met
+      basis: C-IASI 显示 E-call 100% 配备
+      source: null
+      verified_at: '2026-12-27'
+    crash-safety:
+      status: unverified
+      basis: GB 20071—2025 / GB 20072—2024 对存量在产车型 2028-07-01 起强制，2027 年购车未到节点
+      source: null
+      verified_at: '2026-12-27'
+    cybersecurity:
+      status: unverified
+      basis: GB 44495—2024 / GB 44496—2024 对存量在产车型 2028-01-01 起强制，2027 年购车未到节点
+      source: null
+      verified_at: '2026-12-27'
   schemes:
   - id: su7-5m3
     name: 限时5免3

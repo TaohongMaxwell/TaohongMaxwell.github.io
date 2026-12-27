@@ -50,6 +50,62 @@ models:
   warranty: 整车5年/10万公里 · 电池8年/16万公里
   adas: 马赫VLA · 马赫M100 1280TOPS · 1激光雷达
   cockpit: 高通骁龙8797 · 29英寸6K全景屏
+  policy_compliance:
+    battery-safety:
+      status: met
+      basis: 理想称 2022 年后车型提前满足动力电池新国标；96 kWh 连山 5C 磷酸铁锂电池
+      source: https://www.cqn.com.cn/auto/content/2025-05/21/content_9106339.htm
+      verified_at: '2026-12-27'
+    door-handle:
+      status: met
+      basis: 全系改物理机械门把手（微动开关），称提前符合 2027 新国标 GB 48001—2026
+      source: https://m.maiche.com/news/detail/3607922_2.html
+      verified_at: '2026-12-27'
+    driver-assistance:
+      status: unverified
+      basis: 马赫 VLA + 1 颗激光雷达；未见 GB 47955—2026 认证声明
+      source: null
+      verified_at: '2026-12-27'
+    physical-controls:
+      status: met
+      basis: 怀挡 / 拨杆 + 物理按键
+      source: null
+      verified_at: '2026-12-27'
+    single-pedal:
+      status: met
+      basis: 默认非单踏板刹停，符合 GB 21670—2025 制动默认条款
+      source: null
+      verified_at: '2026-12-27'
+    aeb:
+      status: met
+      basis: 已配备 AEB
+      source: null
+      verified_at: '2026-12-27'
+    ev-safety:
+      status: unverified
+      basis: 2026-07 门店称当年无改款、不新增一键断电；2026-10-28 上市年款是否按新申报带物理一键断电待以公告批次为准
+      source: null
+      verified_at: '2026-12-27'
+    vehicle-safety:
+      status: unverified
+      basis: 2027-07-01 起新生产车强制；0–100 km/h 6.8 s；2026-10-28 上市，若属新申报则须满足 GB 38031 / 18384 / 20071 / 20072 / 44495 / 44496
+      source: https://www.samr.gov.cn/xw/sj/art/2026/art_9b2b3fa425e3461e8dc3bd270b410ceb.html
+      verified_at: '2026-12-27'
+    ecall:
+      status: met
+      basis: 有 eCall（C-IASI 2025 款 i6 100% 配备）
+      source: null
+      verified_at: '2026-12-27'
+    crash-safety:
+      status: unverified
+      basis: 若 2026-10-28 年款属新申报则须满足；存量在产车型 2028-07-01 起强制，待以公告批次为准
+      source: null
+      verified_at: '2026-12-27'
+    cybersecurity:
+      status: unverified
+      basis: 若 2026-10-28 年款属新申报则须满足；存量在产车型 2028-01-01 起强制，待以公告批次为准
+      source: null
+      verified_at: '2026-12-27'
   schemes:
   - id: i6-0down
     name: 1.99% 0首付

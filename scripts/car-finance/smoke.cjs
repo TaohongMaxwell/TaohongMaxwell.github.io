@@ -6,7 +6,8 @@
 // 对比视图「每月最低需要构成」5 行；车型卡片「查看成本明细」按钮 + 三段式弹窗（开/关/Esc/遮罩/焦点/inert）；
 // 双口径推荐随预算重算；导出数据可下载为合法 JSON（三件事字段之和 = 每月最低需要）+ ?s= 复核链接还原；
 // 本机记忆只保存与默认不同的方案；无官方方案车型可选中并手动填写方案；无 TXT 导出按钮；点击步骤导航立即高亮目标；
-// 系列面板默认最多 3 行 + 上一页 / 下一页 / 展开全部 / 收起；图表不绘制逐月圆点；标尺浮窗实线实心点 / 虚线空心点。
+// 系列面板默认最多 3 行 + 上一页 / 下一页 / 展开全部 / 收起；图表不绘制逐月圆点；标尺浮窗实线实心点 / 虚线空心点；
+// 国标符合：第 5 区顶部卡片（数量口径）+ 政策表「已选车型」7 列胶囊 + 弹窗国标符合段 + 随已选车型联动 + 保存图片。
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
@@ -98,6 +99,78 @@ function startServer() {
   check('存在「导出数据」且无 TXT 导出', info.exportBtn && !info.exportTxt, `exportData=${info.exportBtn} exportTxt=${info.exportTxt}`);
   check('存在「隐藏期望月供」按钮', info.toggleExpect, '');
   check('浮窗步骤导航 6 项', info.navLinks === 6, `links=${info.navLinks}`);
+
+  // 国标符合：第 5 区顶部卡片（数量口径，不写百分比）+ 政策表「已选车型」列（7 列，符合 / 不符合 / 未核实三组胶囊）
+  const compPolicyCount = (api.policies || []).filter((p) => p.compliance === true).length;
+  const compCard = await page.evaluate((n) => {
+    const rows = [...document.querySelectorAll('#policySummary .polsum-row')];
+    const sums = rows.map((r) => r.textContent.replace(/\s+/g, ' ').trim());
+    const heads = [...document.querySelectorAll('.poltable thead th')].map((x) => x.textContent.trim());
+    const trs = [...document.querySelectorAll('#policyBody tr')];
+    const pills = [...document.querySelectorAll('#policyBody .polpill')];
+    const cells = trs.map((tr) => tr.querySelector('.polmodels'));
+    const sumTxt = (document.getElementById('policySummary') || {}).textContent || '';
+    return {
+      rows: rows.length, sums, heads, trs: trs.length, cellsOk: trs.every((tr) => tr.children.length === 7),
+      pills: pills.length, met: pills.filter((p) => p.classList.contains('met')).length,
+      notMet: pills.filter((p) => p.classList.contains('not_met')).length,
+      unverified: pills.filter((p) => p.classList.contains('unverified')).length,
+      nonStd: cells.filter((c) => c && /不适用（政策）/.test(c.textContent)).length,
+      count: (document.getElementById('policyCount') || {}).textContent,
+      noPct: !/%/.test(sumTxt),
+    };
+  }, compPolicyCount);
+  const compCountRe = new RegExp('符合 \\d+ / ' + compPolicyCount + ' 项');
+  check('国标政策顶部卡片按已选车型列符合数量（无百分比）+ 政策表「已选车型」列 7 列胶囊',
+    compCard.rows === info.picks && compCard.sums.some((s) => compCountRe.test(s)) && compCard.noPct
+      && compCard.heads.length === 7 && compCard.heads[1] === '已选车型' && compCard.trs === api.policies.length
+      && compCard.cellsOk && compCard.pills > 0 && compCard.met > 0 && compCard.notMet > 0 && compCard.unverified > 0
+      && compCard.nonStd === 1 && compCard.count === String(api.policies.length),
+    `rows=${compCard.rows} sum=${compCard.sums[2] || ''} heads=${compCard.heads.length} trs=${compCard.trs} pills=${compCard.pills}(met=${compCard.met},not_met=${compCard.notMet},un=${compCard.unverified}) nonStd=${compCard.nonStd}`);
+
+  // 成本明细弹窗「4 国标符合」段：数量 + 12 项国标胶囊 + 可展开逐项依据
+  const compModal = await page.evaluate((n) => {
+    const btn = document.querySelector('#picks .pick[data-id="li-i6-rwd"] [data-detail]');
+    if (!btn) return { ok: false, detail: 'li-i6-rwd not in default picks' };
+    btn.click();
+    const m = document.querySelector('.pickmodal');
+    const open = !!(m && !m.hidden);
+    const pills = m ? m.querySelectorAll('.pm-polpills .polpill').length : 0;
+    const items = m ? m.querySelectorAll('.pm-polfold .pm-pollist li').length : 0;
+    const sum = m ? ((m.querySelector('.pm-polsum') || {}).textContent || '').replace(/\s+/g, ' ').trim() : '';
+    const hasSec = m ? [...m.querySelectorAll('.pm-sec')].some((s) => /国标符合/.test(s.textContent)) : false;
+    const c = m && m.querySelector('.pm-close'); if (c) c.click();
+    const closed = !m || m.hidden;
+    const sumRe = new RegExp('符合 \\d+ / ' + n + ' 项');
+    return { ok: open && closed && hasSec && pills === n && items === n && sumRe.test(sum), detail: `open=${open} closed=${closed} sec=${hasSec} pills=${pills}/${n} items=${items}/${n} sum=${sum.slice(0, 40)}` };
+  }, compPolicyCount);
+  check('成本明细弹窗含「国标符合」段（数量 + 国标胶囊 + 逐项依据）', compModal.ok, compModal.detail);
+
+  // 国标符合卡片与政策表胶囊随已选车型实时联动（删一款后同步，再点「默认」恢复 5 款）
+  const compSync = await page.evaluate(() => {
+    const beforePicks = document.querySelectorAll('#picks .pick').length;
+    const beforeRows = document.querySelectorAll('#policySummary .polsum-row').length;
+    const del = document.querySelector('#picks .pick .delbtn');
+    if (!del) return { ok: false, detail: 'no delbtn' };
+    del.click();
+    const afterPicks = document.querySelectorAll('#picks .pick').length;
+    const afterRows = document.querySelectorAll('#policySummary .polsum-row').length;
+    const def = document.getElementById('defaultSelected'); if (def) def.click();
+    const restored = document.querySelectorAll('#picks .pick').length;
+    const restoredRows = document.querySelectorAll('#policySummary .polsum-row').length;
+    return { ok: beforeRows === beforePicks && afterPicks === beforePicks - 1 && afterRows === afterPicks && restored === 5 && restoredRows === 5, detail: `before=${beforePicks}/${beforeRows} after=${afterPicks}/${afterRows} restored=${restored}/${restoredRows}` };
+  });
+  check('国标符合卡片与政策表胶囊随已选车型实时联动', compSync.ok, compSync.detail);
+
+  // 成本明细弹窗「保存为图片」：新增国标符合段不破坏 Canvas 导出
+  await page.evaluate(() => { const b = document.querySelector('#picks .pick[data-id="li-i6-rwd"] [data-detail]'); if (b) b.click(); });
+  const [pngDl] = await Promise.all([
+    page.waitForEvent('download', { timeout: 10000 }).catch(() => null),
+    page.click('#pmPng'),
+  ]);
+  const pngName = pngDl ? pngDl.suggestedFilename() : '';
+  await page.evaluate(() => { const c = document.querySelector('.pickmodal .pm-close'); if (c) c.click(); });
+  check('成本明细弹窗「保存为图片」仍可输出 PNG（含国标符合段）', !!pngDl && /\.png$/.test(pngName), pngName || 'no download');
 
   // 导出数据：触发下载并校验 JSON
   let exportJson = null;

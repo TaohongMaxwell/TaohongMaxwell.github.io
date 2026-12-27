@@ -50,6 +50,62 @@ models:
   benefits: 限时尾款立减 10,000 元 + 车漆选装福利 8,000 元
   exclusive: 仅适用于未上牌车辆
   banks: 招行/平安/微众/建行/交行/中行/中信/浦发/易鑫
+  policy_compliance:
+    battery-safety:
+      status: unverified
+      basis: 未见特斯拉公开「提前满足电池新国标」声明；按存量车过渡期至 2027-07-01
+      source: null
+      verified_at: '2026-12-27'
+    door-handle:
+      status: not_met
+      basis: 隐藏式门把手（2027 款年款更新未改门把手），不满足 GB 48001 外把手 60×25×20 mm 手部操作空间；存量车过渡期可卖到 2029-01-01
+      source: null
+      verified_at: '2026-12-27'
+    driver-assistance:
+      status: unverified
+      basis: 有舱内摄像头；FSD 更名「特斯拉辅助驾驶」且 RWD 不可开通；未见 GB 47955—2026 认证声明
+      source: null
+      verified_at: '2026-12-27'
+    physical-controls:
+      status: unverified
+      basis: 转向灯拨杆已恢复；换挡为屏幕 + 车顶备用面板（专家对合规有争议）；2029-01-01 才到期
+      source: null
+      verified_at: '2026-12-27'
+    single-pedal:
+      status: met
+      basis: 已 OTA 将「停止模式」出厂默认改为「缓行」，默认非单踏板刹停
+      source: null
+      verified_at: '2026-12-27'
+    aeb:
+      status: met
+      basis: 已配备 AEB
+      source: null
+      verified_at: '2026-12-27'
+    ev-safety:
+      status: unverified
+      basis: 2026-07 门店称在售车无物理一键断电；是否有独立物理装置待以公告为准
+      source: https://www.hntv.tv/cfzxgj/article/1/2072259227642593281
+      verified_at: '2026-12-27'
+    vehicle-safety:
+      status: unverified
+      basis: 2027-07-01 起新生产车强制，存量不追溯；0–100 km/h 6.1 s；2026-07 后换挡改为实体 + 屏幕双模式为专家口径，待官方确认
+      source: https://www.samr.gov.cn/xw/sj/art/2026/art_9b2b3fa425e3461e8dc3bd270b410ceb.html
+      verified_at: '2026-12-27'
+    ecall:
+      status: met
+      basis: C-IASI 显示 E-call 100% 配备
+      source: null
+      verified_at: '2026-12-27'
+    crash-safety:
+      status: unverified
+      basis: GB 20071—2025 / GB 20072—2024 对存量在产车型 2028-07-01 起强制，2027 年购车未到节点
+      source: null
+      verified_at: '2026-12-27'
+    cybersecurity:
+      status: unverified
+      basis: GB 44495—2024 / GB 44496—2024 对存量在产车型 2028-01-01 起强制，2027 年购车未到节点
+      source: null
+      verified_at: '2026-12-27'
   schemes:
   - id: t3-norm
     name: 5年0息常规

@@ -958,6 +958,102 @@ function pickTrimOf(m) {
 function phaseTxtOf(sc) {
   return ((sc && sc.phases) || []).map(ph => ph.from === ph.to ? `第 ${ph.from} 期 ${yuan(ph.m)}` : `第 ${ph.from}–${ph.to} 期 ${yuan(ph.m)}`).join('；');
 }
+// ---------- 国标符合（第 5 区顶部卡片 / 政策表「已选车型」列 / 成本明细弹窗 / 保存图片） ----------
+// 口径：policies 中 compliance === true 的行为可判定国标；车型 policy_compliance 缺省记录按未核实（unverified）。
+// 「符合」= 厂商公开宣称达标或公开配置已具备，不等于第三方认证，最终以合格证与公告批次为准。
+const COMPLIANCE_STATUS = {
+  met: { label: '符合', mark: '✓' },
+  not_met: { label: '不符合', mark: '✕' },
+  unverified: { label: '未核实', mark: '?' }
+};
+const compliancePolicies = () => (DATA.policies || []).filter(p => p && p.compliance === true);
+const fullModelName = m => `${pickSeriesOf(m)} ${pickTrimOf(m)}`.replace(/\s+/g, ' ').trim();
+const compactModelName = m => `${m.series || m.brand || ''} ${pickTrimOf(m)}`.replace(/\s+/g, ' ').trim();
+function modelPolicyCompliance(m) {
+  const list = compliancePolicies();
+  const map = m && isPlainObj(m.policy_compliance) ? m.policy_compliance : {};
+  let met = 0, notMet = 0, recorded = 0;
+  const rows = list.map(p => {
+    const rec = isPlainObj(map[p.id]) ? map[p.id] : null;
+    const status = rec && COMPLIANCE_STATUS[rec.status] ? rec.status : 'unverified';
+    if (rec) recorded++;
+    if (status === 'met') met++;
+    else if (status === 'not_met') notMet++;
+    return { policy: p, status, basis: rec && typeof rec.basis === 'string' ? rec.basis : '', source: rec && typeof rec.source === 'string' ? rec.source : null };
+  });
+  return { total: list.length, met, notMet, unverified: list.length - met - notMet, recorded, rows };
+}
+let complianceMetaCache = null;
+function complianceMeta() {
+  if (complianceMetaCache) return complianceMetaCache;
+  let models = 0, verifiedAt = '';
+  (DATA.models || []).forEach(m => {
+    const map = m && isPlainObj(m.policy_compliance) ? m.policy_compliance : null;
+    if (!map || !Object.keys(map).length) return;
+    models++;
+    Object.keys(map).forEach(k => {
+      const d = map[k] && map[k].verified_at;
+      if (typeof d === 'string' && d > verifiedAt) verifiedAt = d;
+    });
+  });
+  complianceMetaCache = { models, verifiedAt };
+  return complianceMetaCache;
+}
+// 数量口径的达成情况：符合 X / N 项 · 不符合 Y · 未核实 Z（不写百分比）；完全未录入的车型只标「暂无记录」
+function complianceCountHtml(co) {
+  if (!co.recorded) return `<span class="polsum-none" title="该车型尚未录入国标符合数据，${co.total} 项国标均按未核实处理">暂无记录</span>`;
+  const parts = [`<b class="polsum-met">符合 ${co.met} / ${co.total} 项</b>`];
+  if (co.notMet) parts.push(`<span class="polsum-nm">不符合 ${co.notMet}</span>`);
+  if (co.unverified) parts.push(`<span class="polsum-un">未核实 ${co.unverified}</span>`);
+  return parts.join('<span class="polsum-sep">·</span>');
+}
+// 政策表「已选车型」单元格：按 符合 / 不符合 / 未核实 三组小号胶囊列出已选车型（非国标政策行显示不适用）
+function policyComplianceCellHtml(p, sel) {
+  if (p.compliance !== true) return '<span class="muted">不适用（政策）</span>';
+  if (!sel.length) return '<span class="muted">未选择车型</span>';
+  const groups = { met: [], not_met: [], unverified: [] };
+  sel.forEach(({ m }) => {
+    const map = m && isPlainObj(m.policy_compliance) ? m.policy_compliance : {};
+    const rec = isPlainObj(map[p.id]) ? map[p.id] : null;
+    const status = rec && COMPLIANCE_STATUS[rec.status] ? rec.status : 'unverified';
+    const full = fullModelName(m);
+    const tip = rec && rec.basis ? `${full}｜${COMPLIANCE_STATUS[status].label}：${rec.basis}` : `${full}｜未核实：暂无国标核验记录`;
+    groups[status].push(`<span class="polpill ${status}" title="${esc(tip)}">${esc(compactModelName(m))}</span>`);
+  });
+  return ['met', 'not_met', 'unverified'].filter(k => groups[k].length).map(k =>
+    `<div class="polpgroup"><span class="polplabel ${k}">${COMPLIANCE_STATUS[k].label}</span><span class="polpitems">${groups[k].join('')}</span></div>`
+  ).join('');
+}
+function renderPolicyViews() {
+  const policies = DATA.policies || [];
+  const cps = compliancePolicies();
+  const sel = state.selected.map(id => ({ id, m: byId(id) })).filter(x => x.m);
+  const meta = complianceMeta();
+  const sumEl = document.getElementById('policySummary');
+  if (sumEl) {
+    const rows = sel.map(({ m }) => {
+      const co = modelPolicyCompliance(m);
+      return `<div class="polsum-row"><span class="polsum-name">${esc(fullModelName(m))}</span><span class="polsum-stat">${complianceCountHtml(co)}</span></div>`;
+    }).join('');
+    sumEl.innerHTML = `<div class="polsum-head"><b>已选车型国标符合情况</b><span class="muted">共 ${cps.length} 项国标${meta.models ? ` · 已收录 ${meta.models} 款车型` : ''} · 只显示数量，不写百分比</span></div>` +
+      (rows || '<div class="muted">未选择车型</div>') +
+      `<div class="polsum-note muted">「符合」按厂商公开宣称达标或公开配置已具备的口径，不等于第三方认证，最终以机动车整车出厂合格证与工信部公告批次为准；未录入的车型显示「暂无记录」，按未核实处理，不计为符合或不符合。${meta.verifiedAt ? `数据核验日 ${esc(meta.verifiedAt)}。` : ''}</div>`;
+  }
+  const body = document.getElementById('policyBody');
+  if (body) {
+    body.innerHTML = policies.map(p => `<tr>
+      <td><span class="poltag ${esc(p.status_key)}">${esc(p.status)}</span></td>
+      <td class="polmodels">${policyComplianceCellHtml(p, sel)}</td>
+      <td class="polcode">${esc(p.code)}</td>
+      <td class="poltitle"><b>${esc(p.title)}</b><br><span class="polwhat">${esc(p.what)}</span></td>
+      <td>${esc(p.when)}</td>
+      <td class="polimpact">${esc(p.impact)}</td>
+      <td class="polsrc">${(p.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join('')}</td>
+    </tr>`).join('') || '<tr><td colspan="7" class="muted">暂无政策数据</td></tr>';
+  }
+  const countEl = document.getElementById('policyCount');
+  if (countEl) countEl.textContent = String(policies.length);
+}
 // 车型卡片「成本明细」卡片式弹窗：按「每月三件事 → 提车一次性 → 5 年总账」三段结构化展示，
 // 与车型卡片徽章「每月最低需要」、表 1「三、每月成本（三件事）」与对比视图构成图同口径（costParts）。
 function pickModalBody(m, sc, ctx) {
@@ -1046,6 +1142,27 @@ function pickModalBody(m, sc, ctx) {
       <span class="pm-op">=</span>
       <div class="pm-eq-item pm-eq-res"><span>5 年净成本</span><b>${net != null ? yuan(net) : '—'}</b><small>${net != null ? '≈ ' + yuan(net / BASE_MONTHS) + '/月' : ''}</small></div>
     </div>
+  </div>
+  ${pickModalComplianceHtml(m)}`;
+}
+// 成本明细弹窗「4 国标符合」段：数量式达成情况 + 12 项国标胶囊 + 可展开的逐项依据
+function pickModalComplianceHtml(m) {
+  const co = modelPolicyCompliance(m);
+  const pills = co.rows.map(r => {
+    const st = COMPLIANCE_STATUS[r.status];
+    const short = r.policy.short || r.policy.code;
+    return `<span class="polpill ${r.status}" title="${esc(`${short}｜${st.label}：${r.basis || '暂无国标核验记录'}`)}">${st.mark} ${esc(short)}</span>`;
+  }).join('');
+  const basis = co.rows.map(r => {
+    const st = COMPLIANCE_STATUS[r.status];
+    const short = r.policy.short || r.policy.code;
+    return `<li><span class="polpill ${r.status}">${st.mark} ${esc(short)}</span><b>${st.label}</b> <span class="pm-polbasis">${esc(r.basis || '暂无国标核验记录')}${r.source ? ' ' + linkHtml(r.source) : ''}</span></li>`;
+  }).join('');
+  return `<div class="pm-sec">
+    <div class="pm-sech"><span class="pm-secnum">4</span>国标符合 <span class="muted">共 ${co.total} 项国标 · 只显示数量，不写百分比</span></div>
+    <div class="pm-polsum">${complianceCountHtml(co)}<span class="muted">「符合」按厂商公开宣称 / 公开配置已具备口径，最终以合格证与公告为准；悬停胶囊看依据</span></div>
+    <div class="pm-polpills">${pills}</div>
+    <details class="pm-polfold"><summary>逐项依据（${co.total} 项）</summary><ul class="pm-pollist">${basis}</ul></details>
   </div>`;
 }
 function closePickModal() {
@@ -1186,6 +1303,16 @@ function savePickPng(id) {
     addRow('5 年净成本（总支出 − 残值）', yuan(sx.net[BASE_MONTHS]));
     addRow('5 年全成本月均', yuan(sx.net[BASE_MONTHS] / BASE_MONTHS) + '/月');
   }
+  const co = modelPolicyCompliance(m);
+  addSep();
+  addText(`国标符合（共 ${co.total} 项国标）`, { font: `700 15px ${FONT}`, lh: 22, gap: 4 });
+  if (co.recorded) {
+    const metList = co.rows.filter(r => r.status === 'met').map(r => r.policy.short || r.policy.code);
+    addText(`符合 ${co.met} / ${co.total} 项${co.notMet ? ` · 不符合 ${co.notMet}` : ''}${co.unverified ? ` · 未核实 ${co.unverified}` : ''}${metList.length ? `；符合项：${metList.join('、')}` : ''}`, { font: `13px ${FONT}`, lh: 19 });
+  } else {
+    addText(`暂无国标符合记录（${co.total} 项国标均未核实）`, { font: `13px ${FONT}`, color: MUTED, lh: 19 });
+  }
+  addText('口径：厂商公开宣称或公开配置已具备，不等于第三方认证；最终以合格证与工信部公告批次为准。', { font: `11px ${FONT}`, color: MUTED, lh: 16 });
   addSep();
   addText(`数据更新于 ${DATA.snapshot_date || '—'} · Hong's Site · 新能源车成本预算`, { font: `12px ${FONT}`, color: MUTED, lh: 17 });
   addText('估算口径：保险按车价估算；能源费按 CLTC 电耗与续航达成率估算；残值 = 裸车价 × 残值率（估算）；实际价格与金融方案以品牌官方为准。', { font: `11px ${FONT}`, color: MUTED, lh: 16 });
@@ -2202,7 +2329,7 @@ function setView(v) {
   renderChart();
   saveViewState();
 }
-function renderAll() { renderFilters(); renderPicks(); renderChart(); saveCfg(); saveSelectionState(); updateStaleNotice(); }
+function renderAll() { renderFilters(); renderPicks(); renderChart(); renderPolicyViews(); saveCfg(); saveSelectionState(); updateStaleNotice(); }
 
 document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => { setView(b.dataset.view); saveViewState(); });
 // 纵轴刻度：线性 / 纵轴分段（仅每月成本）/ 对数（全部视图）
@@ -2648,24 +2775,13 @@ if (resetMemoryBtn) resetMemoryBtn.onclick = () => {
   try { Object.keys(localStorage).filter(k => k.startsWith('cfc-')).forEach(k => localStorage.removeItem(k)); } catch (e) {}
   location.href = location.pathname;
 };
-// 静态数据区：数据更新日期 / 截止日 / 国标政策表（全部来自数据 API，文本一律转义）
+// 静态数据区：数据更新日期 / 截止日（国标政策表与已选车型国标符合卡片由 renderPolicyViews() 随选车状态重渲染）
 function renderDataText() {
   const sd = DATA.snapshot_date || '—', vu = DATA.valid_until || '—';
   const setText = (id, t) => { const el = document.getElementById(id); if (el) el.textContent = t; };
   setText('metaDate', sd); setText('snapDate', sd); setText('footSnapDate', sd); setText('footValidUntil', vu);
   const snap = document.getElementById('cfcSnap');
   if (snap) snap.title = `车型价格与金融方案的数据更新日期：${sd}`;
-  const policies = DATA.policies || [];
-  setText('policyCount', String(policies.length));
-  const body = document.getElementById('policyBody');
-  if (body) body.innerHTML = policies.map(p => `<tr>
-    <td><span class="poltag ${esc(p.status_key)}">${esc(p.status)}</span></td>
-    <td class="polcode">${esc(p.code)}</td>
-    <td class="poltitle"><b>${esc(p.title)}</b><br><span class="polwhat">${esc(p.what)}</span></td>
-    <td>${esc(p.when)}</td>
-    <td class="polimpact">${esc(p.impact)}</td>
-    <td class="polsrc">${(p.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join('')}</td>
-  </tr>`).join('') || '<tr><td colspan="6" class="muted">暂无政策数据</td></tr>';
 }
 renderDataText();
 const initView = (qView === 'cumulative' || qView === 'monthly' || qView === 'net') && initialSource !== 'url' ? qView : state.view;

@@ -1862,10 +1862,6 @@ function renderChart() {
     g += `<path d="${solidD} L${allPts[term].x.toFixed(1)},${base} L${allPts[0].x.toFixed(1)},${base} Z" fill="url(#grad${i})"/>`;
     g += `<path d="${solidD}" fill="none" stroke="${color}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>`;
     if (dashD) g += `<path d="${dashD}" fill="none" stroke="${color}" stroke-width="2.2" stroke-dasharray="5 5" stroke-linecap="round" opacity="0.85"/>`;
-    a.forEach((v, m) => {
-      const hollow = m > term;
-      g += `<circle cx="${X(m).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="2" style="fill:${hollow ? 'var(--cfc-card)' : color};stroke:${hollow ? color : 'var(--cfc-card)'}" stroke-width="${hollow ? 1.2 : 1.1}"/>`;
-    });
   });
   // 参考线与标签胶囊画在曲线之后（避免被曲线/渐变填充压住）；左右避让用实测文字宽
   if (showBudgetOn) {
@@ -1901,9 +1897,6 @@ function renderChart() {
     g += `<line x1="${px.toFixed(1)}" y1="${T}" x2="${px.toFixed(1)}" y2="${H-B}" class="pinline" stroke-width="1.3" opacity="0.45"/>`;
     g += `<rect x="${pinX.toFixed(1)}" y="${T-18}" width="48" height="17" rx="8.5" class="pinbg"/>`;
     g += `<text x="${(pinX+24).toFixed(1)}" y="${T-6}" text-anchor="middle" font-size="10" class="pintext">第${pm}月</text>`;
-    arrs.forEach((a, i) => {
-      g += `<circle cx="${px.toFixed(1)}" cy="${Y(a[pm]).toFixed(1)}" r="3.8" style="fill:${s[i].color};stroke:var(--cfc-card)" stroke-width="1.6"/>`;
-    });
   }
   g += `<rect id="hit" x="${L}" y="${T}" width="${W-L-R}" height="${plotH}" fill="transparent"/>`;
   g += `<line id="cross" x1="0" y1="${T}" x2="0" y2="${H-B}" class="cross" stroke-width="1" stroke-dasharray="3 3" visibility="hidden"/>`;
@@ -1929,7 +1922,7 @@ function renderChart() {
   const styleNote = isNet
     ? '回血成本 = 假设在本月卖车，卖车回血后自己最终承担的养车成本（净支出，不是卖车能拿回的钱）= 截至该月已花出的钱 + 剩余未还月供与尾款 − 该月卖车残值估算（假设卖车时结清剩余月供，不考虑提前还款减免利息；数值越高表示到这个月为止为这台车净掏的钱越多）；残值按 0 月裸车价 → 60 月「裸车价 × 残值率」匀速折旧，60 月后按同斜率继续（最低 0）；残值率统一用上方「残值率 %」（默认 35%，全部车型同一假设；有核实来源的车型残值数据才单独覆盖）。'
     : (state.view === 'cumulative' ? '持有成本 = 一直用车的实际累计支出，不扣残值（第 60 月与表 1「5 年总支出」一致）。' : '') +
-      '实线＝贷款期内（含月供）｜虚线＋空心点＝已还完车贷（不含月供，衔接处同样平滑）。';
+      '实线＝贷款期内（含月供）｜虚线＝已还完车贷（不含月供，衔接处同样平滑）；浮窗中实心点＝该月仍在实线（贷款期内），空心点＝虚线（已还完车贷）。';
   const insNote = !c.incIns
     ? '保险未计入（勾选「计入保险费预估」后才计入）。'
     : c.insMode === 'annual'
@@ -1951,7 +1944,11 @@ function renderChart() {
   const limitOn = showBudgetOn;
   const limitLabel = isMonthly ? '期望月供' : '全款预期支出';
   const tipHtml = m => {
-    const rows = s.map((x, i) => ({ v: arrs[i][m], html: `<span style="color:${x.color}">●</span> ${esc(x.model.brand)} ${esc(x.model.model)}：${yuan(arrs[i][m])}` }));
+    // 浮窗标记忠实对应曲线线型：贷款期内（含第 term 月，实线）用实心点，还完车贷后（虚线）用空心点
+    const rows = s.map((x, i) => {
+      const solid = m <= x.scheme.term;
+      return { v: arrs[i][m], html: `<span class="tipdot ${solid ? 'solid' : 'hollow'}" style="--c:${x.color}" aria-hidden="true"></span> ${esc(x.model.brand)} ${esc(x.model.model)}：${yuan(arrs[i][m])}` };
+    });
     if (limitOn) rows.push({ v: state.budget, html: `<span class="tipref">┄</span> 参考线（${limitLabel}）：${yuan(state.budget)}` });
     rows.sort((a, b) => b.v - a.v);
     return `<b>第 ${m} 月${isNet ? ' · 回血成本（净支出）' : ''}</b><br>` + rows.map(r => r.html).join('<br>') +
@@ -1997,10 +1994,6 @@ function renderChart() {
       let sc = 0;
       if (overlap(x1, x2, X(m) - 1, X(m) + 1) && overlap(y1, y2, T, H - B)) sc += 100; // 标尺线
       if (overlap(x1, x2, X(m) - 24, X(m) + 24) && overlap(y1, y2, T - 18, T)) sc += 60; // 标尺月标签
-      arrs.forEach(a => { // 标尺线上的圆点
-        const cy = Y(a[m]);
-        if (overlap(x1, x2, X(m) - 4, X(m) + 4) && overlap(y1, y2, cy - 4, cy + 4)) sc += 12;
-      });
       segs.forEach(([sx1, sy1, sx2, sy2]) => {
         for (let k = 0; k <= 4; k++) {
           const px = sx1 + (sx2 - sx1) * k / 4, py = sy1 + (sy2 - sy1) * k / 4;
@@ -2366,7 +2359,6 @@ if (zoomBtn) zoomBtn.onclick = e => {
   clone.querySelectorAll('[id]').forEach(el => el.removeAttribute('id'));
   // 克隆图是静态「图片」：去掉固定标尺线与「第N月」标签（浮窗读数不随克隆，留着标尺反而没有对应数字）
   clone.querySelectorAll('.pinline,.pinbg,.pintext,.cross').forEach(el => el.remove());
-  clone.querySelectorAll('circle').forEach(c => { if (c.getAttribute('r') === '3.8') c.remove(); });
   clone.setAttribute('aria-hidden', 'true');
   const box = document.getElementById('zoomChartBox');
   box.innerHTML = '';

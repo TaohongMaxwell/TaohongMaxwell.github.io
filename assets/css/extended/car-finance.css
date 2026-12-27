@@ -249,6 +249,8 @@ html[data-theme="dark"] .cfc-page .cfc-theme .icon-moon { display: none; }
 .cfc-page .chart .cross { stroke: var(--cfc-break); }
 .cfc-page #tip { position: absolute; pointer-events: none; background: var(--cfc-tipbg); color: #fff; padding: 9px 11px; border-radius: 8px; font-size: 12px; line-height: 1.65; display: none; z-index: 100; white-space: normal; max-width: calc(100vw - 16px); box-shadow: 0 8px 24px rgba(0, 0, 0, .18); }
 .cfc-page #tip .tipref { color: #fca5a5; }
+.cfc-page #tip .tipdot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--c, #fff); background: var(--c, #fff); box-sizing: border-box; vertical-align: -1px; margin-right: 3px; }
+.cfc-page #tip .tipdot.hollow { background: transparent; } /* 虚线段（已还完车贷）：空心点；实线段：实心点 */
 .cfc-page #tip .tipnote { color: #cbd5e1; font-size: 11px; }
 .cfc-page .pinbtn { border: 1px solid var(--cfc-line); background: var(--cfc-card); color: var(--cfc-ink2); border-radius: 999px; padding: 3px 12px; font: inherit; font-size: 11px; cursor: pointer; white-space: nowrap; flex: none; }
 .cfc-page .pinbtn:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }

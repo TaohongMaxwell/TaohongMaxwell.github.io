@@ -6,7 +6,7 @@
 // 对比视图「每月最低需要构成」5 行；车型卡片「查看成本明细」按钮 + 三段式弹窗（开/关/Esc/遮罩/焦点/inert）；
 // 双口径推荐随预算重算；导出数据可下载为合法 JSON（三件事字段之和 = 每月最低需要）+ ?s= 复核链接还原；
 // 本机记忆只保存与默认不同的方案；无官方方案车型可选中并手动填写方案；无 TXT 导出按钮；点击步骤导航立即高亮目标；
-// 系列面板默认最多 3 行 + 上一页 / 下一页 / 展开全部 / 收起。
+// 系列面板默认最多 3 行 + 上一页 / 下一页 / 展开全部 / 收起；图表不绘制逐月圆点；标尺浮窗实线实心点 / 虚线空心点。
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
@@ -340,6 +340,46 @@ function startServer() {
     && pagerCheck.s3.rows > 0 && pagerCheck.s3.rows <= 3 && pagerCheck.s3.visible < pagerCheck.s3.total;
   check('系列面板默认最多 3 行 + 下一页 / 展开全部 / 收起', pagerOk,
     `rows=${pagerCheck.s0.rows} vis=${pagerCheck.s0.visible}/${pagerCheck.s0.total} p2=${pagerCheck.s1.first}(${pagerCheck.s1.rows}行) expanded=${pagerCheck.s2.visible}/${pagerCheck.s2.total} collapsed=${pagerCheck.s3.rows}行`);
+
+  // 图表不绘制逐月圆点（只保留实线 / 虚线）；标尺浮窗按所在线段用实心点（实线 / 贷款期内）或空心点（虚线 / 已还完车贷）
+  const lineDotCheck = await page.evaluate(() => {
+    const svg = document.getElementById('chart');
+    const circles = svg.querySelectorAll('circle').length;
+    const hit = document.getElementById('hit');
+    const r = svg.getBoundingClientRect();
+    const vb = svg.viewBox.baseVal;
+    const hx = Number(hit.getAttribute('x')), hw = Number(hit.getAttribute('width'));
+    const hy = Number(hit.getAttribute('y')), hh = Number(hit.getAttribute('height'));
+    const cy = r.top + (hy + hh / 2) / vb.height * r.height;
+    const cxOf = (px) => r.left + (px / vb.width) * r.width;
+    const tip = document.getElementById('tip');
+    const read = () => {
+      const dots = [...tip.querySelectorAll('.tipdot')];
+      return {
+        shown: tip.style.display !== 'none',
+        title: (tip.querySelector('b') || {}).textContent || '',
+        total: dots.length,
+        solid: dots.filter((d) => d.classList.contains('solid')).length,
+        hollow: dots.filter((d) => d.classList.contains('hollow')).length,
+      };
+    };
+    hit.dispatchEvent(new MouseEvent('mousemove', { clientX: cxOf(hx + 0.5), clientY: cy, bubbles: true }));
+    const m0 = read();
+    hit.dispatchEvent(new MouseEvent('mousemove', { clientX: cxOf(hx + hw - 0.5), clientY: cy, bubbles: true }));
+    const mEnd = read();
+    hit.dispatchEvent(new MouseEvent('click', { clientX: cxOf(hx + hw - 0.5), clientY: cy, bubbles: true }));
+    const pinned = read();
+    const pinLine = !!svg.querySelector('.pinline');
+    hit.dispatchEvent(new MouseEvent('click', { clientX: cxOf(hx + hw - 0.5), clientY: cy, bubbles: true }));
+    hit.dispatchEvent(new MouseEvent('mouseleave', { bubbles: true }));
+    return { circles, m0, mEnd, pinned, pinLine };
+  });
+  const lineDotOk = lineDotCheck.circles === 0
+    && lineDotCheck.m0.shown && lineDotCheck.m0.total > 0 && lineDotCheck.m0.solid === lineDotCheck.m0.total
+    && lineDotCheck.mEnd.shown && lineDotCheck.mEnd.total > 0 && lineDotCheck.mEnd.hollow === lineDotCheck.mEnd.total
+    && lineDotCheck.pinned.shown && lineDotCheck.pinned.hollow === lineDotCheck.pinned.total && lineDotCheck.pinLine;
+  check('图表无圆点；浮窗实线实心点 / 虚线空心点（悬停 + 固定标尺）', lineDotOk,
+    `circles=${lineDotCheck.circles} m0=${lineDotCheck.m0.solid}/${lineDotCheck.m0.total}(${lineDotCheck.m0.title}) end=${lineDotCheck.mEnd.hollow}/${lineDotCheck.mEnd.total}(${lineDotCheck.mEnd.title}) pinned=${lineDotCheck.pinned.hollow}/${lineDotCheck.pinned.total}`);
 
   await browser.close();
   srv.close();

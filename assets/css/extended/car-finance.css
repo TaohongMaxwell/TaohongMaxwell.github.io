@@ -123,7 +123,7 @@ html[data-theme="dark"] .cfc-page .cfc-theme .icon-moon { display: none; }
 .cfc-page .cfc-nav a.on { background: var(--cfc-surface); color: var(--cfc-ink); font-weight: 600; }
 .cfc-page .cfc-nav a .num { font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--cfc-accent); }
 .cfc-page .cfc-nav .snap { flex: none; margin: 0 5px 0 3px; padding: 2px 9px; border-radius: 999px; background: var(--cfc-chipsel); color: var(--cfc-chipselink); font-size: 11px; font-weight: 600; white-space: nowrap; min-width: 148px; text-align: center; box-sizing: border-box; }
-/* 数据过期（valid_until 早于本地当天，由 JS initStaleNotice 加 .expired）：胶囊变红并加「已过期」前缀 */
+/* 数据过期（valid_until 早于本地当天，由 JS updateStaleNotice 加 .expired）：胶囊变红并加「已过期」前缀 */
 .cfc-page .cfc-nav .snap .snap-tag { display: none; }
 .cfc-page .cfc-nav .snap.expired { background: var(--cfc-stalebg); color: var(--cfc-staleink); }
 .cfc-page .cfc-nav .snap.expired .snap-tag { display: inline; }
@@ -531,3 +531,101 @@ html[data-theme="dark"] .cfc-page .cfc-theme .icon-moon { display: none; }
 .cfc-page .sitefoot .sitefoot-legal { line-height: 1.7; }
 /* 本页数据加载前后页面高度变化会触发滚动条出现/消失，预留纵向滚动条槽位避免整页横向重排 */
 html:has(.cfc-page) { overflow-y: scroll; scrollbar-gutter: stable; }
+
+/* 每月成本三件事（车本身月供 / 固定开销 / 浮动开销（随车型））：对比视图「每月最低需要构成」+ 车型卡片展开明细 */
+.cfc-page { --cfc-p-loan: #2563eb; --cfc-p-fixed: #0b7a5b; --cfc-p-var: #b45309; --cfc-p-segink: #ffffff; } /* #b45309 对白字 5.02:1、#2563eb 5.17:1、#0b7a5b 5.32:1（均达 WCAG AA 4.5:1） */
+html[data-theme="dark"] .cfc-page { --cfc-p-loan: #60a5fa; --cfc-p-fixed: #34d399; --cfc-p-var: #fbbf24; --cfc-p-segink: #1f2328; } /* 深色浅色块改用深色墨字（6.2~9.5:1） */
+.cfc-page .partsview { border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); background: var(--cfc-card); padding: 12px 14px; margin: 0 0 12px; }
+.cfc-page .parts-empty { font-size: 12px; }
+.cfc-page .parts-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; font-size: 14px; }
+.cfc-page .parts-title .muted { font-size: 12px; }
+.cfc-page .parts-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 8px 0 10px; font-size: 11.5px; color: var(--cfc-ink2); }
+.cfc-page .parts-legend > span { display: inline-flex; align-items: center; gap: 5px; }
+.cfc-page .pdot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
+.cfc-page .pdot-loan, .cfc-page .pseg-loan { background: var(--cfc-p-loan); }
+.cfc-page .pdot-fixed, .cfc-page .pseg-fixed { background: var(--cfc-p-fixed); }
+.cfc-page .pdot-var, .cfc-page .pseg-var { background: var(--cfc-p-var); }
+.cfc-page .pcap-legend { color: var(--cfc-limittext); font-weight: 600; }
+.cfc-page .parts-rows { display: flex; flex-direction: column; gap: 8px; }
+.cfc-page .parts-row { display: grid; grid-template-columns: minmax(140px, 230px) minmax(0, 1fr) auto; align-items: center; gap: 10px; }
+.cfc-page .parts-name { display: flex; align-items: center; flex-wrap: wrap; min-width: 0; font-size: 12.5px; line-height: 1.35; }
+.cfc-page .parts-name .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; margin-right: 6px; }
+.cfc-page .parts-nm { font-weight: 600; overflow-wrap: anywhere; }
+.cfc-page .parts-sc { flex: 1 1 100%; padding-left: 15px; font-size: 10.5px; color: var(--cfc-ink2); }
+.cfc-page .parts-plot { position: relative; min-width: 0; height: 26px; display: flex; align-items: center; }
+.cfc-page .parts-bar { display: flex; width: 100%; height: 18px; border-radius: 4px; overflow: hidden; background: var(--cfc-surface2); }
+.cfc-page .pseg { display: block; height: 100%; overflow: hidden; white-space: nowrap; text-align: center; font-size: 10.5px; line-height: 18px; color: var(--cfc-p-segink); font-variant-numeric: tabular-nums; box-sizing: border-box; border-right: 2px solid var(--cfc-card); }
+.cfc-page .pseg:last-child { border-right: 0; }
+.cfc-page .parts-cap { position: absolute; top: -4px; bottom: -4px; width: 0; border-left: 2px dashed var(--cfc-limit); opacity: .85; pointer-events: none; }
+.cfc-page .parts-total { display: flex; align-items: center; gap: 6px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.cfc-page .parts-total b { font-size: 13px; font-weight: 650; }
+.cfc-page .parts-note { margin-top: 10px; font-size: 11px; line-height: 1.6; }
+.cfc-page .pick-expandrow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.cfc-page .pick-expand { padding: 2px 10px; font-size: 12px; }
+.cfc-page .pd-hint { font-size: 11px; }
+/* 车型卡片「成本明细」卡片式弹窗（三段结构化：每月三件事 → 提车一次性 → 5 年总账） */
+.cfc-page .pickmodal { position: fixed; inset: 0; z-index: 1000; background: rgba(0, 0, 0, .6); display: flex; align-items: center; justify-content: center; padding: 18px; }
+.cfc-page .pickmodal[hidden] { display: none; }
+.cfc-page .pickpanel { width: min(780px, 96vw); max-height: 92vh; overflow: auto; background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: 14px; padding: 18px 20px; box-shadow: 0 18px 60px rgba(0, 0, 0, .35); }
+.cfc-page .pm-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.cfc-page .pm-headmain { min-width: 0; }
+.cfc-page .pm-head h3 { margin: 0 0 3px; font-size: 18px; line-height: 1.35; }
+.cfc-page .pm-sub { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 12px; color: var(--cfc-ink2); line-height: 1.5; }
+.cfc-page .pm-sub .pm-price { font-size: 14px; font-weight: 700; color: var(--cfc-ink); font-variant-numeric: tabular-nums; }
+.cfc-page .pm-sub .pm-scheme-txt { flex: 1 1 100%; }
+.cfc-page .pm-hero { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 16px; margin: 14px 0 8px; padding: 12px 14px; border-radius: 10px; background: var(--cfc-surface); }
+.cfc-page .pm-kicker { font-size: 12px; color: var(--cfc-ink2); }
+.cfc-page .pm-big { font-size: 30px; font-weight: 750; font-variant-numeric: tabular-nums; line-height: 1.15; }
+.cfc-page .pm-big span { font-size: 13px; font-weight: 500; color: var(--cfc-ink2); margin-left: 2px; }
+.cfc-page .pm-verdict { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; text-align: right; }
+.cfc-page .pm-limit { font-size: 12px; color: var(--cfc-ink2); line-height: 1.5; }
+.cfc-page .pm-barwrap { margin: 0 0 12px; }
+.cfc-page .pm-bar { position: relative; display: flex; height: 18px; border-radius: 5px; overflow: hidden; background: var(--cfc-surface2); }
+.cfc-page .pm-bar .pseg { height: 100%; border-right: 2px solid var(--cfc-card); }
+.cfc-page .pm-cap { position: absolute; top: 0; bottom: 0; width: 0; border-left: 2px dashed var(--cfc-limit); }
+.cfc-page .pm-barlegend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; font-size: 11.5px; color: var(--cfc-ink2); }
+.cfc-page .pm-barlegend > span { display: inline-flex; align-items: center; gap: 5px; }
+.cfc-page .pm-caplegend { color: var(--cfc-limittext); font-weight: 600; }
+.cfc-page .pm-parts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0 0 8px; }
+.cfc-page .pm-part { border: 1px solid var(--cfc-line); border-top-width: 3px; border-radius: 10px; padding: 9px 11px; background: var(--cfc-card); min-width: 0; }
+.cfc-page .pm-part-loan { border-top-color: var(--cfc-p-loan); }
+.cfc-page .pm-part-fixed { border-top-color: var(--cfc-p-fixed); }
+.cfc-page .pm-part-var { border-top-color: var(--cfc-p-var); }
+.cfc-page .pm-part-h { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; font-size: 12px; font-weight: 700; }
+.cfc-page .pm-part-h > span:first-child { display: inline-flex; align-items: center; gap: 5px; }
+.cfc-page .pm-part-v { font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; margin: 3px 0; }
+.cfc-page .pm-part-v small { font-size: 11px; font-weight: 500; color: var(--cfc-ink2); margin-left: 2px; }
+.cfc-page .pm-part-d { font-size: 11.5px; color: var(--cfc-ink2); line-height: 1.55; }
+.cfc-page .pm-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; font-size: 11.5px; line-height: 1.55; }
+.cfc-page .pm-list li { display: flex; justify-content: space-between; gap: 6px; }
+.cfc-page .pm-list li span { color: var(--cfc-ink2); min-width: 0; }
+.cfc-page .pm-list li b { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cfc-page .pm-part-warn { margin-top: 5px; padding: 3px 6px; border-radius: 6px; font-size: 11px; color: var(--cfc-warnink); background: var(--cfc-warnbg); border: 1px solid var(--cfc-warnline); }
+.cfc-page .pm-read { font-size: 11.5px; color: var(--cfc-ink2); line-height: 1.6; margin-bottom: 12px; }
+.cfc-page .pm-sec { margin: 0 0 12px; }
+.cfc-page .pm-sech { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; font-size: 13px; font-weight: 700; margin-bottom: 6px; }
+.cfc-page .pm-sech .muted { font-size: 11.5px; font-weight: 400; }
+.cfc-page .pm-secnum { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; background: var(--cfc-chipsel); color: var(--cfc-chipselink); font-size: 11px; font-weight: 700; flex: none; }
+.cfc-page .pm-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; }
+.cfc-page .pm-tile { border: 1px solid var(--cfc-line); border-radius: 9px; padding: 8px 10px; background: var(--cfc-surface2); display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.cfc-page .pm-tile span { font-size: 11px; color: var(--cfc-ink2); }
+.cfc-page .pm-tile b { font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.cfc-page .pm-tile-total { background: var(--cfc-chipsel); border-color: var(--cfc-accent); }
+.cfc-page .pm-tile-total b { font-size: 18px; }
+.cfc-page .pm-eq { display: flex; flex-wrap: wrap; align-items: stretch; gap: 6px; }
+.cfc-page .pm-eq-item { flex: 1 1 150px; border: 1px solid var(--cfc-line); border-radius: 9px; padding: 8px 10px; background: var(--cfc-surface2); display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.cfc-page .pm-eq-item span { font-size: 11px; color: var(--cfc-ink2); }
+.cfc-page .pm-eq-item b { font-size: 17px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.cfc-page .pm-eq-item small { font-size: 11px; color: var(--cfc-ink2); }
+.cfc-page .pm-eq-res { background: var(--cfc-chipsel); border-color: var(--cfc-accent); }
+.cfc-page .pm-op { align-self: center; font-size: 18px; font-weight: 700; color: var(--cfc-ink2); padding: 0 2px; }
+.cfc-page .pm-callout { margin-top: 8px; padding: 8px 10px; border-radius: 8px; background: var(--cfc-warnbg); border: 1px solid var(--cfc-warnline); color: var(--cfc-ink); font-size: 12px; line-height: 1.6; }
+.cfc-page .pm-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; border-top: 1px solid var(--cfc-line); padding-top: 10px; }
+.cfc-page .pm-foot-note { flex: 1 1 220px; font-size: 11px; line-height: 1.55; }
+@media (max-width: 640px) {
+    .cfc-page .parts-row { grid-template-columns: minmax(0, 1fr) auto; row-gap: 3px; }
+    .cfc-page .parts-plot { grid-column: 1 / -1; grid-row: 2; }
+    .cfc-page .pickpanel { padding: 14px; width: 97vw; max-height: 94vh; }
+    .cfc-page .pm-parts { grid-template-columns: 1fr; }
+    .cfc-page .pm-big { font-size: 26px; }
+}

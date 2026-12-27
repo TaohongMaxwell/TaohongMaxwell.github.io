@@ -5,7 +5,7 @@ spec_url: https://www.xiaopeng.com/P7%2B_2026/configuration.html
 finance_url: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=P7%2B_2026
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
-res_default: 32
+res_default: null
 sales: 1011
 policy_period: 2025-02-20 至 2027-04-01
 policy_deadline: 2026-12-31（官网金融页：以定金支付时间为准）

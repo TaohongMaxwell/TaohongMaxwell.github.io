@@ -433,7 +433,7 @@ def main():
             if abs(diff) > tol:
                 warn(f"{m.get('id')}/{s.get('id')}: 首付+月供+尾款={total:,} 与 price+interest={expect:,} 差 {diff:+,}（容差 {tol:.0f}），请核对方案计价基准")
 
-    # ---------- 默认 5 款（defaultIds 复算；五档 + 同车系不重复） ----------
+    # ---------- 默认 5 款（defaultIds 复算；五档 + 同车系不重复；与 assets/js/car-finance.js 的 defaultIds() 互为镜像，规则变更两处同步） ----------
     tiers = [[10, 15], [15, 20], [20, 25], [25, 35], [35, 999]]
     defaults = []
     used_series = set()
@@ -457,6 +457,30 @@ def main():
         fail(f"defaultIds() 应返回 5 款，实际 {len(defaults)}：{defaults}")
     else:
         ok(f"defaultIds(): {', '.join(defaults)}")
+
+    # 默认 5 款过期预警（WARN）：某款默认车型的全部方案最晚到期日距数据更新日不足 14 天（含已过期）
+    snap = meta.get("snapshot_date") if isinstance(meta, dict) else None
+    if valid_date(snap):
+        snap_d = datetime.date.fromisoformat(snap)
+        by_id = {m.get("id"): m for m in ms}
+        for did in defaults:
+            dm = by_id.get(did) or {}
+            vus = sorted(str(s.get("valid_until")) for s in (dm.get("schemes") or [])
+                         if isinstance(s, dict) and s.get("valid_until"))
+            if vus and all(valid_date(v) for v in vus):
+                latest = max(datetime.date.fromisoformat(v) for v in vus)
+                days_left = (latest - snap_d).days
+                if days_left < 14:
+                    warn(f"默认 5 款车型 {did} 的全部方案最晚 {latest.isoformat()} 到期（距数据更新日 {snap} 仅 {days_left} 天）：请尽快刷新该车型方案，否则页面打开即显示过期提示")
+
+    # meta.valid_until 应为全部方案 valid_until 的众数（并列取早）——机器守护（WARN）
+    vus_all = [str(s.get("valid_until")) for _, s in schemes if isinstance(s, dict) and s.get("valid_until")]
+    if vus_all and isinstance(meta, dict) and meta.get("valid_until"):
+        cnt = Counter(vus_all)
+        top = max(cnt.values())
+        mode_date = min(v for v, c in cnt.items() if c == top)
+        if str(meta.get("valid_until")) != mode_date:
+            warn(f"meta.valid_until={meta.get('valid_until')} 与全部方案 valid_until 众数 {mode_date}（{top}/{len(vus_all)} 条）不一致；按 SOP 应取众数（并列取早）")
 
     # ---------- linkTitle 域名覆盖 ----------
     js = open(JS_DATA, encoding="utf-8").read()

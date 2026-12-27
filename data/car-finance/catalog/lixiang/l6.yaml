@@ -5,7 +5,7 @@ spec_url: https://www.lixiang.com/l6
 finance_url: https://www.lixiang.com/mall/one/calc.html
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
-res_default: 38
+res_default: null
 sales: 7826
 policy_period: 2026-12-01 至 2026-12-31
 policy_deadline: 2026-12-31 24:00 前支付定金
@@ -28,8 +28,10 @@ models:
   price: 249800
   list_price: 249800
   cltc_kwh_100km: null
-  cltc_source: https://www.lixiang.com/l6
-  cltc_note: 官网 L6 产品页：CLTC 纯电续航 300km、综合续航 1250km
+  cltc_source: null
+  cltc_note: null
+  extra_specs:
+    cltc_range_note: 官网 L6 产品页：CLTC 纯电续航 300km、综合续航 1250km
   range_km: 300
   battery: 51kWh 磷酸铁锂超充电池
   level: 中大型SUV

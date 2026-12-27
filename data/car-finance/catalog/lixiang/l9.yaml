@@ -5,7 +5,7 @@ spec_url: https://www.lixiang.com/l9
 finance_url: https://www.lixiang.com/mall/one/calc.html
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
-res_default: 38
+res_default: null
 sales: null
 policy_period: 2026-12-01 至 2026-12-31
 policy_deadline: 2026-12-31 24:00 前支付定金
@@ -28,8 +28,10 @@ models:
   price: 509800
   list_price: 509800
   cltc_kwh_100km: null
-  cltc_source: https://www.lixiang.com/l9
-  cltc_note: 官网 L9 产品页：CLTC 纯电续航 420km、综合续航 1650km
+  cltc_source: null
+  cltc_note: null
+  extra_specs:
+    cltc_range_note: 官网 L9 产品页：CLTC 纯电续航 420km、综合续航 1650km
   range_km: 420
   battery: 72.7kWh 增程电池
   level: 大型SUV
@@ -102,8 +104,10 @@ models:
   price: 459800
   list_price: 459800
   cltc_kwh_100km: null
-  cltc_source: https://www.lixiang.com/l9
-  cltc_note: 官网 L9 产品页：CLTC 纯电续航 420km、综合续航 1650km
+  cltc_source: null
+  cltc_note: null
+  extra_specs:
+    cltc_range_note: 官网 L9 产品页：CLTC 纯电续航 420km、综合续航 1650km
   range_km: 420
   battery: 72.7kWh 增程电池
   level: 大型SUV

@@ -2,8 +2,10 @@
 // 需要 Playwright 的 chromium：
 //   - 本地：NODE_PATH="$(npm root -g)/@playwright/mcp/node_modules" node scripts/car-finance/smoke.cjs
 //   - 可设 PLAYWRIGHT_CHROMIUM_EXECUTABLE 指定浏览器可执行文件
-// 检查：页面可加载且无 console / page 报错；数据更新日期；默认 5 款；表 1 25 行 / 表 2 24 行含 C-IASI 行；
-// 导出数据可下载为合法 JSON；无 TXT 导出按钮；点击步骤导航立即高亮目标。
+// 检查：页面可加载且无 console / page 报错；数据更新日期；默认 5 款；表 1 28 行 / 表 2 24 行含 C-IASI 行；
+// 对比视图「每月最低需要构成」5 行；车型卡片「查看成本明细」按钮 + 三段式弹窗（开/关/Esc/遮罩/焦点/inert）；
+// 双口径推荐随预算重算；导出数据可下载为合法 JSON（三件事字段之和 = 每月最低需要）+ ?s= 复核链接还原；
+// 本机记忆只保存与默认不同的方案；无官方方案车型可选中并手动填写方案；无 TXT 导出按钮；点击步骤导航立即高亮目标。
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
@@ -67,19 +69,25 @@ function startServer() {
       exportTxt: !!q('#exportTxt'),
       toggleExpect: !!q('#toggleExpect'),
       navLinks: document.querySelectorAll('#cfcNav a[data-nav]').length,
+      hasRequiredRow: !!Array.from(tbody('#financeTable')).find((tr) => tr.textContent.includes('每月最低需要')),
+      partsRows: document.querySelectorAll('#partsView .parts-row').length,
+      detailBtns: document.querySelectorAll('#picks [data-detail]').length,
     };
   });
 
   check('无 console / page 报错', errors.length === 0, errors.join(' | '));
   check('数据更新日期 = ' + api.snapshot_date, info.meta === `数据更新于 ${api.snapshot_date}`, info.meta);
   check('默认 5 款已选车型', info.picks === 5, `picks=${info.picks}`);
-  check('表 1 有 25 行数据', info.table1 === 25, `rows=${info.table1}`);
+  check('表 1 有 28 行数据且含「每月最低需要」行', info.table1 === 28 && info.hasRequiredRow, `rows=${info.table1} required=${info.hasRequiredRow}`);
   check('表 2 有 24 行数据且含 C-IASI 行', info.table2 === 24 && info.hasCiasi, `rows=${info.table2} ciasi=${info.hasCiasi}`);
+  check('对比视图「每月最低需要构成」有 5 行堆叠条', info.partsRows === 5, `partsRows=${info.partsRows}`);
+  check('车型卡片有「查看成本明细」按钮', info.detailBtns === 5, `detailBtns=${info.detailBtns}`);
   check('存在「导出数据」且无 TXT 导出', info.exportBtn && !info.exportTxt, `exportData=${info.exportBtn} exportTxt=${info.exportTxt}`);
   check('存在「隐藏期望月供」按钮', info.toggleExpect, '');
   check('浮窗步骤导航 6 项', info.navLinks === 6, `links=${info.navLinks}`);
 
   // 导出数据：触发下载并校验 JSON
+  let exportJson = null;
   const [download] = await Promise.all([
     page.waitForEvent('download', { timeout: 10000 }).catch(() => null),
     page.click('#exportData'),
@@ -88,7 +96,13 @@ function startServer() {
   else {
     const buf = fs.readFileSync(await download.path(), 'utf8');
     let j = null; try { j = JSON.parse(buf); } catch (e) {}
+    exportJson = j;
     check('导出文件为合法 JSON 且含 5 款车型', !!(j && Array.isArray(j.models) && j.models.length === 5), download.suggestedFilename());
+    const r0 = j && j.models[0] && j.models[0].results;
+    const sumOk = !!(r0 && Math.abs(r0.monthly_loan + r0.monthly_fixed + r0.monthly_variable - r0.monthly_min_required) < 0.01);
+    check('导出结果含三件事字段且 车本身月供+固定+浮动 = 每月最低需要',
+      !!(r0 && typeof r0.monthly_loan === 'number' && typeof r0.monthly_fixed === 'number' && typeof r0.monthly_variable === 'number' && typeof r0.monthly_min_required === 'number' && sumOk),
+      r0 ? `loan=${r0.monthly_loan} fixed=${r0.monthly_fixed} variable=${r0.monthly_variable} required=${r0.monthly_min_required}` : '');
   }
 
   // 步骤导航：点击后立即高亮目标（不等滚动到达）
@@ -104,6 +118,147 @@ function startServer() {
     return { ok: !!immediate && stillAfter80ms, detail: `immediate=${immediate} after80ms=${stillAfter80ms}` };
   });
   check('点击步骤导航立即高亮目标步骤', navOk.ok, navOk.detail);
+
+  // 成本明细弹窗：点击卡片「查看成本明细」打开三段式卡片弹窗（每月三件事 / 提车一次性 / 5 年总账），可关闭
+  const modalOk = await page.evaluate(() => {
+    const btn = document.querySelector('#picks [data-detail]');
+    if (!btn) return { ok: false, detail: 'no button' };
+    btn.click();
+    const m = document.querySelector('.pickmodal');
+    const open = !!(m && !m.hidden);
+    const parts = document.querySelectorAll('#pmBody .pm-part').length;
+    const tiles = document.querySelectorAll('#pmBody .pm-tile').length;
+    const eq = document.querySelectorAll('#pmBody .pm-eq-item').length;
+    const hero = !!document.querySelector('#pmBody .pm-big');
+    if (m) { const c = m.querySelector('.pm-close'); if (c) c.click(); }
+    const closed = !m || m.hidden;
+    return { ok: open && closed && hero && parts === 3 && tiles >= 5 && eq === 3, detail: `open=${open} closed=${closed} hero=${hero} parts=${parts} tiles=${tiles} eq=${eq}` };
+  });
+  check('点击「查看成本明细」打开三段式卡片弹窗并可关闭', modalOk.ok, modalOk.detail);
+
+  // 弹窗交互：打开后焦点进弹窗 + 背景 .wrap inert；Esc 关闭并归还焦点；点击遮罩关闭
+  await page.click('#picks [data-detail]');
+  await page.waitForSelector('.pickmodal:not([hidden])', { timeout: 5000 });
+  const opened = await page.evaluate(() => ({
+    focusInModal: !!(document.activeElement && document.activeElement.closest && document.activeElement.closest('.pickmodal')),
+    wrapInert: !!(document.querySelector('.cfc-page > .wrap') || {}).inert,
+  }));
+  await page.keyboard.press('Escape');
+  const escRes = await page.evaluate(() => {
+    const m = document.querySelector('.pickmodal');
+    const ae = document.activeElement;
+    return { hidden: !m || m.hidden, focusBack: !!(ae && ae.matches && ae.matches('#picks [data-detail]')), wrapInert: !!(document.querySelector('.cfc-page > .wrap') || {}).inert };
+  });
+  check('弹窗打开：焦点进弹窗 + 背景 inert；Esc 关闭后焦点回按钮并解除 inert',
+    opened.focusInModal && opened.wrapInert && escRes.hidden && escRes.focusBack && !escRes.wrapInert,
+    `focusIn=${opened.focusInModal} inertOpen=${opened.wrapInert} hidden=${escRes.hidden} focusBack=${escRes.focusBack} inertClosed=${escRes.wrapInert}`);
+
+  await page.click('#picks [data-detail]');
+  await page.waitForSelector('.pickmodal:not([hidden])', { timeout: 5000 });
+  await page.mouse.click(4, 4); // 点遮罩（.pickmodal 全屏覆盖层左上角 padding 区）
+  await page.waitForTimeout(120);
+  const backdropClosed = await page.evaluate(() => { const m = document.querySelector('.pickmodal'); return !m || m.hidden; });
+  check('点击弹窗遮罩可关闭', backdropClosed, `closed=${backdropClosed}`);
+
+  // 双口径推荐随预算重算：调高月稳定结余 → 该车型默认从「推荐·月供压力最小」切到「推荐·钱最少」；恢复结余后还原
+  const recRecompute = await page.evaluate(() => {
+    const pickCard = [...document.querySelectorAll('#picks .pick')].find((p) => {
+      const sel = p.querySelector('select[data-id]');
+      if (!sel || !sel.selectedOptions[0]) return false;
+      const opts = [...sel.options].map((o) => o.textContent);
+      return opts.some((t) => t.includes('推荐·钱最少')) && sel.selectedOptions[0].textContent.includes('推荐·月供压力最小');
+    });
+    if (!pickCard) return { ok: false, detail: 'no dual-recommendation model among default picks' };
+    const id = pickCard.dataset.id;
+    const before = pickCard.querySelector('select[data-id]').value;
+    const sp = document.getElementById('surplus');
+    sp.value = '100000'; sp.dispatchEvent(new Event('input', { bubbles: true }));
+    const sel2 = document.querySelector(`#picks .pick[data-id="${id}"] select[data-id]`);
+    const afterTxt = sel2 && sel2.selectedOptions[0] ? sel2.selectedOptions[0].textContent : '';
+    const after = sel2 ? sel2.value : '';
+    sp.value = '6000'; sp.dispatchEvent(new Event('input', { bubbles: true }));
+    const sel3 = document.querySelector(`#picks .pick[data-id="${id}"] select[data-id]`);
+    const restored = sel3 ? sel3.value : '';
+    return { ok: after !== before && afterTxt.includes('推荐·钱最少') && restored === before, detail: `id=${id} before=${before} after=${after} afterTxt=${afterTxt} restored=${restored}` };
+  });
+  check('双口径推荐随预算重算（调高结余→默认切到钱最少；恢复后还原）', recRecompute.ok, recRecompute.detail);
+
+  // ?s= 复核链接：在新上下文打开导出的 reproduce_url，应还原同一组已选车型（顺序一致）
+  if (exportJson && exportJson.data && exportJson.data.reproduce_url) {
+    const ctx2 = await browser.newContext({ viewport: { width: 1366, height: 900 } });
+    const p2 = await ctx2.newPage();
+    try {
+      await p2.goto(exportJson.data.reproduce_url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+      await p2.waitForSelector('.pick', { timeout: 30000 });
+      const ids = await p2.evaluate(() => [...document.querySelectorAll('.pick')].map((x) => x.dataset.id));
+      const want = exportJson.models.map((m) => m.id);
+      check('?s= 复核链接打开可还原同一组已选车型（顺序一致）', JSON.stringify(ids) === JSON.stringify(want), `got=${ids.join(',')}`);
+    } catch (e) {
+      check('?s= 复核链接打开可还原同一组已选车型（顺序一致）', false, String(e).slice(0, 120));
+    } finally {
+      await ctx2.close();
+    }
+  } else check('?s= 复核链接打开可还原同一组已选车型（顺序一致）', false, 'no reproduce_url in export');
+
+  // 本机记忆只保存与默认不同的方案：初始 schemes 为空；手动切换方案后只记录该车型；恢复默认后移除
+  const memOk = await page.evaluate(() => {
+    const read = () => { try { return JSON.parse(localStorage.getItem('cfc-selection') || '{}'); } catch (e) { return {}; } };
+    const beforeKeys = Object.keys(read().schemes || {});
+    const sel = [...document.querySelectorAll('#picks select[data-id]')].find((s) => s.options.length > 1);
+    if (!sel) return { ok: false, detail: 'no multi-scheme select' };
+    const id = sel.dataset.id, orig = sel.value;
+    const other = [...sel.options].find((o) => o.value !== orig);
+    sel.value = other.value; sel.dispatchEvent(new Event('change', { bubbles: true }));
+    const keys1 = Object.keys(read().schemes || {});
+    const sel2 = document.querySelector(`#picks select[data-id="${id}"]`);
+    if (sel2) { sel2.value = orig; sel2.dispatchEvent(new Event('change', { bubbles: true })); }
+    const keys2 = Object.keys(read().schemes || {});
+    return { ok: beforeKeys.length === 0 && keys1.length === 1 && keys1[0] === id && keys2.length === 0, detail: `before=${beforeKeys.length} afterPick=${keys1.join(',')} restored=${keys2.length}` };
+  });
+  check('本机记忆只保存与默认不同的方案（切换后记录、恢复默认后移除）', memOk.ok, memOk.detail);
+
+  // 无官方方案车型：通过系列芯片选中 → 卡片显示待填方案 → 手动填写分段方案并保存 → 参与对比（构成图 +1 行）
+  const catalogSeries = Object.values(api.catalog || {}).flatMap((b) => Object.entries(b || {}));
+  const noSchemeHit = catalogSeries.flatMap(([seriesId, s]) => (s.models || []).filter((m) => !(m.schemes || []).length).map((m) => ({ seriesId, model: m })))[0];
+  if (!noSchemeHit) check('无官方方案车型可选中并手动填写方案', false, 'no no-scheme model in data');
+  else {
+    const brandId = Object.keys(api.catalog).find((bid) => api.catalog[bid][noSchemeHit.seriesId]);
+    const seriesKey = `${brandId}|${noSchemeHit.seriesId}`;
+    const clicked = await page.evaluate(({ seriesKey, mid }) => {
+      const sc = document.querySelector(`#seriesList .chip[data-series="${seriesKey}"]`);
+      if (sc) sc.click();
+      const tc = document.querySelector(`#trimRows .chip[data-id="${mid}"]`);
+      if (!tc) return { ok: false, detail: 'chip not found' };
+      tc.click();
+      return { ok: true };
+    }, { seriesKey, mid: noSchemeHit.model.id });
+    if (!clicked.ok) check('无官方方案车型可选中并手动填写方案', false, clicked.detail);
+    else {
+      const manualOk = await page.evaluate((mid) => {
+        const card = document.querySelector(`#picks .pick[data-id="${mid}"]`);
+        if (!card) return { ok: false, detail: 'card not rendered' };
+        const isNoScheme = card.classList.contains('pick-noscheme');
+        const tg = card.querySelector('[data-manual-toggle]');
+        if (!tg) return { ok: false, detail: 'no manual toggle' };
+        tg.click();
+        const form = document.querySelector(`#picks .manual-form[data-manual-form="${mid}"]`);
+        if (!form) return { ok: false, detail: 'no manual form' };
+        form.querySelector('[name="name"]').value = 'smoke 手动方案';
+        form.querySelector('[name="down"]').value = '0';
+        form.querySelector('[name="term"]').value = '60';
+        form.querySelector('[name="tail"]').value = '0';
+        form.querySelector('.mf-from').value = '1';
+        form.querySelector('.mf-to').value = '60';
+        form.querySelector('.mf-m').value = '2000';
+        form.querySelector('.mf-save').click();
+        const sel = document.querySelector(`#picks .pick[data-id="${mid}"] select[data-id]`);
+        const txt = sel && sel.selectedOptions[0] ? sel.selectedOptions[0].textContent : '';
+        const partsRows = document.querySelectorAll('#partsView .parts-row').length;
+        return { ok: isNoScheme && !!sel && txt.includes('smoke 手动方案') && partsRows === 6, detail: `noScheme=${isNoScheme} sel=${!!sel} txt=${txt} partsRows=${partsRows}` };
+      }, noSchemeHit.model.id);
+      check('无官方方案车型可选中并手动填写方案', manualOk.ok, manualOk.detail);
+    }
+  }
 
   await browser.close();
   srv.close();

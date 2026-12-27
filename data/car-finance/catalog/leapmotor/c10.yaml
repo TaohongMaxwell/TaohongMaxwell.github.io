@@ -138,7 +138,7 @@ models:
   cockpit: SA8295P · 17.3英寸3K
   schemes: []
   finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
-res_default: 30
+res_default: null
 policy_period: null
 policy_deadline: null
 down_rule: null

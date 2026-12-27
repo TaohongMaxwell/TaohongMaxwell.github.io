@@ -4,7 +4,7 @@ order: 1
 spec_url: https://www.tesla.cn/modely/design?financeModalTab=finance_options&financeProduct=loan
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
-res_default: 38
+res_default: null
 sales: 35339
 policy_period: 2026-10-30 至 2026-12-31
 policy_deadline: 2026-12-31 前下订并提车

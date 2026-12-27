@@ -5,7 +5,7 @@ spec_url: https://www.xiaopeng.com/L03/configuration.html
 finance_url: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L03
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
-res_default: 35
+res_default: null
 sales: 15693
 policy_period: 2025-05-20 至 2027-04-01
 policy_deadline: 2026-12-31（官网金融页：以定金支付时间为准）

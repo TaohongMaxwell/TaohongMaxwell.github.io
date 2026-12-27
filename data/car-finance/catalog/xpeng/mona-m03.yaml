@@ -5,7 +5,7 @@ spec_url: https://www.xiaopeng.com/m03_2026/configuration.html
 finance_url: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=M03_2026
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
-res_default: 32
+res_default: null
 sales: 6037
 policy_period: 2025-05-20 至 2027-04-01
 policy_deadline: 2026-12-31（官网金融页：以定金支付时间为准）
@@ -24,9 +24,9 @@ models:
   powertrain: 纯电
   price: 119800
   list_price: 119800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 10.8
+  cltc_source: https://db.m.auto.sohu.com/trim_181857
+  cltc_note: 搜狐汽车参数配置页 百公里耗电量(kWh/100km)；官网配置页未列电耗项（2026-12-27 补录，58车 / 车讯参数页数值一致）
   range_km: 540
   battery: 磷酸铁锂电池（IP68 级防尘防水）
   level: 紧凑型车
@@ -286,9 +286,9 @@ models:
   powertrain: 纯电
   price: 129800
   list_price: 129800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 11.0
+  cltc_source: https://db.m.auto.sohu.com/trim_181858
+  cltc_note: 搜狐汽车参数配置页 百公里耗电量(kWh/100km)；官网配置页未列电耗项（2026-12-27 补录，58车 / 车讯参数页数值一致）
   range_km: 640
   battery: 磷酸铁锂电池（IP68 级防尘防水）
   level: 紧凑型车
@@ -548,9 +548,9 @@ models:
   powertrain: 纯电
   price: 129800
   list_price: 129800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 11.5
+  cltc_source: https://db.m.auto.sohu.com/trim_181859
+  cltc_note: 搜狐汽车参数配置页 百公里耗电量(kWh/100km)；官网配置页未列电耗项（2026-12-27 补录，58车 / 车讯参数页数值一致）
   range_km: 510
   battery: 磷酸铁锂电池（IP68 级防尘防水）
   level: 紧凑型车
@@ -810,9 +810,9 @@ models:
   powertrain: 纯电
   price: 139800
   list_price: 139800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 11.5
+  cltc_source: https://db.m.auto.sohu.com/trim_181860
+  cltc_note: 搜狐汽车参数配置页 百公里耗电量(kWh/100km)；官网配置页未列电耗项（2026-12-27 补录，58车 / 车讯参数页数值一致）
   range_km: 610
   battery: 磷酸铁锂电池（IP68 级防尘防水）
   level: 紧凑型车
@@ -1072,9 +1072,9 @@ models:
   powertrain: 纯电
   price: 141800
   list_price: 141800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 11.5
+  cltc_source: https://db.m.auto.sohu.com/trim_181861
+  cltc_note: 搜狐汽车参数配置页 百公里耗电量(kWh/100km)；官网配置页未列电耗项（2026-12-27 补录，58车 / 车讯参数页数值一致）
   range_km: 510
   battery: 磷酸铁锂电池（IP68 级防尘防水）
   level: 紧凑型车
@@ -1334,9 +1334,9 @@ models:
   powertrain: 纯电
   price: 151800
   list_price: 151800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 11.5
+  cltc_source: https://db.m.auto.sohu.com/trim_181862
+  cltc_note: 搜狐汽车参数配置页 百公里耗电量(kWh/100km)；官网配置页未列电耗项（2026-12-27 补录，58车 / 车讯参数页数值一致）
   range_km: 610
   battery: 磷酸铁锂电池（IP68 级防尘防水）
   level: 紧凑型车

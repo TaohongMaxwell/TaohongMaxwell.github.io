@@ -5,7 +5,7 @@ spec_url: https://www.xiaomiev.com/car-config?car_type=SU7
 finance_url: https://afs.airstarfinance.net/af-installments/
 spec_verify_status: official
 spec_collected_at: '2026-12-24'
-res_default: 38
+res_default: null
 sales: 11605
 policy_period: 2026-12-01 至 2026-12-31
 charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）

@@ -25,8 +25,8 @@ models:
   price: 269900
   list_price: 269900
   cltc_kwh_100km: null
-  cltc_source: https://www.xiaomiev.com/skynomad/n90
-  cltc_note: 官网营销页：76kWh 三元锂小米龙甲电池、CLTC 纯电续航 464km、15分钟最长补能 CLTC 285km
+  cltc_source: null
+  cltc_note: null
   range_km: 464
   battery: 76kWh 三元锂 小米龙甲电池
   level: 大型SUV
@@ -47,6 +47,7 @@ models:
   adas: 激光雷达（官网：鹅卵石激光雷达）
   cockpit: 小米澎湃智能座舱
   extra_specs:
+    cltc_range_note: 官网营销页：76kWh 三元锂小米龙甲电池、CLTC 纯电续航 464km、15分钟最长补能 CLTC 285km
     combined_range_km: 1705（CLTC 综合续航，官网营销页）
     fuel_tank_l: 60
     ext_battery_loss_l_100km: 6.26（亏电油耗，官网营销页）
@@ -75,8 +76,8 @@ models:
   price: 299900
   list_price: 299900
   cltc_kwh_100km: null
-  cltc_source: https://www.xiaomiev.com/skynomad/n90
-  cltc_note: 官网营销页：76kWh 三元锂小米龙甲电池、CLTC 纯电续航 464km、15分钟最长补能 CLTC 285km
+  cltc_source: null
+  cltc_note: null
   range_km: 464
   battery: 76kWh 三元锂 小米龙甲电池
   level: 大型SUV
@@ -97,6 +98,7 @@ models:
   adas: 激光雷达（官网：鹅卵石激光雷达）
   cockpit: 小米澎湃智能座舱
   extra_specs:
+    cltc_range_note: 官网营销页：76kWh 三元锂小米龙甲电池、CLTC 纯电续航 464km、15分钟最长补能 CLTC 285km
     combined_range_km: 1705（CLTC 综合续航，官网营销页）
     fuel_tank_l: 60
     ext_battery_loss_l_100km: 6.26（亏电油耗，官网营销页）

@@ -16,7 +16,8 @@ const STATIC_LINK_SITES = {
   'renrenche.com': '人人车',
   'cada.cn': '中国汽车流通协会',
   'jingzhengu.com': '精真估',
-  'che300.com': '车300'
+  'che300.com': '车300',
+  'sohu.com': '搜狐汽车'
 };
 
 class DataLoadError extends Error {

@@ -44,7 +44,7 @@ models:
   adas: 特斯拉辅助驾驶 · AI 4 720TOPS
   cockpit: AMD Ryzen · 16英寸2K
   finance_url: https://www.tesla.cn/support/tesla-financing
-  res_default: 40
+  res_default: null
   down_rule: 首付 39,900 元起
   terms: 1–5 年 0 息 / 5 年 0 息弹性
   benefits: 限时尾款立减 10,000 元 + 车漆选装福利 8,000 元
@@ -111,7 +111,7 @@ models:
   adas: 特斯拉辅助驾驶 · AI 4 720TOPS
   cockpit: AMD Ryzen · 16英寸2K
   finance_url: https://www.tesla.cn/support/tesla-financing
-  res_default: 40
+  res_default: null
   down_rule: 首付 39,900 元起
   terms: 1–5 年 0 息 / 5 年 0 息弹性
   benefits: 限时尾款立减 10,000 元
@@ -165,7 +165,7 @@ models:
   adas: 特斯拉辅助驾驶 · AI 4 720TOPS
   cockpit: AMD Ryzen · 16英寸2K
   finance_url: https://www.tesla.cn/support/tesla-financing
-  res_default: 38
+  res_default: null
   down_rule: 首付 39,900 元起
   terms: 1–5 年 0 息 / 5 年 0 息弹性
   benefits: 限时尾款立减 10,000 元
@@ -219,7 +219,7 @@ models:
   adas: 特斯拉辅助驾驶 · AI 4 720TOPS
   cockpit: AMD Ryzen · 16英寸2K
   finance_url: https://tesla.cn/financing-calculator
-  res_default: 38
+  res_default: null
   down_rule: 首付 15%（50,925 元）
   terms: 标准贷款 60 期（年化费率 2.50%）
   benefits: 不享限时尾款立减与0息特惠

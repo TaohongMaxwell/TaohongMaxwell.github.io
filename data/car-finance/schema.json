@@ -57,7 +57,7 @@
         "spec_verify_status": {"type": "enum", "required": true, "enum": ["official", "media"]},
         "spec_collected_at": {"type": "date", "required": true},
         "res_default": {"type": "number", "required": false, "nullable": true, "min": 0, "max": 100},
-        "sales": {"type": "integer", "required": false, "nullable": true, "gt": 0, "desc": "车系月零售销量（辆）"},
+        "sales": {"type": "integer", "required": false, "nullable": true, "gt": 0, "desc": "车系月零售销量（辆）；同时用于页面厂商排序（品牌销量合计降序）"},
         "policy_period": {"type": "string", "required": false, "nullable": true},
         "policy_deadline": {"type": "string", "required": false, "nullable": true},
         "down_rule": {"type": "string", "required": false, "nullable": true},

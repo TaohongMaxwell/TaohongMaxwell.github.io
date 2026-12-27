@@ -540,6 +540,19 @@ def main():
     if no_scheme:
         info(f"无官方方案车型 {len(no_scheme)} 款（schemes 为空，已填 finance_note，可由页面手动方案对比）：{', '.join(no_scheme[:20])}{'…' if len(no_scheme) > 20 else ''}")
 
+    # 厂商销量（页面厂商排序依据）：品牌销量合计 = 各车系 sales 之和（车系级，同车系只计一次）；无销量品牌排在有销量品牌之后
+    seen_series = set()
+    brand_sales = {}
+    for m in ms:
+        skey = (m.get("brand"), m.get("series"))
+        if skey in seen_series:
+            continue
+        seen_series.add(skey)
+        brand_sales[skey[0]] = brand_sales.get(skey[0], 0) + (m.get("sales") or 0)
+    no_sales_brands = [b.get("name") for b in active_brands if not brand_sales.get(b.get("name"))]
+    if no_sales_brands:
+        warn("厂商按销量排序缺数据：品牌 " + "、".join(no_sales_brands) + " 没有任何车系 sales，页面厂商排序会把它们排到有销量品牌之后；刷新时补车系级 sales（同月同源）")
+
     # ---------- 覆盖率（按品牌 expected_configs，仅提示不计 WARN） ----------
     cov = []
     for b in active_brands:

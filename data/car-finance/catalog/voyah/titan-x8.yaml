@@ -1,0 +1,152 @@
+id: titan-x8
+name: 岚图泰山 X8
+order: 16
+spec_url: https://www.voyah.com.cn/configuration-detail/titan_X8.html
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 1378
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: voyah-titan-x8-ultra-phev
+  model: 岚图泰山 X8 Ultra PHEV
+  trim: Ultra PHEV
+  powertrain: 插混
+  price: 329900
+  list_price: 329900
+  cltc_kwh_100km: 21.5
+  cltc_source: https://www.voyah.com.cn/configuration-detail/titan_X8.html
+  cltc_note: 官网标注 ≤21.5
+  range_km: 370
+  curb_kg: 2790
+  battery: null
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5200
+    width: 2025
+    height: 1814
+  wheelbase_mm: 3090
+  trunk: 1148-2361L
+  launch: null
+  battery_kwh: 65
+  platform: null
+  drive: 扭矩矢量控制智能四驱系统 · 490kW
+  charge: 12min（20%~80%）
+  accel_s: 5.5
+  top_speed_kmh: 200
+  warranty: 5年或10万公里
+  adas: 高精度固态激光×3 · 4D毫米波×5 · 高清摄像头×11 · 超声波×12
+  cockpit: null
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-titan-x8-ultra-plus-phev
+  model: 岚图泰山 X8 Ultra+ PHEV
+  trim: Ultra+ PHEV
+  powertrain: 插混
+  price: 359900
+  list_price: 359900
+  cltc_kwh_100km: 21.5
+  cltc_source: https://www.voyah.com.cn/configuration-detail/titan_X8.html
+  cltc_note: 官网标注 ≤21.5
+  range_km: 370
+  curb_kg: 2815
+  battery: null
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5200
+    width: 2025
+    height: 1814
+  wheelbase_mm: 3090
+  trunk: 1148-2361L
+  launch: null
+  battery_kwh: 65
+  platform: null
+  drive: 扭矩矢量控制智能四驱系统 · 490kW
+  charge: 12min（20%~80%）
+  accel_s: 5.5
+  top_speed_kmh: 200
+  warranty: 5年或10万公里
+  adas: 高精度固态激光×3 · 4D毫米波×5 · 高清摄像头×11 · 超声波×12
+  cockpit: null
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-titan-x8-ultra-ev
+  model: 岚图泰山 X8 Ultra EV
+  trim: Ultra EV
+  powertrain: 纯电
+  price: 339900
+  list_price: 339900
+  cltc_kwh_100km: 17.8
+  cltc_source: https://www.voyah.com.cn/configuration-detail/titan_X8.html
+  cltc_note: 官网标注 ≤17.8
+  range_km: 603
+  curb_kg: 2868
+  battery: null
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5200
+    width: 2025
+    height: 1814
+  wheelbase_mm: 3090
+  trunk: 1148-2361L
+  launch: null
+  battery_kwh: 98
+  platform: null
+  drive: 扭矩矢量控制智能四驱系统 · 475kW
+  charge: 10min（20%~80%）
+  accel_s: 5.5
+  top_speed_kmh: 200
+  warranty: 5年或10万公里
+  adas: 高精度固态激光×3 · 4D毫米波×5 · 高清摄像头×11 · 超声波×12
+  cockpit: null
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-titan-x8-ultra-plus-ev
+  model: 岚图泰山 X8 Ultra+ EV
+  trim: Ultra+ EV
+  powertrain: 纯电
+  price: 379900
+  list_price: 379900
+  cltc_kwh_100km: 17.2
+  cltc_source: https://www.voyah.com.cn/configuration-detail/titan_X8.html
+  cltc_note: 官网标注 ≤17.2
+  range_km: 727
+  curb_kg: 2795
+  battery: null
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5200
+    width: 2025
+    height: 1814
+  wheelbase_mm: 3090
+  trunk: 1148-2361L
+  launch: null
+  battery_kwh: 120
+  platform: null
+  drive: 扭矩矢量控制智能四驱系统 · 475kW
+  charge: 20min（20%~80%）
+  accel_s: 5.5
+  top_speed_kmh: 200
+  warranty: 5年或10万公里
+  adas: 高精度固态激光×3 · 4D毫米波×5 · 高清摄像头×11 · 超声波×12
+  cockpit: null
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核

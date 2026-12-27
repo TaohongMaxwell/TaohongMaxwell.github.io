@@ -5,7 +5,7 @@ finance_url: https://hima.auto/wenjie/financing-calculator/
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: null
-sales: null
+sales: 2102
 policy_period: 2026-12-01 至 2027-01-04
 policy_deadline: 2027-01-04 前完成大定（定金）
 down_rule: 0首付起（0首付起：在应付购车尾款金额内最低首付金额为0元，不含已付定金及尾款权益）
@@ -52,7 +52,9 @@ models:
   adas: 华为乾崑智驾® ADS 5 高阶版
   cockpit: ● · ●
   schemes: []
-  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-27 复核：问界 新M7 2027款仍未进入试算器车系列表，车系代码 SPCG80001583
+    不在 wenjie 试算器 mapping JSON；官方 queryLoanSetting 接口虽已收录该 16 配置的价格与费率产品，但 financialSchemeInstallmentDetail
+    为空、无官方月供数字），不推算月供，2027-01-04 刷新时复核
 - id: aito-m7-re-max-awd
   model: 问界 新M7 增程 Max 四驱版 五座版
   trim: 增程 Max 四驱版 五座版
@@ -87,7 +89,9 @@ models:
   adas: 华为乾崑智驾® ADS 5 高阶版
   cockpit: ● · ●
   schemes: []
-  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-27 复核：问界 新M7 2027款仍未进入试算器车系列表，车系代码 SPCG80001583
+    不在 wenjie 试算器 mapping JSON；官方 queryLoanSetting 接口虽已收录该 16 配置的价格与费率产品，但 financialSchemeInstallmentDetail
+    为空、无官方月供数字），不推算月供，2027-01-04 刷新时复核
 - id: aito-m7-re-ultra-rwd
   model: 问界 新M7 增程 Ultra 后驱版 五座版
   trim: 增程 Ultra 后驱版 五座版
@@ -122,7 +126,9 @@ models:
   adas: 华为乾崑智驾® ADS 5 高阶版
   cockpit: ● · ●
   schemes: []
-  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-27 复核：问界 新M7 2027款仍未进入试算器车系列表，车系代码 SPCG80001583
+    不在 wenjie 试算器 mapping JSON；官方 queryLoanSetting 接口虽已收录该 16 配置的价格与费率产品，但 financialSchemeInstallmentDetail
+    为空、无官方月供数字），不推算月供，2027-01-04 刷新时复核
 - id: aito-m7-re-ultra-awd
   model: 问界 新M7 增程 Ultra 四驱版 五座版
   trim: 增程 Ultra 四驱版 五座版
@@ -157,7 +163,9 @@ models:
   adas: 华为乾崑智驾® ADS 5 高阶版
   cockpit: ● · ●
   schemes: []
-  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-27 复核：问界 新M7 2027款仍未进入试算器车系列表，车系代码 SPCG80001583
+    不在 wenjie 试算器 mapping JSON；官方 queryLoanSetting 接口虽已收录该 16 配置的价格与费率产品，但 financialSchemeInstallmentDetail
+    为空、无官方月供数字），不推算月供，2027-01-04 刷新时复核
 - id: aito-m7-ev-max-rwd
   model: 问界 新M7 纯电 Max 后驱版 五座版
   trim: 纯电 Max 后驱版 五座版
@@ -192,7 +200,9 @@ models:
   adas: 华为乾崑智驾® ADS 5 高阶版
   cockpit: ● · ●
   schemes: []
-  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-27 复核：问界 新M7 2027款仍未进入试算器车系列表，车系代码 SPCG80001583
+    不在 wenjie 试算器 mapping JSON；官方 queryLoanSetting 接口虽已收录该 16 配置的价格与费率产品，但 financialSchemeInstallmentDetail
+    为空、无官方月供数字），不推算月供，2027-01-04 刷新时复核
 - id: aito-m7-ev-max-awd
   model: 问界 新M7 纯电 Max 四驱版 五座版
   trim: 纯电 Max 四驱版 五座版
@@ -227,7 +237,9 @@ models:
   adas: 华为乾崑智驾® ADS 5 增强版
   cockpit: ● · ●
   schemes: []
-  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-27 复核：问界 新M7 2027款仍未进入试算器车系列表，车系代码 SPCG80001583
+    不在 wenjie 试算器 mapping JSON；官方 queryLoanSetting 接口虽已收录该 16 配置的价格与费率产品，但 financialSchemeInstallmentDetail
+    为空、无官方月供数字），不推算月供，2027-01-04 刷新时复核
 - id: aito-m7-ev-ultra-rwd
   model: 问界 新M7 纯电 Ultra 后驱版 五座版
   trim: 纯电 Ultra 后驱版 五座版
@@ -262,7 +274,9 @@ models:
   adas: 华为乾崑智驾® ADS 5 高阶版
   cockpit: ● · ●
   schemes: []
-  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-27 复核：问界 新M7 2027款仍未进入试算器车系列表，车系代码 SPCG80001583
+    不在 wenjie 试算器 mapping JSON；官方 queryLoanSetting 接口虽已收录该 16 配置的价格与费率产品，但 financialSchemeInstallmentDetail
+    为空、无官方月供数字），不推算月供，2027-01-04 刷新时复核
 - id: aito-m7-ev-ultra-awd
   model: 问界 新M7 纯电 Ultra 四驱版 五座版
   trim: 纯电 Ultra 四驱版 五座版
@@ -297,7 +311,9 @@ models:
   adas: 华为乾崑智驾® ADS 5 高阶版
   cockpit: ● · ●
   schemes: []
-  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-27 复核：问界 新M7 2027款仍未进入试算器车系列表，车系代码 SPCG80001583
+    不在 wenjie 试算器 mapping JSON；官方 queryLoanSetting 接口虽已收录该 16 配置的价格与费率产品，但 financialSchemeInstallmentDetail
+    为空、无官方月供数字），不推算月供，2027-01-04 刷新时复核
 - id: aito-m7-re-max-rwd6
   model: 问界 新M7 增程 Max 后驱版 六座版
   trim: 增程 Max 后驱版 六座版
@@ -332,7 +348,9 @@ models:
   adas: 华为乾崑智驾® ADS 5 高阶版
   cockpit: ● · ●
   schemes: []
-  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-27 复核：问界 新M7 2027款仍未进入试算器车系列表，车系代码 SPCG80001583
+    不在 wenjie 试算器 mapping JSON；官方 queryLoanSetting 接口虽已收录该 16 配置的价格与费率产品，但 financialSchemeInstallmentDetail
+    为空、无官方月供数字），不推算月供，2027-01-04 刷新时复核
 - id: aito-m7-re-max-awd6
   model: 问界 新M7 增程 Max 四驱版 六座版
   trim: 增程 Max 四驱版 六座版
@@ -367,7 +385,9 @@ models:
   adas: 华为乾崑智驾® ADS 5 高阶版
   cockpit: ● · ●
   schemes: []
-  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-27 复核：问界 新M7 2027款仍未进入试算器车系列表，车系代码 SPCG80001583
+    不在 wenjie 试算器 mapping JSON；官方 queryLoanSetting 接口虽已收录该 16 配置的价格与费率产品，但 financialSchemeInstallmentDetail
+    为空、无官方月供数字），不推算月供，2027-01-04 刷新时复核
 - id: aito-m7-re-ultra-rwd6
   model: 问界 新M7 增程 Ultra 后驱版 六座版
   trim: 增程 Ultra 后驱版 六座版
@@ -402,7 +422,9 @@ models:
   adas: 华为乾崑智驾® ADS 5 高阶版
   cockpit: ● · ●
   schemes: []
-  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-27 复核：问界 新M7 2027款仍未进入试算器车系列表，车系代码 SPCG80001583
+    不在 wenjie 试算器 mapping JSON；官方 queryLoanSetting 接口虽已收录该 16 配置的价格与费率产品，但 financialSchemeInstallmentDetail
+    为空、无官方月供数字），不推算月供，2027-01-04 刷新时复核
 - id: aito-m7-re-ultra-awd6
   model: 问界 新M7 增程 Ultra 四驱版 六座版
   trim: 增程 Ultra 四驱版 六座版
@@ -437,7 +459,9 @@ models:
   adas: 华为乾崑智驾® ADS 5 高阶版
   cockpit: ● · ●
   schemes: []
-  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-27 复核：问界 新M7 2027款仍未进入试算器车系列表，车系代码 SPCG80001583
+    不在 wenjie 试算器 mapping JSON；官方 queryLoanSetting 接口虽已收录该 16 配置的价格与费率产品，但 financialSchemeInstallmentDetail
+    为空、无官方月供数字），不推算月供，2027-01-04 刷新时复核
 - id: aito-m7-ev-max-rwd6
   model: 问界 新M7 纯电 Max 后驱版 六座版
   trim: 纯电 Max 后驱版 六座版
@@ -472,7 +496,9 @@ models:
   adas: 华为乾崑智驾® ADS 5 高阶版
   cockpit: ● · ●
   schemes: []
-  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-27 复核：问界 新M7 2027款仍未进入试算器车系列表，车系代码 SPCG80001583
+    不在 wenjie 试算器 mapping JSON；官方 queryLoanSetting 接口虽已收录该 16 配置的价格与费率产品，但 financialSchemeInstallmentDetail
+    为空、无官方月供数字），不推算月供，2027-01-04 刷新时复核
 - id: aito-m7-ev-max-awd6
   model: 问界 新M7 纯电 Max 四驱版 六座版
   trim: 纯电 Max 四驱版 六座版
@@ -507,7 +533,9 @@ models:
   adas: 华为乾崑智驾® ADS 5 高阶版
   cockpit: ● · ●
   schemes: []
-  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-27 复核：问界 新M7 2027款仍未进入试算器车系列表，车系代码 SPCG80001583
+    不在 wenjie 试算器 mapping JSON；官方 queryLoanSetting 接口虽已收录该 16 配置的价格与费率产品，但 financialSchemeInstallmentDetail
+    为空、无官方月供数字），不推算月供，2027-01-04 刷新时复核
 - id: aito-m7-ev-ultra-rwd6
   model: 问界 新M7 纯电 Ultra 后驱版 六座版
   trim: 纯电 Ultra 后驱版 六座版
@@ -542,7 +570,9 @@ models:
   adas: 华为乾崑智驾® ADS 5 高阶版
   cockpit: ● · ●
   schemes: []
-  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-27 复核：问界 新M7 2027款仍未进入试算器车系列表，车系代码 SPCG80001583
+    不在 wenjie 试算器 mapping JSON；官方 queryLoanSetting 接口虽已收录该 16 配置的价格与费率产品，但 financialSchemeInstallmentDetail
+    为空、无官方月供数字），不推算月供，2027-01-04 刷新时复核
 - id: aito-m7-ev-ultra-awd6
   model: 问界 新M7 纯电 Ultra 四驱版 六座版
   trim: 纯电 Ultra 四驱版 六座版
@@ -577,4 +607,9 @@ models:
   adas: 华为乾崑智驾® ADS 5 高阶版
   cockpit: ● · ●
   schemes: []
-  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-26 试算器无「问界 新M7」2027款），无官方月供数字，2027-01-04 刷新时复核
+  finance_note: 官网金融计算器车系列表未收录该配置（2026-12-27 复核：问界 新M7 2027款仍未进入试算器车系列表，车系代码 SPCG80001583
+    不在 wenjie 试算器 mapping JSON；官方 queryLoanSetting 接口虽已收录该 16 配置的价格与费率产品，但 financialSchemeInstallmentDetail
+    为空、无官方月供数字），不推算月供，2027-01-04 刷新时复核
+repair_economy: M
+repair_economy_basis: C-IASI 2022 年测评车型第一次结果发布（2022-11-04 公布）· 被测 2022 款 两驱舒适版（SKE6500SSHEVR）
+repair_economy_source: https://www.ciasi.org.cn/products/show-750.html

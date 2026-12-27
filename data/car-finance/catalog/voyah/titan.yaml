@@ -1,0 +1,125 @@
+id: titan
+name: 岚图泰山
+order: 7
+spec_url: https://www.voyah.com.cn/configuration-detail/titan.html
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 152
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: voyah-titan-max
+  model: 岚图泰山 Max
+  trim: Max
+  powertrain: 插混
+  price: 379900
+  list_price: 379900
+  cltc_kwh_100km: 22.3
+  cltc_source: https://www.voyah.com.cn/configuration-detail/titan.html
+  cltc_note: null
+  range_km: 350
+  curb_kg: 2760
+  battery: null
+  level: null
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5230
+    width: 2025
+    height: 1817
+  wheelbase_mm: 3120
+  trunk: null
+  launch: null
+  battery_kwh: 65
+  platform: null
+  drive: 智能四驱
+  charge: 12（20%~80%）
+  accel_s: 5.2
+  top_speed_kmh: 200
+  warranty: 5年或10万公里
+  adas: 激光×1 · 4D毫米波×3 · 高清摄像头×11 · 超声波×12
+  cockpit: null
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+  extra_specs:
+    Voyah Sound 全景环绕殿堂音响: 26个
+- id: voyah-titan-max-plus
+  model: 岚图泰山 Max+
+  trim: Max+
+  powertrain: 插混
+  price: 409900
+  list_price: 409900
+  cltc_kwh_100km: 22.3
+  cltc_source: https://www.voyah.com.cn/configuration-detail/titan.html
+  cltc_note: null
+  range_km: 350
+  curb_kg: 2852
+  battery: null
+  level: null
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5230
+    width: 2025
+    height: 1817
+  wheelbase_mm: 3120
+  trunk: null
+  launch: null
+  battery_kwh: 65
+  platform: null
+  drive: 智能四驱
+  charge: 12（20%~80%）
+  accel_s: 5.5
+  top_speed_kmh: 200
+  warranty: 5年或10万公里
+  adas: 激光×1 · 4D毫米波×3 · 高清摄像头×11 · 超声波×12
+  cockpit: null
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+  extra_specs:
+    Voyah Sound 全景环绕殿堂音响: 32个
+- id: voyah-titan-ultra
+  model: 岚图泰山 Ultra
+  trim: Ultra
+  powertrain: 插混
+  price: 459900
+  list_price: 459900
+  cltc_kwh_100km: 22.3
+  cltc_source: https://www.voyah.com.cn/configuration-detail/titan.html
+  cltc_note: null
+  range_km: 350
+  curb_kg: 2852
+  battery: null
+  level: null
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5230
+    width: 2025
+    height: 1817
+  wheelbase_mm: 3120
+  trunk: null
+  launch: null
+  battery_kwh: 65
+  platform: null
+  drive: 智能四驱
+  charge: 12（20%~80%）
+  accel_s: 5.5
+  top_speed_kmh: 200
+  warranty: 5年或10万公里
+  adas: 激光×4 · 4D毫米波×5 · 高清摄像头×11 · 超声波×12
+  cockpit: null
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+  extra_specs:
+    Voyah Sound 全景环绕殿堂音响: 32个

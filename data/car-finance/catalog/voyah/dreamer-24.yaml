@@ -1,0 +1,218 @@
+id: dreamer-24
+name: 24款岚图梦想家
+order: 15
+spec_url: https://www.voyah.com.cn/configuration-detail/dreamer.html
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: null
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: voyah-dreamer-24-cx-zy-phev
+  model: 24款岚图梦想家 超长续航卓越版 PHEV
+  trim: 超长续航卓越版 PHEV
+  powertrain: 插混
+  price: 339900
+  list_price: 339900
+  cltc_kwh_100km: null
+  cltc_source: https://www.voyah.com.cn/configuration-detail/dreamer.html
+  cltc_note: null
+  range_km: 236
+  curb_kg: 2590
+  battery: null
+  level: null
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5315
+    width: 1985
+    height: 1820
+  wheelbase_mm: 3200
+  trunk: 427-2680（后排放倒）
+  launch: null
+  battery_kwh: 43
+  platform: null
+  drive: 420kW
+  charge: 0.5h（20%~80%）
+  accel_s: 5.9
+  top_speed_kmh: 203
+  warranty: 5年/10万公里
+  adas: 高清摄像头×5 · 超声波×8
+  cockpit: 两音区
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-dreamer-24-cx-zj-phev
+  model: 24款岚图梦想家 超长续航尊贵版 PHEV
+  trim: 超长续航尊贵版 PHEV
+  powertrain: 插混
+  price: 369900
+  list_price: 369900
+  cltc_kwh_100km: null
+  cltc_source: https://www.voyah.com.cn/configuration-detail/dreamer.html
+  cltc_note: null
+  range_km: 236
+  curb_kg: 2590
+  battery: null
+  level: null
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5315
+    width: 1985
+    height: 1820
+  wheelbase_mm: 3200
+  trunk: 427-2680（后排放倒）
+  launch: null
+  battery_kwh: 43
+  platform: null
+  drive: 420kW
+  charge: 0.5h（20%~80%）
+  accel_s: 5.9
+  top_speed_kmh: 203
+  warranty: 5年/10万公里
+  adas: 毫米波×5 · 高清摄像头×6 · 超声波×12
+  cockpit: 四音区
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-dreamer-24-cx-qj-phev
+  model: 24款岚图梦想家 超长续航旗舰版 PHEV
+  trim: 超长续航旗舰版 PHEV
+  powertrain: 插混
+  price: 419900
+  list_price: 419900
+  cltc_kwh_100km: null
+  cltc_source: https://www.voyah.com.cn/configuration-detail/dreamer.html
+  cltc_note: null
+  range_km: 236
+  curb_kg: 2590
+  battery: null
+  level: null
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5315
+    width: 1985
+    height: 1800
+  wheelbase_mm: 3200
+  trunk: 427-2680（后排放倒）
+  launch: null
+  battery_kwh: 43
+  platform: null
+  drive: 420kW
+  charge: 0.5h（20%~80%）
+  accel_s: 5.9
+  top_speed_kmh: 203
+  warranty: 5年/10万公里
+  adas: 毫米波×5 · 高清摄像头×6 · 超声波×12
+  cockpit: 四音区
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-dreamer-24-cx-zy-ev
+  model: 24款岚图梦想家 超长续航卓越版 EV
+  trim: 超长续航卓越版 EV
+  powertrain: 纯电
+  price: 389900
+  list_price: 389900
+  cltc_kwh_100km: 17.7
+  cltc_source: https://www.voyah.com.cn/configuration-detail/dreamer.html
+  cltc_note: null
+  range_km: 650
+  curb_kg: 2645
+  battery: null
+  level: null
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5315
+    width: 1985
+    height: 1820
+  wheelbase_mm: 3200
+  trunk: 427-2680（后排放倒）
+  launch: null
+  battery_kwh: 108.73
+  platform: null
+  drive: 320kW
+  charge: 0.58h（20%~80%）
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: 5年/10万公里
+  adas: 高清摄像头×5 · 超声波×8
+  cockpit: 两音区
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-dreamer-24-cx-zj-ev
+  model: 24款岚图梦想家 超长续航尊贵版 EV
+  trim: 超长续航尊贵版 EV
+  powertrain: 纯电
+  price: 419900
+  list_price: 419900
+  cltc_kwh_100km: 17.7
+  cltc_source: https://www.voyah.com.cn/configuration-detail/dreamer.html
+  cltc_note: null
+  range_km: 650
+  curb_kg: 2645
+  battery: null
+  level: null
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5315
+    width: 1985
+    height: 1820
+  wheelbase_mm: 3200
+  trunk: 427-2680（后排放倒）
+  launch: null
+  battery_kwh: 108.73
+  platform: null
+  drive: 320kW
+  charge: 0.58h（20%~80%）
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: 5年/10万公里
+  adas: 毫米波×5 · 高清摄像头×6 · 超声波×12
+  cockpit: 四音区
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-dreamer-24-cx-qj-ev
+  model: 24款岚图梦想家 超长续航旗舰版
+  trim: 超长续航旗舰版
+  powertrain: 纯电
+  price: 469900
+  list_price: 469900
+  cltc_kwh_100km: 17.7
+  cltc_source: https://www.voyah.com.cn/configuration-detail/dreamer.html
+  cltc_note: null
+  range_km: 650
+  curb_kg: 2645
+  battery: null
+  level: null
+  body: 5门7座MPV
+  seats: 7
+  size_mm:
+    length: 5315
+    width: 1985
+    height: 1800
+  wheelbase_mm: 3200
+  trunk: 427-2680（后排放倒）
+  launch: null
+  battery_kwh: 108.73
+  platform: null
+  drive: 320kW
+  charge: 0.58h（20%~80%）
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: 5年/10万公里
+  adas: 毫米波×5 · 高清摄像头×6 · 超声波×12
+  cockpit: 四音区
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核

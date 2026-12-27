@@ -1,0 +1,72 @@
+id: d9-dmi
+name: 腾势D9 DM-i 尊航版
+order: 10
+spec_url: https://www.tengshiauto.com/care-compare?goodsId=28
+finance_url: https://www.tengshiauto.com/financial
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: null
+policy_period: 2026-12-27 至 2026-12-31
+policy_deadline: null
+down_rule: 零息(12-24期，限额20万)/低息：首付 0% 起（融资限额 20 万，默认首付 40%）；尾款方案 50%
+terms: 零息 / 低息 / 尾款方案（以官网金融计算器当期可选方案为准）
+benefits: 零息(12-24期，限额20万)、低息(12期）、低息(13-60期）、尾款（12期，50首付50尾款）、尾款(20%首付30%尾款)、低息(36期，30%首付起)
+exclusive: null
+banks: 比亚迪汽金 / 比亚迪融资租赁
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: denza-d9-dmi-awd
+  model: 腾势D9 DM-i 尊航版 四驱尊航型
+  trim: 四驱尊航型
+  powertrain: 插混
+  price: 329800
+  list_price: 329800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 190
+  battery: 超级混动专用功率型刀片电池 · 40.0kWh
+  level: null
+  body: null
+  seats: 7
+  size_mm:
+    length: 5250
+    width: 1960
+    height: 1900
+  wheelbase_mm: 3110
+  curb_kg: null
+  trunk: 390-570/2310（后排放倒）
+  launch: null
+  battery_kwh: 40.0
+  platform: null
+  drive: 超级智能电四驱
+  charge: 直流快充 80kW（最大安全升压直流快充 80kW）
+  accel_s: 7.3
+  top_speed_kmh: null
+  warranty: 非营运车辆"三电"系统终身保修（首任车主），整车包修期6年或15万公里（详见备注说明*及售后保修手册）
+  adas: DiPilot 300
+  cockpit: DiLink 150座舱平台 · DiLink 5G智能网联系统
+  schemes:
+  - id: denza-d9-dmi-awd-s1
+    name: 零息(12-24期，限额20万)
+    down: 131920
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 16490
+    tail: 0
+    interest: 0.0
+    note: 官网金融计算器（零息(12-24期，限额20万)，比亚迪汽金）：首付 131,920、融资 197,880、12 期、月供 16490.0、总利息 0.0、尾款 0；月供按官方原值四舍五入到整数元；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.tengshiauto.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  extra_specs:
+    轮胎规格: 235/60 R18
+    最小转弯半径（m）: '5.95'
+    油箱容积（L）: '53'

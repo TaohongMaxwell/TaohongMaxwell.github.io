@@ -1,0 +1,119 @@
+id: s5
+name: 27款阿尔法S5
+order: 1
+spec_url: https://www.arcfox.com.cn/deployment-ARCFOXNewS5.html
+finance_url: https://www.arcfox.com.cn/calculator.html
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 4107
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: 上市权益：通过极狐APP或小程序缴纳5000元订金即可享受价值超22999元上市限时专属权益
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: arcfox-s5-650-plus
+  model: 27款阿尔法S5 650 PLUS激光版
+  trim: 650 PLUS激光版
+  powertrain: 纯电
+  price: 115800
+  list_price: 121800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 650
+  battery: 智能恒温电池包（IP68级防尘防水）
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4886
+    width: 1930
+    height: 1480
+  wheelbase_mm: 2900
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 后驱
+  charge: 22min · 慢充11.3h
+  accel_s: 6.5
+  top_speed_kmh: 175
+  warranty: null
+  adas: 激光雷达 · 城区领航辅助 · 高速领航辅助 · APA智能辅助泊车
+  cockpit: 高通骁龙8775A车规级座舱芯片 · 15.6英寸高清触摸中控屏
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-s5-650-max
+  model: 27款阿尔法S5 650 MAX激光版
+  trim: 650 MAX激光版
+  powertrain: 纯电
+  price: 125800
+  list_price: 131800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 650
+  battery: 智能恒温电池包（IP68级防尘防水）
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4886
+    width: 1930
+    height: 1480
+  wheelbase_mm: 2900
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 后驱
+  charge: 22min · 慢充11.3h
+  accel_s: 6.5
+  top_speed_kmh: 175
+  warranty: null
+  adas: 激光雷达 · 城区领航辅助 · 高速领航辅助 · APA智能辅助泊车
+  cockpit: 高通骁龙8775A车规级座舱芯片 · 15.6英寸高清触摸中控屏
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-s5-750-max
+  model: 27款阿尔法S5 750 Max激光神行版
+  trim: 750 Max激光神行版
+  powertrain: 纯电
+  price: 138800
+  list_price: 144800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 750
+  battery: 智能恒温电池包（IP68级防尘防水） · 5C超充电池包
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4886
+    width: 1930
+    height: 1480
+  wheelbase_mm: 2900
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: 800V碳化硅平台
+  drive: 后驱
+  charge: 9min · 慢充12.2h
+  accel_s: 5.9
+  top_speed_kmh: 180
+  warranty: null
+  adas: 激光雷达 · 城区领航辅助 · 高速领航辅助 · APA智能辅助泊车
+  cockpit: 高通骁龙8775A车规级座舱芯片 · 15.6英寸高清触摸中控屏
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核

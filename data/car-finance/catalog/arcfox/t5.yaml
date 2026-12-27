@@ -1,0 +1,375 @@
+id: t5
+name: 全新阿尔法T5
+order: 6
+spec_url: 'https://www.arcfox.com.cn/deployment-ARCFOXT5.html'
+finance_url: 'https://www.arcfox.com.cn/calculator.html'
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: 六大尊享权益：赠送价值5000元特殊外观色 · 赠送价值4999元充电桩抵扣券 · 三电守护承诺（8年/15万公里电池衰减超限值只换不修，电池自燃烧一赔一，三电终身质保）· 纯电版全系搭载宁德时代电芯
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+-
+  id: arcfox-t5-1215-yuexiang
+  model: 全新阿尔法T5 1215 悦享版
+  trim: 1215 悦享版
+  powertrain: 增程
+  price: 104800
+  list_price: 113800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: 磷酸铁锂
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: null
+  charge: 15min · 慢充4h
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-t5-1215-yuexiang-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 5121
+    tail: 0
+    interest: 9103
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=113800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-t5-1215-ruixiang
+  model: 全新阿尔法T5 1215 睿享版
+  trim: 1215 睿享版
+  powertrain: 增程
+  price: 110800
+  list_price: 119800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: 磷酸铁锂
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: null
+  charge: 15min · 慢充4h
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-t5-1215-ruixiang-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 5391
+    tail: 0
+    interest: 9583
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=119800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-t5-1215-yuanjing-zhixing
+  model: 全新阿尔法T5 1215 元境智行版
+  trim: 1215 元境智行版
+  powertrain: 增程
+  price: 122800
+  list_price: 131800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: 磷酸铁锂
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: null
+  charge: 15min · 慢充4h
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-t5-1215-yuanjing-zhixing-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 5931
+    tail: 0
+    interest: 10543
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=131800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-t5-560-ruixiang
+  model: 全新阿尔法T5 560 睿享版
+  trim: 560 睿享版
+  powertrain: 纯电
+  price: 112800
+  list_price: 123800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 560
+  battery: 智能恒温电池包（IP68级防尘防水） · 宁德时代电芯
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4760
+    width: 1936
+    height: 1650
+  wheelbase_mm: 2845
+  curb_kg: null
+  trunk: 400/1546
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 两驱
+  charge: 15min · 慢充11.3h
+  accel_s: 7.5
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-t5-560-ruixiang-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 5571
+    tail: 0
+    interest: 9903
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=123800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-t5-560-yuanjing-zhixing
+  model: 全新阿尔法T5 560 元境智行版
+  trim: 560 元境智行版
+  powertrain: 纯电
+  price: 124800
+  list_price: 135800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 560
+  battery: 智能恒温电池包（IP68级防尘防水） · 宁德时代电芯
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4760
+    width: 1936
+    height: 1650
+  wheelbase_mm: 2845
+  curb_kg: null
+  trunk: 400/1546
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 两驱
+  charge: 15min · 慢充11.3h
+  accel_s: 7.5
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-t5-560-yuanjing-zhixing-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 6111
+    tail: 0
+    interest: 10863
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=135800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-t5-660-yuanjing-shenxing
+  model: 全新阿尔法T5 660 元境神行版
+  trim: 660 元境神行版
+  powertrain: 纯电
+  price: 140800
+  list_price: 151800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 660
+  battery: 智能恒温电池包（IP68级防尘防水） · 宁德时代电芯 · 5C超充电池包
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4760
+    width: 1936
+    height: 1650
+  wheelbase_mm: 2845
+  curb_kg: null
+  trunk: 400/1546
+  launch: null
+  battery_kwh: null
+  platform: 800V碳化硅平台
+  drive: 两驱
+  charge: 8.9min · 慢充12.5h
+  accel_s: 7.5
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-t5-660-yuanjing-shenxing-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 6831
+    tail: 0
+    interest: 12143
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=151800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-t5-705-yuanjing-zhixing
+  model: 全新阿尔法T5 705 元境智行版
+  trim: 705 元境智行版
+  powertrain: 纯电
+  price: 147800
+  list_price: 158800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 705
+  battery: 智能恒温电池包（IP68级防尘防水） · 宁德时代电芯 · 2.6C超充电池包
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4760
+    width: 1936
+    height: 1650
+  wheelbase_mm: 2845
+  curb_kg: null
+  trunk: 400/1546
+  launch: null
+  battery_kwh: null
+  platform: 800V碳化硅平台
+  drive: 两驱
+  charge: 17min · 慢充12.9h
+  accel_s: 7.5
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-t5-705-yuanjing-zhixing-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 7146
+    tail: 0
+    interest: 12702
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=158800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）

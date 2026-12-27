@@ -1,0 +1,53 @@
+id: dreamriver
+name: 岚图梦想家山河
+order: 14
+spec_url: https://www.voyah.com.cn/configuration-detail/dreamriver.html
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: null
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: voyah-dreamriver-shanhe-4
+  model: 岚图梦想家山河 四座
+  trim: 四座
+  powertrain: 插混
+  price: 709900
+  list_price: 709900
+  cltc_kwh_100km: 23.8
+  cltc_source: https://www.voyah.com.cn/configuration-detail/dreamriver.html
+  cltc_note: null
+  range_km: 320
+  curb_kg: 2950
+  battery: null
+  level: null
+  body: 4座MPV
+  seats: 4
+  size_mm:
+    length: 5315
+    width: 1998
+    height: 1800
+  wheelbase_mm: 3200
+  trunk: '652'
+  launch: null
+  battery_kwh: 62.5
+  platform: null
+  drive: 490kW
+  charge: 12（20%~80%）
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: 5年/10万公里
+  adas: 毫米波×3 · 高清摄像头×11 · 超声波×12
+  cockpit: 四音区
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核

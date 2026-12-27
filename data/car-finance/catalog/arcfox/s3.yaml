@@ -1,0 +1,416 @@
+id: s3
+name: 极狐贝塔S3
+order: 5
+spec_url: https://www.arcfox.com.cn/deployment-ARCFOXS3.html
+finance_url: https://www.arcfox.com.cn/calculator.html
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 7119
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: 换电版权益：电池租用-家庭尊享礼 电池月租金优惠至399元/月 · 月里程额度升级5,000公里 · 赠送电池保障权益价值499元/年；1万公里免费换电即20次极狐专属换电免单卡（限非营运）；抖音限时专属1000元抵2000元购车补贴（2026-11-13至12-31）
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: arcfox-s3-535-plus-baas
+  model: 极狐贝塔S3 535PLUS换电版（电池租用）
+  trim: 535PLUS换电版（电池租用）
+  powertrain: 纯电
+  price: 58300
+  list_price: 64800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 535
+  battery: 磷酸铁锂
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4916
+    width: 1900
+    height: 1480
+  wheelbase_mm: 2876
+  curb_kg: null
+  trunk: 578-1746
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: ≤28min · 慢充≤9h
+  accel_s: null
+  top_speed_kmh: 165
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-s3-535-plus-buyout
+  model: 极狐贝塔S3 535PLUS换电版（整车购买）
+  trim: 535PLUS换电版（整车购买）
+  powertrain: 纯电
+  price: 88300
+  list_price: 104800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 535
+  battery: 磷酸铁锂
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4916
+    width: 1900
+    height: 1480
+  wheelbase_mm: 2876
+  curb_kg: null
+  trunk: 578-1746
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: ≤28min · 慢充≤9h
+  accel_s: null
+  top_speed_kmh: 165
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-s3-535-max-baas
+  model: 极狐贝塔S3 535MAX换电版（电池租用）
+  trim: 535MAX换电版（电池租用）
+  powertrain: 纯电
+  price: 63300
+  list_price: 69800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 535
+  battery: 磷酸铁锂
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4916
+    width: 1900
+    height: 1480
+  wheelbase_mm: 2876
+  curb_kg: null
+  trunk: 578-1746
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: ≤28min · 慢充≤9h
+  accel_s: null
+  top_speed_kmh: 165
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-s3-535-max-buyout
+  model: 极狐贝塔S3 535MAX换电版（整车购买）
+  trim: 535MAX换电版（整车购买）
+  powertrain: 纯电
+  price: 92300
+  list_price: 109800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 535
+  battery: 磷酸铁锂
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4916
+    width: 1900
+    height: 1480
+  wheelbase_mm: 2876
+  curb_kg: null
+  trunk: 578-1746
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: ≤28min · 慢充≤9h
+  accel_s: null
+  top_speed_kmh: 165
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-s3-535-maxplus-baas
+  model: 极狐贝塔S3 535MAX+换电版（电池租用）
+  trim: 535MAX+换电版（电池租用）
+  powertrain: 纯电
+  price: 70300
+  list_price: 76800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 535
+  battery: 磷酸铁锂
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4916
+    width: 1900
+    height: 1480
+  wheelbase_mm: 2876
+  curb_kg: null
+  trunk: 578-1746
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: ≤28min · 慢充≤9h
+  accel_s: null
+  top_speed_kmh: 165
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-s3-535-maxplus-buyout
+  model: 极狐贝塔S3 535MAX+换电版（整车购买）
+  trim: 535MAX+换电版（整车购买）
+  powertrain: 纯电
+  price: 99300
+  list_price: 116800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 535
+  battery: 磷酸铁锂
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4916
+    width: 1900
+    height: 1480
+  wheelbase_mm: 2876
+  curb_kg: null
+  trunk: 578-1746
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: ≤28min · 慢充≤9h
+  accel_s: null
+  top_speed_kmh: 165
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-s3-535-ultra-baas
+  model: 极狐贝塔S3 535ULTRA激光换电版（电池租用）
+  trim: 535ULTRA激光换电版（电池租用）
+  powertrain: 纯电
+  price: 78800
+  list_price: 85300
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 535
+  battery: 磷酸铁锂
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4916
+    width: 1900
+    height: 1480
+  wheelbase_mm: 2876
+  curb_kg: null
+  trunk: 578-1746
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: ≤28min · 慢充≤9h
+  accel_s: null
+  top_speed_kmh: 165
+  warranty: null
+  adas: 192线激光雷达
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-s3-535-ultra-buyout
+  model: 极狐贝塔S3 535ULTRA激光换电版（整车购买）
+  trim: 535ULTRA激光换电版（整车购买）
+  powertrain: 纯电
+  price: 108800
+  list_price: 125300
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 535
+  battery: 磷酸铁锂
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4916
+    width: 1900
+    height: 1480
+  wheelbase_mm: 2876
+  curb_kg: null
+  trunk: 578-1746
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: ≤28min · 慢充≤9h
+  accel_s: null
+  top_speed_kmh: 165
+  warranty: null
+  adas: 192线激光雷达
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-s3-560-max
+  model: 极狐贝塔S3 560MAX
+  trim: 560MAX
+  powertrain: 纯电
+  price: 86800
+  list_price: 92800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 560
+  battery: 磷酸铁锂
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4916
+    width: 1900
+    height: 1480
+  wheelbase_mm: 2876
+  curb_kg: null
+  trunk: 578-1746
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: ≤21min · 慢充≤10h
+  accel_s: null
+  top_speed_kmh: 165
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-s3-560-maxplus
+  model: 极狐贝塔S3 560MAX+
+  trim: 560MAX+
+  powertrain: 纯电
+  price: 93800
+  list_price: 99800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 560
+  battery: 磷酸铁锂
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4916
+    width: 1900
+    height: 1480
+  wheelbase_mm: 2876
+  curb_kg: null
+  trunk: 578-1746
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: ≤21min · 慢充≤10h
+  accel_s: null
+  top_speed_kmh: 165
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-s3-660-ultra
+  model: 极狐贝塔S3 660ULTRA
+  trim: 660ULTRA
+  powertrain: 纯电
+  price: 105800
+  list_price: 112800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 660
+  battery: 磷酸铁锂
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4916
+    width: 1900
+    height: 1480
+  wheelbase_mm: 2876
+  curb_kg: null
+  trunk: 508-1676
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: ≤21min · 慢充≤12h
+  accel_s: null
+  top_speed_kmh: 165
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-s3-660-glory
+  model: 极狐贝塔S3 660荣耀版
+  trim: 660荣耀版
+  powertrain: 纯电
+  price: 162800
+  list_price: 162800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 660
+  battery: 磷酸铁锂
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4916
+    width: 1900
+    height: 1505
+  wheelbase_mm: 2876
+  curb_kg: null
+  trunk: 508-1676
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: ≤21min · 慢充≤12h
+  accel_s: null
+  top_speed_kmh: 165
+  warranty: null
+  adas: 192线激光雷达
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核

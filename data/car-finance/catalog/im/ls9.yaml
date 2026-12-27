@@ -1,0 +1,154 @@
+id: ls9
+name: LS9
+order: 0
+spec_url: https://www.immotors.com/website/vehicle_config/ls9m1
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 643
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: 上市专属权益：上市礼 增程无忧礼Plus终身免费（机油机滤终身免费更换4,980元 + 电池包终身质保5,600元）；现金礼 20,000元限时现金立减；豪华进阶礼
+  至高89,880元豪华配置免费升级；智行礼 IM AD 高级辅助驾驶全功能包 终身免费（首任非营运车主，价值36,800元）；词元礼 IM Claw AI Token
+  终身免费；挚友礼 智己品牌增/换购再享15,000元现金减免；限时准现车立减金3,000元（限指定车型12月31日前锁单）
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: IM AD 高级辅助驾驶全功能包 终身免费使用（首任非营运车主）
+charger_source: null
+models:
+- id: im-ls9-52-ultra-hangdun
+  model: LS9 52 Ultra 航盾
+  trim: 52 Ultra 航盾
+  powertrain: 增程
+  price: 319800
+  list_price: 339800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 320
+  battery: 52kWh · 磷酸铁锂
+  level: null
+  body: null
+  seats: 6
+  size_mm:
+    length: 5285
+    width: 2015
+    height: 1806
+  wheelbase_mm: 3160
+  curb_kg: null
+  trunk: 372~1226L
+  launch: null
+  battery_kwh: 52
+  platform: 800V超快充平台
+  drive: 矢量四驱 前150/后230kW
+  charge: 10%-80% 19分钟 · 15分钟充电 211km
+  accel_s: 4.9
+  top_speed_kmh: 220
+  warranty: null
+  adas: IM AD 辅助驾驶系统 · 辅助驾驶标准包 + 全功能包
+  cockpit: 高通骁龙8797旗舰芯片 · IM AIOS 4智舱交互系统 · 30英寸6K全景智慧座舱屏
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核
+- id: im-ls9-52-ultra-xiaoyao
+  model: LS9 52 Ultra 骁遥
+  trim: 52 Ultra 骁遥
+  powertrain: 增程
+  price: 324800
+  list_price: 347800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 320
+  battery: 52kWh · 磷酸铁锂
+  level: null
+  body: null
+  seats: 6
+  size_mm:
+    length: 5285
+    width: 2015
+    height: 1806
+  wheelbase_mm: 3160
+  curb_kg: null
+  trunk: 372~1226L
+  launch: null
+  battery_kwh: 52
+  platform: 800V超快充平台
+  drive: 矢量四驱 前150/后230kW
+  charge: 10%-80% 19分钟 · 15分钟充电 211km
+  accel_s: 4.9
+  top_speed_kmh: 220
+  warranty: null
+  adas: IM AD 辅助驾驶系统 · 辅助驾驶标准包 + 全功能包
+  cockpit: 高通骁龙8797旗舰芯片 · IM AIOS 4智舱交互系统 · 30英寸6K全景智慧座舱屏
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核
+- id: im-ls9-66-ultra-xiaoyao
+  model: LS9 66 Ultra 骁遥
+  trim: 66 Ultra 骁遥
+  powertrain: 增程
+  price: 336800
+  list_price: 359800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 402
+  battery: 66kWh · 三元锂
+  level: null
+  body: null
+  seats: 6
+  size_mm:
+    length: 5285
+    width: 2015
+    height: 1806
+  wheelbase_mm: 3160
+  curb_kg: null
+  trunk: 372~1226L
+  launch: null
+  battery_kwh: 66
+  platform: 800V超快充平台
+  drive: 矢量四驱 前160/后230kW
+  charge: 10%-80% 16.5分钟 · 15分钟充电 273km
+  accel_s: 4.9
+  top_speed_kmh: 220
+  warranty: null
+  adas: IM AD 辅助驾驶系统 · 辅助驾驶标准包 + 全功能包
+  cockpit: 高通骁龙8797旗舰芯片 · IM AIOS 4智舱交互系统 · 30英寸6K全景智慧座舱屏
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核
+- id: im-ls9-hyper
+  model: LS9 Hyper
+  trim: Hyper
+  powertrain: 增程
+  price: 369800
+  list_price: 389800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 390
+  battery: 66kWh · 三元锂
+  level: null
+  body: null
+  seats: 6
+  size_mm:
+    length: 5285
+    width: 2015
+    height: 1806
+  wheelbase_mm: 3160
+  curb_kg: null
+  trunk: 372~1226L
+  launch: null
+  battery_kwh: 66
+  platform: 800V超快充平台
+  drive: 矢量四驱 前160/后390kW
+  charge: 10%-80% 16.5分钟 · 15分钟充电 265km
+  accel_s: 3.9
+  top_speed_kmh: 220
+  warranty: null
+  adas: IM AD 辅助驾驶系统 · 辅助驾驶标准包 + 全功能包
+  cockpit: 高通骁龙8797旗舰芯片 · IM AIOS 4智舱交互系统 · 30英寸6K全景智慧座舱屏
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核

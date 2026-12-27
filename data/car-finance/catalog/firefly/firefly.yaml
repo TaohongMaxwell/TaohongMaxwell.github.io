@@ -1,0 +1,173 @@
+id: firefly
+name: 萤火虫
+order: 0
+spec_url: https://car-configuration.firefly.com.cn/fyConfigList?carType=FFY&is_nav_show=false&scene=office
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 10367
+policy_period: null
+policy_deadline: null
+down_rule: null
+exclusive: null
+banks: null
+charger_source: null
+benefits: 限时购车礼遇：60kWh电池选装限时优惠（电池租用购车4年电池租用服务费付4赠1，价值5,391元；买断购车2万积分礼遇，价值2,000元）·
+  寻光购车礼（2,000元购置税补贴或7kW交流家充桩30米套包二选一 · 10年智能领航辅助NOP免费使用权 · 1,000元g-force引力操控套装限时优惠
+  · 1,000提车积分）· 寻光专属礼（「栖息地」专属TPE双层脚垫 · 蔚来/乐道/firefly车主复购赠2万积分 · 萤途商城2,000减800元膜类满减券）
+terms: 购置税补贴将直接抵扣车价，开票前与购车顾问确认「2,000元购置税补贴」或「7kW交流家充桩（30米套包）」二选一，一经开票不可更改；智能领航辅助(NOP)及60kWh电池选装限时优惠仅限首任车主（官网未公示活动截止日，不记
+  policy_period）
+subsidy: 2,000元购置税补贴（与7kW交流家充桩30米套包二选一，直接抵扣车价）
+charger_benefit: 7kW交流家充桩（30米套包，与2,000元购置税补贴二选一，价值2,000元起）
+models:
+- id: firefly-zizai
+  model: 萤火虫 焕新款 自在版
+  trim: 焕新款 自在版
+  powertrain: 纯电
+  price: 119800
+  list_price: 119800
+  cltc_kwh_100km: 10.9
+  cltc_source: https://car-configuration.firefly.com.cn/fyConfigList?carType=FFY&is_nav_show=false&scene=office
+  cltc_note: 百公里电耗 (kWh)
+  extra_specs:
+    电池升级: 长续航60.0kWh（CLTC 560km）+¥17,000（BaaS 月租599元/月）
+  range_km: 420
+  battery: 磷酸铁锂电池 42.1kWh（标配）
+  level: 小型车
+  body: 5门5座两厢
+  seats: 5
+  size_mm:
+    length: 4003
+    width: 1781
+    height: 1557
+  wheelbase_mm: 2615
+  curb_kg: null
+  trunk: 92L前备厢（可排水式） · 335L后备厢 · 1253L（二排放倒）
+  launch: null
+  battery_kwh: 42.1
+  platform: null
+  drive: 后驱 120kW永磁同步电机 · 峰值扭矩205Nm
+  charge: 10–80% 29分钟（42.1kWh）/ 33分钟（60kWh） · 支持3.52kW对外放电
+  accel_s: null
+  top_speed_kmh: 150
+  warranty: null
+  adas: 智能辅助驾驶 128TOPS算力平台 · 智能领航辅助（NOP，高速/城市快速路/高架） · 泛场景泊车辅助 · 24个高性能感知硬件
+  cockpit: 13.2英寸2.5K中控屏 · 6英寸灵动仪表 · 高通骁龙SA8155P · lumo双音区语音交互
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 119800
+    list_price: 119800
+    monthly_fee: 0
+    recommended: true
+  - id: baas
+    name: 电池租用服务（BaaS）
+    price: 79800
+    list_price: 79800
+    monthly_fee: 399
+    note: 官方电池租用服务：车价立减 4 万元；42.1kWh 月租 399 元/月 · 60.0kWh 加 17000 元后月租 599 元/月
+- id: firefly-faguang
+  model: 萤火虫 焕新款 发光版
+  trim: 焕新款 发光版
+  powertrain: 纯电
+  price: 125800
+  list_price: 125800
+  cltc_kwh_100km: 10.9
+  cltc_source: https://car-configuration.firefly.com.cn/fyConfigList?carType=FFY&is_nav_show=false&scene=office
+  cltc_note: 百公里电耗 (kWh)
+  extra_specs:
+    电池升级: 长续航60.0kWh（CLTC 560km）+¥17,000（BaaS 月租599元/月）
+  range_km: 420
+  battery: 磷酸铁锂电池 42.1kWh（标配）
+  level: 小型车
+  body: 5门5座两厢
+  seats: 5
+  size_mm:
+    length: 4003
+    width: 1781
+    height: 1557
+  wheelbase_mm: 2615
+  curb_kg: null
+  trunk: 92L前备厢（可排水式） · 335L后备厢 · 1253L（二排放倒）
+  launch: null
+  battery_kwh: 42.1
+  platform: null
+  drive: 后驱 120kW永磁同步电机 · 峰值扭矩205Nm
+  charge: 10–80% 29分钟（42.1kWh）/ 33分钟（60kWh） · 支持3.52kW对外放电
+  accel_s: null
+  top_speed_kmh: 150
+  warranty: null
+  adas: 智能辅助驾驶 128TOPS算力平台 · 智能领航辅助（NOP，高速/城市快速路/高架） · 泛场景泊车辅助 · 24个高性能感知硬件
+  cockpit: 13.2英寸2.5K中控屏 · 6英寸灵动仪表 · 高通骁龙SA8155P · lumo双音区语音交互
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 125800
+    list_price: 125800
+    monthly_fee: 0
+    recommended: true
+  - id: baas
+    name: 电池租用服务（BaaS）
+    price: 85800
+    list_price: 85800
+    monthly_fee: 399
+    note: 官方电池租用服务：车价立减 4 万元；42.1kWh 月租 399 元/月 · 60.0kWh 加 17000 元后月租 599 元/月
+- id: firefly-qisuodi
+  model: 萤火虫 「栖息地」
+  trim: 「栖息地」
+  powertrain: 纯电
+  price: 133300
+  list_price: 133300
+  cltc_kwh_100km: 10.9
+  cltc_source: https://car-configuration.firefly.com.cn/fyConfigList?carType=FFY&is_nav_show=false&scene=office
+  cltc_note: 百公里电耗 (kWh)
+  extra_specs:
+    电池升级: 长续航60.0kWh（CLTC 560km）+¥17,000（BaaS 月租599元/月）
+  range_km: 420
+  battery: 磷酸铁锂电池 42.1kWh（标配）
+  level: 小型车
+  body: 5门5座两厢
+  seats: 5
+  size_mm:
+    length: 4003
+    width: 1781
+    height: 1557
+  wheelbase_mm: 2615
+  curb_kg: null
+  trunk: 92L前备厢（可排水式） · 335L后备厢 · 1253L（二排放倒）
+  launch: null
+  battery_kwh: 42.1
+  platform: null
+  drive: 后驱 120kW永磁同步电机 · 峰值扭矩205Nm
+  charge: 10–80% 29分钟（42.1kWh）/ 33分钟（60kWh） · 支持3.52kW对外放电
+  accel_s: null
+  top_speed_kmh: 150
+  warranty: null
+  adas: 智能辅助驾驶 128TOPS算力平台 · 智能领航辅助（NOP，高速/城市快速路/高架） · 泛场景泊车辅助 · 24个高性能感知硬件
+  cockpit: 13.2英寸2.5K中控屏 · 6英寸灵动仪表 · 高通骁龙SA8155P · lumo双音区语音交互 · 「栖息地」专属主题内饰
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 133300
+    list_price: 133300
+    monthly_fee: 0
+    recommended: true
+  - id: baas
+    name: 电池租用服务（BaaS）
+    price: 93300
+    list_price: 93300
+    monthly_fee: 399
+    note: 官方电池租用服务：车价立减 4 万元；42.1kWh 月租 399 元/月 · 60.0kWh 加 17000 元后月租 599 元/月
+repair_economy: G
+repair_economy_basis: C-IASI 2024 年测评车型第三次结果发布（2025-07-29 公布）· 被测 2025 款 自在版 / 发光版（NAL7000BSEVY1）
+repair_economy_source: https://www.ciasi.org.cn/products/show-950.html

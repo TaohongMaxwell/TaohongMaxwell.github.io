@@ -113,7 +113,7 @@
         "adas": {"type": "string", "required": true, "nullable": true},
         "cockpit": {"type": "string", "required": true, "nullable": true},
         "extra_specs": {"type": "extra_specs", "required": false, "nullable": true, "desc": "官网参数页其余字段（存储层保留，展示层不读）"},
-        "battery_modes": {"type": "array", "required": false, "nullable": true, "item": {"entity": "battery_mode"}, "nonempty_items": true, "desc": "换电车型电池方案（租电 BaaS / 买断电池，数组第一项为默认；当前未使用）"},
+        "battery_modes": {"type": "array", "required": false, "nullable": true, "item": {"entity": "battery_mode"}, "nonempty_items": true, "desc": "换电车型电池方案（租电 BaaS / 买断电池，数组第一项为默认；蔚来 / 乐道 / 萤火虫使用）"},
         "schemes": {"type": "array", "required": true, "item": {"entity": "scheme"}, "desc": "金融方案；官网未公开逐配置官方月供时可为空数组，并用 finance_note 说明"},
         "finance_note": {"type": "string", "required": false, "nullable": true, "desc": "无官方方案 / 需手动填写 / 采集受阻的说明（schemes 为空时必填非空）"}
       }

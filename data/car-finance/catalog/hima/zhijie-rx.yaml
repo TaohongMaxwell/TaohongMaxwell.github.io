@@ -6,7 +6,7 @@ finance_url: https://hima.auto/financing-calculator/
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: null
-sales: null
+sales: 1157
 policy_period: 2026-12-01 至 2027-01-04
 policy_deadline: 2027-01-04 前完成大定（定金）
 down_rule: 0首付起
@@ -24,7 +24,7 @@ models:
   powertrain: 纯电
   price: 259800
   list_price: 259800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 13.5
   range_km: 672
   battery: 磷酸铁锂电池
   level: 中大型SUV
@@ -66,13 +66,15 @@ models:
     collected_at: '2026-12-26'
     valid_until: '2027-01-04'
     verify_status: official
+  cltc_source: https://www.autohome.com.cn/config/series/8684.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 13.5 kWh/100km
 - id: hima-zhijie-rx-rx-max-long
   model: 智界 RX Max 长续航版
   trim: Max 长续航版
   powertrain: 纯电
   price: 289800
   list_price: 289800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 13.4
   range_km: 822
   battery: 三元锂电池
   level: 中大型SUV
@@ -114,13 +116,15 @@ models:
     collected_at: '2026-12-26'
     valid_until: '2027-01-04'
     verify_status: official
+  cltc_source: https://www.autohome.com.cn/config/series/8684.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 13.4 kWh/100km
 - id: hima-zhijie-rx-rx-ultra
   model: 智界 RX Ultra
   trim: Ultra
   powertrain: 纯电
   price: 319800
   list_price: 319800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 12.9
   range_km: 702
   battery: 磷酸铁锂电池
   level: 中大型SUV
@@ -162,13 +166,15 @@ models:
     collected_at: '2026-12-26'
     valid_until: '2027-01-04'
     verify_status: official
+  cltc_source: https://www.autohome.com.cn/config/series/8684.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 12.9 kWh/100km
 - id: hima-zhijie-rx-rx-ultra-long
   model: 智界 RX Ultra 长续航版
   trim: Ultra 长续航版
   powertrain: 纯电
   price: 349800
   list_price: 349800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 12.9
   range_km: 852
   battery: 三元锂电池
   level: 中大型SUV
@@ -210,13 +216,15 @@ models:
     collected_at: '2026-12-26'
     valid_until: '2027-01-04'
     verify_status: official
+  cltc_source: https://www.autohome.com.cn/config/series/8684.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 12.9 kWh/100km
 - id: hima-zhijie-rx-rx-ultra-awd
   model: 智界 RX Ultra 四驱版
   trim: Ultra 四驱版
   powertrain: 纯电
   price: 369800
   list_price: 369800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 14.6
   range_km: 753
   battery: 三元锂电池
   level: 中大型SUV
@@ -258,13 +266,15 @@ models:
     collected_at: '2026-12-26'
     valid_until: '2027-01-04'
     verify_status: official
+  cltc_source: https://www.autohome.com.cn/config/series/8684.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 14.6 kWh/100km
 - id: hima-zhijie-rx-rx-ultra-plus
   model: 智界 RX Ultra+
   trim: Ultra+
   powertrain: 纯电
   price: 389800
   list_price: 389800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 15.7
   range_km: 700
   battery: 三元锂电池
   level: 中大型SUV
@@ -306,3 +316,5 @@ models:
     collected_at: '2026-12-26'
     valid_until: '2027-01-04'
     verify_status: official
+  cltc_source: https://www.autohome.com.cn/config/series/8684.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 15.7 kWh/100km

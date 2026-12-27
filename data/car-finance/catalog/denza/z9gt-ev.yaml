@@ -1,0 +1,240 @@
+id: z9gt-ev
+name: 全新腾势Z9GT纯电
+order: 5
+spec_url: https://www.tengshiauto.com/care-compare?goodsId=32
+finance_url: https://www.tengshiauto.com/financial
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: null
+policy_period: 2026-12-27 至 2026-12-31
+policy_deadline: null
+down_rule: 尾款（12期，50首付50尾款）50% 或零息(12-36期，20%首付起) 20% 起（页面默认尾款 50%）
+terms: 零息 / 低息 / 尾款方案（以官网金融计算器当期可选方案为准）
+benefits: 尾款（12期，50首付50尾款）、零息(12-36期，20%首付起)
+exclusive: null
+banks: 比亚迪汽金 / 比亚迪融资租赁
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: denza-z9gt-ev-flash-base
+  model: 全新腾势Z9GT纯电 闪充尊荣型
+  trim: 闪充尊荣型
+  powertrain: 纯电
+  price: 269800
+  list_price: 269800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 880
+  battery: 第二代刀片电池 · 102.3kWh
+  level: null
+  body: null
+  seats: null
+  size_mm:
+    length: 5180
+    width: 1990
+    height: 1490
+  wheelbase_mm: 3125
+  curb_kg: null
+  trunk: '495'
+  launch: null
+  battery_kwh: 102.3
+  platform: null
+  drive: 后轮驱动
+  charge: 闪充技术，10%-70% 快充 5 分钟，10%-97% 快充 9 分钟
+  accel_s: 5.8
+  top_speed_kmh: 240
+  warranty: 非营运车辆“三电”系统终身保修（首任车主），整车包修期6年或15万公里（详见备注说明*及售后保修手册）
+  adas: 天神之眼 B 辅助驾驶激光版（DiPilot 300）
+  cockpit: DiLink 300 超感交互智慧座舱
+  schemes:
+  - id: denza-z9gt-ev-flash-base-s1
+    name: 尾款（12期，50首付50尾款）
+    down: 134900
+    term: 12
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 0
+    tail: 134900
+    interest: 0.0
+    note: 官网金融计算器（尾款（12期，50首付50尾款），比亚迪汽金）：首付 134,900、融资 134,900、12 期、月供 0.0、总利息 0.0、尾款 134,900（第 12 期支付尾款）；月供按官方原值四舍五入到整数元；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.tengshiauto.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  extra_specs:
+    轮胎规格: 前/后：255/45 R20
+    最小转弯半径（m）: '5.4'
+    空气悬架质保: 非营运车辆空悬包修期8年或16万公里（详见备注说明*及售后保修手册），搭载云辇-A智能空气车身控制系统（双腔）车型享受空气悬架质保
+- id: denza-z9gt-ev-flash-flagship
+  model: 全新腾势Z9GT纯电 闪充旗舰型
+  trim: 闪充旗舰型
+  powertrain: 纯电
+  price: 299800
+  list_price: 299800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 1036
+  battery: 第二代刀片电池 · 122.5kWh
+  level: null
+  body: null
+  seats: null
+  size_mm:
+    length: 5180
+    width: 1990
+    height: 1490
+  wheelbase_mm: 3125
+  curb_kg: null
+  trunk: '495'
+  launch: null
+  battery_kwh: 122.5
+  platform: null
+  drive: 后轮驱动
+  charge: 闪充技术，10%-70% 快充 5 分钟，10%-97% 快充 9 分钟
+  accel_s: 5.8
+  top_speed_kmh: 240
+  warranty: 非营运车辆“三电”系统终身保修（首任车主），整车包修期6年或15万公里（详见备注说明*及售后保修手册）
+  adas: 天神之眼 B 辅助驾驶激光版（DiPilot 300）
+  cockpit: DiLink 300 超感交互智慧座舱
+  schemes:
+  - id: denza-z9gt-ev-flash-flagship-s1
+    name: 尾款（12期，50首付50尾款）
+    down: 149900
+    term: 12
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 0
+    tail: 149900
+    interest: 0.0
+    note: 官网金融计算器（尾款（12期，50首付50尾款），比亚迪汽金）：首付 149,900、融资 149,900、12 期、月供 0.0、总利息 0.0、尾款 149,900（第 12 期支付尾款）；月供按官方原值四舍五入到整数元；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.tengshiauto.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  extra_specs:
+    轮胎规格: 前/后：255/45 R20
+    最小转弯半径（m）: '5.4'
+    空气悬架质保: 非营运车辆空悬包修期8年或16万公里（详见备注说明*及售后保修手册），搭载云辇-A智能空气车身控制系统（双腔）车型享受空气悬架质保
+- id: denza-z9gt-ev-yisanfang-elite
+  model: 全新腾势Z9GT纯电 易三方闪充尊越型
+  trim: 易三方闪充尊越型
+  powertrain: 纯电
+  price: 329800
+  list_price: 329800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 860
+  battery: 第二代刀片电池 · 122.5kWh
+  level: null
+  body: null
+  seats: null
+  size_mm:
+    length: 5180
+    width: 1990
+    height: 1490
+  wheelbase_mm: 3125
+  curb_kg: null
+  trunk: '495'
+  launch: null
+  battery_kwh: 122.5
+  platform: null
+  drive: 分时四轮驱动
+  charge: 闪充技术，10%-70% 快充 5 分钟，10%-97% 快充 9 分钟
+  accel_s: 2.8
+  top_speed_kmh: 240
+  warranty: 非营运车辆“三电”系统终身保修（首任车主），整车包修期6年或15万公里（详见备注说明*及售后保修手册）
+  adas: 天神之眼 B 辅助驾驶激光版（DiPilot 300）
+  cockpit: DiLink 300 超感交互智慧座舱
+  schemes:
+  - id: denza-z9gt-ev-yisanfang-elite-s1
+    name: 尾款（12期，50首付50尾款）
+    down: 164900
+    term: 12
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 0
+    tail: 164900
+    interest: 0.0
+    note: 官网金融计算器（尾款（12期，50首付50尾款），比亚迪汽金）：首付 164,900、融资 164,900、12 期、月供 0.0、总利息 0.0、尾款 164,900（第 12 期支付尾款）；月供按官方原值四舍五入到整数元；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.tengshiauto.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  extra_specs:
+    轮胎规格: 前/后：255/45 R20
+    最小转弯半径（m）: '4.62'
+    空气悬架质保: 非营运车辆空悬包修期8年或16万公里（详见备注说明*及售后保修手册），搭载云辇-A智能空气车身控制系统（双腔）车型享受空气悬架质保
+- id: denza-z9gt-ev-yisanfang-performance
+  model: 全新腾势Z9GT纯电 易三方闪充性能型
+  trim: 易三方闪充性能型
+  powertrain: 纯电
+  price: 369800
+  list_price: 369800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 820
+  battery: 第二代刀片电池 · 122.5kWh
+  level: null
+  body: null
+  seats: null
+  size_mm:
+    length: 5180
+    width: 1990
+    height: 1490
+  wheelbase_mm: 3125
+  curb_kg: null
+  trunk: '495'
+  launch: null
+  battery_kwh: 122.5
+  platform: null
+  drive: 分时四轮驱动
+  charge: 闪充技术，10%-70% 快充 5 分钟，10%-97% 快充 9 分钟
+  accel_s: 2.7
+  top_speed_kmh: 270
+  warranty: 非营运车辆“三电”系统终身保修（首任车主），整车包修期6年或15万公里（详见备注说明*及售后保修手册）
+  adas: 天神之眼 B 辅助驾驶激光版（DiPilot 300）
+  cockpit: DiLink 300 超感交互智慧座舱
+  schemes:
+  - id: denza-z9gt-ev-yisanfang-performance-s1
+    name: 尾款（12期，50首付50尾款）
+    down: 184900
+    term: 12
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 0
+    tail: 184900
+    interest: 0.0
+    note: 官网金融计算器（尾款（12期，50首付50尾款），比亚迪汽金）：首付 184,900、融资 184,900、12 期、月供 0.0、总利息 0.0、尾款 184,900（第 12 期支付尾款）；月供按官方原值四舍五入到整数元；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.tengshiauto.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  extra_specs:
+    轮胎规格: 前/后：255/40 R21
+    最小转弯半径（m）: '4.62'
+    空气悬架质保: 非营运车辆空悬包修期8年或16万公里（详见备注说明*及售后保修手册），搭载云辇-A智能空气车身控制系统（双腔）车型享受空气悬架质保

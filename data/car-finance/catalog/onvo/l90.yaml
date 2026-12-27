@@ -1,0 +1,259 @@
+id: l90
+name: L90
+order: 2
+spec_url: https://configuration.onvo.cn/index?model_code=L90&scene=office
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 1943
+policy_period: null
+policy_deadline: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+benefits: 2026款乐道L90 12月购车礼遇：零首付起三年免息金融方案 · 付费外观颜色限时6折 · 21英寸轮圈限时6折 · 专属曜黑套装限时6折 ·
+  乐道智能辅助驾驶5年免费使用权 · 3年乐道无忧服务 · 3,000提车积分
+down_rule: 零首付起三年免息金融方案
+terms: 即日起支付定金可享以上权益，具体政策与活动规则详询乐道销售顾问（官网未公示活动截止日，不记 policy_period）
+models:
+- id: onvo-l90-six-pro
+  model: L90 六座版Pro
+  trim: 六座版Pro
+  powertrain: 纯电
+  price: 265800
+  list_price: 265800
+  cltc_kwh_100km: 14.6
+  cltc_source: https://configuration.onvo.cn/index?model_code=L90&scene=office
+  cltc_note: 能耗（kWh/百公里）
+  range_km: 600
+  battery: 85kWh · 三元锂电池
+  level: 大型SUV
+  body: 6座（2+2+2布局）
+  seats: 6
+  size_mm:
+    length: 5145
+    width: 1998
+    height: 1766
+  wheelbase_mm: 3110
+  curb_kg: null
+  trunk: 240L前备舱 · 430L后备箱 · 1214L拓展（三排放倒） · 2276L（二三排放倒）
+  launch: null
+  battery_kwh: 85
+  platform: 900V
+  drive: 后驱 340kW
+  charge: 10–80%快充 25分钟 · 换电 3分钟
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: 整车4年/10万公里 · 三电8年/16万公里
+  adas: 英伟达Orin-X智驾芯片+4D成像毫米波雷达 · 全场景领航辅助（NOA）（订阅，￥320/月）
+  cockpit: 17.3英寸3K影院级天空娱乐屏 · 35英寸AR-HUD安全屏
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 265800
+    list_price: 265800
+    monthly_fee: 0
+    recommended: true
+  - id: baas
+    name: 电池租用服务（BaaS）
+    price: 179800
+    list_price: 179800
+    monthly_fee: 899
+    note: 官方电池租用服务：车价立减 8.6 万元，月租 899 元
+- id: onvo-l90-six-maxplus
+  model: L90 六座版Max+
+  trim: 六座版Max+
+  powertrain: 纯电
+  price: 279800
+  list_price: 279800
+  cltc_kwh_100km: 14.6
+  cltc_source: https://configuration.onvo.cn/index?model_code=L90&scene=office
+  cltc_note: 能耗（kWh/百公里）
+  range_km: 600
+  battery: 85kWh · 三元锂电池
+  level: 大型SUV
+  body: 6座（2+2+2布局）
+  seats: 6
+  size_mm:
+    length: 5145
+    width: 1998
+    height: 1766
+  wheelbase_mm: 3110
+  curb_kg: null
+  trunk: 240L前备舱 · 430L后备箱 · 1214L拓展（三排放倒） · 2276L（二三排放倒）
+  launch: null
+  battery_kwh: 85
+  platform: 900V
+  drive: 后驱 340kW
+  charge: 10–80%快充 25分钟 · 换电 3分钟
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: 整车4年/10万公里 · 三电8年/16万公里
+  adas: 神玑NX9031智驾芯片+高精度激光雷达 · 全域领航辅助（NOP+）（订阅，￥380/月）
+  cockpit: 17.3英寸3K影院级天空娱乐屏 · 35英寸AR-HUD安全屏
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 279800
+    list_price: 279800
+    monthly_fee: 0
+    recommended: true
+  - id: baas
+    name: 电池租用服务（BaaS）
+    price: 193800
+    list_price: 193800
+    monthly_fee: 899
+    note: 官方电池租用服务：车价立减 8.6 万元，月租 899 元
+- id: onvo-l90-six-ultraplus
+  model: L90 六座版Ultra+
+  trim: 六座版Ultra+
+  powertrain: 纯电
+  price: 299800
+  list_price: 299800
+  cltc_kwh_100km: 15.4
+  cltc_source: https://configuration.onvo.cn/index?model_code=L90&scene=office
+  cltc_note: 能耗（kWh/百公里）
+  range_km: 570
+  battery: 85kWh · 三元锂电池
+  level: 大型SUV
+  body: 6座（2+2+2布局）
+  seats: 6
+  size_mm:
+    length: 5145
+    width: 1998
+    height: 1766
+  wheelbase_mm: 3110
+  curb_kg: null
+  trunk: 240L前备舱 · 430L后备箱 · 1214L拓展（三排放倒） · 2276L（二三排放倒）
+  launch: null
+  battery_kwh: 85
+  platform: 900V
+  drive: 四驱 440kW
+  charge: 10–80%快充 25分钟 · 换电 3分钟
+  accel_s: 4.7
+  top_speed_kmh: 200
+  warranty: 整车4年/10万公里 · 三电8年/16万公里
+  adas: 神玑NX9031智驾芯片+高精度激光雷达 · 全域领航辅助（NOP+）（订阅，￥380/月）
+  cockpit: 17.3英寸3K影院级天空娱乐屏 · 35英寸AR-HUD安全屏
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 299800
+    list_price: 299800
+    monthly_fee: 0
+    recommended: true
+  - id: baas
+    name: 电池租用服务（BaaS）
+    price: 213800
+    list_price: 213800
+    monthly_fee: 899
+    note: 官方电池租用服务：车价立减 8.6 万元，月租 899 元
+- id: onvo-l90-seven-maxplus
+  model: L90 七座版Max+
+  trim: 七座版Max+
+  powertrain: 纯电
+  price: 285800
+  list_price: 285800
+  cltc_kwh_100km: 14.6
+  cltc_source: https://configuration.onvo.cn/index?model_code=L90&scene=office
+  cltc_note: 能耗（kWh/百公里）
+  range_km: 600
+  battery: 85kWh · 三元锂电池
+  level: 大型SUV
+  body: 7座（2+3+2布局）
+  seats: 7
+  size_mm:
+    length: 5145
+    width: 1998
+    height: 1766
+  wheelbase_mm: 3110
+  curb_kg: null
+  trunk: 240L前备舱 · 430L后备箱 · 1214L拓展（三排放倒） · 2276L（二三排放倒）
+  launch: null
+  battery_kwh: 85
+  platform: 900V
+  drive: 后驱 340kW
+  charge: 10–80%快充 25分钟 · 换电 3分钟
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: 整车4年/10万公里 · 三电8年/16万公里
+  adas: 神玑NX9031智驾芯片+高精度激光雷达 · 全域领航辅助（NOP+）（订阅，￥380/月）
+  cockpit: 17.3英寸3K影院级天空娱乐屏 · 35英寸AR-HUD安全屏
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 285800
+    list_price: 285800
+    monthly_fee: 0
+    recommended: true
+  - id: baas
+    name: 电池租用服务（BaaS）
+    price: 199800
+    list_price: 199800
+    monthly_fee: 899
+    note: 官方电池租用服务：车价立减 8.6 万元，月租 899 元
+- id: onvo-l90-seven-ultraplus
+  model: L90 七座版Ultra+
+  trim: 七座版Ultra+
+  powertrain: 纯电
+  price: 299800
+  list_price: 299800
+  cltc_kwh_100km: 15.4
+  cltc_source: https://configuration.onvo.cn/index?model_code=L90&scene=office
+  cltc_note: 能耗（kWh/百公里）
+  range_km: 570
+  battery: 85kWh · 三元锂电池
+  level: 大型SUV
+  body: 7座（2+3+2布局）
+  seats: 7
+  size_mm:
+    length: 5145
+    width: 1998
+    height: 1766
+  wheelbase_mm: 3110
+  curb_kg: null
+  trunk: 240L前备舱 · 430L后备箱 · 1214L拓展（三排放倒） · 2276L（二三排放倒）
+  launch: null
+  battery_kwh: 85
+  platform: 900V
+  drive: 四驱 440kW
+  charge: 10–80%快充 25分钟 · 换电 3分钟
+  accel_s: 4.7
+  top_speed_kmh: 200
+  warranty: 整车4年/10万公里 · 三电8年/16万公里
+  adas: 神玑NX9031智驾芯片+高精度激光雷达 · 全域领航辅助（NOP+）（订阅，￥380/月）
+  cockpit: 17.3英寸3K影院级天空娱乐屏 · 35英寸AR-HUD安全屏
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 299800
+    list_price: 299800
+    monthly_fee: 0
+    recommended: true
+  - id: baas
+    name: 电池租用服务（BaaS）
+    price: 213800
+    list_price: 213800
+    monthly_fee: 899
+    note: 官方电池租用服务：车价立减 8.6 万元，月租 899 元
+repair_economy: G
+repair_economy_basis: C-IASI 2026 年测评车型第一次结果发布（2026-11-26 公布）· 被测 2026 款 Max+ 六座版（NAL6513BSEVZ1）
+repair_economy_source: https://www.ciasi.org.cn/products/show-1017.html

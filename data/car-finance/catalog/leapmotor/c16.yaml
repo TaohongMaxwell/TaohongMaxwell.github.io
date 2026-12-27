@@ -5,7 +5,7 @@ spec_url: https://cn.leapmotor.com/parameter-pk-web.html?carTypeId=12
 finance_url: https://cn.leapmotor.com/
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
-sales: null
+sales: 5107
 res_default: null
 policy_period: null
 policy_deadline: null
@@ -24,9 +24,10 @@ models:
   powertrain: 纯电
   price: 155800
   list_price: 155800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 14.6
+  cltc_source: https://www.12365auto.com/series/3985/options.shtml
+  cltc_note: 车质网（12365auto.com）车型参数页，2026-12-27 采集：百公里耗电量(kWh/100km)，CLTC 纯电续航 630
+    km 档
   range_km: 630
   battery: 81.9kWh · 磷酸铁锂
   level: 中大型SUV
@@ -57,9 +58,10 @@ models:
   powertrain: 纯电
   price: 169800
   list_price: 169800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 14.6
+  cltc_source: https://www.12365auto.com/series/3985/options.shtml
+  cltc_note: 车质网（12365auto.com）车型参数页，2026-12-27 采集：百公里耗电量(kWh/100km)，CLTC 纯电续航 630
+    km 档
   range_km: 630
   battery: 81.9kWh · 磷酸铁锂
   level: 中大型SUV
@@ -90,9 +92,10 @@ models:
   powertrain: 纯电
   price: 152800
   list_price: 152800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 14.6
+  cltc_source: https://www.12365auto.com/series/3985/options.shtml
+  cltc_note: 车质网（12365auto.com）车型参数页，2026-12-27 采集：百公里耗电量(kWh/100km)，CLTC 纯电续航 630
+    km 档
   range_km: 630
   battery: 81.9kWh · 磷酸铁锂
   level: 中大型SUV
@@ -123,9 +126,10 @@ models:
   powertrain: 纯电
   price: 166800
   list_price: 166800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 14.6
+  cltc_source: https://www.12365auto.com/series/3985/options.shtml
+  cltc_note: 车质网（12365auto.com）车型参数页，2026-12-27 采集：百公里耗电量(kWh/100km)，CLTC 纯电续航 630
+    km 档
   range_km: 630
   battery: 81.9kWh · 磷酸铁锂
   level: 中大型SUV
@@ -282,3 +286,7 @@ models:
   cockpit: SA8295P · 17.3英寸3K
   schemes: []
   finance_note: 官网金融数字未公开（无公开网页试算器），2027-01-04 刷新时复核
+repair_economy: A
+repair_economy_basis: C-IASI 2024 年测评车型第二次结果发布（2025-03-20 公布）· 被测 2024 款 纯电520 智享版
+  / 智驾版 / 尊享版（FZ6490BEVC16A）
+repair_economy_source: https://www.ciasi.org.cn/products/show-906.html

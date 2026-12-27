@@ -4,9 +4,9 @@ order: 5
 spec_url: https://m.zeekrlife.com/config?modelInfoId=8&versionCompare=1
 finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
 spec_verify_status: official
-spec_collected_at: '2026-12-26'
+spec_collected_at: '2026-12-27'
 res_default: null
-sales: null
+sales: 5950
 policy_period: 官网金融计算器当期政策（2026-12-26 采集）
 policy_deadline: null
 down_rule: 首付20%起（0%–80%可调）
@@ -25,15 +25,18 @@ models:
   price: 229800
   list_price: 229800
   cltc_kwh_100km: null
-  range_km: null
+  range_km: 620
   battery: 75kWh 磷酸铁锂（神盾金砖电池）
   level: 中型SUV
   body: 5门5座SUV
   seats: 5
-  size_mm: null
-  wheelbase_mm: null
+  size_mm:
+    length: 4825
+    width: 1930
+    height: 1666
+  wheelbase_mm: 2925
   curb_kg: null
-  trunk: null
+  trunk: 905L
   launch: null
   battery_kwh: 75
   platform: 900V
@@ -44,8 +47,28 @@ models:
   warranty: null
   adas: 千里浩瀚 H7 · Thor-U 700TOPS
   cockpit: null
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  schemes:
+  - id: zeekr-7x-75-rwd-max-s1
+    name: 限时特惠 5免2
+    down: 45960
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 3064
+    - from: 25
+      to: 60
+      m: 3522
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价229,800、首付20%即45,960、融资183,840；前24期月供3064、后36期月供3522；官网未公示活动截止日（2026-12-27
+      采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  cltc_source: null
+  cltc_note: null
 - id: zeekr-7x-rwd-max-plus
   model: 2027款极氪7X 后驱Max+版
   trim: 后驱Max+版
@@ -54,26 +77,49 @@ models:
   list_price: 239800
   cltc_kwh_100km: null
   range_km: 680
-  battery: 75kWh 磷酸铁锂（神盾金砖电池）
+  battery: 85kWh 磷酸铁锂电池（103kWh 三元锂可选装）
   level: 中型SUV
   body: 5门5座SUV
   seats: 5
-  size_mm: null
-  wheelbase_mm: null
+  size_mm: &id001
+    length: 4825
+    width: 1930
+    height: 1656
+  wheelbase_mm: 2925
   curb_kg: null
-  trunk: null
+  trunk: 905L
   launch: null
-  battery_kwh: 75
+  battery_kwh: 85
   platform: 900V
   drive: 后置后驱 370kW
   charge: 10–80% 约10min
-  accel_s: 5.1
+  accel_s: 5.4
   top_speed_kmh: null
   warranty: null
   adas: 千里浩瀚 H7 · Thor-U 700TOPS
   cockpit: null
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  schemes:
+  - id: zeekr-7x-rwd-max-plus-s1
+    name: 限时特惠 5免2
+    down: 47960
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 3197
+    - from: 25
+      to: 60
+      m: 3675
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价239,800、首付20%即47,960、融资191,840；前24期月供3197、后36期月供3675；官网未公示活动截止日（2026-12-27
+      采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  cltc_source: null
+  cltc_note: null
 - id: zeekr-7x-awd-ultra
   model: 2027款极氪7X 四驱Ultra版
   trim: 四驱Ultra版
@@ -81,15 +127,15 @@ models:
   price: 269800
   list_price: 269800
   cltc_kwh_100km: 13.9
-  range_km: 802
+  range_km: 715
   battery: 103kWh 三元锂（麒麟电池）· 宁德时代（时代吉利）
   level: 中型SUV
   body: 5门5座SUV
   seats: 5
-  size_mm: null
-  wheelbase_mm: null
+  size_mm: *id001
+  wheelbase_mm: 2925
   curb_kg: null
-  trunk: null
+  trunk: 905L
   launch: null
   battery_kwh: 103
   platform: 900V
@@ -100,5 +146,25 @@ models:
   warranty: null
   adas: 千里浩瀚 H7 · Thor-U 700TOPS
   cockpit: null
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  schemes:
+  - id: zeekr-7x-awd-ultra-s1
+    name: 限时特惠 5免2
+    down: 53960
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 3597
+    - from: 25
+      to: 60
+      m: 4135
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价269,800、首付20%即53,960、融资215,840；前24期月供3597、后36期月供4135；官网未公示活动截止日（2026-12-27
+      采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  cltc_source: null
+  cltc_note: null

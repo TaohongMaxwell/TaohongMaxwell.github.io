@@ -60,7 +60,8 @@ models:
       m: 13325
     tail: 0
     interest: 0
-    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 24 期、月供 13,325 元、利息 0 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 24 期、月供 13,325 元、利息 0
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -78,7 +79,8 @@ models:
       m: 9547
     tail: 0
     interest: 7963
-    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 36 期、月供 9,547 元、利息 7,963 元、活动期 2025-12-01 至 2027-04-01（分段月供）
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 36 期、月供 9,547 元、利息 7,963
+      元、活动期 2025-12-01 至 2027-04-01（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -93,7 +95,8 @@ models:
       m: 9105
     tail: 0
     interest: 7963
-    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 36 期、月供 9,105 元、利息 7,963 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 36 期、月供 9,105 元、利息 7,963
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -108,7 +111,8 @@ models:
       m: 6996
     tail: 0
     interest: 15990
-    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 48 期、月供 6,996 元、利息 15,990 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 48 期、月供 6,996 元、利息 15,990
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -123,7 +127,8 @@ models:
       m: 5730
     tail: 0
     interest: 23985
-    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 60 期、月供 5,730 元、利息 23,985 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 60 期、月供 5,730 元、利息 23,985
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -165,7 +170,8 @@ models:
       m: 64704
     tail: 0
     interest: 26767
-    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 60 期、月供 64,704 元、利息 26,767 元、活动期 2026-09-16 至 2026-12-31（分段月供）
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 60 期、月供 64,704 元、利息 26,767
+      元、活动期 2026-09-16 至 2026-12-31（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2026-12-31'
@@ -180,7 +186,8 @@ models:
       m: 27314
     tail: 0
     interest: 7963
-    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 12 期、月供 27,314 元、利息 7,963 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 12 期、月供 27,314 元、利息 7,963
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -196,7 +203,8 @@ models:
       m: 13989
     tail: 0
     interest: 15926
-    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 24 期、月供 13,989 元、利息 15,926 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 24 期、月供 13,989 元、利息 15,926
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -212,7 +220,8 @@ models:
       m: 9547
     tail: 0
     interest: 23889
-    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 36 期、月供 9,547 元、利息 23,889 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 36 期、月供 9,547 元、利息 23,889
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -228,7 +237,8 @@ models:
       m: 7326
     tail: 0
     interest: 31852
-    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 48 期、月供 7,326 元、利息 31,852 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 48 期、月供 7,326 元、利息 31,852
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -244,7 +254,8 @@ models:
       m: 5994
     tail: 0
     interest: 39815
-    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 60 期、月供 5,994 元、利息 39,815 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：755 四驱Ultra旗舰版 全国建议零售价 319,800 元、首付 0 元、分 60 期、月供 5,994 元、利息 39,815
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -292,7 +303,8 @@ models:
       m: 12075
     tail: 0
     interest: 0
-    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 24 期、月供 12,075 元、利息 0 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 24 期、月供 12,075 元、利息 0 元、活动期
+      2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -310,7 +322,8 @@ models:
       m: 8651
     tail: 0
     interest: 7216
-    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 36 期、月供 8,651 元、利息 7,216 元、活动期 2025-12-01 至 2027-04-01（分段月供）
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 36 期、月供 8,651 元、利息 7,216
+      元、活动期 2025-12-01 至 2027-04-01（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -325,7 +338,8 @@ models:
       m: 8250
     tail: 0
     interest: 7216
-    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 36 期、月供 8,250 元、利息 7,216 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 36 期、月供 8,250 元、利息 7,216
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -340,7 +354,8 @@ models:
       m: 6339
     tail: 0
     interest: 14490
-    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 48 期、月供 6,339 元、利息 14,490 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 48 期、月供 6,339 元、利息 14,490
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -355,7 +370,8 @@ models:
       m: 5192
     tail: 0
     interest: 21735
-    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 60 期、月供 5,192 元、利息 21,735 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 60 期、月供 5,192 元、利息 21,735
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -397,7 +413,8 @@ models:
       m: 58634
     tail: 0
     interest: 24256
-    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 60 期、月供 58,634 元、利息 24,256 元、活动期 2026-09-16 至 2026-12-31（分段月供）
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 60 期、月供 58,634 元、利息 24,256
+      元、活动期 2026-09-16 至 2026-12-31（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2026-12-31'
@@ -412,7 +429,8 @@ models:
       m: 24751
     tail: 0
     interest: 7216
-    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 12 期、月供 24,751 元、利息 7,216 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 12 期、月供 24,751 元、利息 7,216
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -428,7 +446,8 @@ models:
       m: 12676
     tail: 0
     interest: 14432
-    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 24 期、月供 12,676 元、利息 14,432 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 24 期、月供 12,676 元、利息 14,432
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -444,7 +463,8 @@ models:
       m: 8651
     tail: 0
     interest: 21648
-    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 36 期、月供 8,651 元、利息 21,648 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 36 期、月供 8,651 元、利息 21,648
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -460,7 +480,8 @@ models:
       m: 6639
     tail: 0
     interest: 28864
-    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 48 期、月供 6,639 元、利息 28,864 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 48 期、月供 6,639 元、利息 28,864
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -476,7 +497,8 @@ models:
       m: 5431
     tail: 0
     interest: 36080
-    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 60 期、月供 5,431 元、利息 36,080 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra 全国建议零售价 289,800 元、首付 0 元、分 60 期、月供 5,431 元、利息 36,080
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -524,7 +546,8 @@ models:
       m: 10825
     tail: 0
     interest: 0
-    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 24 期、月供 10,825 元、利息 0 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 24 期、月供 10,825 元、利息 0
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -542,7 +565,8 @@ models:
       m: 7756
     tail: 0
     interest: 6469
-    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,756 元、利息 6,469 元、活动期 2025-12-01 至 2027-04-01（分段月供）
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,756 元、利息 6,469
+      元、活动期 2025-12-01 至 2027-04-01（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -557,7 +581,8 @@ models:
       m: 7396
     tail: 0
     interest: 6469
-    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,396 元、利息 6,469 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,396 元、利息 6,469
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -572,7 +597,8 @@ models:
       m: 5683
     tail: 0
     interest: 12990
-    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 48 期、月供 5,683 元、利息 12,990 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 48 期、月供 5,683 元、利息 12,990
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -587,7 +613,8 @@ models:
       m: 4655
     tail: 0
     interest: 19485
-    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 4,655 元、利息 19,485 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 4,655 元、利息 19,485
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -629,7 +656,8 @@ models:
       m: 52564
     tail: 0
     interest: 21745
-    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 52,564 元、利息 21,745 元、活动期 2026-09-16 至 2026-12-31（分段月供）
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 52,564 元、利息 21,745
+      元、活动期 2026-09-16 至 2026-12-31（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2026-12-31'
@@ -644,7 +672,8 @@ models:
       m: 22189
     tail: 0
     interest: 6469
-    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 12 期、月供 22,189 元、利息 6,469 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 12 期、月供 22,189 元、利息 6,469
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -660,7 +689,8 @@ models:
       m: 11364
     tail: 0
     interest: 12938
-    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 24 期、月供 11,364 元、利息 12,938 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 24 期、月供 11,364 元、利息 12,938
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -676,7 +706,8 @@ models:
       m: 7756
     tail: 0
     interest: 19407
-    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,756 元、利息 19,407 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,756 元、利息 19,407
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -692,7 +723,8 @@ models:
       m: 5952
     tail: 0
     interest: 25876
-    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 48 期、月供 5,952 元、利息 25,876 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 48 期、月供 5,952 元、利息 25,876
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -708,7 +740,8 @@ models:
       m: 4869
     tail: 0
     interest: 32345
-    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 4,869 元、利息 32,345 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：660 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 4,869 元、利息 32,345
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -756,7 +789,8 @@ models:
       m: 10075
     tail: 0
     interest: 0
-    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 24 期、月供 10,075 元、利息 0 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 24 期、月供 10,075 元、利息 0 元、活动期 2025-11-01
+      至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -774,7 +808,8 @@ models:
       m: 7218
     tail: 0
     interest: 6021
-    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 36 期、月供 7,218 元、利息 6,021 元、活动期 2025-12-01 至 2027-04-01（分段月供）
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 36 期、月供 7,218 元、利息 6,021 元、活动期
+      2025-12-01 至 2027-04-01（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -789,7 +824,8 @@ models:
       m: 6884
     tail: 0
     interest: 6021
-    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 36 期、月供 6,884 元、利息 6,021 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 36 期、月供 6,884 元、利息 6,021 元、活动期
+      2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -804,7 +840,8 @@ models:
       m: 5289
     tail: 0
     interest: 12090
-    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 48 期、月供 5,289 元、利息 12,090 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 48 期、月供 5,289 元、利息 12,090 元、活动期
+      2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -819,7 +856,8 @@ models:
       m: 4332
     tail: 0
     interest: 18135
-    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 60 期、月供 4,332 元、利息 18,135 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 60 期、月供 4,332 元、利息 18,135 元、活动期
+      2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -861,7 +899,8 @@ models:
       m: 48922
     tail: 0
     interest: 20239
-    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 60 期、月供 48,922 元、利息 20,239 元、活动期 2026-09-16 至 2026-12-31（分段月供）
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 60 期、月供 48,922 元、利息 20,239 元、活动期
+      2026-09-16 至 2026-12-31（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2026-12-31'
@@ -876,7 +915,8 @@ models:
       m: 20652
     tail: 0
     interest: 6021
-    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 12 期、月供 20,652 元、利息 6,021 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 12 期、月供 20,652 元、利息 6,021 元、活动期
+      2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -892,7 +932,8 @@ models:
       m: 10577
     tail: 0
     interest: 12042
-    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 24 期、月供 10,577 元、利息 12,042 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 24 期、月供 10,577 元、利息 12,042 元、活动期
+      2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -908,7 +949,8 @@ models:
       m: 7218
     tail: 0
     interest: 18062
-    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 36 期、月供 7,218 元、利息 18,062 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 36 期、月供 7,218 元、利息 18,062 元、活动期
+      2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -924,7 +966,8 @@ models:
       m: 5539
     tail: 0
     interest: 24083
-    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 48 期、月供 5,539 元、利息 24,083 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 48 期、月供 5,539 元、利息 24,083 元、活动期
+      2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -940,7 +983,8 @@ models:
       m: 4532
     tail: 0
     interest: 30104
-    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 60 期、月供 4,532 元、利息 30,104 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：702 Max 全国建议零售价 241,800 元、首付 0 元、分 60 期、月供 4,532 元、利息 30,104 元、活动期
+      2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -988,7 +1032,8 @@ models:
       m: 12908
     tail: 0
     interest: 0
-    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 24 期、月供 12,908 元、利息 0 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 24 期、月供 12,908 元、利息 0
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1006,7 +1051,8 @@ models:
       m: 9248
     tail: 0
     interest: 7714
-    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 36 期、月供 9,248 元、利息 7,714 元、活动期 2025-12-01 至 2027-04-01（分段月供）
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 36 期、月供 9,248 元、利息 7,714
+      元、活动期 2025-12-01 至 2027-04-01（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1021,7 +1067,8 @@ models:
       m: 8820
     tail: 0
     interest: 7714
-    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 36 期、月供 8,820 元、利息 7,714 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 36 期、月供 8,820 元、利息 7,714
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1036,7 +1083,8 @@ models:
       m: 6777
     tail: 0
     interest: 15490
-    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 48 期、月供 6,777 元、利息 15,490 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 48 期、月供 6,777 元、利息 15,490
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1051,7 +1099,8 @@ models:
       m: 5551
     tail: 0
     interest: 23235
-    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 5,551 元、利息 23,235 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 5,551 元、利息 23,235
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1093,7 +1142,8 @@ models:
       m: 62680
     tail: 0
     interest: 25930
-    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 62,680 元、利息 25,930 元、活动期 2026-09-16 至 2026-12-31（分段月供）
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 62,680 元、利息 25,930
+      元、活动期 2026-09-16 至 2026-12-31（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2026-12-31'
@@ -1108,7 +1158,8 @@ models:
       m: 26460
     tail: 0
     interest: 7714
-    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 12 期、月供 26,460 元、利息 7,714 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 12 期、月供 26,460 元、利息 7,714
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1124,7 +1175,8 @@ models:
       m: 13551
     tail: 0
     interest: 15428
-    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 24 期、月供 13,551 元、利息 15,428 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 24 期、月供 13,551 元、利息 15,428
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1140,7 +1192,8 @@ models:
       m: 9248
     tail: 0
     interest: 23142
-    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 36 期、月供 9,248 元、利息 23,142 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 36 期、月供 9,248 元、利息 23,142
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1156,7 +1209,8 @@ models:
       m: 7097
     tail: 0
     interest: 30856
-    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 48 期、月供 7,097 元、利息 30,856 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 48 期、月供 7,097 元、利息 30,856
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1172,7 +1226,8 @@ models:
       m: 5806
     tail: 0
     interest: 38570
-    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 5,806 元、利息 38,570 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra旗舰版 全国建议零售价 309,800 元、首付 0 元、分 60 期、月供 5,806 元、利息 38,570
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1220,7 +1275,8 @@ models:
       m: 10825
     tail: 0
     interest: 0
-    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 24 期、月供 10,825 元、利息 0 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 24 期、月供 10,825 元、利息 0
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1238,7 +1294,8 @@ models:
       m: 7756
     tail: 0
     interest: 6469
-    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,756 元、利息 6,469 元、活动期 2025-12-01 至 2027-04-01（分段月供）
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,756 元、利息 6,469
+      元、活动期 2025-12-01 至 2027-04-01（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1253,7 +1310,8 @@ models:
       m: 7396
     tail: 0
     interest: 6469
-    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,396 元、利息 6,469 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,396 元、利息 6,469
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1268,7 +1326,8 @@ models:
       m: 5683
     tail: 0
     interest: 12990
-    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 48 期、月供 5,683 元、利息 12,990 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 48 期、月供 5,683 元、利息 12,990
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1283,7 +1342,8 @@ models:
       m: 4655
     tail: 0
     interest: 19485
-    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 4,655 元、利息 19,485 元、活动期 2025-11-01 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 4,655 元、利息 19,485
+      元、活动期 2025-11-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1325,7 +1385,8 @@ models:
       m: 52564
     tail: 0
     interest: 21745
-    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 52,564 元、利息 21,745 元、活动期 2026-09-16 至 2026-12-31（分段月供）
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 52,564 元、利息 21,745
+      元、活动期 2026-09-16 至 2026-12-31（分段月供）
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2026-12-31'
@@ -1340,7 +1401,8 @@ models:
       m: 22189
     tail: 0
     interest: 6469
-    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 12 期、月供 22,189 元、利息 6,469 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 12 期、月供 22,189 元、利息 6,469
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1356,7 +1418,8 @@ models:
       m: 11364
     tail: 0
     interest: 12938
-    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 24 期、月供 11,364 元、利息 12,938 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 24 期、月供 11,364 元、利息 12,938
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1372,7 +1435,8 @@ models:
       m: 7756
     tail: 0
     interest: 19407
-    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,756 元、利息 19,407 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 36 期、月供 7,756 元、利息 19,407
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1388,7 +1452,8 @@ models:
       m: 5952
     tail: 0
     interest: 25876
-    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 48 期、月供 5,952 元、利息 25,876 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 48 期、月供 5,952 元、利息 25,876
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1404,7 +1469,8 @@ models:
       m: 4869
     tail: 0
     interest: 32345
-    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 4,869 元、利息 32,345 元、活动期 2025-02-20 至 2027-04-01
+    note: 官网金融计算器：1602 四驱Ultra SE 全国建议零售价 259,800 元、首付 0 元、分 60 期、月供 4,869 元、利息 32,345
+      元、活动期 2025-02-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=G9L
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'

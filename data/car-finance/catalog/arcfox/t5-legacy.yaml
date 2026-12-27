@@ -1,0 +1,280 @@
+id: t5-legacy
+name: 阿尔法T5
+order: 7
+spec_url: 'https://www.arcfox.com.cn/deployment-T5.html'
+finance_url: 'https://www.arcfox.com.cn/calculator.html'
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: 购车权益：现金优惠至高13000元（13000元现金优惠中8000元额度与厂家贴息金融产品二选一）· 购置税补贴礼至高7000元 · 极狐置换补贴2000元 · 终身免费OTA升级；权益有效期截止至2026-12-31(含开票)
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+-
+  id: arcfox-t5-legacy-520-air
+  model: 阿尔法T5 520AIR
+  trim: 520AIR
+  powertrain: 纯电
+  price: 119800
+  list_price: 119800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 520
+  battery: 智能恒温电池包（IP68级防尘防水）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4690
+    width: 1936
+    height: 1650
+  wheelbase_mm: 2845
+  curb_kg: null
+  trunk: 400/1546
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 两驱
+  charge: 23min · 慢充11.3h
+  accel_s: 7.5
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-t5-legacy-520-air-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 5391
+    tail: 0
+    interest: 9583
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=119800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-t5-legacy-520-pro
+  model: 阿尔法T5 520PRO
+  trim: 520PRO
+  powertrain: 纯电
+  price: 131800
+  list_price: 131800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 520
+  battery: 智能恒温电池包（IP68级防尘防水）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4690
+    width: 1936
+    height: 1650
+  wheelbase_mm: 2845
+  curb_kg: null
+  trunk: 400/1546
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 两驱
+  charge: 23min · 慢充11.3h
+  accel_s: 7.5
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-t5-legacy-520-pro-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 5931
+    tail: 0
+    interest: 10543
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=131800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-t5-legacy-520-max
+  model: 阿尔法T5 520MAX
+  trim: 520MAX
+  powertrain: 纯电
+  price: 143800
+  list_price: 143800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 520
+  battery: 智能恒温电池包（IP68级防尘防水）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4690
+    width: 1936
+    height: 1650
+  wheelbase_mm: 2845
+  curb_kg: null
+  trunk: 400/1546
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 两驱
+  charge: 23min · 慢充11.3h
+  accel_s: 7.5
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-t5-legacy-520-max-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 6471
+    tail: 0
+    interest: 11503
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=143800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-t5-legacy-630-shenxing
+  model: 阿尔法T5 630神行版
+  trim: 630神行版
+  powertrain: 纯电
+  price: 161800
+  list_price: 161800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 630
+  battery: 智能恒温电池包（IP68级防尘防水） · 超充电池包
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4690
+    width: 1936
+    height: 1650
+  wheelbase_mm: 2845
+  curb_kg: null
+  trunk: 400/1546
+  launch: null
+  battery_kwh: null
+  platform: 800V碳化硅平台
+  drive: 两驱
+  charge: 8.9min · 慢充12.5h
+  accel_s: 7.5
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-t5-legacy-630-shenxing-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 7281
+    tail: 0
+    interest: 12942
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=161800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-t5-legacy-660-max
+  model: 阿尔法T5 660MAX
+  trim: 660MAX
+  powertrain: 纯电
+  price: 167800
+  list_price: 167800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 660
+  battery: 智能恒温电池包（IP68级防尘防水） · 超充电池包
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4690
+    width: 1936
+    height: 1650
+  wheelbase_mm: 2845
+  curb_kg: null
+  trunk: 400/1546
+  launch: null
+  battery_kwh: null
+  platform: 800V碳化硅平台
+  drive: 两驱
+  charge: 17min · 慢充12.9h
+  accel_s: 7.5
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-t5-legacy-660-max-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 7551
+    tail: 0
+    interest: 13422
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=167800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）

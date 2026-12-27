@@ -1,0 +1,152 @@
+id: l7
+name: L7
+order: 5
+spec_url: https://www.immotors.com/website/vehicle_config/l7
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 37
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: 上市专属权益：全新L7 上市专属膨胀礼 8,000元现金减免
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: im-l7-max-range
+  model: L7 MAX 超长续航版
+  trim: MAX 超长续航版
+  powertrain: 纯电
+  price: 291900
+  list_price: 299900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 708
+  battery: 90kWh
+  level: null
+  body: null
+  seats: 5
+  size_mm:
+    length: 5108
+    width: 1960
+    height: 1485
+  wheelbase_mm: 3100
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 90
+  platform: null
+  drive: 后轮驱动 后250kW
+  charge: null
+  accel_s: 5.9
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: 主驾26.3英寸全画幅数字驾舱屏（4320*720） · 副驾15.5英寸智慧独立娱乐屏
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核
+- id: im-l7-max-performance
+  model: L7 MAX 长续航性能版
+  trim: MAX 长续航性能版
+  powertrain: 纯电
+  price: 341900
+  list_price: 349900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 625
+  battery: 90kWh
+  level: null
+  body: null
+  seats: 5
+  size_mm:
+    length: 5108
+    width: 1960
+    height: 1485
+  wheelbase_mm: 3100
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 90
+  platform: null
+  drive: 智能四驱 前175/后250kW
+  charge: null
+  accel_s: 3.87
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: 主驾26.3英寸全画幅数字驾舱屏（4320*720） · 副驾15.5英寸智慧独立娱乐屏
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核
+- id: im-l7-max-flagship
+  model: L7 MAX 长续航旗舰版
+  trim: MAX 长续航旗舰版
+  powertrain: 纯电
+  price: 381900
+  list_price: 389900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 625
+  battery: 90kWh
+  level: null
+  body: null
+  seats: 5
+  size_mm:
+    length: 5108
+    width: 1960
+    height: 1485
+  wheelbase_mm: 3100
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 90
+  platform: null
+  drive: 智能四驱 前175/后250kW
+  charge: null
+  accel_s: 3.87
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: 主驾26.3英寸全画幅数字驾舱屏（4320*720） · 副驾15.5英寸智慧独立娱乐屏
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核
+- id: im-l7-max-sp
+  model: L7 MAX SP特别版
+  trim: MAX SP特别版
+  powertrain: 纯电
+  price: 411900
+  list_price: 419900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 625
+  battery: 90kWh
+  level: null
+  body: null
+  seats: 5
+  size_mm:
+    length: 5108
+    width: 1960
+    height: 1485
+  wheelbase_mm: 3100
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 90
+  platform: null
+  drive: 智能四驱 前175/后250kW
+  charge: null
+  accel_s: 3.87
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: 主驾26.3英寸全画幅数字驾舱屏（4320*720） · 副驾15.5英寸智慧独立娱乐屏
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核

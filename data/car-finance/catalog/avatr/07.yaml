@@ -1,0 +1,88 @@
+id: '07'
+name: 阿维塔 07
+order: 2
+spec_url: https://www.avatr.com/configuration?car=07
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 298
+policy_period: 2026-11-25 至 2026-12-31
+policy_deadline: '2026-12-31'
+down_rule: null
+terms: 金融方案和年均费率以与金融机构最终签署合同为准，因金融机构在部分城市存在展业差异，可能导致客户不能享受本金融权益
+benefits: 首任车主终身三电质保；5年0息限时金融政策；¥21,000 ADS Max 高阶功能包等额抵扣券
+exclusive: null
+banks: 阿维塔官方合作金融机构（官网未公布具体名单）
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: avatr-07-elite-reev
+  model: 阿维塔 07 Elite 增程版
+  trim: Elite 增程版
+  powertrain: 增程
+  price: 219900
+  list_price: 219900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 245
+  battery: 磷酸铁锂电池（骁遥超级增·混电池）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4825
+    width: 1980
+    height: 1605
+  wheelbase_mm: 2940
+  curb_kg: 2225
+  trunk: null
+  launch: null
+  battery_kwh: 39.05
+  platform: null
+  drive: 单电机后驱 · 后231
+  charge: 15min
+  accel_s: 6.6
+  top_speed_kmh: 190
+  warranty: 5年或12万公里整车质保 · 8年或16万公里三电质保（官网车主基础权益）
+  adas: 华为乾崑ADS Max
+  cockpit: 鸿蒙座舱 · 15.6英寸华为智慧中控屏
+  extra_specs:
+    CLTC综合续航里程（km）: '1115'
+  schemes: []
+  finance_note: 官网未公开逐配置月供数字（无公开网页金融试算器，权益页仅公布金融政策措辞），2027-01-04 刷新时复核
+- id: avatr-07-elite-ev
+  model: 阿维塔 07 Elite 纯电版
+  trim: Elite 纯电版
+  powertrain: 纯电
+  price: 229900
+  list_price: 229900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 650
+  battery: 磷酸铁锂电池（神行超充电池）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4825
+    width: 1980
+    height: 1620
+  wheelbase_mm: 2940
+  curb_kg: 2315
+  trunk: null
+  launch: null
+  battery_kwh: 82.16
+  platform: 全域800V碳化硅平台
+  drive: 单电机后驱 · 后252
+  charge: 10min
+  accel_s: 6.3
+  top_speed_kmh: 200
+  warranty: 5年或12万公里整车质保 · 8年或16万公里三电质保（官网车主基础权益）
+  adas: 华为乾崑ADS Max
+  cockpit: 鸿蒙座舱 · 15.6英寸华为智慧中控屏
+  schemes: []
+  finance_note: 官网未公开逐配置月供数字（无公开网页金融试算器，权益页仅公布金融政策措辞），2027-01-04 刷新时复核

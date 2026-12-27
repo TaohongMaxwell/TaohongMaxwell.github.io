@@ -2,7 +2,9 @@ schema_version: 2
 snapshot_date: '2026-12-26'
 valid_until: '2027-04-01'
 sales_month: 2026-11
-sales_source: 乘联分会 2026-11 零售销量（易车榜 / 上海汽车报整理，车系口径）；小鹏分车型来自车主之家 2026-11 销量页（车系口径）
+sales_source: 乘联分会 2026-11 零售销量（易车榜 / 上海汽车报整理，车系口径）；小鹏分车型来自车主之家 2026-11 销量页（车系口径）；2026-12-27
+  补齐全部 20 个 active 品牌车系级销量：车主之家（16888.com）各品牌 2026-11 分车型销量页（车系口径，与乘联分会零售同口径，逐品牌加总自洽；驱动中国
+  2026-11 榜交叉 121/123 一致）
 source_sites:
 - domains:
   - aito.auto
@@ -19,3 +21,12 @@ source_sites:
 - domains:
   - ciasi.org.cn
   label: 中保研 C-IASI 官网
+- domains:
+  - configuration.onvo.cn
+  label: 乐道配置表
+- domains:
+  - car-configuration.firefly.com.cn
+  label: 萤火虫配置表
+- domains:
+  - autohome.com.cn
+  label: 汽车之家

@@ -1,12 +1,12 @@
-id: 'mix'
+id: mix
 name: 极氪MIX
 order: 9
 spec_url: https://m.zeekrlife.com/config?modelInfoId=7&versionCompare=1
 finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
 spec_verify_status: official
-spec_collected_at: '2026-12-26'
+spec_collected_at: '2026-12-27'
 res_default: null
-sales: null
+sales: 135
 policy_period: 官网金融计算器当期政策（2026-12-26 采集）
 policy_deadline: null
 down_rule: 首付20%起（0%–80%可调）
@@ -28,8 +28,8 @@ models:
   range_km: 702
   battery: 102kWh 三元锂（麒麟电池）
   level: 中型MPV
-  body: 对开门4座MPV
-  seats: 4
+  body: 对开门5座MPV
+  seats: 5
   size_mm:
     length: 4688
     width: 1995
@@ -40,15 +40,35 @@ models:
   launch: null
   battery_kwh: 102
   platform: 800V
-  drive: null
+  drive: 单电机 310kW
   charge: 极充 15min 续航增加最高 500km
-  accel_s: null
+  accel_s: 6.8
   top_speed_kmh: null
   warranty: null
   adas: 千里浩瀚 H7 · 双NVIDIA DRIVE Orin-X 508TOPS
   cockpit: null
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  schemes:
+  - id: zeekr-mix-long-range-s1
+    name: 限时特惠 5免2
+    down: 59980
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 3999
+    - from: 25
+      to: 60
+      m: 4596
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价299,900、首付20%即59,980、融资239,920；前24期月供3999、后36期月供4596；官网未公示活动截止日（2026-12-27
+      采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  cltc_source: null
+  cltc_note: null
 - id: zeekr-mix-standard
   model: 极氪MIX 智驾版
   trim: 智驾版
@@ -56,11 +76,11 @@ models:
   price: 279900
   list_price: 279900
   cltc_kwh_100km: null
-  range_km: null
+  range_km: 550
   battery: 76kWh 磷酸铁锂（金砖二代电池）
   level: 中型MPV
-  body: 对开门4座MPV
-  seats: 4
+  body: 对开门5座MPV
+  seats: 5
   size_mm:
     length: 4688
     width: 1995
@@ -71,12 +91,32 @@ models:
   launch: null
   battery_kwh: 76
   platform: 800V
-  drive: null
+  drive: 单电机 310kW
   charge: 5.5C 超快充
-  accel_s: null
+  accel_s: 6.8
   top_speed_kmh: null
   warranty: null
   adas: 千里浩瀚 H7 · 双NVIDIA DRIVE Orin-X 508TOPS
   cockpit: null
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  schemes:
+  - id: zeekr-mix-standard-s1
+    name: 限时特惠 5免2
+    down: 55980
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 3732
+    - from: 25
+      to: 60
+      m: 4290
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价279,900、首付20%即55,980、融资223,920；前24期月供3,732、后36期月供4,290；官网未公示活动截止日（2026-12-27
+      采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  cltc_source: null
+  cltc_note: null

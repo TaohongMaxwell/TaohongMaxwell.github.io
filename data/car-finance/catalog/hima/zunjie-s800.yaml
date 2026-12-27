@@ -6,7 +6,7 @@ finance_url: https://hima.auto/financing-calculator/
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: null
-sales: null
+sales: 179
 policy_period: 2026-12-01 至 2027-01-04
 policy_deadline: 2027-01-04 前完成大定
 down_rule: 0首付起
@@ -24,7 +24,7 @@ models:
   powertrain: 纯电
   price: 728000
   list_price: 728000
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 15.8
   range_km: 670
   battery: 三元锂电池
   level: 大型轿车
@@ -65,6 +65,8 @@ models:
     valid_until: '2027-01-04'
     verify_status: official
   finance_note: null
+  cltc_source: https://www.autohome.com.cn/config/series/7927.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 15.8 kWh/100km
 - id: zunjie-s800-erev-zunxiang
   model: 尊界 S800 增程星辉尊享版
   trim: 增程星辉尊享版
@@ -165,7 +167,7 @@ models:
   powertrain: 纯电
   price: 838000
   list_price: 838000
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 16.3
   range_km: 650
   battery: 三元锂电池
   level: 大型轿车
@@ -206,6 +208,8 @@ models:
     valid_until: '2027-01-04'
     verify_status: official
   finance_note: null
+  cltc_source: https://www.autohome.com.cn/config/series/7927.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 16.3 kWh/100km
 - id: zunjie-s800-erev-zunxing
   model: 尊界 S800 增程星辉行政版
   trim: 增程星辉行政版

@@ -1,0 +1,125 @@
+id: free-plus
+name: 岚图FREE+
+order: 0
+spec_url: https://www.voyah.com.cn/configuration-detail/free%2B.html
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 87
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: voyah-free-plus-rd-qiankun
+  model: 岚图FREE+ 后驱乾崑版
+  trim: 后驱乾崑版
+  powertrain: 增程
+  price: 219900
+  list_price: 219900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 318
+  curb_kg: 2250
+  battery: null
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4915
+    width: 1960
+    height: 1660
+  wheelbase_mm: 2960
+  trunk: null
+  launch: null
+  battery_kwh: 45
+  platform: null
+  drive: 后驱
+  charge: null
+  accel_s: 7.8
+  top_speed_kmh: 180
+  warranty: 5年或10万公里
+  adas: 192线激光×1 · 4D毫米波×3 · 高清摄像头×7 · 环视摄像头×4 · 超声波×12
+  cockpit: 15.6英寸大屏，2K超清分辨率，HDRvivid超清显示技术
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+  extra_specs:
+    WLTC百公里电耗（kWh/100km）: 18.3
+- id: voyah-free-plus-4wd-qiankun
+  model: 岚图FREE+ 四驱乾崑版
+  trim: 四驱乾崑版
+  powertrain: 增程
+  price: 249900
+  list_price: 249900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 259
+  curb_kg: 2350
+  battery: null
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4915
+    width: 1960
+    height: 1645
+  wheelbase_mm: 2960
+  trunk: null
+  launch: null
+  battery_kwh: 45
+  platform: null
+  drive: 四驱
+  charge: null
+  accel_s: 4.9
+  top_speed_kmh: 200
+  warranty: 5年或10万公里
+  adas: 192线激光×1 · 4D毫米波×3 · 高清摄像头×7 · 环视摄像头×4 · 超声波×12
+  cockpit: 15.6英寸大屏，2K超清分辨率，HDRvivid超清显示技术
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+  extra_specs:
+    WLTC百公里电耗（kWh/100km）: 21.7
+- id: voyah-free-plus-4wd-sports
+  model: 岚图FREE+ 四驱运动定制版
+  trim: 四驱运动定制版
+  powertrain: 增程
+  price: 279900
+  list_price: 279900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 259
+  curb_kg: 2350
+  battery: null
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4915
+    width: 1960
+    height: 1645
+  wheelbase_mm: 2960
+  trunk: null
+  launch: null
+  battery_kwh: 45
+  platform: null
+  drive: 四驱
+  charge: null
+  accel_s: 4.9
+  top_speed_kmh: 200
+  warranty: 5年或10万公里
+  adas: 192线激光×1 · 4D毫米波×3 · 高清摄像头×7 · 环视摄像头×4 · 超声波×12
+  cockpit: 15.6英寸大屏，2K超清分辨率，HDRvivid超清显示技术
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+  extra_specs:
+    WLTC百公里电耗（kWh/100km）: 21.7

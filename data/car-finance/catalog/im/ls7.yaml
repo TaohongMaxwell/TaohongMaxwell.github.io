@@ -1,0 +1,90 @@
+id: ls7
+name: LS7
+order: 4
+spec_url: https://www.immotors.com/website/vehicle_config/ls7m2
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 72
+policy_period: 2026-08-01 至 2026-12-31
+policy_deadline: null
+down_rule: 限时特惠金融方案：50%首付起
+terms: 限时特惠金融方案：固定5年期，首两年0息，后三年费率2.99%
+benefits: 限时权益（2026年8月1日至12月31日含锁单并交付）：权益1 价值51,400元配置升级礼；权益2 限时特惠金融方案（50%首付起，固定5年期，首两年0息，后三年费率2.99%）；权益3
+  IM AD 终身免费；权益4 老车主增换购再享15,000元尾款减免
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: IM AD 终身免费使用权
+charger_source: null
+models:
+- id: im-ls7-maxplus
+  model: LS7 Max+
+  trim: Max+
+  powertrain: 纯电
+  price: 299900
+  list_price: 309900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 640
+  battery: 83kWh · 三元锂
+  level: null
+  body: null
+  seats: null
+  size_mm:
+    length: 5049
+    width: 2002
+    height: 1784
+  wheelbase_mm: 3060
+  curb_kg: null
+  trunk: 727～1789L
+  launch: null
+  battery_kwh: 83
+  platform: 800V超快充平台
+  drive: 超级后驱 后248kW
+  charge: 10%-80% 16.8分钟 · 15分钟充电450km
+  accel_s: 6.1
+  top_speed_kmh: 220
+  warranty: null
+  adas: IM AD 辅助驾驶系统 · IM AD 智能硬件系统 一键AI代驾
+  cockpit: 高通骁龙8295P · IMOS 智能座舱
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核
+- id: im-ls7-ultra
+  model: LS7 Ultra
+  trim: Ultra
+  powertrain: 纯电
+  price: 329900
+  list_price: 339900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 700
+  battery: 100kWh · 三元锂
+  level: null
+  body: null
+  seats: null
+  size_mm:
+    length: 5049
+    width: 2002
+    height: 1784
+  wheelbase_mm: 3060
+  curb_kg: null
+  trunk: 727～1789L
+  launch: null
+  battery_kwh: 100
+  platform: 875V超快充平台
+  drive: 超级四驱 前200/后379kW
+  charge: 10%-80% 16.8分钟 · 15分钟充电500km
+  accel_s: 3.9
+  top_speed_kmh: 239
+  warranty: null
+  adas: IM AD 辅助驾驶系统 · IM AD 智能硬件系统 一键AI代驾
+  cockpit: 高通骁龙8295P · IMOS 智能座舱
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核
+repair_economy: M
+repair_economy_basis: C-IASI 2023 年测评车型第三次结果发布（2024-03-19 公布）· 被测 2023 款 Urban Fit（CSA6501LBEV5）
+repair_economy_source: https://www.ciasi.org.cn/products/show-759.html

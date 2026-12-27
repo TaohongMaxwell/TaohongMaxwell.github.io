@@ -1,0 +1,119 @@
+id: courage
+name: 岚图知音
+order: 6
+spec_url: https://www.voyah.com.cn/configuration-detail/courage.html
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: null
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: voyah-courage-long-zhixiang
+  model: 岚图知音 长续航智享版
+  trim: 长续航智享版
+  powertrain: 纯电
+  price: 196900
+  list_price: 196900
+  cltc_kwh_100km: 14.2
+  cltc_source: https://www.voyah.com.cn/configuration-detail/courage.html
+  cltc_note: null
+  range_km: 625
+  curb_kg: 2099
+  battery: null
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4725
+    width: 1900
+    height: 1636
+  wheelbase_mm: 2900
+  trunk: 527-1400
+  launch: null
+  battery_kwh: 77
+  platform: 400V平台
+  drive: 215kW · 400V平台
+  charge: 26（20%~80%）
+  accel_s: 6.8
+  top_speed_kmh: 204
+  warranty: 5年/10万公里
+  adas: 毫米波×5 · 高清摄像头×10 · 超声波×12
+  cockpit: null
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-courage-long-supercharge
+  model: 岚图知音 长续航超充版
+  trim: 长续航超充版
+  powertrain: 纯电
+  price: 202900
+  list_price: 202900
+  cltc_kwh_100km: 13.8
+  cltc_source: https://www.voyah.com.cn/configuration-detail/courage.html
+  cltc_note: null
+  range_km: 650
+  curb_kg: 2145
+  battery: null
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4725
+    width: 1900
+    height: 1636
+  wheelbase_mm: 2900
+  trunk: 527-1400
+  launch: null
+  battery_kwh: 79
+  platform: 800V碳化硅平台
+  drive: 230kW · 800V碳化硅平台
+  charge: 10（20%~80%）
+  accel_s: 6.8
+  top_speed_kmh: 204
+  warranty: 5年/10万公里
+  adas: 毫米波×5 · 高清摄像头×10 · 超声波×12
+  cockpit: null
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-courage-xl-zhixiang
+  model: 岚图知音 超长续航智享版
+  trim: 超长续航智享版
+  powertrain: 纯电
+  price: 236900
+  list_price: 236900
+  cltc_kwh_100km: 13.6
+  cltc_source: https://www.voyah.com.cn/configuration-detail/courage.html
+  cltc_note: null
+  range_km: 901
+  curb_kg: 2099
+  battery: null
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4725
+    width: 1900
+    height: 1636
+  wheelbase_mm: 2900
+  trunk: 527-1400
+  launch: null
+  battery_kwh: 109
+  platform: 800V碳化硅平台
+  drive: 230kW · 800V碳化硅平台
+  charge: 32.5（20%~80%）
+  accel_s: 6.8
+  top_speed_kmh: 204
+  warranty: 5年/10万公里
+  adas: 毫米波×5 · 高清摄像头×10 · 超声波×12
+  cockpit: null
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核

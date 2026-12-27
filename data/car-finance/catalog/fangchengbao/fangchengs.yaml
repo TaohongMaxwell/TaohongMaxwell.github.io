@@ -1,0 +1,275 @@
+id: fangchengs
+name: 方程S
+order: 5
+spec_url: https://www.fangchengbao.com/compare.html?carSeries=27
+finance_url: https://www.fangchengbao.com/financial
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 5032
+policy_period: 2026-12-27 至 2026-12-31
+policy_deadline: null
+down_rule: 首付比例 1%–90%（计算器默认 15%）
+terms: 贴息贷（比亚迪汽金）/ 弹性贷
+benefits: 官方金融计算器方案：比亚迪汽金·贴息贷（0 利息）或弹性贷
+exclusive: null
+banks: 比亚迪汽金 / 比亚迪融资租赁
+subsidy: 以金融机构实际审核为准
+charger_benefit: null
+charger_source: null
+models:
+- id: fangchengbao-fangchengs-730c
+  model: 方程S 730KM云辇C后驱版
+  trim: 730KM云辇C后驱版
+  powertrain: 纯电
+  price: 189900
+  list_price: 189900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 730
+  battery: 磷酸铁锂 · 76.744kWh
+  level: null
+  body: null
+  seats: 5
+  size_mm:
+    length: 5060
+    width: 1967
+    height: 1483
+  wheelbase_mm: 2960
+  curb_kg: 2037
+  trunk: null
+  launch: null
+  battery_kwh: 76.744
+  platform: null
+  drive: 后置后驱 245kW
+  charge: 10%-70% 5分钟 / 10%-97% 9分钟
+  accel_s: 5.8
+  top_speed_kmh: 240
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 天神之眼 B - 辅助驾驶激光版
+  cockpit: DiLink 150 · 15.6英寸智慧生态屏 · 帝瓦雷音乐座舱
+  schemes:
+  - id: fangchengbao-fangchengs-730c-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 28485
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 13451
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 28,485 元），融资 161,415 元，12 期月供 13,451
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/compare.html?carSeries=27
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-fangchengs-900a
+  model: 方程S 900KM云辇A后驱版
+  trim: 900KM云辇A后驱版
+  powertrain: 纯电
+  price: 209900
+  list_price: 209900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 900
+  battery: 磷酸铁锂 · 92.093kWh
+  level: null
+  body: null
+  seats: 5
+  size_mm:
+    length: 5060
+    width: 1967
+    height: 1458
+  wheelbase_mm: 2960
+  curb_kg: 2140
+  trunk: null
+  launch: null
+  battery_kwh: 92.093
+  platform: null
+  drive: 后置后驱 300kW
+  charge: 10%-70% 5分钟 / 10%-97% 9分钟
+  accel_s: 5.8
+  top_speed_kmh: 240
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 天神之眼 B - 辅助驾驶激光版
+  cockpit: DiLink 150 · 15.6英寸智慧生态屏 · 帝瓦雷音乐座舱
+  schemes:
+  - id: fangchengbao-fangchengs-900a-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 31485
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 14868
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 31,485 元），融资 178,415 元，12 期月供 14,868
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/compare.html?carSeries=27
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-fangchengs-900m
+  model: 方程S 900KM云辇M后驱版
+  trim: 900KM云辇M后驱版
+  powertrain: 纯电
+  price: 209900
+  list_price: 209900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 900
+  battery: 磷酸铁锂 · 92.093kWh
+  level: null
+  body: null
+  seats: 5
+  size_mm:
+    length: 5060
+    width: 1967
+    height: 1483
+  wheelbase_mm: 2960
+  curb_kg: 2140
+  trunk: null
+  launch: null
+  battery_kwh: 92.093
+  platform: null
+  drive: 后置后驱 300kW
+  charge: 10%-70% 5分钟 / 10%-97% 9分钟
+  accel_s: 5.8
+  top_speed_kmh: 240
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 天神之眼 B - 辅助驾驶激光版
+  cockpit: DiLink 150 · 15.6英寸智慧生态屏 · 帝瓦雷音乐座舱
+  schemes:
+  - id: fangchengbao-fangchengs-900m-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 31485
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 14868
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 31,485 元），融资 178,415 元，12 期月供 14,868
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/compare.html?carSeries=27
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-fangchengs-750a4
+  model: 方程S 750KM云辇A四驱版
+  trim: 750KM云辇A四驱版
+  powertrain: 纯电
+  price: 229900
+  list_price: 229900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 750
+  battery: 磷酸铁锂 · 92.093kWh
+  level: null
+  body: null
+  seats: 5
+  size_mm:
+    length: 5060
+    width: 1967
+    height: 1458
+  wheelbase_mm: 2960
+  curb_kg: 2250
+  trunk: null
+  launch: null
+  battery_kwh: 92.093
+  platform: null
+  drive: 双电机四驱 490kW
+  charge: 10%-70% 5分钟 / 10%-97% 9分钟
+  accel_s: 3.6
+  top_speed_kmh: 240
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 天神之眼 B - 辅助驾驶激光版
+  cockpit: DiLink 150 · 15.6英寸智慧生态屏 · 帝瓦雷音乐座舱
+  schemes:
+  - id: fangchengbao-fangchengs-750a4-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 34485
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 16285
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 34,485 元），融资 195,415 元，12 期月供 16,285
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/compare.html?carSeries=27
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-fangchengs-750m4
+  model: 方程S 750KM云辇M四驱版
+  trim: 750KM云辇M四驱版
+  powertrain: 纯电
+  price: 229900
+  list_price: 229900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 750
+  battery: 磷酸铁锂 · 92.093kWh
+  level: null
+  body: null
+  seats: 5
+  size_mm:
+    length: 5060
+    width: 1967
+    height: 1483
+  wheelbase_mm: 2960
+  curb_kg: 2250
+  trunk: null
+  launch: null
+  battery_kwh: 92.093
+  platform: null
+  drive: 双电机四驱 490kW
+  charge: 10%-70% 5分钟 / 10%-97% 9分钟
+  accel_s: 3.6
+  top_speed_kmh: 240
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 天神之眼 B - 辅助驾驶激光版
+  cockpit: DiLink 150 · 15.6英寸智慧生态屏 · 帝瓦雷音乐座舱
+  schemes:
+  - id: fangchengbao-fangchengs-750m4-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 34485
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 16285
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 34,485 元），融资 195,415 元，12 期月供 16,285
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/compare.html?carSeries=27
+  finance_url: https://www.fangchengbao.com/financial

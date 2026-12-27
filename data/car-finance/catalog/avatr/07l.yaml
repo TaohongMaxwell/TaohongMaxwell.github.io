@@ -1,0 +1,163 @@
+id: 07l
+name: 阿维塔 07L
+order: 3
+spec_url: https://www.avatr.com/configuration?car=07L
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 2915
+policy_period: 2026-11-25 至 2026-12-31
+policy_deadline: '2026-12-31'
+down_rule: 以支付车辆尾款时直减 ¥4,000 实现；购置税补贴以支付车辆尾款时直减 ¥10,000 实现
+terms: 金融方案和年均费率以与金融机构最终签署合同为准，因金融机构在部分城市存在展业差异，可能导致客户不能享受本金融权益
+benefits: 首任车主终身三电质保；¥4,000 现金优惠；至高¥10,000 购置税补贴；¥21,000 ADS Max / ¥6,000 ADS Pro
+  高阶功能包等额抵扣券；5年0息限时金融政策；价值¥3,000 外饰色限时折扣；价值¥10,000 HUAWEI SOUND 25扬声器卓越系列音响免费升级；价值¥10,000
+  副驾零重力座椅免费升级；¥10,000 阿维塔车主增换购补贴；¥5,000 他品置换补贴；条件（官网明示）：购置税补贴仅 Max 纯电版享受，HUAWEI SOUND
+  音响与副驾零重力座椅部分配置不享受
+exclusive: 阿维塔车主增换购补贴与他品置换补贴不可叠加享受；集采大客户不享受该权益
+banks: 阿维塔官方合作金融机构（官网未公布具体名单）
+subsidy: 至高¥10,000 购置税补贴；¥10,000 阿维塔车主增换购补贴；¥5,000 他品置换补贴
+charger_benefit: null
+charger_source: null
+models:
+- id: avatr-07l-elite
+  model: 阿维塔 07L Elite 纯电版
+  trim: Elite 纯电版
+  powertrain: 纯电
+  price: 225900
+  list_price: 229900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 725
+  battery: 磷酸铁锂电池（神行超充电池）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4910
+    width: 1980
+    height: 1650
+  wheelbase_mm: 2990
+  curb_kg: 2340
+  trunk: 735L~1645L
+  launch: null
+  battery_kwh: 89.33
+  platform: 全域800V碳化硅平台
+  drive: 单电机后驱 · 后305
+  charge: <10min
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: 5年或12万公里整车质保 · 8年或16万公里三电质保（官网车主基础权益）
+  adas: 华为乾崑 ADS Pro 增强版
+  cockpit: 鸿蒙座舱 · 15.6英寸华为智慧中控屏
+  extra_specs:
+    最高车速: ≥200
+  schemes: []
+  finance_note: 官网未公开逐配置月供数字（无公开网页金融试算器，权益页仅公布金融政策措辞），2027-01-04 刷新时复核
+- id: avatr-07l-max
+  model: 阿维塔 07L Max 纯电版
+  trim: Max 纯电版
+  powertrain: 纯电
+  price: 225900
+  list_price: 229900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 725
+  battery: 磷酸铁锂电池（神行超充电池）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4910
+    width: 1980
+    height: 1650
+  wheelbase_mm: 2990
+  curb_kg: 2340
+  trunk: 735L~1645L
+  launch: null
+  battery_kwh: 89.33
+  platform: 全域800V碳化硅平台
+  drive: 单电机后驱 · 后305
+  charge: <10min
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: 5年或12万公里整车质保 · 8年或16万公里三电质保（官网车主基础权益）
+  adas: 华为乾崑 ADS Max 高阶版
+  cockpit: 鸿蒙座舱 · 15.6英寸华为智慧中控屏
+  extra_specs:
+    最高车速: ≥200
+  schemes: []
+  finance_note: 官网未公开逐配置月供数字（无公开网页金融试算器，权益页仅公布金融政策措辞），2027-01-04 刷新时复核
+- id: avatr-07l-maxplus
+  model: 阿维塔 07L Max+ 纯电版
+  trim: Max+ 纯电版
+  powertrain: 纯电
+  price: 245900
+  list_price: 249900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 725
+  battery: 磷酸铁锂电池（神行超充电池）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4910
+    width: 1980
+    height: 1650
+  wheelbase_mm: 2990
+  curb_kg: 2340
+  trunk: 735L~1645L
+  launch: null
+  battery_kwh: 89.33
+  platform: 全域800V碳化硅平台
+  drive: 单电机后驱 · 后305
+  charge: <10min
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: 5年或12万公里整车质保 · 8年或16万公里三电质保（官网车主基础权益）
+  adas: 华为乾崑 ADS Max 高阶版
+  cockpit: 鸿蒙座舱 · 15.6英寸华为智慧中控屏
+  extra_specs:
+    最高车速: ≥200
+  schemes: []
+  finance_note: 官网未公开逐配置月供数字（无公开网页金融试算器，权益页仅公布金融政策措辞），2027-01-04 刷新时复核
+- id: avatr-07l-ultra3
+  model: 阿维塔 07L Ultra 三电机纯电版
+  trim: Ultra 三电机纯电版
+  powertrain: 纯电
+  price: 275900
+  list_price: 279900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 650
+  battery: 磷酸铁锂电池（神行超充电池）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4910
+    width: 1980
+    height: 1670
+  wheelbase_mm: 2990
+  curb_kg: 2480
+  trunk: 735L~1645L
+  launch: null
+  battery_kwh: 89.33
+  platform: 全域800V碳化硅平台
+  drive: 分布式三电机四驱 · 前210/后251*2
+  charge: <10min
+  accel_s: 3.7
+  top_speed_kmh: 200
+  warranty: 5年或12万公里整车质保 · 8年或16万公里三电质保（官网车主基础权益）
+  adas: 华为乾崑 ADS Max 高阶版
+  cockpit: 鸿蒙座舱 · 15.6英寸华为智慧中控屏
+  extra_specs:
+    最高车速: ≥200
+  schemes: []
+  finance_note: 官网未公开逐配置月供数字（无公开网页金融试算器，权益页仅公布金融政策措辞），2027-01-04 刷新时复核

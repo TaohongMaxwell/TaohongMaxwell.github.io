@@ -6,7 +6,7 @@ finance_url: https://hima.auto/financing-calculator/
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: null
-sales: null
+sales: 2337
 policy_period: 2026-12-01 至 2027-01-04
 policy_deadline: 2027-01-04 前完成大定（定金）
 down_rule: 0首付起
@@ -24,7 +24,7 @@ models:
   powertrain: 纯电
   price: 239800
   list_price: 239800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 12.9
   range_km: 705
   battery: 磷酸铁锂电池
   level: 中大型SUV
@@ -66,13 +66,15 @@ models:
     collected_at: '2026-12-26'
     valid_until: '2027-01-04'
     verify_status: official
+  cltc_source: https://www.autohome.com.cn/config/series/7730.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 12.9 kWh/100km
 - id: hima-zhijie-r7-r7-ev-maxplus
   model: 智界 R7 纯电 Max+
   trim: 纯电 Max+
   powertrain: 纯电
   price: 259800
   list_price: 259800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 12.9
   range_km: 705
   battery: 磷酸铁锂电池
   level: 中大型SUV
@@ -114,13 +116,15 @@ models:
     collected_at: '2026-12-26'
     valid_until: '2027-01-04'
     verify_status: official
+  cltc_source: https://www.autohome.com.cn/config/series/7730.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 12.9 kWh/100km
 - id: hima-zhijie-r7-r7-ev-maxplus-long
   model: 智界 R7 纯电 Max+ 长续航
   trim: 纯电 Max+ 长续航
   powertrain: 纯电
   price: 289800
   list_price: 289800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 12.9
   range_km: 855
   battery: 三元锂电池
   level: 中大型SUV
@@ -162,13 +166,15 @@ models:
     collected_at: '2026-12-26'
     valid_until: '2027-01-04'
     verify_status: official
+  cltc_source: https://www.autohome.com.cn/config/series/7730.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 12.9 kWh/100km
 - id: hima-zhijie-r7-r7-ev-ultra
   model: 智界 R7 纯电 Ultra
   trim: 纯电 Ultra
   powertrain: 纯电
   price: 319800
   list_price: 319800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 13.9
   range_km: 785
   battery: 三元锂电池
   level: 中大型SUV
@@ -210,3 +216,8 @@ models:
     collected_at: '2026-12-26'
     valid_until: '2027-01-04'
     verify_status: official
+  cltc_source: https://www.autohome.com.cn/config/series/7730.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 13.9 kWh/100km
+repair_economy: M
+repair_economy_basis: C-IASI 2025 年测评车型第三次结果发布（2026-03-26 公布）· 被测 2026 款 纯电 Max（SQR6500BEVEHY3）
+repair_economy_source: https://www.ciasi.org.cn/products/show-1003.html

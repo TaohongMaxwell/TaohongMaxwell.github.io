@@ -1,0 +1,152 @@
+id: new-courage
+name: 全新岚图知音
+order: 4
+spec_url: https://www.voyah.com.cn/configuration-detail/newCourage.html
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 2015
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: voyah-new-courage-4wd-qiankun
+  model: 全新岚图知音 四驱乾崑版
+  trim: 四驱乾崑版
+  powertrain: 纯电
+  price: 222900
+  list_price: 222900
+  cltc_kwh_100km: 15.3
+  cltc_source: https://www.voyah.com.cn/configuration-detail/newCourage.html
+  cltc_note: null
+  range_km: 600
+  curb_kg: 2285
+  battery: null
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4810
+    width: 1900
+    height: 1636
+  wheelbase_mm: 2925
+  trunk: 652-1588
+  launch: null
+  battery_kwh: 81
+  platform: 800V碳化硅平台
+  drive: 405kW · 800V碳化硅平台
+  charge: 10（20%~80%）
+  accel_s: 4.3
+  top_speed_kmh: 204
+  warranty: 5年/10万公里
+  adas: 192线激光×1 · 4D毫米波×3 · 3D毫米波×5 · 高清摄像头×7 · 环视摄像头×4 · 超声波×12
+  cockpit: null
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-new-courage-long-qiankun
+  model: 全新岚图知音 超长续航乾崑版
+  trim: 超长续航乾崑版
+  powertrain: 纯电
+  price: 242900
+  list_price: 242900
+  cltc_kwh_100km: 13.6
+  cltc_source: https://www.voyah.com.cn/configuration-detail/newCourage.html
+  cltc_note: null
+  range_km: 901
+  curb_kg: 2099
+  battery: null
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4810
+    width: 1900
+    height: 1636
+  wheelbase_mm: 2925
+  trunk: 652-1588
+  launch: null
+  battery_kwh: 112
+  platform: 800V碳化硅平台
+  drive: 230kW · 800V碳化硅平台
+  charge: 32.5（20%~80%）
+  accel_s: 6.8
+  top_speed_kmh: 204
+  warranty: 5年/10万公里
+  adas: 192线激光×1 · 4D毫米波×3 · 3D毫米波×5 · 高清摄像头×7 · 环视摄像头×4 · 超声波×12
+  cockpit: null
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-new-courage-rd-max
+  model: 全新岚图知音 后驱乾崑Max
+  trim: 后驱乾崑Max
+  powertrain: 纯电
+  price: 202900
+  list_price: 202900
+  cltc_kwh_100km: 13.8
+  cltc_source: https://www.voyah.com.cn/configuration-detail/newCourage.html
+  cltc_note: null
+  range_km: 650
+  curb_kg: 2175
+  battery: null
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4810
+    width: 1900
+    height: 1636
+  wheelbase_mm: 2925
+  trunk: 652-1588
+  launch: null
+  battery_kwh: 81
+  platform: 800V碳化硅平台
+  drive: 230kW · 800V碳化硅平台
+  charge: 10（20%~80%）
+  accel_s: 6.8
+  top_speed_kmh: 204
+  warranty: 5年/10万公里
+  adas: 192线激光×1 · 4D毫米波×3 · 3D毫米波×5 · 高清摄像头×7 · 环视摄像头×4 · 超声波×12
+  cockpit: null
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-new-courage-rd-kunpeng
+  model: 全新岚图知音 后驱鲲鹏版
+  trim: 后驱鲲鹏版
+  powertrain: 纯电
+  price: 241900
+  list_price: 241900
+  cltc_kwh_100km: 13.8
+  cltc_source: https://www.voyah.com.cn/configuration-detail/newCourage.html
+  cltc_note: null
+  range_km: 650
+  curb_kg: 2175
+  battery: null
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4810
+    width: 1900
+    height: 1636
+  wheelbase_mm: 2925
+  trunk: 652-1588
+  launch: null
+  battery_kwh: 81
+  platform: 800V碳化硅平台
+  drive: 230kW · 800V碳化硅平台
+  charge: 10（20%~80%）
+  accel_s: 6.8
+  top_speed_kmh: 204
+  warranty: 5年/10万公里
+  adas: 3D毫米波×5 · 高清摄像头×6 · 环视摄像头×4 · 超声波×12
+  cockpit: null
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核

@@ -6,7 +6,7 @@ finance_url: https://www.xiaopeng.com/finance.html?vehicleSeriesSn=L05
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: null
-sales: null
+sales: 15050
 policy_period: 2025-05-20 至 2027-04-01
 policy_deadline: 2026-12-31（官网金融页：以定金支付时间为准）
 down_rule: 0 首付起（金融计算器默认 downRate 0，官网可调）
@@ -59,7 +59,8 @@ models:
       m: 12403
     tail: 0
     interest: 4040
-    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 12 期、月供 12,403 元、利息 4,040 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 12 期、月供 12,403 元、利息 4,040 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -75,7 +76,8 @@ models:
       m: 6370
     tail: 0
     interest: 8080
-    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 24 期、月供 6,370 元、利息 8,080 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 24 期、月供 6,370 元、利息 8,080 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -91,7 +93,8 @@ models:
       m: 4359
     tail: 0
     interest: 12120
-    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 36 期、月供 4,359 元、利息 12,120 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 36 期、月供 4,359 元、利息 12,120 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -107,7 +110,8 @@ models:
       m: 3353
     tail: 0
     interest: 16160
-    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 48 期、月供 3,353 元、利息 16,160 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 48 期、月供 3,353 元、利息 16,160 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -123,7 +127,8 @@ models:
       m: 2750
     tail: 0
     interest: 20200
-    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 60 期、月供 2,750 元、利息 20,200 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 60 期、月供 2,750 元、利息 20,200 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -139,7 +144,8 @@ models:
       m: 6033
     tail: 0
     interest: 0
-    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 24 期、月供 6,033 元、利息 0 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 24 期、月供 6,033 元、利息 0 元、活动期 2025-08-20
+      至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -157,7 +163,8 @@ models:
       m: 4359
     tail: 0
     interest: 4040
-    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 36 期、月供 4,359 元、利息 4,040 元、活动期 2025-12-01 至 2027-04-01
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 36 期、月供 4,359 元、利息 4,040 元、活动期
+      2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -172,7 +179,8 @@ models:
       m: 4134
     tail: 0
     interest: 4040
-    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 36 期、月供 4,134 元、利息 4,040 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 36 期、月供 4,134 元、利息 4,040 元、活动期
+      2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -187,7 +195,8 @@ models:
       m: 3186
     tail: 0
     interest: 8109
-    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 48 期、月供 3,186 元、利息 8,109 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 48 期、月供 3,186 元、利息 8,109 元、活动期
+      2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -202,7 +211,8 @@ models:
       m: 2615
     tail: 0
     interest: 12091
-    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 60 期、月供 2,615 元、利息 12,091 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 60 期、月供 2,615 元、利息 12,091 元、活动期
+      2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -244,7 +254,8 @@ models:
       m: 29297
     tail: 0
     interest: 12120
-    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 60 期、月供 29,297 元、利息 12,120 元、活动期 2026-09-16 至 2026-12-31
+    note: 官网金融计算器：560 Plus 全国建议零售价 144,800 元、首付 0 元、分 60 期、月供 29,297 元、利息 12,120 元、活动期
+      2026-09-16 至 2026-12-31
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2026-12-31'
@@ -292,7 +303,8 @@ models:
       m: 13260
     tail: 0
     interest: 4319
-    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 12 期、月供 13,260 元、利息 4,319 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 12 期、月供 13,260 元、利息 4,319 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -308,7 +320,8 @@ models:
       m: 6810
     tail: 0
     interest: 8638
-    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 24 期、月供 6,810 元、利息 8,638 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 24 期、月供 6,810 元、利息 8,638 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -324,7 +337,8 @@ models:
       m: 4660
     tail: 0
     interest: 12957
-    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,660 元、利息 12,957 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,660 元、利息 12,957 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -340,7 +354,8 @@ models:
       m: 3585
     tail: 0
     interest: 17276
-    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 48 期、月供 3,585 元、利息 17,276 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 48 期、月供 3,585 元、利息 17,276 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -356,7 +371,8 @@ models:
       m: 2940
     tail: 0
     interest: 21595
-    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 2,940 元、利息 21,595 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 2,940 元、利息 21,595 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -372,7 +388,8 @@ models:
       m: 6450
     tail: 0
     interest: 0
-    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 24 期、月供 6,450 元、利息 0 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 24 期、月供 6,450 元、利息 0 元、活动期 2025-08-20
+      至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -390,7 +407,8 @@ models:
       m: 4660
     tail: 0
     interest: 4319
-    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,660 元、利息 4,319 元、活动期 2025-12-01 至 2027-04-01
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,660 元、利息 4,319 元、活动期
+      2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -405,7 +423,8 @@ models:
       m: 4420
     tail: 0
     interest: 4319
-    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,420 元、利息 4,319 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,420 元、利息 4,319 元、活动期
+      2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -420,7 +439,8 @@ models:
       m: 3406
     tail: 0
     interest: 8669
-    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 48 期、月供 3,406 元、利息 8,669 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 48 期、月供 3,406 元、利息 8,669 元、活动期
+      2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -435,7 +455,8 @@ models:
       m: 2795
     tail: 0
     interest: 12926
-    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 2,795 元、利息 12,926 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 2,795 元、利息 12,926 元、活动期
+      2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -477,7 +498,8 @@ models:
       m: 31320
     tail: 0
     interest: 12957
-    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 31,320 元、利息 12,957 元、活动期 2026-09-16 至 2026-12-31
+    note: 官网金融计算器：535 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 31,320 元、利息 12,957 元、活动期
+      2026-09-16 至 2026-12-31
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2026-12-31'
@@ -525,7 +547,8 @@ models:
       m: 14116
     tail: 0
     interest: 4598
-    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 12 期、月供 14,116 元、利息 4,598 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 12 期、月供 14,116 元、利息 4,598 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -541,7 +564,8 @@ models:
       m: 7250
     tail: 0
     interest: 9196
-    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 24 期、月供 7,250 元、利息 9,196 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 24 期、月供 7,250 元、利息 9,196 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -557,7 +581,8 @@ models:
       m: 4961
     tail: 0
     interest: 13794
-    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 36 期、月供 4,961 元、利息 13,794 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 36 期、月供 4,961 元、利息 13,794 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -573,7 +598,8 @@ models:
       m: 3816
     tail: 0
     interest: 18392
-    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 48 期、月供 3,816 元、利息 18,392 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 48 期、月供 3,816 元、利息 18,392 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -589,7 +615,8 @@ models:
       m: 3130
     tail: 0
     interest: 22990
-    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 60 期、月供 3,130 元、利息 22,990 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 60 期、月供 3,130 元、利息 22,990 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -605,7 +632,8 @@ models:
       m: 6867
     tail: 0
     interest: 0
-    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 24 期、月供 6,867 元、利息 0 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 24 期、月供 6,867 元、利息 0 元、活动期 2025-08-20
+      至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -623,7 +651,8 @@ models:
       m: 4961
     tail: 0
     interest: 4598
-    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 36 期、月供 4,961 元、利息 4,598 元、活动期 2025-12-01 至 2027-04-01
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 36 期、月供 4,961 元、利息 4,598 元、活动期
+      2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -638,7 +667,8 @@ models:
       m: 4705
     tail: 0
     interest: 4598
-    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 36 期、月供 4,705 元、利息 4,598 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 36 期、月供 4,705 元、利息 4,598 元、活动期
+      2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -653,7 +683,8 @@ models:
       m: 3626
     tail: 0
     interest: 9229
-    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 48 期、月供 3,626 元、利息 9,229 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 48 期、月供 3,626 元、利息 9,229 元、活动期
+      2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -668,7 +699,8 @@ models:
       m: 2976
     tail: 0
     interest: 13761
-    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 60 期、月供 2,976 元、利息 13,761 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 60 期、月供 2,976 元、利息 13,761 元、活动期
+      2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -710,7 +742,8 @@ models:
       m: 33343
     tail: 0
     interest: 13794
-    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 60 期、月供 33,343 元、利息 13,794 元、活动期 2026-09-16 至 2026-12-31
+    note: 官网金融计算器：635 Max 全国建议零售价 164,800 元、首付 0 元、分 60 期、月供 33,343 元、利息 13,794 元、活动期
+      2026-09-16 至 2026-12-31
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2026-12-31'
@@ -758,7 +791,8 @@ models:
       m: 7367
     tail: 0
     interest: 0
-    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 24 期、月供 7,367 元、利息 0 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 24 期、月供 7,367 元、利息 0 元、活动期
+      2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -776,7 +810,8 @@ models:
       m: 5322
     tail: 0
     interest: 4933
-    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 36 期、月供 5,322 元、利息 4,933 元、活动期 2025-12-01 至 2027-04-01
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 36 期、月供 5,322 元、利息 4,933
+      元、活动期 2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -791,7 +826,8 @@ models:
       m: 5048
     tail: 0
     interest: 4933
-    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 36 期、月供 5,048 元、利息 4,933 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 36 期、月供 5,048 元、利息 4,933
+      元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -806,7 +842,8 @@ models:
       m: 3890
     tail: 0
     interest: 9901
-    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 48 期、月供 3,890 元、利息 9,901 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 48 期、月供 3,890 元、利息 9,901
+      元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -821,7 +858,8 @@ models:
       m: 3193
     tail: 0
     interest: 14763
-    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 60 期、月供 3,193 元、利息 14,763 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 60 期、月供 3,193 元、利息 14,763
+      元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -863,7 +901,8 @@ models:
       m: 35771
     tail: 0
     interest: 14798
-    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 60 期、月供 35,771 元、利息 14,798 元、活动期 2026-09-16 至 2026-12-31
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 60 期、月供 35,771 元、利息 14,798
+      元、活动期 2026-09-16 至 2026-12-31
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2026-12-31'
@@ -878,7 +917,8 @@ models:
       m: 15144
     tail: 0
     interest: 4933
-    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 12 期、月供 15,144 元、利息 4,933 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 12 期、月供 15,144 元、利息 4,933
+      元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -894,7 +934,8 @@ models:
       m: 7778
     tail: 0
     interest: 9865
-    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 24 期、月供 7,778 元、利息 9,865 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 24 期、月供 7,778 元、利息 9,865
+      元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -910,7 +951,8 @@ models:
       m: 5322
     tail: 0
     interest: 14798
-    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 36 期、月供 5,322 元、利息 14,798 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 36 期、月供 5,322 元、利息 14,798
+      元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -926,7 +968,8 @@ models:
       m: 4094
     tail: 0
     interest: 19731
-    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 48 期、月供 4,094 元、利息 19,731 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 48 期、月供 4,094 元、利息 19,731
+      元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -942,7 +985,8 @@ models:
       m: 3358
     tail: 0
     interest: 24664
-    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 60 期、月供 3,358 元、利息 24,664 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：635 Ultra SE 全国建议零售价 176,800 元、首付 0 元、分 60 期、月供 3,358 元、利息 24,664
+      元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -991,7 +1035,8 @@ models:
       m: 13260
     tail: 0
     interest: 4319
-    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 12 期、月供 13,260 元、利息 4,319 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 12 期、月供 13,260 元、利息 4,319 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1007,7 +1052,8 @@ models:
       m: 6810
     tail: 0
     interest: 8638
-    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 24 期、月供 6,810 元、利息 8,638 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 24 期、月供 6,810 元、利息 8,638 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1023,7 +1069,8 @@ models:
       m: 4660
     tail: 0
     interest: 12957
-    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,660 元、利息 12,957 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,660 元、利息 12,957 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1039,7 +1086,8 @@ models:
       m: 3585
     tail: 0
     interest: 17276
-    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 48 期、月供 3,585 元、利息 17,276 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 48 期、月供 3,585 元、利息 17,276 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1055,7 +1103,8 @@ models:
       m: 2940
     tail: 0
     interest: 21595
-    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 2,940 元、利息 21,595 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 2,940 元、利息 21,595 元、活动期
+      2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1071,7 +1120,8 @@ models:
       m: 6450
     tail: 0
     interest: 0
-    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 24 期、月供 6,450 元、利息 0 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 24 期、月供 6,450 元、利息 0 元、活动期 2025-08-20
+      至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1089,7 +1139,8 @@ models:
       m: 4660
     tail: 0
     interest: 4319
-    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,660 元、利息 4,319 元、活动期 2025-12-01 至 2027-04-01
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,660 元、利息 4,319 元、活动期
+      2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1104,7 +1155,8 @@ models:
       m: 4420
     tail: 0
     interest: 4319
-    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,420 元、利息 4,319 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 36 期、月供 4,420 元、利息 4,319 元、活动期
+      2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1119,7 +1171,8 @@ models:
       m: 3406
     tail: 0
     interest: 8669
-    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 48 期、月供 3,406 元、利息 8,669 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 48 期、月供 3,406 元、利息 8,669 元、活动期
+      2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1134,7 +1187,8 @@ models:
       m: 2795
     tail: 0
     interest: 12926
-    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 2,795 元、利息 12,926 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 2,795 元、利息 12,926 元、活动期
+      2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1176,7 +1230,8 @@ models:
       m: 31320
     tail: 0
     interest: 12957
-    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 31,320 元、利息 12,957 元、活动期 2026-09-16 至 2026-12-31
+    note: 官网金融计算器：1310 Max 全国建议零售价 154,800 元、首付 0 元、分 60 期、月供 31,320 元、利息 12,957 元、活动期
+      2026-09-16 至 2026-12-31
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2026-12-31'
@@ -1224,7 +1279,8 @@ models:
       m: 14288
     tail: 0
     interest: 4654
-    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 12 期、月供 14,288 元、利息 4,654 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 12 期、月供 14,288 元、利息 4,654
+      元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1240,7 +1296,8 @@ models:
       m: 7338
     tail: 0
     interest: 9307
-    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 24 期、月供 7,338 元、利息 9,307 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 24 期、月供 7,338 元、利息 9,307
+      元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1256,7 +1313,8 @@ models:
       m: 5021
     tail: 0
     interest: 13961
-    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 36 期、月供 5,021 元、利息 13,961 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 36 期、月供 5,021 元、利息 13,961
+      元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1272,7 +1330,8 @@ models:
       m: 3863
     tail: 0
     interest: 18615
-    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 48 期、月供 3,863 元、利息 18,615 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 48 期、月供 3,863 元、利息 18,615
+      元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1288,7 +1347,8 @@ models:
       m: 3168
     tail: 0
     interest: 23269
-    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 60 期、月供 3,168 元、利息 23,269 元、活动期 2025-05-20 至 2027-04-01
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 60 期、月供 3,168 元、利息 23,269
+      元、活动期 2025-05-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1304,7 +1364,8 @@ models:
       m: 6950
     tail: 0
     interest: 0
-    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 24 期、月供 6,950 元、利息 0 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 24 期、月供 6,950 元、利息 0 元、活动期
+      2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1322,7 +1383,8 @@ models:
       m: 5021
     tail: 0
     interest: 4654
-    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 36 期、月供 5,021 元、利息 4,654 元、活动期 2025-12-01 至 2027-04-01
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 36 期、月供 5,021 元、利息 4,654
+      元、活动期 2025-12-01 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1337,7 +1399,8 @@ models:
       m: 4763
     tail: 0
     interest: 4654
-    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 36 期、月供 4,763 元、利息 4,654 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 36 期、月供 4,763 元、利息 4,654
+      元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1352,7 +1415,8 @@ models:
       m: 3670
     tail: 0
     interest: 9341
-    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 48 期、月供 3,670 元、利息 9,341 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 48 期、月供 3,670 元、利息 9,341
+      元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1367,7 +1431,8 @@ models:
       m: 3012
     tail: 0
     interest: 13928
-    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 60 期、月供 3,012 元、利息 13,928 元、活动期 2025-08-20 至 2027-04-01
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 60 期、月供 3,012 元、利息 13,928
+      元、活动期 2025-08-20 至 2027-04-01
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2027-04-01'
@@ -1409,7 +1474,8 @@ models:
       m: 33748
     tail: 0
     interest: 13961
-    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 60 期、月供 33,748 元、利息 13,961 元、活动期 2026-09-16 至 2026-12-31
+    note: 官网金融计算器：1310 Ultra SE 全国建议零售价 166,800 元、首付 0 元、分 60 期、月供 33,748 元、利息 13,961
+      元、活动期 2026-09-16 至 2026-12-31
     source: https://www.xiaopeng.com/finance.html?fromto=ZCSCPZ
     collected_at: '2026-12-26'
     valid_until: '2026-12-31'

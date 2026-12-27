@@ -1,0 +1,225 @@
+id: ec6
+name: EC6
+order: 4
+spec_url: https://www.nio.cn/configurator/EC6
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 237
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: nio-ec6-base
+  model: EC6
+  trim: EC6
+  powertrain: 纯电
+  price: 358000
+  list_price: 358000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 655
+  battery: 100kWh
+  level: 轿跑SUV
+  body: null
+  seats: 5
+  size_mm:
+    length: 4849
+    width: 1995
+    height: 1697
+  wheelbase_mm: 2915
+  curb_kg: null
+  trunk: 532L
+  launch: null
+  battery_kwh: 100.0
+  platform: null
+  drive: 双电机智能四驱
+  charge: null
+  accel_s: 4.4
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 358000
+    list_price: 358000
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 250000
+    list_price: 250000
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  extra_specs:
+    CLTC续航口径: 配置器默认20英寸五辐竞风轮圈口径655km；配置表 EC6011 为「635～655」，按区间取上界与配置器一致；灵韵特别版（默认曜黑轮圈）保持635
+- id: nio-ec6-lingyun
+  model: EC6 灵韵特别版
+  trim: 灵韵特别版
+  powertrain: 纯电
+  price: 369800
+  list_price: 369800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 635
+  battery: 100kWh
+  level: 轿跑SUV
+  body: null
+  seats: 5
+  size_mm:
+    length: 4849
+    width: 1995
+    height: 1697
+  wheelbase_mm: 2915
+  curb_kg: null
+  trunk: 532L
+  launch: null
+  battery_kwh: 100.0
+  platform: null
+  drive: 双电机智能四驱
+  charge: null
+  accel_s: 4.4
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 369800
+    list_price: 369800
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 261800
+    list_price: 261800
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  extra_specs:
+    专属配置: 灵韵特别版专属尾标、21英寸多辐星锋曜黑轮圈、灵动紫卡钳、灵韵紫主题内饰、专属头枕压印、灵韵特别版专属设计套装（+无限画布主题）
+    智能调光全景天幕: 选装 ¥9,500（配置器「添加选装」）
+- id: nio-ec6-nature
+  model: EC6 自然奇境版
+  trim: 自然奇境版
+  powertrain: 纯电
+  price: 370000
+  list_price: 370000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 635
+  battery: 100kWh
+  level: 轿跑SUV
+  body: null
+  seats: 5
+  size_mm:
+    length: 4849
+    width: 1995
+    height: 1697
+  wheelbase_mm: 2915
+  curb_kg: null
+  trunk: 532L
+  launch: null
+  battery_kwh: 100.0
+  platform: null
+  drive: 双电机智能四驱
+  charge: null
+  accel_s: 4.4
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 370000
+    list_price: 370000
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 262000
+    list_price: 262000
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  extra_specs:
+    专属配置: 自然奇境版专属Microfiber&Haptex座椅、自然奇境版专属座椅徽标
+- id: nio-ec6-champion
+  model: EC6 冠军纪念版
+  trim: 冠军纪念版
+  powertrain: 纯电
+  price: 373000
+  list_price: 373000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 635
+  battery: 100kWh
+  level: 轿跑SUV
+  body: null
+  seats: 5
+  size_mm:
+    length: 4849
+    width: 1995
+    height: 1697
+  wheelbase_mm: 2915
+  curb_kg: null
+  trunk: 532L
+  launch: null
+  battery_kwh: 100.0
+  platform: null
+  drive: 双电机智能四驱
+  charge: null
+  accel_s: 4.4
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 373000
+    list_price: 373000
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 265000
+    list_price: 265000
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  extra_specs:
+    专属配置: 门槛踏板、竞速绿卡钳、21英寸风翼轮圈、Alcantara麂皮方向盘、冠军纪念版专属Microfiber&Haptex座椅、冠军纪念版专属座椅徽标
+repair_economy: A
+repair_economy_basis: C-IASI 发布七款车型测评结果（2021-01-21 公布，2020 年测评批次）· 被测 2020 款 430KM
+  运动版（HFC6483ECSEV6-W）
+repair_economy_source: https://www.ciasi.org.cn/products/show-810.html

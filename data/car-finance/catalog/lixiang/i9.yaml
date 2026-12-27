@@ -6,7 +6,7 @@ finance_url: https://www.lixiang.com/mall/one/calc.html
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: null
-sales: null
+sales: 4099
 policy_period: 2026-12-01 至 2026-12-31
 policy_deadline: 2026-12-31 24:00 前支付定金
 down_rule: 首付 59,800 元起（随心还）

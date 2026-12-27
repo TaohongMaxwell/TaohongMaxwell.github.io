@@ -6,7 +6,7 @@ finance_url: https://hima.auto/financing-calculator/
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: null
-sales: null
+sales: 1740
 policy_period: 2026-12-01 至 2027-01-04
 policy_deadline: 2027-01-04 前完成大定（定金）
 down_rule: 0首付起

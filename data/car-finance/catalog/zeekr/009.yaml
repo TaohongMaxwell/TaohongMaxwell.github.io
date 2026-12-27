@@ -4,9 +4,9 @@ order: 3
 spec_url: https://m.zeekrlife.com/config?modelInfoId=2&versionCompare=1
 finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
 spec_verify_status: official
-spec_collected_at: '2026-12-26'
+spec_collected_at: '2026-12-27'
 res_default: null
-sales: null
+sales: 1103
 policy_period: 官网金融计算器当期政策（2026-12-26 采集）
 policy_deadline: null
 down_rule: 首付20%起（0%–80%可调）
@@ -26,26 +26,49 @@ models:
   list_price: 469800
   cltc_kwh_100km: null
   range_km: 720
-  battery: 115kWh 三元锂（麒麟电池）
+  battery: 115kWh 三元锂电池
   level: 中大型MPV
   body: 5门6座MPV
   seats: 6
-  size_mm: null
-  wheelbase_mm: null
+  size_mm: &id001
+    length: 5217
+    width: 2024
+    height: 1812
+  wheelbase_mm: 3205
   curb_kg: null
-  trunk: null
+  trunk: 706L（最大拓展 3017L）
   launch: 2026-04
   battery_kwh: 115
   platform: 900V
   drive: 双电机四驱 680kW
   charge: SoC 10–80% 约10min
   accel_s: 3.9
-  top_speed_kmh: null
+  top_speed_kmh: 220
   warranty: null
-  adas: 千里浩瀚 H7 · Thor-U 700TOPS
+  adas: 千里浩瀚 H7 · 激光雷达
   cockpit: 双8295智能座舱计算平台
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  schemes:
+  - id: zeekr-009-6-ultra-plus-admin-s1
+    name: 限时特惠 5免2
+    down: 93960
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 6264
+    - from: 25
+      to: 60
+      m: 7200
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价469,800、首付20%即93,960、融资375,840；前24期月供6264、后36期月供7200；官网未公示活动截止日（2026-12-27
+      采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  cltc_source: null
+  cltc_note: null
 - id: zeekr-009-7-ultra-plus-family
   model: 焕新极氪009 七座 Ultra+齐家版
   trim: 七座 Ultra+齐家版
@@ -54,26 +77,46 @@ models:
   list_price: 459800
   cltc_kwh_100km: null
   range_km: 720
-  battery: 115kWh 三元锂（麒麟电池）
+  battery: 115kWh 三元锂电池
   level: 中大型MPV
   body: 5门7座MPV
   seats: 7
-  size_mm: null
-  wheelbase_mm: null
+  size_mm: *id001
+  wheelbase_mm: 3205
   curb_kg: null
-  trunk: null
+  trunk: 706L（最大拓展 3017L）
   launch: 2026-04
   battery_kwh: 115
   platform: 900V
   drive: 双电机四驱 680kW
   charge: SoC 10–80% 约10min
   accel_s: 3.9
-  top_speed_kmh: null
+  top_speed_kmh: 220
   warranty: null
-  adas: 千里浩瀚 H7 · Thor-U 700TOPS
+  adas: 千里浩瀚 H7 · 激光雷达
   cockpit: 双8295智能座舱计算平台
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  schemes:
+  - id: zeekr-009-7-ultra-plus-family-s1
+    name: 限时特惠 5免2
+    down: 91960
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 6131
+    - from: 25
+      to: 60
+      m: 7047
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价459,800、首付20%即91,960、融资367,840；前24期月供6131、后36期月供7047；官网未公示活动截止日（2026-12-27
+      采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  cltc_source: null
+  cltc_note: null
 - id: zeekr-009-7-ultra
   model: 焕新极氪009 七座 Ultra版
   trim: 七座 Ultra版
@@ -82,23 +125,43 @@ models:
   list_price: 439800
   cltc_kwh_100km: null
   range_km: 740
-  battery: 70kWh 磷酸铁锂（神盾金砖电池）
+  battery: 108kWh 三元锂电池
   level: 中大型MPV
   body: 5门7座MPV
   seats: 7
-  size_mm: null
-  wheelbase_mm: null
+  size_mm: *id001
+  wheelbase_mm: 3205
   curb_kg: null
-  trunk: null
+  trunk: 706L（最大拓展 3017L）
   launch: 2026-04
-  battery_kwh: 70
+  battery_kwh: 108
   platform: 800V
-  drive: null
+  drive: 单电机前驱 310kW
   charge: SoC 10–80% 约11.5min
   accel_s: 6.9
-  top_speed_kmh: null
+  top_speed_kmh: 220
   warranty: null
-  adas: 千里浩瀚 H7 · Thor-U 700TOPS
+  adas: 千里浩瀚 H7 · 激光雷达
   cockpit: 双8295智能座舱计算平台
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  schemes:
+  - id: zeekr-009-7-ultra-s1
+    name: 限时特惠 5免2
+    down: 87960
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 5864
+    - from: 25
+      to: 60
+      m: 6741
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价439,800、首付20%即87,960、融资351,840；前24期月供5864、后36期月供6741；官网未公示活动截止日（2026-12-27
+      采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  cltc_source: null
+  cltc_note: null

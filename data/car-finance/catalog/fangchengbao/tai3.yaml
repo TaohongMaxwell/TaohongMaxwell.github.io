@@ -1,0 +1,385 @@
+id: tai3
+name: 钛3
+order: 2
+spec_url: https://www.fangchengbao.com/disposition-tai3
+finance_url: https://www.fangchengbao.com/financial
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 4192
+policy_period: 2026-12-27 至 2026-12-31
+policy_deadline: null
+down_rule: 首付比例 1%–90%（计算器默认 15%）
+terms: 贴息贷（比亚迪汽金）/ 弹性贷
+benefits: 官方金融计算器方案：比亚迪汽金·贴息贷（0 利息）或弹性贷
+exclusive: null
+banks: 比亚迪汽金 / 比亚迪融资租赁
+subsidy: 以金融机构实际审核为准
+charger_benefit: null
+charger_source: null
+models:
+- id: fangchengbao-tai3-pro
+  model: 钛3 501KM后驱Pro版
+  trim: 501KM后驱Pro版
+  powertrain: 纯电
+  price: 133800
+  list_price: 133800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 501
+  battery: 磷酸铁锂 · 65.28kWh
+  level: null
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4605
+    width: 1900
+    height: 1720
+  wheelbase_mm: 2745
+  curb_kg: 1995
+  trunk: null
+  launch: null
+  battery_kwh: 65.28
+  platform: 400V
+  drive: 后置后驱 160kW
+  charge: 直流快充 30%~80% 18 分钟
+  accel_s: 7.9
+  top_speed_kmh: 201
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 智能驾驶辅助系统（官网参数页未标注系统名）
+  cockpit: 12.8/15.6英寸中控多媒体屏 · 智能EVO+平台
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字，2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-tai3
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-tai3-max
+  model: 钛3 501KM后驱Max版
+  trim: 501KM后驱Max版
+  powertrain: 纯电
+  price: 139800
+  list_price: 139800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 501
+  battery: 磷酸铁锂 · 65.28kWh
+  level: null
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4605
+    width: 1900
+    height: 1720
+  wheelbase_mm: 2745
+  curb_kg: 1995
+  trunk: null
+  launch: null
+  battery_kwh: 65.28
+  platform: 400V
+  drive: 后置后驱 160kW
+  charge: 直流快充 30%~80% 18 分钟
+  accel_s: 7.9
+  top_speed_kmh: 201
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 智能驾驶辅助系统（官网参数页未标注系统名）
+  cockpit: 12.8/15.6英寸中控多媒体屏 · 智能EVO+平台
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字，2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-tai3
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-tai3-ultra
+  model: 钛3 501KM后驱Ultra版
+  trim: 501KM后驱Ultra版
+  powertrain: 纯电
+  price: 149800
+  list_price: 149800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 501
+  battery: 磷酸铁锂 · 65.28kWh
+  level: null
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4605
+    width: 1900
+    height: 1720
+  wheelbase_mm: 2745
+  curb_kg: 1995
+  trunk: null
+  launch: null
+  battery_kwh: 65.28
+  platform: 400V
+  drive: 后置后驱 160kW
+  charge: 直流快充 30%~80% 18 分钟
+  accel_s: 7.9
+  top_speed_kmh: 201
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 智能驾驶辅助系统（官网参数页未标注系统名）
+  cockpit: 12.8/15.6英寸中控多媒体屏 · 智能EVO+平台
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字，2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-tai3
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-tai3-4max
+  model: 钛3 501KM四驱Max版
+  trim: 501KM四驱Max版
+  powertrain: 纯电
+  price: 153800
+  list_price: 153800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 501
+  battery: 磷酸铁锂 · 72.96kWh
+  level: null
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4605
+    width: 1900
+    height: 1720
+  wheelbase_mm: 2745
+  curb_kg: 2170
+  trunk: null
+  launch: null
+  battery_kwh: 72.96
+  platform: 800V
+  drive: 四驱 前110kW+后200kW
+  charge: 直流快充 30%~80% 18 分钟
+  accel_s: 4.9
+  top_speed_kmh: 201
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 智能驾驶辅助系统（官网参数页未标注系统名）
+  cockpit: 12.8/15.6英寸中控多媒体屏 · 智能EVO+平台
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字，2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-tai3
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-tai3-4ultra
+  model: 钛3 501KM四驱Ultra版
+  trim: 501KM四驱Ultra版
+  powertrain: 纯电
+  price: 163800
+  list_price: 163800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 501
+  battery: 磷酸铁锂 · 72.96kWh
+  level: null
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4605
+    width: 1900
+    height: 1720
+  wheelbase_mm: 2745
+  curb_kg: 2170
+  trunk: null
+  launch: null
+  battery_kwh: 72.96
+  platform: 800V
+  drive: 四驱 前110kW+后200kW
+  charge: 直流快充 30%~80% 18 分钟
+  accel_s: 4.9
+  top_speed_kmh: 201
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 智能驾驶辅助系统（官网参数页未标注系统名）
+  cockpit: 12.8/15.6英寸中控多媒体屏 · 智能EVO+平台
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字，2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-tai3
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-tai3-uav
+  model: 钛3 501KM四驱无人机版
+  trim: 501KM四驱无人机版
+  powertrain: 纯电
+  price: 177800
+  list_price: 177800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 501
+  battery: 磷酸铁锂 · 72.96kWh
+  level: null
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4605
+    width: 1900
+    height: 1930
+  wheelbase_mm: 2745
+  curb_kg: 2265
+  trunk: null
+  launch: null
+  battery_kwh: 72.96
+  platform: 800V
+  drive: 四驱 前110kW+后200kW
+  charge: 直流快充 30%~80% 18 分钟
+  accel_s: 5.3
+  top_speed_kmh: 201
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 智能驾驶辅助系统（官网参数页未标注系统名）
+  cockpit: 12.8/15.6英寸中控多媒体屏 · 智能EVO+平台
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字，2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-tai3
+  finance_url: https://www.fangchengbao.com/financial
+  extra_specs:
+    电池容量可选: 72.96kWh（标配）· 78.72kWh（○选装）
+- id: fangchengbao-tai3-sc510
+  model: 钛3 510KM后驱闪充版
+  trim: 510KM后驱闪充版
+  powertrain: 纯电
+  price: 143800
+  list_price: 143800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 510
+  battery: 磷酸铁锂 · 64.3kWh
+  level: 紧凑型SUV
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4605
+    width: 1900
+    height: 1720
+  wheelbase_mm: 2745
+  curb_kg: 1920
+  trunk: null
+  launch: null
+  battery_kwh: 64.3
+  platform: 800V
+  drive: 后置后驱
+  charge: 10%-70% 5分钟 / 10%-97% 9分钟
+  accel_s: 6.9
+  top_speed_kmh: 210
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: null
+  cockpit: null
+  schemes:
+  - id: fangchengbao-tai3-sc510-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 21570
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 10186
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 21,570 元），融资 122,230 元，12 期月供 10,186
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/disposition-tai3
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-tai3-sc620
+  model: 钛3 620KM后驱闪充版
+  trim: 620KM后驱闪充版
+  powertrain: 纯电
+  price: 153800
+  list_price: 153800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 620
+  battery: 磷酸铁锂 · 75.6kWh
+  level: 紧凑型SUV
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4605
+    width: 1900
+    height: 1720
+  wheelbase_mm: 2745
+  curb_kg: 2080
+  trunk: null
+  launch: null
+  battery_kwh: 75.6
+  platform: 800V
+  drive: 后置后驱
+  charge: 10%-70% 5分钟 / 10%-97% 9分钟
+  accel_s: 7.3
+  top_speed_kmh: 210
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: null
+  cockpit: null
+  schemes:
+  - id: fangchengbao-tai3-sc620-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 23070
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 10894
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 23,070 元），融资 130,730 元，12 期月供 10,894
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/disposition-tai3
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-tai3-sc565
+  model: 钛3 565KM四驱闪充版
+  trim: 565KM四驱闪充版
+  powertrain: 纯电
+  price: 169800
+  list_price: 169800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 565
+  battery: 磷酸铁锂 · 75.6kWh
+  level: 紧凑型SUV
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4605
+    width: 1900
+    height: 1720
+  wheelbase_mm: 2745
+  curb_kg: 2170
+  trunk: null
+  launch: null
+  battery_kwh: 75.6
+  platform: 800V
+  drive: 双电机四驱
+  charge: 10%-70% 5分钟 / 10%-97% 9分钟
+  accel_s: 4.7
+  top_speed_kmh: 210
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: null
+  cockpit: null
+  schemes:
+  - id: fangchengbao-tai3-sc565-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 25470
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 12028
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 25,470 元），融资 144,330 元，12 期月供 12,028
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/disposition-tai3
+  finance_url: https://www.fangchengbao.com/financial

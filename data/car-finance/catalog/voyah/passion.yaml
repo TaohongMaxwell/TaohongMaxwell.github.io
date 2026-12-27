@@ -1,0 +1,231 @@
+id: passion
+name: 岚图追光
+order: 3
+spec_url: https://www.voyah.com.cn/configuration-detail/passion.html
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: null
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: voyah-passion-std
+  model: 岚图追光 标准续航版
+  trim: 标准续航版
+  powertrain: 纯电
+  price: 322900
+  list_price: 322900
+  cltc_kwh_100km: 15.6
+  cltc_source: https://www.voyah.com.cn/configuration-detail/passion.html
+  cltc_note: null
+  range_km: 580
+  curb_kg: 2266
+  battery: 三元锂电池（半固态）
+  level: null
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 5088
+    width: 1970
+    height: 1515
+  wheelbase_mm: 3000
+  trunk: '410'
+  launch: null
+  battery_kwh: 82
+  platform: null
+  drive: 375kW
+  charge: 27min（30%-80%）
+  accel_s: 3.8
+  top_speed_kmh: 210
+  warranty: 5年/10万公里
+  adas: null
+  cockpit: 12.3英寸*3
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-passion-std-lux
+  model: 岚图追光 标准续航+豪华包+舒享包+AI空气投影+L2级组合辅助驾驶包
+  trim: 标准续航+豪华包+舒享包+AI空气投影+L2级组合辅助驾驶包
+  powertrain: 纯电
+  price: 394900
+  list_price: 394900
+  cltc_kwh_100km: 15.6
+  cltc_source: https://www.voyah.com.cn/configuration-detail/passion.html
+  cltc_note: null
+  range_km: 580
+  curb_kg: 2266
+  battery: 三元锂电池（半固态）
+  level: null
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 5088
+    width: 1970
+    height: 1505
+  wheelbase_mm: 3000
+  trunk: '410'
+  launch: null
+  battery_kwh: 82
+  platform: null
+  drive: 375kW
+  charge: 27min（30%-80%）
+  accel_s: 3.8
+  top_speed_kmh: 210
+  warranty: 5年/10万公里
+  adas: null
+  cockpit: 12.3英寸*3
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-passion-long
+  model: 岚图追光 长续航版
+  trim: 长续航版
+  powertrain: 纯电
+  price: 385900
+  list_price: 385900
+  cltc_kwh_100km: 15.8
+  cltc_source: https://www.voyah.com.cn/configuration-detail/passion.html
+  cltc_note: null
+  range_km: 730
+  curb_kg: 2286
+  battery: 三元锂电池
+  level: null
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 5088
+    width: 1970
+    height: 1515
+  wheelbase_mm: 3000
+  trunk: '410'
+  launch: null
+  battery_kwh: 109
+  platform: null
+  drive: 375kW
+  charge: 41min（30%-80%）
+  accel_s: 4.2
+  top_speed_kmh: 205
+  warranty: 5年/10万公里
+  adas: null
+  cockpit: 12.3英寸*3
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-passion-long-lux
+  model: 岚图追光 长续航+豪华包+舒享包+AI空气投影+L2级组合辅助驾驶包
+  trim: 长续航+豪华包+舒享包+AI空气投影+L2级组合辅助驾驶包
+  powertrain: 纯电
+  price: 457900
+  list_price: 457900
+  cltc_kwh_100km: 15.8
+  cltc_source: https://www.voyah.com.cn/configuration-detail/passion.html
+  cltc_note: null
+  range_km: 730
+  curb_kg: 2286
+  battery: 三元锂电池
+  level: null
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 5088
+    width: 1970
+    height: 1505
+  wheelbase_mm: 3000
+  trunk: '410'
+  launch: null
+  battery_kwh: 109
+  platform: null
+  drive: 375kW
+  charge: 41min（30%-80%）
+  accel_s: 4.2
+  top_speed_kmh: 205
+  warranty: 5年/10万公里
+  adas: null
+  cockpit: 12.3英寸*3
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: voyah-passion-phev-admin
+  model: 岚图追光 超长续航四驱行政版
+  trim: 超长续航四驱行政版
+  powertrain: 插混
+  price: 252800
+  list_price: 252800
+  cltc_kwh_100km: null
+  cltc_source: https://www.voyah.com.cn/configuration-detail/passion.html
+  cltc_note: null
+  range_km: 262
+  battery: 三元锂电池
+  level: null
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 5088
+    width: 1970
+    height: 1515
+  wheelbase_mm: 3000
+  curb_kg: 2245
+  trunk: '410'
+  launch: null
+  battery_kwh: 43
+  platform: null
+  drive: 双电机四驱 · 390kW
+  charge: 29min（20%-80%）
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: 5年/10万公里
+  adas: null
+  cockpit: 12.3英寸*3
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+  extra_specs:
+    CLTC综合续航: 1260km
+    油箱容积: 51L
+    驱动扭矩: 810N·m
+    CLTC馈电油耗: 5.4L/100km
+- id: voyah-passion-phev-flagship
+  model: 岚图追光 超长续航四驱旗舰版
+  trim: 超长续航四驱旗舰版
+  powertrain: 插混
+  price: 277800
+  list_price: 277800
+  cltc_kwh_100km: null
+  cltc_source: https://www.voyah.com.cn/configuration-detail/passion.html
+  cltc_note: null
+  range_km: 262
+  battery: 三元锂电池
+  level: null
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 5088
+    width: 1970
+    height: 1505
+  wheelbase_mm: 3000
+  curb_kg: 2245
+  trunk: '410'
+  launch: null
+  battery_kwh: 43
+  platform: null
+  drive: 双电机四驱 · 390kW
+  charge: 29min（20%-80%）
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: 5年/10万公里
+  adas: null
+  cockpit: 12.3英寸*3
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+  extra_specs:
+    CLTC综合续航: 1260km
+    油箱容积: 51L
+    驱动扭矩: 810N·m
+    CLTC馈电油耗: 5.4L/100km
+repair_economy: P
+repair_economy_basis: C-IASI 2023 年测评车型第二次结果发布（2023-11-29 公布）· 被测 2023 款 标准续航版（EQ7000AL1F2BEV）
+repair_economy_source: https://www.ciasi.org.cn/products/show-742.html

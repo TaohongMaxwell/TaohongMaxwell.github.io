@@ -1,0 +1,317 @@
+id: t7
+name: 阿尔法T7
+order: 3
+spec_url: https://www.arcfox.com.cn/deployment-ARCFOXT7.html
+finance_url: https://www.arcfox.com.cn/calculator.html
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 10321
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: 超级置换补贴：不限旧车品牌/车型/持有年限，4000元补贴；北汽集团旗下乘用车品牌额外3000元（总价值7000元），有效期截止2026-12-31（含），2027-02-28（含）前完成开票
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: arcfox-t7-1315-plus
+  model: 阿尔法T7 1315PLUS
+  trim: 1315PLUS
+  powertrain: 增程
+  price: 132800
+  list_price: 136800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 320
+  battery: 极光电池 · 43.9kWh
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5020
+    width: 1996
+    height: 1685
+  wheelbase_mm: 3040
+  curb_kg: null
+  trunk: 645-1845
+  launch: null
+  battery_kwh: 43.9
+  platform: 400V
+  drive: 后置后驱
+  charge: 15min
+  accel_s: 7.6
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-t7-1315-max
+  model: 阿尔法T7 1315MAX
+  trim: 1315MAX
+  powertrain: 增程
+  price: 144800
+  list_price: 148800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 320
+  battery: 极光电池 · 43.9kWh
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5020
+    width: 1996
+    height: 1685
+  wheelbase_mm: 3040
+  curb_kg: null
+  trunk: 645-1845
+  launch: null
+  battery_kwh: 43.9
+  platform: 400V
+  drive: 后置后驱
+  charge: 15min
+  accel_s: 7.6
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-t7-1315-max-qiankun
+  model: 阿尔法T7 1315MAX乾崑版
+  trim: 1315MAX乾崑版
+  powertrain: 增程
+  price: 153800
+  list_price: 157800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 320
+  battery: 极光电池 · 43.9kWh
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5020
+    width: 1996
+    height: 1685
+  wheelbase_mm: 3040
+  curb_kg: null
+  trunk: 645-1845
+  launch: null
+  battery_kwh: 43.9
+  platform: 400V
+  drive: 后置后驱
+  charge: 15min
+  accel_s: 7.6
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-t7-1315-ultra-qiankun
+  model: 阿尔法T7 1315ULTRA乾崑版
+  trim: 1315ULTRA乾崑版
+  powertrain: 增程
+  price: 163800
+  list_price: 167800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 320
+  battery: 极光电池 · 43.9kWh
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5020
+    width: 1996
+    height: 1685
+  wheelbase_mm: 3040
+  curb_kg: null
+  trunk: 645-1845
+  launch: null
+  battery_kwh: 43.9
+  platform: 400V
+  drive: 后置后驱
+  charge: 15min
+  accel_s: 7.6
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-t7-650-plus
+  model: 阿尔法T7 650PLUS
+  trim: 650PLUS
+  powertrain: 纯电
+  price: 135800
+  list_price: 139800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 650
+  battery: 极光电池 · 75.4kWh
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5020
+    width: 1996
+    height: 1685
+  wheelbase_mm: 3040
+  curb_kg: null
+  trunk: 645-1845
+  launch: null
+  battery_kwh: 75.4
+  platform: 800V
+  drive: 后置后驱
+  charge: 15min
+  accel_s: 6.8
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-t7-715-max
+  model: 阿尔法T7 715MAX
+  trim: 715MAX
+  powertrain: 纯电
+  price: 149800
+  list_price: 153800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 715
+  battery: 极光电池 · 84.8kWh
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5020
+    width: 1996
+    height: 1685
+  wheelbase_mm: 3040
+  curb_kg: null
+  trunk: 645-1845
+  launch: null
+  battery_kwh: 84.8
+  platform: 800V
+  drive: 后置后驱
+  charge: 15min
+  accel_s: 7.0
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-t7-715-max-qiankun
+  model: 阿尔法T7 715MAX乾崑版
+  trim: 715MAX乾崑版
+  powertrain: 纯电
+  price: 158800
+  list_price: 162800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 715
+  battery: 极光电池 · 84.8kWh
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5020
+    width: 1996
+    height: 1685
+  wheelbase_mm: 3040
+  curb_kg: null
+  trunk: 645-1845
+  launch: null
+  battery_kwh: 84.8
+  platform: 800V
+  drive: 后置后驱
+  charge: 15min
+  accel_s: 7.0
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-t7-715-ultra
+  model: 阿尔法T7 715ULTRA
+  trim: 715ULTRA
+  powertrain: 纯电
+  price: 159800
+  list_price: 163800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 715
+  battery: 极光电池 · 84.8kWh
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5020
+    width: 1996
+    height: 1685
+  wheelbase_mm: 3040
+  curb_kg: null
+  trunk: 645-1845
+  launch: null
+  battery_kwh: 84.8
+  platform: 800V
+  drive: 后置后驱
+  charge: 15min
+  accel_s: 7.0
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-t7-715-ultra-qiankun
+  model: 阿尔法T7 715ULTRA乾崑版
+  trim: 715ULTRA乾崑版
+  powertrain: 纯电
+  price: 168800
+  list_price: 172800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 715
+  battery: 极光电池 · 84.8kWh
+  level: 中大型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5020
+    width: 1996
+    height: 1685
+  wheelbase_mm: 3040
+  curb_kg: null
+  trunk: 645-1845
+  launch: null
+  battery_kwh: 84.8
+  platform: 800V
+  drive: 后置后驱
+  charge: 15min
+  accel_s: 7.0
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核

@@ -1,0 +1,177 @@
+id: et5t
+name: ET5T
+order: 1
+spec_url: https://www.nio.cn/et5t
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 986
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: 预订期限时权益：支付5,000元预订金可抵10,000元购车款；后排娱乐套装5,000元选装优惠；长续航豪华版前排双零重力座椅免费赠送（自2026年12月19日(含)起至正式上市发布前，来源
+  ET5T 预订页）
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: nio-et5t-luxury
+  model: ET5T 长续航豪华版
+  trim: 长续航豪华版
+  powertrain: 纯电
+  price: 278800
+  list_price: 278800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 805
+  battery: 102kWh 长续航电池包
+  level: 旅行车
+  body: null
+  seats: 5
+  size_mm:
+    length: 5060
+    width: 1996
+    height: 1505
+  wheelbase_mm: 3050
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 102.0
+  platform: null
+  drive: 后驱 / 四驱（四驱版480kW / 后驱版300kW）
+  charge: null
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 278800
+    list_price: 278800
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 170800
+    list_price: 170800
+    monthly_fee: 1128
+    note: 官方预订页电池租用口径：整车价立减10.8万元（278,800→170,800 等），电池租用服务费1,128元/月起（ET5T 预订页价格表）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  extra_specs:
+    零百加速: 四驱版 3.7 秒 / 后驱版 5.6 秒
+    驱动形式: 后驱 / 四驱
+    储物: 全车982L储物空间，216L超大前备舱
+    悬架系统: 智能双腔空气悬架 + 双阀CDC
+    预订权益: 支付5,000元预订金可抵10,000元购车款；后排娱乐套装5,000元选装优惠；长续航豪华版前排双零重力座椅免费赠送（自2026-12-19起至正式上市发布前）
+    CLTC续航依据: 官方 ET5T 车型页「标配 102kWh 长续航电池包｜最高 805km CLTC 综合工况续航里程」
+- id: nio-et5t-signature
+  model: ET5T 高性能签名版
+  trim: 高性能签名版
+  powertrain: 纯电
+  price: 298800
+  list_price: 298800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 755
+  battery: 102kWh 长续航电池包
+  level: 旅行车
+  body: null
+  seats: 5
+  size_mm:
+    length: 5060
+    width: 1996
+    height: 1505
+  wheelbase_mm: 3050
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 102.0
+  platform: null
+  drive: 后驱 / 四驱（四驱版480kW / 后驱版300kW）
+  charge: null
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 298800
+    list_price: 298800
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 190800
+    list_price: 190800
+    monthly_fee: 1128
+    note: 官方预订页电池租用口径：整车价立减10.8万元（278,800→170,800 等），电池租用服务费1,128元/月起（ET5T 预订页价格表）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  extra_specs:
+    CLTC续航依据: 官方 ET5T 车型页「高性能签名版 CLTC 综合工况续航里程 755km」
+- id: nio-et5t-contour
+  model: ET5T 等高线特别版
+  trim: 等高线特别版
+  powertrain: 纯电
+  price: 318800
+  list_price: 318800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: 102kWh 长续航电池包
+  level: 旅行车
+  body: null
+  seats: 5
+  size_mm:
+    length: 5060
+    width: 1996
+    height: 1505
+  wheelbase_mm: 3050
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 102.0
+  platform: null
+  drive: 后驱 / 四驱（四驱版480kW / 后驱版300kW）
+  charge: null
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 318800
+    list_price: 318800
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 210800
+    list_price: 210800
+    monthly_fee: 1128
+    note: 官方预订页电池租用口径：整车价立减10.8万元（278,800→170,800 等），电池租用服务费1,128元/月起（ET5T 预订页价格表）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  extra_specs:
+    专属配置: 云贝米内饰/21英寸五辐锻造锐影轮圈/智能高清投影大灯HDPL/智能车顶导轨/Moon套件/气辉橙卡钳/等高线徽标
+    CLTC续航说明: 官网未按版本公示该版续航（车型页仅总述「最高 805km」），未能验证，留 null；长续航豪华版 805 / 高性能签名版 755 取自车型页版本级数值

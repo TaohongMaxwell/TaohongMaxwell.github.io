@@ -1,0 +1,189 @@
+id: l6
+name: L6
+order: 3
+spec_url: https://www.immotors.com/website/vehicle_config/l6m2
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 1296
+policy_period: 2026-12-14 至 2026-12-31
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: 限时购车权益（12月14日-12月31日）：现金礼 限时立减金10,000元；升级礼 价值41,600元；智行礼 IM AD 高级辅助驾驶系统
+  五年免费使用权（权益接口 equityContent 原文，5 个 partNum 同文）
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: IM AD 高级辅助驾驶系统 五年免费使用权（官网配置订购页「限时免费升级」）
+charger_source: null
+models:
+- id: im-l6-max
+  model: 全新一代智己L6 Max
+  trim: Max
+  powertrain: 纯电
+  price: 199900
+  list_price: 209900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 725
+  battery: 76kWh · 磷酸铁锂
+  level: null
+  body: null
+  seats: null
+  size_mm:
+    length: 4924
+    width: 1960
+    height: 1474
+  wheelbase_mm: 2950
+  curb_kg: null
+  trunk: 457～1300L
+  launch: null
+  battery_kwh: 76
+  platform: 全域800V高压平台
+  drive: 超级后驱 后245kW
+  charge: 10%-80% 18分钟 · 15分钟充电 460km
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: null
+  adas: IM AD 辅助驾驶系统 · 辅助驾驶标准包 + 高级辅助驾驶全功能包
+  cockpit: 高通骁龙8295P · IM AIOS 智能座舱
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核
+- id: im-l6-pro-max
+  model: 全新一代智己L6 Pro Max
+  trim: Pro Max
+  powertrain: 纯电
+  price: 217900
+  list_price: 227900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 850
+  battery: 93kWh · 磷酸铁锂
+  level: null
+  body: null
+  seats: null
+  size_mm:
+    length: 4924
+    width: 1960
+    height: 1474
+  wheelbase_mm: 2950
+  curb_kg: null
+  trunk: 457～1300L
+  launch: null
+  battery_kwh: 93
+  platform: 全域准900V高压平台
+  drive: 超级后驱 后300kW
+  charge: 10%-80% 20.3分钟 · 15分钟充电 510km
+  accel_s: 4.9
+  top_speed_kmh: 220
+  warranty: null
+  adas: IM AD 辅助驾驶系统 · 辅助驾驶标准包 + 高级辅助驾驶全功能包
+  cockpit: 高通骁龙8295P · IM AIOS 智能座舱
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核
+- id: im-l6-ultra
+  model: 全新一代智己L6 Ultra
+  trim: Ultra
+  powertrain: 纯电
+  price: 259900
+  list_price: 269900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 840
+  battery: 103kWh · 三元锂
+  level: null
+  body: null
+  seats: null
+  size_mm:
+    length: 4924
+    width: 1960
+    height: 1474
+  wheelbase_mm: 2950
+  curb_kg: null
+  trunk: 457～1300L
+  launch: null
+  battery_kwh: 103
+  platform: 全域准900V高压平台
+  drive: 矢量四驱 前200/后300kW
+  charge: 10%-80% 16.8分钟 · 15分钟充电 580km
+  accel_s: 2.74
+  top_speed_kmh: 268
+  warranty: null
+  adas: IM AD 辅助驾驶系统 · 辅助驾驶标准包 + 高级辅助驾驶全功能包
+  cockpit: 高通骁龙8295P · IM AIOS 智能座舱
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核
+- id: im-l6-jimmy-choo-76
+  model: 全新一代智己L6 Prof. JimmyChoo高定限量版（76kWh）
+  trim: Prof. JimmyChoo高定限量版（76kWh）
+  powertrain: 纯电
+  price: 219900
+  list_price: 229900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 725
+  battery: 76kWh · 磷酸铁锂
+  level: null
+  body: null
+  seats: null
+  size_mm:
+    length: 4924
+    width: 1960
+    height: 1474
+  wheelbase_mm: 2950
+  curb_kg: null
+  trunk: 457～1300L
+  launch: null
+  battery_kwh: 76
+  platform: 全域800V高压平台
+  drive: 超级后驱 后245kW
+  charge: 10%-80% 18分钟 · 15分钟充电 460km
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: null
+  adas: IM AD 辅助驾驶系统 · 辅助驾驶标准包 + 高级辅助驾驶全功能包
+  cockpit: 高通骁龙8295P · IM AIOS 智能座舱
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核
+- id: im-l6-jimmy-choo-93
+  model: 全新一代智己L6 Prof. JimmyChoo高定限量版（93kWh）
+  trim: Prof. JimmyChoo高定限量版（93kWh）
+  powertrain: 纯电
+  price: 237900
+  list_price: 247900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 850
+  battery: 93kWh · 磷酸铁锂
+  level: null
+  body: null
+  seats: null
+  size_mm:
+    length: 4924
+    width: 1960
+    height: 1474
+  wheelbase_mm: 2950
+  curb_kg: null
+  trunk: 457～1300L
+  launch: null
+  battery_kwh: 93
+  platform: 全域准900V高压平台
+  drive: 超级后驱 后300kW
+  charge: 10%-80% 20.3分钟 · 15分钟充电 510km
+  accel_s: 4.9
+  top_speed_kmh: 220
+  warranty: null
+  adas: IM AD 辅助驾驶系统 · 辅助驾驶标准包 + 高级辅助驾驶全功能包
+  cockpit: 高通骁龙8295P · IM AIOS 智能座舱
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核
+repair_economy: M
+repair_economy_basis: C-IASI 2024 年测评车型第二次结果发布（2025-03-20 公布）· 被测 2024 款 75kWh Max标准版（CSA7002EBEV1）
+repair_economy_source: https://www.ciasi.org.cn/products/show-911.html

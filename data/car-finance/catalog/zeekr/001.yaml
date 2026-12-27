@@ -4,9 +4,9 @@ order: 0
 spec_url: https://m.zeekrlife.com/config?modelInfoId=1&versionCompare=1
 finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
 spec_verify_status: official
-spec_collected_at: '2026-12-26'
+spec_collected_at: '2026-12-27'
 res_default: null
-sales: null
+sales: 1014
 policy_period: 官网金融计算器当期政策（2026-12-26 采集）
 policy_deadline: null
 down_rule: 首付20%起（0%–80%可调）
@@ -18,7 +18,8 @@ subsidy: 以金融机构实际审核为准
 charger_benefit: 需选装：7kW 智能家充桩套餐（10 米）限时优惠价 2,999 元（原价 5,199 元）
 charger_source: https://www.zeekrlife.com/
 repair_economy: A
-repair_economy_basis: C-IASI 2022 年测评车型第二次结果发布（2023-04-24 公布）· 被测 2022 款 超长续航单电机 WE 版
+repair_economy_basis: C-IASI 2022 年测评车型第二次结果发布（2023-04-24 公布）· 被测 2022 款 超长续航单电机 WE
+  版（MR7001BEV08）
 repair_economy_source: https://www.ciasi.org.cn/products/show-767.html
 models:
 - id: zeekr-001-max
@@ -69,6 +70,8 @@ models:
     collected_at: '2026-12-26'
     valid_until: '2026-12-31'
     verify_status: official
+  cltc_source: null
+  cltc_note: null
 - id: zeekr-001-ultra-plus
   model: 焕新极氪001 Ultra+版
   trim: Ultra+版
@@ -84,7 +87,7 @@ models:
   size_mm:
     length: 4977
     width: 1999
-    height: 1545
+    height: 1533
   wheelbase_mm: 3005
   curb_kg: null
   trunk: 740-2144L + 前备厢31L
@@ -93,13 +96,16 @@ models:
   platform: 900V
   drive: 四驱 680kW
   charge: 10–80% 约10min
-  accel_s: 2.83
+  accel_s: 2.91
   top_speed_kmh: 280
   warranty: 整车4年/10万公里 · 首任非营运整车6年/15万公里 · 三电8年/20万公里
   adas: 千里浩瀚 H7 · 1激光雷达
   cockpit: null
-  finance_note: 官网金融计算器未逐配置公布官方月供（2027 款极氪 001 为预售，价格标注「敬请期待」）；2026-12-26 仅采集到 2025 焕新款价格与结构，2027-01-04 刷新时复核
+  finance_note: 选择器仅露出 2027 预售款（价格「敬请期待」），2025 焕新款 Ultra+/Ultra/五周年纪念版不可选，本期未取到官方月供；2027-01-04
+    刷新时复核
   schemes: []
+  cltc_source: null
+  cltc_note: null
 - id: zeekr-001-ultra
   model: 焕新极氪001 Ultra版
   trim: Ultra版
@@ -107,7 +113,7 @@ models:
   price: 299800
   list_price: 299800
   cltc_kwh_100km: null
-  range_km: null
+  range_km: 762
   battery: 103kWh 三元锂（麒麟电池）· 宁德时代（时代吉利）
   level: 中大型车
   body: 5门5座掀背车
@@ -115,7 +121,7 @@ models:
   size_mm:
     length: 4977
     width: 1999
-    height: 1545
+    height: 1533
   wheelbase_mm: 3005
   curb_kg: null
   trunk: 740-2144L + 前备厢31L
@@ -129,5 +135,37 @@ models:
   warranty: 整车4年/10万公里 · 首任非营运整车6年/15万公里 · 三电8年/20万公里
   adas: 千里浩瀚 H7 · 1激光雷达
   cockpit: null
-  finance_note: 官网金融计算器未逐配置公布官方月供；2027-01-04 刷新时复核
+  finance_note: 选择器仅露出 2027 预售款（价格「敬请期待」），2025 焕新款 Ultra+/Ultra/五周年纪念版不可选，本期未取到官方月供；2027-01-04
+    刷新时复核
   schemes: []
+  cltc_source: null
+  cltc_note: null
+- id: zeekr-001-anniversary
+  model: 焕新极氪001 五周年纪念版
+  trim: 五周年纪念版
+  powertrain: 纯电
+  price: 365000
+  list_price: 365000
+  cltc_kwh_100km: null
+  range_km: 680
+  battery: null
+  level: 中大型车
+  body: 5门5座掀背车
+  seats: 5
+  size_mm: null
+  wheelbase_mm: null
+  curb_kg: 2235
+  trunk: 740-2144L + 前备厢31L
+  launch: null
+  battery_kwh: null
+  platform: 900V
+  drive: 双电机四驱 680kW
+  charge: 10–80% 约10min（95度金砖 5.5min）
+  accel_s: 2.91
+  top_speed_kmh: 280
+  warranty: 整车4年/10万公里 · 首任非营运整车6年/15万公里 · 三电8年/20万公里
+  adas: 千里浩瀚 H7 · 1激光雷达
+  cockpit: null
+  schemes: []
+  finance_note: 选择器仅露出 2027 预售款（价格「敬请期待」），2025 焕新款 Ultra+/Ultra/五周年纪念版不可选，本期未取到官方月供；2027-01-04
+    刷新时复核

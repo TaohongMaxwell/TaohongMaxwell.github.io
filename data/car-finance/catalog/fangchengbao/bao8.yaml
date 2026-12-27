@@ -1,0 +1,523 @@
+id: bao8
+name: 豹8
+order: 1
+spec_url: https://www.fangchengbao.com/disposition-bao8
+finance_url: https://www.fangchengbao.com/financial
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 319
+policy_period: 2026-12-27 至 2026-12-31
+policy_deadline: null
+down_rule: 首付比例 1%–90%（计算器默认 15%）
+terms: 贴息贷（比亚迪汽金）/ 弹性贷
+benefits: 官方金融计算器方案：比亚迪汽金·贴息贷（0 利息）或弹性贷
+exclusive: null
+banks: 比亚迪汽金 / 比亚迪融资租赁
+subsidy: 以金融机构实际审核为准
+charger_benefit: null
+charger_source: null
+models:
+- id: fangchengbao-bao8-lux5
+  model: 豹8 智勇豪华版（5座）
+  trim: 智勇豪华版（5座）
+  powertrain: 插混
+  price: 379800
+  list_price: 379800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 非承载式
+  seats: 5
+  size_mm:
+    length: 5195
+    width: 1994
+    height: 1905
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 36.8
+  platform: DMO+电驱越野开创平台
+  drive: 智能电四驱（前 200kW / 后 300kW）
+  charge: 快充 16 分钟（30%~80%）
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 华为乾崑智驾 ADS 4 · 激光雷达 1个（192线）
+  cockpit: 方程豹硬派专属 AI 智能座舱 · DiLink 150 · 17.3英寸中控屏
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字（无官方月供数字），2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-bao8
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao8-lux6
+  model: 豹8 智勇豪华版（6座）
+  trim: 智勇豪华版（6座）
+  powertrain: 插混
+  price: 387800
+  list_price: 387800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 非承载式
+  seats: 6
+  size_mm:
+    length: 5195
+    width: 1994
+    height: 1905
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 36.8
+  platform: DMO+电驱越野开创平台
+  drive: 智能电四驱（前 200kW / 后 300kW）
+  charge: 快充 16 分钟（30%~80%）
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 华为乾崑智驾 ADS 4 · 激光雷达 1个（192线）
+  cockpit: 方程豹硬派专属 AI 智能座舱 · DiLink 150 · 17.3英寸中控屏
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字（无官方月供数字），2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-bao8
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao8-lux7
+  model: 豹8 智勇豪华版（7座）
+  trim: 智勇豪华版（7座）
+  powertrain: 插混
+  price: 379800
+  list_price: 379800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 非承载式
+  seats: 7
+  size_mm:
+    length: 5195
+    width: 1994
+    height: 1905
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 36.8
+  platform: DMO+电驱越野开创平台
+  drive: 智能电四驱（前 200kW / 后 300kW）
+  charge: 快充 16 分钟（30%~80%）
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 华为乾崑智驾 ADS 4 · 激光雷达 1个（192线）
+  cockpit: 方程豹硬派专属 AI 智能座舱 · DiLink 150 · 17.3英寸中控屏
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字（无官方月供数字），2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-bao8
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao8-flag5
+  model: 豹8 智勇旗舰版（5座）
+  trim: 智勇旗舰版（5座）
+  powertrain: 插混
+  price: 399800
+  list_price: 399800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 非承载式
+  seats: 5
+  size_mm:
+    length: 5195
+    width: 1994
+    height: 1905
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 36.8
+  platform: DMO+电驱越野开创平台
+  drive: 智能电四驱（前 200kW / 后 300kW）
+  charge: 快充 16 分钟（30%~80%）
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 华为乾崑智驾 ADS 4 · 激光雷达 1个（192线）
+  cockpit: 方程豹硬派专属 AI 智能座舱 · DiLink 150 · 17.3英寸中控屏
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字（无官方月供数字），2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-bao8
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao8-flag6
+  model: 豹8 智勇旗舰版（6座）
+  trim: 智勇旗舰版（6座）
+  powertrain: 插混
+  price: 407800
+  list_price: 407800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 非承载式
+  seats: 6
+  size_mm:
+    length: 5195
+    width: 1994
+    height: 1905
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 36.8
+  platform: DMO+电驱越野开创平台
+  drive: 智能电四驱（前 200kW / 后 300kW）
+  charge: 快充 16 分钟（30%~80%）
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 华为乾崑智驾 ADS 4 · 激光雷达 1个（192线）
+  cockpit: 方程豹硬派专属 AI 智能座舱 · DiLink 150 · 17.3英寸中控屏
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字（无官方月供数字），2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-bao8
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao8-flag7
+  model: 豹8 智勇旗舰版（7座）
+  trim: 智勇旗舰版（7座）
+  powertrain: 插混
+  price: 399800
+  list_price: 399800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 非承载式
+  seats: 7
+  size_mm:
+    length: 5195
+    width: 1994
+    height: 1905
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 36.8
+  platform: DMO+电驱越野开创平台
+  drive: 智能电四驱（前 200kW / 后 300kW）
+  charge: 快充 16 分钟（30%~80%）
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 华为乾崑智驾 ADS 4 · 激光雷达 1个（192线）
+  cockpit: 方程豹硬派专属 AI 智能座舱 · DiLink 150 · 17.3英寸中控屏
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字（无官方月供数字），2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-bao8
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao8-uav7lux
+  model: 豹8 智勇豪华无人机7座版
+  trim: 智勇豪华无人机7座版
+  powertrain: 插混
+  price: 395800
+  list_price: 395800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: null
+  body: 非承载式
+  seats: 7
+  size_mm:
+    length: 5195
+    width: 1994
+    height: 2002
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 36.8
+  platform: DMO电驱越野开创平台
+  drive: 智能电四驱（前 200kW / 后 300kW）
+  charge: 快充 16 分钟（30%~80%）
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 华为乾崑智驾 ADS 4 · 激光雷达 1个（192线）
+  cockpit: 方程豹硬派专属 AI 智能座舱 · DiLink 150 · 17.3英寸中控屏
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字（无官方月供数字），2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-bao8UAV.html
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao8-uav6lux
+  model: 豹8 智勇豪华无人机6座版
+  trim: 智勇豪华无人机6座版
+  powertrain: 插混
+  price: 403800
+  list_price: 403800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: null
+  body: 非承载式
+  seats: 6
+  size_mm:
+    length: 5195
+    width: 1994
+    height: 2002
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 36.8
+  platform: DMO电驱越野开创平台
+  drive: 智能电四驱（前 200kW / 后 300kW）
+  charge: 快充 16 分钟（30%~80%）
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 华为乾崑智驾 ADS 4 · 激光雷达 1个（192线）
+  cockpit: 方程豹硬派专属 AI 智能座舱 · DiLink 150 · 17.3英寸中控屏
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字（无官方月供数字），2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-bao8UAV.html
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao8-uav7flag
+  model: 豹8 智勇旗舰无人机7座版
+  trim: 智勇旗舰无人机7座版
+  powertrain: 插混
+  price: 415800
+  list_price: 415800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: null
+  body: 非承载式
+  seats: 7
+  size_mm:
+    length: 5195
+    width: 1994
+    height: 2002
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 36.8
+  platform: DMO电驱越野开创平台
+  drive: 智能电四驱（前 200kW / 后 300kW）
+  charge: 快充 16 分钟（30%~80%）
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 华为乾崑智驾 ADS 4 · 激光雷达 1个（192线）
+  cockpit: 方程豹硬派专属 AI 智能座舱 · DiLink 150 · 17.3英寸中控屏
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字（无官方月供数字），2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-bao8UAV.html
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao8-uav6flag
+  model: 豹8 智勇旗舰无人机6座版
+  trim: 智勇旗舰无人机6座版
+  powertrain: 插混
+  price: 423800
+  list_price: 423800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: null
+  body: 非承载式
+  seats: 6
+  size_mm:
+    length: 5195
+    width: 1994
+    height: 2002
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 36.8
+  platform: DMO电驱越野开创平台
+  drive: 智能电四驱（前 200kW / 后 300kW）
+  charge: 快充 16 分钟（30%~80%）
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 华为乾崑智驾 ADS 4 · 激光雷达 1个（192线）
+  cockpit: 方程豹硬派专属 AI 智能座舱 · DiLink 150 · 17.3英寸中控屏
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字（无官方月供数字），2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-bao8UAV.html
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao8-sc5
+  model: 豹8 五座版
+  trim: 五座版
+  powertrain: 插混
+  price: 419800
+  list_price: 419800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 非承载式
+  seats: 5
+  size_mm:
+    length: 5195
+    width: 1994
+    height: 1905
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 46.7
+  platform: DMO+电驱越野开创平台
+  drive: 智能电四驱
+  charge: 快充 9分钟（10%~97%）
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: null
+  cockpit: null
+  schemes:
+  - id: fangchengbao-bao8-sc5-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 62970
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 29736
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 62,970 元），融资 356,830 元，12 期月供 29,736
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/disposition-bao8
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao8-sc6
+  model: 豹8 六座版
+  trim: 六座版
+  powertrain: 插混
+  price: 427800
+  list_price: 427800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 非承载式
+  seats: 6
+  size_mm:
+    length: 5195
+    width: 1994
+    height: 1905
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 46.7
+  platform: DMO+电驱越野开创平台
+  drive: 智能电四驱
+  charge: 快充 9分钟（10%~97%）
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: null
+  cockpit: null
+  schemes:
+  - id: fangchengbao-bao8-sc6-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 64170
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 30303
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 64,170 元），融资 363,630 元，12 期月供 30,303
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/disposition-bao8
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao8-sc7
+  model: 豹8 七座版
+  trim: 七座版
+  powertrain: 插混
+  price: 419800
+  list_price: 419800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: 中大型SUV
+  body: 非承载式
+  seats: 7
+  size_mm:
+    length: 5195
+    width: 1994
+    height: 1905
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 46.7
+  platform: DMO+电驱越野开创平台
+  drive: 智能电四驱
+  charge: 快充 9分钟（10%~97%）
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: null
+  cockpit: null
+  schemes:
+  - id: fangchengbao-bao8-sc7-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 62970
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 29736
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 62,970 元），融资 356,830 元，12 期月供 29,736
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/disposition-bao8
+  finance_url: https://www.fangchengbao.com/financial

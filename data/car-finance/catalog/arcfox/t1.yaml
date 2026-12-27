@@ -1,0 +1,317 @@
+id: t1
+name: 极狐贝塔T1
+order: 4
+spec_url: https://www.arcfox.com.cn/configura-T1.html
+finance_url: https://www.arcfox.com.cn/calculator.html
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 13144
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: 换电版权益：至高25800元限时权益 · 终身免费保养；充电版权益：至高20300元限时权益；抖音限时专属1000元抵2000元购车补贴（限450MAX、550MAX使用）；权益有效期截止至2026-12-31
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: arcfox-t1-530-pro-baas
+  model: 极狐贝塔T1 530PRO换电版（电池租用）
+  trim: 530PRO换电版（电池租用）
+  powertrain: 纯电
+  price: 52000
+  list_price: 52000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 530
+  battery: 宁德时代 · 巧克力换电电池
+  level: 小型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4375
+    width: 1860
+    height: 1572
+  wheelbase_mm: 2770
+  curb_kg: null
+  trunk: 459-1352
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: 28mins · 慢充≤9小时
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-t1-530-max-baas
+  model: 极狐贝塔T1 530MAX换电版（电池租用）
+  trim: 530MAX换电版（电池租用）
+  powertrain: 纯电
+  price: 60000
+  list_price: 60000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 530
+  battery: 宁德时代 · 巧克力换电电池
+  level: 小型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4375
+    width: 1860
+    height: 1572
+  wheelbase_mm: 2770
+  curb_kg: null
+  trunk: 459-1352
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: 28mins · 慢充≤9小时
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-t1-530-pro-buyout
+  model: 极狐贝塔T1 530PRO换电版（整车购买）
+  trim: 530PRO换电版（整车购买）
+  powertrain: 纯电
+  price: 83000
+  list_price: 92000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 530
+  battery: 宁德时代 · 巧克力换电电池
+  level: 小型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4375
+    width: 1860
+    height: 1572
+  wheelbase_mm: 2770
+  curb_kg: null
+  trunk: 459-1352
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: 28mins · 慢充≤9小时
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-t1-530-max-buyout
+  model: 极狐贝塔T1 530MAX换电版（整车购买）
+  trim: 530MAX换电版（整车购买）
+  powertrain: 纯电
+  price: 91000
+  list_price: 100000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 530
+  battery: 宁德时代 · 巧克力换电电池
+  level: 小型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4375
+    width: 1860
+    height: 1572
+  wheelbase_mm: 2770
+  curb_kg: null
+  trunk: 459-1352
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: 28mins · 慢充≤9小时
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-t1-450-pro
+  model: 极狐贝塔T1 450PRO
+  trim: 450PRO
+  powertrain: 纯电
+  price: 69800
+  list_price: 69800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 450
+  battery: 中创新航/巨湾因湃 · 极光电池
+  level: 小型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4375
+    width: 1860
+    height: 1572
+  wheelbase_mm: 2770
+  curb_kg: null
+  trunk: 459-1352
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: 21.9mins · 慢充≤7.5小时
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-t1-450-max
+  model: 极狐贝塔T1 450MAX
+  trim: 450MAX
+  powertrain: 纯电
+  price: 78800
+  list_price: 79800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 450
+  battery: 中创新航/巨湾因湃 · 极光电池
+  level: 小型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4375
+    width: 1860
+    height: 1572
+  wheelbase_mm: 2770
+  curb_kg: null
+  trunk: 459-1352
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: 21.9mins · 慢充≤7.5小时
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-t1-550-pro
+  model: 极狐贝塔T1 550PRO
+  trim: 550PRO
+  powertrain: 纯电
+  price: 77800
+  list_price: 77800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 550
+  battery: 巨湾因湃 · 极光电池
+  level: 小型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4375
+    width: 1860
+    height: 1572
+  wheelbase_mm: 2770
+  curb_kg: null
+  trunk: 459-1352
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: 21.9mins · 慢充≤10小时
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-t1-550-max
+  model: 极狐贝塔T1 550MAX
+  trim: 550MAX
+  powertrain: 纯电
+  price: 86800
+  list_price: 87800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 550
+  battery: 巨湾因湃 · 极光电池
+  level: 小型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4375
+    width: 1860
+    height: 1572
+  wheelbase_mm: 2770
+  curb_kg: null
+  trunk: 459-1352
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: 21.9mins · 慢充≤10小时
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-t1-450-changxing
+  model: 极狐贝塔T1 450畅行
+  trim: 450畅行
+  powertrain: 纯电
+  price: 135800
+  list_price: 135800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 450
+  battery: 中创新航/巨湾因湃 · 极光电池
+  level: 小型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4375
+    width: 1860
+    height: 1572
+  wheelbase_mm: 2770
+  curb_kg: null
+  trunk: 459-1352
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: 21.9mins · 慢充≤7.5小时
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核

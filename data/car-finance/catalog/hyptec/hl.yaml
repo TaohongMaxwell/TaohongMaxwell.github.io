@@ -1,0 +1,252 @@
+id: hl
+name: 昊铂HL
+order: 2
+spec_url: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfaGw=&force_wap=1
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 51
+down_rule: null
+terms: null
+exclusive: null
+banks: 广汽汇理汽车金融 · 广汽汇理租赁（官网页脚合作机构）
+subsidy: null
+benefits: 终身免费基础保养（可全国联保，仅含工时费，不含所有材料费用；限12.31号前下定、26年1月31日前开票的首任车主，GT-Lite版本除外）
+policy_period: 2026-12-27 至 2027-01-31
+policy_deadline: '2027-01-31'
+charger_benefit: 免费为昊铂HL车主提供家用智能充电桩及上门安装服务（仅限首任车主本人报装，不可转卖，安装服务永久有效，全国范围内均可安装（港澳台地区除外））
+charger_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfaGw=&force_wap=1
+models:
+- id: hyptec-hl-750-max-5-seat
+  model: HL 750 Max五座激光雷达版
+  trim: 750 Max五座激光雷达版
+  powertrain: 纯电
+  price: 299800
+  list_price: 299800
+  cltc_kwh_100km: 15.8
+  cltc_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfaGw=&force_wap=1
+  cltc_note: 综合工况电耗(kWh/100km)
+  range_km: 750
+  battery: 三元锂 108.35kWh · 弹匣电池
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5126
+    width: 1990
+    height: 1750
+  wheelbase_mm: 3088
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 108.35
+  platform: AEP3.0 · 全域800V
+  drive: 单电机后驱 · 后250kW
+  charge: 5C闪充（10min 30%-80%） · 最大快充功率560kW
+  accel_s: 6.5
+  top_speed_kmh: null
+  warranty: 三电终身质保（限首任非营运车主，每自然年行驶≤5万公里） · 6年或15万公里超长整车质保 · 8年或16万公里空气弹簧质保
+  adas: 广汽GSD高级智能驾驶辅助（含高速智驾和城区智驾） · NVIDIA DRIVE Orin-X · 激光雷达×1
+  cockpit: 高通骁龙8295P · 17.3英寸3K中控屏 · 27英寸W-HUD · ADiGO SOUND 24扬声器
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: hyptec-hl-750-max-6-seat
+  model: HL 750 Max六座激光雷达版
+  trim: 750 Max六座激光雷达版
+  powertrain: 纯电
+  price: 309800
+  list_price: 309800
+  cltc_kwh_100km: 15.8
+  cltc_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfaGw=&force_wap=1
+  cltc_note: 综合工况电耗(kWh/100km)
+  range_km: 750
+  battery: 三元锂 108.35kWh · 弹匣电池
+  level: null
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5126
+    width: 1990
+    height: 1750
+  wheelbase_mm: 3088
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 108.35
+  platform: AEP3.0 · 全域800V
+  drive: 单电机后驱 · 后250kW
+  charge: 5C闪充（10min 30%-80%） · 最大快充功率560kW
+  accel_s: 6.5
+  top_speed_kmh: null
+  warranty: 三电终身质保（限首任非营运车主，每自然年行驶≤5万公里） · 6年或15万公里超长整车质保 · 8年或16万公里空气弹簧质保
+  adas: 广汽GSD高级智能驾驶辅助（含高速智驾和城区智驾） · NVIDIA DRIVE Orin-X · 激光雷达×1
+  cockpit: 高通骁龙8295P · 17.3英寸3K中控屏 · 27英寸W-HUD · ADiGO SOUND 24扬声器 · 二排17.3英寸吸顶屏
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: hyptec-hl-700-ultra-6-seat-awd
+  model: HL 700 Ultra六座四驱激光雷达版
+  trim: 700 Ultra六座四驱激光雷达版
+  powertrain: 纯电
+  price: 319800
+  list_price: 319800
+  cltc_kwh_100km: 16.9
+  cltc_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfaGw=&force_wap=1
+  cltc_note: 综合工况电耗(kWh/100km)
+  range_km: 700
+  battery: 三元锂 108.35kWh · 弹匣电池
+  level: null
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5126
+    width: 1990
+    height: 1750
+  wheelbase_mm: 3088
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 108.35
+  platform: AEP3.0 · 全域800V
+  drive: 双电机四驱 · 前130/后250kW · 总380kW
+  charge: 5C闪充（10min 30%-80%） · 最大快充功率560kW
+  accel_s: 4.5
+  top_speed_kmh: null
+  warranty: 三电终身质保（限首任非营运车主，每自然年行驶≤5万公里） · 6年或15万公里超长整车质保 · 8年或16万公里空气弹簧质保
+  adas: 广汽GSD高级智能驾驶辅助（含高速智驾和城区智驾） · NVIDIA DRIVE Orin-X · 激光雷达×1
+  cockpit: 高通骁龙8295P · 17.3英寸3K中控屏 · 27英寸W-HUD · ADiGO SOUND 24扬声器 · 二排17.3英寸吸顶屏
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: hyptec-hl-350-pro-5-seat
+  model: HL 350 Pro五座激光雷达版
+  trim: 350 Pro五座激光雷达版
+  powertrain: 增程
+  price: 269800
+  list_price: 269800
+  cltc_kwh_100km: 23.0
+  cltc_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfaGw=&force_wap=1
+  cltc_note: 综合工况电耗(kWh/100km)
+  range_km: 350
+  battery: 宁德时代骁遥超级增混电池 60.33kWh
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5126
+    width: 1990
+    height: 1750
+  wheelbase_mm: 3088
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 60.33
+  platform: AEP3.0 · 全域800V
+  drive: 单电机后驱 · 后250kW
+  charge: 5C闪充（10min 30%-80%） · 最大快充功率310kW
+  accel_s: 7.5
+  top_speed_kmh: null
+  warranty: 三电终身质保（限首任非营运车主，每自然年行驶≤5万公里） · 6年或15万公里超长整车质保 · 8年或16万公里空气弹簧质保 · 8年或16万公里增程器质保
+  adas: 广汽GSD高级智能驾驶辅助（含高速智驾和城区智驾） · NVIDIA DRIVE Orin-X · 激光雷达×1
+  cockpit: 高通骁龙8295P · 17.3英寸3K中控屏 · 27英寸W-HUD · ADiGO SOUND 24扬声器
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: hyptec-hl-350-max-5-seat
+  model: HL 350 Max五座激光雷达版
+  trim: 350 Max五座激光雷达版
+  powertrain: 增程
+  price: 289800
+  list_price: 289800
+  cltc_kwh_100km: 23.0
+  cltc_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfaGw=&force_wap=1
+  cltc_note: 综合工况电耗(kWh/100km)
+  range_km: 350
+  battery: 宁德时代骁遥超级增混电池 60.33kWh
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5126
+    width: 1990
+    height: 1750
+  wheelbase_mm: 3088
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 60.33
+  platform: AEP3.0 · 全域800V
+  drive: 单电机后驱 · 后250kW
+  charge: 5C闪充（10min 30%-80%） · 最大快充功率310kW
+  accel_s: 7.5
+  top_speed_kmh: null
+  warranty: 三电终身质保（限首任非营运车主，每自然年行驶≤5万公里） · 6年或15万公里超长整车质保 · 8年或16万公里空气弹簧质保 · 8年或16万公里增程器质保
+  adas: 广汽GSD高级智能驾驶辅助（含高速智驾和城区智驾） · NVIDIA DRIVE Orin-X · 激光雷达×1
+  cockpit: 高通骁龙8295P · 17.3英寸3K中控屏 · 27英寸W-HUD · ADiGO SOUND 24扬声器 · 二排17.3英寸吸顶屏
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: hyptec-hl-350-pro-6-seat
+  model: HL 350 Pro六座激光雷达版
+  trim: 350 Pro六座激光雷达版
+  powertrain: 增程
+  price: 279800
+  list_price: 279800
+  cltc_kwh_100km: 23.0
+  cltc_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfaGw=&force_wap=1
+  cltc_note: 综合工况电耗(kWh/100km)
+  range_km: 350
+  battery: 宁德时代骁遥超级增混电池 60.33kWh
+  level: null
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5126
+    width: 1990
+    height: 1750
+  wheelbase_mm: 3088
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 60.33
+  platform: AEP3.0 · 全域800V
+  drive: 单电机后驱 · 后250kW
+  charge: 5C闪充（10min 30%-80%） · 最大快充功率310kW
+  accel_s: 7.5
+  top_speed_kmh: null
+  warranty: 三电终身质保（限首任非营运车主，每自然年行驶≤5万公里） · 6年或15万公里超长整车质保 · 8年或16万公里空气弹簧质保 · 8年或16万公里增程器质保
+  adas: 广汽GSD高级智能驾驶辅助（含高速智驾和城区智驾） · NVIDIA DRIVE Orin-X · 激光雷达×1
+  cockpit: 高通骁龙8295P · 17.3英寸3K中控屏 · 27英寸W-HUD · ADiGO SOUND 24扬声器（二排17.3英寸吸顶屏为选装：家庭智享套装
+    ○）
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: hyptec-hl-350-max-6-seat
+  model: HL 350 Max六座激光雷达版
+  trim: 350 Max六座激光雷达版
+  powertrain: 增程
+  price: 299800
+  list_price: 299800
+  cltc_kwh_100km: 23.0
+  cltc_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfaGw=&force_wap=1
+  cltc_note: 综合工况电耗(kWh/100km)
+  range_km: 350
+  battery: 宁德时代骁遥超级增混电池 60.33kWh
+  level: null
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5126
+    width: 1990
+    height: 1750
+  wheelbase_mm: 3088
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 60.33
+  platform: AEP3.0 · 全域800V
+  drive: 单电机后驱 · 后250kW
+  charge: 5C闪充（10min 30%-80%） · 最大快充功率310kW
+  accel_s: 7.5
+  top_speed_kmh: null
+  warranty: 三电终身质保（限首任非营运车主，每自然年行驶≤5万公里） · 6年或15万公里超长整车质保 · 8年或16万公里空气弹簧质保 · 8年或16万公里增程器质保
+  adas: 广汽GSD高级智能驾驶辅助（含高速智驾和城区智驾） · NVIDIA DRIVE Orin-X · 激光雷达×1
+  cockpit: 高通骁龙8295P · 17.3英寸3K中控屏 · 27英寸W-HUD · ADiGO SOUND 24扬声器 · 二排17.3英寸吸顶屏
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核

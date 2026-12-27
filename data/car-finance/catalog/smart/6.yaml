@@ -1,0 +1,163 @@
+id: '6'
+name: 'smart #6'
+order: 5
+spec_url: https://www.smart.cn/zh-cn/configuration/smart-6
+finance_url: https://www.smart.cn/zh-cn/calculate
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 45
+policy_period: 2026-12-27 至 2026-12-31
+policy_deadline: null
+down_rule: null
+terms: 官方金融方案说明页：奔驰汽车金融/奔驰租赁最低贷款/融资额度 50,000 元、招商银行最低融资额度 30,000 元；支持个人/企业购车，可提前还款（各机构要求为准）
+benefits: smart汽车不收取任何形式的金融服务相关费用；合作机构年化利率均采用单利方法计算，利率详情以近似折算年化利率为准
+exclusive: null
+banks: 吉致汽车金融、奔驰汽车金融、奔驰租赁、招商银行、微众银行、交通银行、中国农业银行、中国银行、邮储银行、浙商银行、天下达融租（官方金融方案说明页列明的
+  11 家合作金融机构）
+subsidy: 2025-09-01《个人消费贷款财政贴息政策实施方案》、2026-01-01《关于优化实施个人消费贷款财政贴息政策有关事项的通知》、2026-08-21《关于进一步做好财政金融协同促内需政策有关工作的通知》三份官方文件（适用微众/交行/邮储/吉致/农行/中行/招行/浙商等机构）
+charger_benefit: null
+charger_source: null
+models:
+- id: smart-6-1675-pro
+  model: '#6 1675 Pro'
+  trim: 1675 Pro
+  powertrain: 插混
+  price: 179900
+  list_price: 179900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 135
+  battery: 磷酸铁锂 · 20kWh
+  level: null
+  body: Hatchback
+  seats: 5
+  size_mm:
+    length: 4906
+    width: 1922
+    height: 1508
+  wheelbase_mm: 2926
+  curb_kg: null
+  trunk: 525L/1315L（二排座椅放倒）
+  launch: null
+  battery_kwh: 20
+  platform: null
+  drive: 前驱 200kW（系统最大功率 320kW · 系统最大扭矩 635N·m）
+  charge: 直流超速充电 <20min（SOC 30%~80%）· 油箱 60L
+  accel_s: 7.1
+  top_speed_kmh: null
+  warranty: null
+  adas: 智能驾驶辅助系统（无图高阶智驾，标配激光雷达）
+  cockpit: AMD V2000桌面级高算力芯片 · 13英寸AMOLED 2.5K中控屏 · 10.2英寸全彩液晶仪表 · 25.6英寸AR增强型抬头显示
+    · 森海塞尔典范音响套装
+  schemes: []
+  finance_note: 官网金融计算器未收录该版本（2026-12-27 实测），无官方月供数字，2027-01-04 刷新时复核
+- id: smart-6-1810-max
+  model: '#6 1810 Max'
+  trim: 1810 Max
+  powertrain: 插混
+  price: 199900
+  list_price: 209900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 285
+  battery: 磷酸铁锂 · 41.46kWh
+  level: null
+  body: Hatchback
+  seats: 5
+  size_mm:
+    length: 4906
+    width: 1922
+    height: 1508
+  wheelbase_mm: 2926
+  curb_kg: null
+  trunk: 525L/1315L（二排座椅放倒）
+  launch: null
+  battery_kwh: 41.46
+  platform: null
+  drive: 前驱 200kW（系统最大功率 320kW · 系统最大扭矩 635N·m）
+  charge: 直流超速充电 <15min（SOC 30%~80%）· 油箱 60L
+  accel_s: 6.7
+  top_speed_kmh: null
+  warranty: null
+  adas: 智能驾驶辅助系统（无图高阶智驾，标配激光雷达）
+  cockpit: AMD V2000桌面级高算力芯片 · 13英寸AMOLED 2.5K中控屏 · 10.2英寸全彩液晶仪表 · 25.6英寸AR增强型抬头显示
+    · 森海塞尔典范音响套装
+  schemes:
+  - id: smart-6-1810-max-s1
+    name: 限时前2年免息（前2年0息）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 3382
+    - from: 25
+      to: 60
+      m: 3887
+    tail: 0
+    interest: 18200
+    annual_rate: 2.99
+    note: 官网金融计算器（限时前2年免息 · 中国农业银行 · 首付0% · 60期）：分段月供 1–24月 ¥3,381.67、25–60月 ¥3,887.23；总利息
+      ¥18,200.13；年化费率 2.99%；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31；注意：计算器试算基准价
+      ¥202,900 与配置表当期权益价 ¥199,900 差 ¥3,000（计算器价含默认选装或未同步调价，方案数字按计算器官方原值记录）
+    source: https://www.smart.cn/zh-cn/calculate
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+- id: smart-6-1810-ultra
+  model: '#6 1810 Ultra'
+  trim: 1810 Ultra
+  powertrain: 插混
+  price: 219900
+  list_price: 229900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 285
+  battery: 磷酸铁锂 · 41.46kWh
+  level: null
+  body: Hatchback
+  seats: 5
+  size_mm:
+    length: 4906
+    width: 1922
+    height: 1508
+  wheelbase_mm: 2926
+  curb_kg: null
+  trunk: 525L/1315L（二排座椅放倒）
+  launch: null
+  battery_kwh: 41.46
+  platform: null
+  drive: 前驱 200kW（系统最大功率 320kW · 系统最大扭矩 635N·m）
+  charge: 直流超速充电 <15min（SOC 30%~80%）· 油箱 60L
+  accel_s: 6.7
+  top_speed_kmh: null
+  warranty: null
+  adas: 智能驾驶辅助系统（无图高阶智驾，标配激光雷达）
+  cockpit: AMD V2000桌面级高算力芯片 · 13英寸AMOLED 2.5K中控屏 · 10.2英寸全彩液晶仪表 · 25.6英寸AR增强型抬头显示
+    · 森海塞尔典范音响套装
+  schemes:
+  - id: smart-6-1810-ultra-s1
+    name: 限时前2年免息（前2年0息）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 3715
+    - from: 25
+      to: 60
+      m: 4270
+    tail: 0
+    interest: 19994
+    annual_rate: 2.99
+    note: 官网金融计算器（限时前2年免息 · 中国农业银行 · 首付0% · 60期）：分段月供 1–24月 ¥3,715.00、25–60月 ¥4,270.39；总利息
+      ¥19,994.13；年化费率 2.99%；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31；注意：计算器试算基准价
+      ¥222,900 与配置表当期权益价 ¥219,900 差 ¥3,000（计算器价含默认选装或未同步调价，方案数字按计算器官方原值记录）
+    source: https://www.smart.cn/zh-cn/calculate
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official

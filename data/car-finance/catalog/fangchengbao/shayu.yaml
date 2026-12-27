@@ -1,0 +1,70 @@
+id: shayu
+name: 鲨鱼
+order: 7
+spec_url: https://www.fangchengbao.com/compare.html?carSeries=34
+finance_url: https://www.fangchengbao.com/financial
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: null
+policy_period: 2026-12-27 至 2026-12-31
+policy_deadline: null
+down_rule: 首付比例 1%–90%（计算器默认 15%）
+terms: 贴息贷（比亚迪汽金）/ 弹性贷
+benefits: 官方金融计算器方案：比亚迪汽金·贴息贷（0 利息）或弹性贷
+exclusive: null
+banks: 比亚迪汽金 / 比亚迪融资租赁
+subsidy: 以金融机构实际审核为准
+charger_benefit: null
+charger_source: null
+models:
+- id: fangchengbao-shayu-shark
+  model: 鲨鱼 鲨鱼皮卡
+  trim: 鲨鱼皮卡
+  powertrain: 插混
+  price: 216800
+  list_price: 216800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 125
+  battery: 刀片电池 · 32.16kWh
+  level: null
+  body: 非承载式
+  seats: 5
+  size_mm:
+    length: 5457
+    width: 1971
+    height: 1925
+  wheelbase_mm: 3260
+  curb_kg: 2710
+  trunk: null
+  launch: null
+  battery_kwh: 32.16
+  platform: DMO+超级混动越野平台
+  drive: 智能四驱（混动专用1.5T 135kW）
+  charge: 交流 6.6kW / 直流 55kW 标配
+  accel_s: 5.7
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: null
+  cockpit: null
+  schemes:
+  - id: fangchengbao-shayu-shark-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 32520
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 15357
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 32,520 元），融资 184,280 元，12 期月供 15,357 元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官方金融计算器主推方案见 schemes；0-100 加速 5.7s、纯电续航 125km 均为 NEDC 口径（官网仅公布 NEDC），2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/compare.html?carSeries=34
+  finance_url: https://www.fangchengbao.com/financial

@@ -11,7 +11,7 @@ subsidy: 0 息方案不适用国家贴息
 charger_benefit: 不含；需另行购买（官方商城第三代家庭充电桩单相版 ¥2,599 起，40 米安装服务包 ¥4,599 起）
 charger_source: https://shop.tesla.cn/category/charging
 repair_economy: M
-repair_economy_basis: C-IASI 2024 年测评车型第三次结果发布（2025-07-29 公布）· 被测 2023 款 后轮驱动版
+repair_economy_basis: C-IASI 2024 年测评车型第三次结果发布（2025-07-29 公布）· 被测 2023 款 后轮驱动版（TSL7000BEVAR7）
 repair_economy_source: https://www.ciasi.org.cn/products/show-925.html
 models:
 - id: tesla-model-3-rwd
@@ -141,7 +141,8 @@ models:
   list_price: 285500
   cltc_kwh_100km: 12.1
   cltc_source: https://www.jisuepc.com/announce/TSL7000BEVBA4/1910954
-  cltc_note: 工信部公告 TSL7000BEVBA4（备案 GD20260910163310001）：753km 档 12.1kWh/100km（19 寸 738km 档为 12.4）；一鹿有车参数页一致
+  cltc_note: 工信部公告 TSL7000BEVBA4（备案 GD20260910163310001）：753km 档 12.1kWh/100km（19
+    寸 738km 档为 12.4）；一鹿有车参数页一致
   range_km: 753
   battery: 78.4kWh 三元锂 · LG
   level: 中型车
@@ -157,7 +158,7 @@ models:
   launch: '2026-10-01'
   battery_kwh: 78.4
   platform: null
-  drive: 双电机全轮驱动 370kW
+  drive: 双电机全轮驱动 331kW（工信部第375批公告：前137kW/后194kW）
   charge: 快充功率 250kW
   accel_s: 3.8
   top_speed_kmh: 200
@@ -195,9 +196,11 @@ models:
   list_price: 339500
   cltc_kwh_100km: 14.2
   cltc_source: https://www.jisuepc.com/announce/TSL7000BEVBA5/1942584
-  cltc_note: 工信部公告 TSL7000BEVBA5（备案 GD20250818091710001）：647km 档 14.2kWh/100km（另有 670km 档 13.7）；一鹿有车参数页一致；2026-12-26 订正：工信部公告第 383 批批复整备质量 1,851kg，储能装置为三元锂离子电池（单体生产企业：爱尔集新能源（南京）有限公司）
+  cltc_note: 工信部公告 TSL7000BEVBA5（备案 GD20250818091710001）：647km 档 14.2kWh/100km（另有
+    670km 档 13.7）；一鹿有车参数页一致；2026-12-26 订正：工信部公告第 383 批批复整备质量 1,851kg，储能装置为三元锂离子电池（单体生产企业：爱尔集新能源（南京）有限公司）；2026-12-27
+    复核公告原文：三元锂确认，容量未公布，维持 battery_kwh null
   range_km: 647
-  battery: null
+  battery: 三元锂 · 爱尔集新能源（南京）（工信部公告第 383 批复，容量未公布）
   level: 中型车
   body: 4门5座三厢车
   seats: 5
@@ -212,7 +215,7 @@ models:
   battery_kwh: null
   platform: null
   drive: 双电机全轮驱动 460马力
-  charge: null
+  charge: 快充功率 250kW（官网设计页「最高充电功率 250 千瓦」选项）
   accel_s: 3.1
   top_speed_kmh: 261
   warranty: 整车4年/8万公里 · 三电8年/16万公里

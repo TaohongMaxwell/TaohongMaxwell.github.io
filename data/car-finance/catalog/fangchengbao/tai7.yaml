@@ -1,0 +1,386 @@
+id: tai7
+name: 钛7
+order: 3
+spec_url: https://www.fangchengbao.com/disposition-tai7
+finance_url: https://www.fangchengbao.com/financial
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 25266
+policy_period: 2026-12-27 至 2026-12-31
+policy_deadline: null
+down_rule: 首付比例 1%–90%（计算器默认 15%）
+terms: 贴息贷（比亚迪汽金）/ 弹性贷
+benefits: 官方金融计算器方案：比亚迪汽金·贴息贷（0 利息）或弹性贷
+exclusive: null
+banks: 比亚迪汽金 / 比亚迪融资租赁
+subsidy: 以金融机构实际审核为准
+charger_benefit: null
+charger_source: null
+models:
+- id: fangchengbao-tai7-135pro
+  model: 钛7 135KM两驱Pro版
+  trim: 135KM两驱Pro版
+  powertrain: 插混
+  price: 179800
+  list_price: 179800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 135
+  battery: null
+  level: 中大型SUV
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4999
+    width: 1995
+    height: 1865
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 26.6
+  platform: null
+  drive: 前驱 200kW
+  charge: 直流快充 17.5 分钟（30%~80%）
+  accel_s: 7.9
+  top_speed_kmh: 190
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: null
+  cockpit: 15.6英寸高清中控屏
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字，2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-tai7
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-tai7-200max
+  model: 钛7 200KM两驱Max版
+  trim: 200KM两驱Max版
+  powertrain: 插混
+  price: 189800
+  list_price: 189800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 200
+  battery: null
+  level: 中大型SUV
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4999
+    width: 1995
+    height: 1865
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 35.6
+  platform: null
+  drive: 前驱 200kW
+  charge: 直流快充 17.5 分钟（30%~80%）
+  accel_s: 7.5
+  top_speed_kmh: 190
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: null
+  cockpit: 15.6英寸高清中控屏
+  schemes:
+  - id: fangchengbao-tai7-200max-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 28470
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 13444
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 28,470 元），融资 161,330 元，12 期月供 13,444
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/disposition-tai7
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-tai7-1904max
+  model: 钛7 190KM四驱Max版
+  trim: 190KM四驱Max版
+  powertrain: 插混
+  price: 206800
+  list_price: 206800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 190
+  battery: null
+  level: 中大型SUV
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4999
+    width: 1995
+    height: 1865
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 35.6
+  platform: null
+  drive: 智能电四驱 前160kW+后200kW
+  charge: 直流快充 17.5 分钟（30%~80%）
+  accel_s: 4.5
+  top_speed_kmh: 190
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: null
+  cockpit: 15.6英寸高清中控屏
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字，2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-tai7
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-tai7-1904ultra
+  model: 钛7 190KM四驱Ultra版
+  trim: 190KM四驱Ultra版
+  powertrain: 插混
+  price: 219800
+  list_price: 219800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 190
+  battery: null
+  level: 中大型SUV
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4999
+    width: 1995
+    height: 1865
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 35.6
+  platform: null
+  drive: 智能电四驱 前160kW+后200kW
+  charge: 直流快充 17.5 分钟（30%~80%）
+  accel_s: 4.5
+  top_speed_kmh: 190
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: null
+  cockpit: 15.6英寸高清中控屏
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字，2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-tai7
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-tai7-cr315max
+  model: 钛7 315KM两驱Max版
+  trim: 315KM两驱Max版
+  powertrain: 插混
+  price: 195800
+  list_price: 195800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 315
+  battery: null
+  level: 中大型SUV
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4999
+    width: 1995
+    height: 1865
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 50
+  platform: null
+  drive: 前驱
+  charge: 直流快充 13.9 分钟（30%~80%）
+  accel_s: 7.9
+  top_speed_kmh: 190
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: null
+  cockpit: null
+  schemes:
+  - id: fangchengbao-tai7-cr315max-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 29370
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 13869
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 29,370 元），融资 166,430 元，12 期月供 13,869
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/disposition-tai7
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-tai7-cr3004ultra
+  model: 钛7 300KM四驱Ultra版
+  trim: 300KM四驱Ultra版
+  powertrain: 插混
+  price: 225800
+  list_price: 225800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 300
+  battery: null
+  level: 中大型SUV
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4999
+    width: 1995
+    height: 1865
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 50
+  platform: null
+  drive: 智能电四驱
+  charge: 直流快充 13.9 分钟（30%~80%）
+  accel_s: 4.5
+  top_speed_kmh: 190
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: null
+  cockpit: null
+  schemes:
+  - id: fangchengbao-tai7-cr3004ultra-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 33870
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 15994
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 33,870 元），融资 191,930 元，12 期月供 15,994
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/disposition-tai7
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-tai7-ev675
+  model: 钛7 675KM后驱闪充版
+  trim: 675KM后驱闪充版
+  powertrain: 纯电
+  price: 199800
+  list_price: 199800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 675
+  battery: 磷酸铁锂 · 92kWh
+  level: 中大型SUV
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4999
+    width: 1995
+    height: 1865
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 92
+  platform: null
+  drive: 后驱
+  charge: 10%-70% 5分钟 / 10%-97% 9分钟
+  accel_s: 7.3
+  top_speed_kmh: 240
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: null
+  cockpit: null
+  schemes:
+  - id: fangchengbao-tai7-ev675-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 29970
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 14153
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 29,970 元），融资 169,830 元，12 期月供 14,153
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/disposition-tai7
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-tai7-ev755
+  model: 钛7 755KM后驱闪充版
+  trim: 755KM后驱闪充版
+  powertrain: 纯电
+  price: 209800
+  list_price: 209800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 755
+  battery: 磷酸铁锂 · 105.7kWh
+  level: 中大型SUV
+  body: 承载式
+  seats: 5
+  size_mm:
+    length: 4999
+    width: 1995
+    height: 1865
+  wheelbase_mm: 2920
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 105.7
+  platform: null
+  drive: 后驱
+  charge: 10%-70% 5分钟 / 10%-97% 9分钟
+  accel_s: 7.5
+  top_speed_kmh: 240
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: null
+  cockpit: null
+  schemes:
+  - id: fangchengbao-tai7-ev755-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 31470
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 14861
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 31,470 元），融资 178,330 元，12 期月供 14,861
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/disposition-tai7
+  finance_url: https://www.fangchengbao.com/financial
+  extra_specs:
+    四驱选装: 后驱标配；四驱+天神之眼B选装包（价值30,000元）指导价239,800、0-100 4.5s
+repair_economy: A
+repair_economy_basis: C-IASI 2025 年测评车型第四次结果发布（2026-05-28 公布）· 被测 2025 款 135KM两驱Pro版
+  / 190KM四驱Ultra版（QCJ6500BG6HEV / QCJ6500BG6HEV4）
+repair_economy_source: https://www.ciasi.org.cn/products/show-1010.html

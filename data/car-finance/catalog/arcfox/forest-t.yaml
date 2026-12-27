@@ -1,0 +1,280 @@
+id: forest-t
+name: 阿尔法T 森林版
+order: 14
+spec_url: 'https://www.arcfox.com.cn/deployment-forestT.html'
+finance_url: 'https://www.arcfox.com.cn/calculator.html'
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: 森系综合权益：购车优享4项专属权益用车权益；新春限时2重礼：购车即赠新春礼包 · 推荐购车享至高500吉福值；权益有效期截止至2026-12-31
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+-
+  id: arcfox-forest-t-480
+  model: 阿尔法T 森林版 480
+  trim: '480'
+  powertrain: 纯电
+  price: 185800
+  list_price: 185800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 480
+  battery: 智能恒温电池包（IP68级防尘防水）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4788
+    width: 1940
+    height: 1683
+  wheelbase_mm: 2915
+  curb_kg: null
+  trunk: 462/1357
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 两驱
+  charge: 0.43h · 慢充11.4h
+  accel_s: 8.0
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-forest-t-480-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 8361
+    tail: 0
+    interest: 14862
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=185800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-forest-t-480-e
+  model: 阿尔法T 森林版 480E
+  trim: 480E
+  powertrain: 纯电
+  price: 205800
+  list_price: 205800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 480
+  battery: 智能恒温电池包（IP68级防尘防水）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4788
+    width: 1940
+    height: 1683
+  wheelbase_mm: 2915
+  curb_kg: null
+  trunk: 462/1357
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 两驱
+  charge: 0.43h · 慢充11.4h
+  accel_s: 8.0
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-forest-t-480-e-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 9261
+    tail: 0
+    interest: 16462
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=205800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-forest-t-688-e
+  model: 阿尔法T 森林版 688E
+  trim: 688E
+  powertrain: 纯电
+  price: 245800
+  list_price: 245800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 688
+  battery: 智能恒温电池包（IP68级防尘防水）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4788
+    width: 1940
+    height: 1683
+  wheelbase_mm: 2915
+  curb_kg: null
+  trunk: 462/1357
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 两驱
+  charge: 0.5h · 慢充15.2h
+  accel_s: 8.4
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-forest-t-688-e-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 11061
+    tail: 0
+    interest: 19662
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=245800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-forest-t-688-e-plus
+  model: 阿尔法T 森林版 688E+
+  trim: 688E+
+  powertrain: 纯电
+  price: 254800
+  list_price: 254800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 688
+  battery: 智能恒温电池包（IP68级防尘防水）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4788
+    width: 1940
+    height: 1683
+  wheelbase_mm: 2915
+  curb_kg: null
+  trunk: 462/1357
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 两驱
+  charge: 0.5h · 慢充15.2h
+  accel_s: 8.4
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-forest-t-688-e-plus-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 11466
+    tail: 0
+    interest: 20382
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=254800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-forest-t-600-d
+  model: 阿尔法T 森林版 600D
+  trim: 600D
+  powertrain: 纯电
+  price: 280800
+  list_price: 280800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 600
+  battery: 智能恒温电池包（IP68级防尘防水）
+  level: 中型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4788
+    width: 1940
+    height: 1683
+  wheelbase_mm: 2915
+  curb_kg: null
+  trunk: 462/1357
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 四驱
+  charge: 0.5h · 慢充15.2h
+  accel_s: 4.6
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-forest-t-600-d-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 12636
+    tail: 0
+    interest: 22461
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=280800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）

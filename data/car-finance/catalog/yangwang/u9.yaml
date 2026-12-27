@@ -1,0 +1,61 @@
+id: u9
+name: 仰望U9
+order: 3
+spec_url: https://www.yangwangauto.com/car-u9-detail
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+policy_period: 2026-10-01 至 2026-12-31
+policy_deadline: '2026-12-31'
+terms: 2026年10月1日至2026年12月31日（含）支付仰望U9定金的用户可享限时权益
+benefits: 仰望U9限时尊享购车权益：整车包修期6年或15万公里；三电系统终身保修（首任车主）；8年免费保养；8年免费无忧道路救援；终身免费充电桩及安装；终身免费维保上门取送车（12次/年）；10年免费5G车联网流量（100GB/月）；10年免费紧急救援（E-Call）；10年免费智慧客服（I-Call）；10年免费云服务；终身免费系统OTA升级；1年免费车机App会员权益；金融优选：超低首付低至0元、超低月供每月低至4,628元、超低费率年化2.99%起、灵活尾款10%-50%可选
+down_rule: 金融优选：超低首付低至0元 · 超低月供每月低至4,628元 · 超低费率年化2.99%起 · 灵活尾款10%-50%可选（无逐配置首付/期数官方数字，不入
+  schemes）
+subsidy: 增换购礼遇：仰望车主增换购50,000元、增购30,000元、换购至高30,000元补贴可直接抵扣车款（2026年12月31日（含）前支付仰望U9定金的增换购用户）
+charger_benefit: 终身免费充电桩及安装服务
+charger_source: https://www.yangwangauto.com/car-u9-detail
+models:
+- id: yangwang-u9-2026
+  model: 仰望U9
+  trim: U9
+  powertrain: 纯电
+  price: 1800000
+  list_price: 1800000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 450
+  battery: 刀片电池
+  level: null
+  body: 承载式车身
+  seats: 2
+  size_mm:
+    length: 4966
+    width: 2029
+    height: 1311
+  wheelbase_mm: 2900
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 80
+  platform: 易四方 · 云辇-X智能全主动车身控制系统
+  drive: 四电机智能四驱（单电机最大功率240kW，整车最大功率960kW）
+  charge: 直流双枪快充 10min（30%-80%，最大功率500kW）· 交流慢充 7小时（30%-80%，7kW）
+  accel_s: 2.36
+  top_speed_kmh: 300
+  warranty: 整车包修期6年或15万公里 · 三电系统终身保修服务（首任车主）
+  adas: null
+  cockpit: DiLink智能网联系统（比亚迪和高通定制开发4nm 5G芯片 · 12.3英寸Mini LED中控屏 · 10.25英寸Mini LED仪表屏）
+  extra_specs:
+    四电机最大马力: 1306Ps（导航菜单宣传口径为1300匹）
+    整车最大扭矩: 1680N·m
+    四电机峰值转速: 21000rpm
+    实测最高车速（宣传口径）: 391.94km/h（导航参数区）/ 309.19km/h（页面描述区），与参数页「最高车速300km/h」为不同口径
+    辅助驾驶硬件（官网参数页「辅助驾驶功能」行原文）: 毫米波雷达4个、超声波雷达12个、环视摄像头4个、前视摄像头2个、驾驶员监测摄像头1个
+  schemes: []
+  finance_note: 官网无公开金融试算器，「金融优选」仅政策措辞（超低首付0元起/月供低至4,628元/费率2.99%起/尾款10%-50%可选），无逐配置首付/期数/月供官方数字，2027-01-04
+    刷新时复核
+res_default: null
+sales: 2
+exclusive: null
+banks: null

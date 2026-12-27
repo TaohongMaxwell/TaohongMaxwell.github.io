@@ -5,7 +5,7 @@ finance_url: https://hima.auto/wenjie/financing-calculator/
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: null
-sales: null
+sales: 8548
 policy_period: 2026-12-01 至 2027-01-04
 policy_deadline: 2027-01-04 前完成大定（定金）
 down_rule: 0首付起（0首付起：在应付购车尾款金额内最低首付金额为0元，不含已付定金及尾款权益）
@@ -38,7 +38,7 @@ models:
     height: 1845
   wheelbase_mm: 3125
   curb_kg: 2920
-  trunk: '三排可前后移动/对折 434~1343 L'
+  trunk: 三排可前后移动/对折 434~1343 L
   launch: null
   battery_kwh: 60
   platform: 华为巨鲸 800V 高压电池平台3.0
@@ -86,7 +86,7 @@ models:
     height: 1845
   wheelbase_mm: 3125
   curb_kg: 2995
-  trunk: '三排可前后移动/对折 434~1343 L'
+  trunk: 三排可前后移动/对折 434~1343 L
   launch: null
   battery_kwh: 75.4
   platform: 华为巨鲸 800V 高压电池平台3.0
@@ -134,7 +134,7 @@ models:
     height: 1845
   wheelbase_mm: 3125
   curb_kg: 2945
-  trunk: '三排可前后移动/对折 434~1343 L'
+  trunk: 三排可前后移动/对折 434~1343 L
   launch: null
   battery_kwh: 120
   platform: 华为巨鲸 800V 高压电池平台3.0
@@ -182,7 +182,7 @@ models:
     height: 1845
   wheelbase_mm: 3125
   curb_kg: 3030
-  trunk: '三排可前后移动/对折 434~1343 L'
+  trunk: 三排可前后移动/对折 434~1343 L
   launch: null
   battery_kwh: 120
   platform: 华为巨鲸 800V 高压电池平台3.0
@@ -230,7 +230,7 @@ models:
     height: 1845
   wheelbase_mm: 3125
   curb_kg: 2920
-  trunk: '二排可对折 1063~2436 L（二排不可对折 789 L）'
+  trunk: 二排可对折 1063~2436 L（二排不可对折 789 L）
   launch: null
   battery_kwh: 60
   platform: 华为巨鲸 800V 高压电池平台3.0
@@ -278,7 +278,7 @@ models:
     height: 1845
   wheelbase_mm: 3125
   curb_kg: 2995
-  trunk: '二排不可对折 789 L'
+  trunk: 二排不可对折 789 L
   launch: null
   battery_kwh: 75.4
   platform: 华为巨鲸 800V 高压电池平台3.0
@@ -326,7 +326,7 @@ models:
     height: 1845
   wheelbase_mm: 3125
   curb_kg: 2945
-  trunk: '二排可对折 1063~2436 L（二排不可对折 789 L）'
+  trunk: 二排可对折 1063~2436 L（二排不可对折 789 L）
   launch: null
   battery_kwh: 120
   platform: 华为巨鲸 800V 高压电池平台3.0
@@ -374,7 +374,7 @@ models:
     height: 1845
   wheelbase_mm: 3125
   curb_kg: 3030
-  trunk: '二排不可对折 789 L'
+  trunk: 二排不可对折 789 L
   launch: null
   battery_kwh: 120
   platform: 华为巨鲸 800V 高压电池平台3.0
@@ -402,3 +402,7 @@ models:
     collected_at: '2026-12-26'
     valid_until: '2027-01-04'
     verify_status: official
+repair_economy: G
+repair_economy_basis: C-IASI 2024 年测评车型第二次结果发布（2025-03-20 公布）· 被测 2024 款 增程 Max 版
+  42kWh 6 座版（SKE6520SSHEVAS）
+repair_economy_source: https://www.ciasi.org.cn/products/show-977.html

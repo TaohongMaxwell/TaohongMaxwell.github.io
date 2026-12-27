@@ -1,0 +1,367 @@
+id: es8
+name: ES8
+order: 7
+spec_url: https://www.nio.cn/configurator/ES8
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 7499
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: nio-es8-five-lingyun
+  model: ES8五座玄金揽月特别版
+  trim: 五座玄金揽月特别版
+  powertrain: 纯电
+  price: 434800
+  list_price: 434800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 640
+  battery: 长续航102kWh
+  level: 全场景科技旗舰SUV
+  body: null
+  seats: 5
+  size_mm:
+    length: 5280
+    width: 2010
+    height: 1800
+  wheelbase_mm: 3130
+  curb_kg: null
+  trunk: 1334L（含隐藏式储物格）
+  launch: null
+  battery_kwh: 102.0
+  platform: 全域900V高压架构
+  drive: 双电机智能四驱 · 520kW
+  charge: 4C快充
+  accel_s: 3.9
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 434800
+    list_price: 434800
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 326800
+    list_price: 326800
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  extra_specs:
+    专属配置: 玄金饰件，专属镭雕金线，专属尾标，揽月套装
+- id: nio-es8-five-signature
+  model: ES8五座行政签名版
+  trim: 五座行政签名版
+  powertrain: 纯电
+  price: 422800
+  list_price: 422800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 640
+  battery: 长续航102kWh
+  level: 全场景科技旗舰SUV
+  body: null
+  seats: 5
+  size_mm:
+    length: 5280
+    width: 2010
+    height: 1800
+  wheelbase_mm: 3130
+  curb_kg: null
+  trunk: 1334L（含隐藏式储物格）
+  launch: null
+  battery_kwh: 102.0
+  platform: 全域900V高压架构
+  drive: 双电机智能四驱 · 520kW
+  charge: 4C快充
+  accel_s: 3.9
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 422800
+    list_price: 422800
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 314800
+    list_price: 314800
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  extra_specs:
+    签名版专属设计套装: 签名版专属尾标、外后视镜迎宾光毯、门板迎宾光毯、迎宾门槛饰条、座椅金属饰条、座椅V型缝线（标配）
+- id: nio-es8-five-luxury
+  model: ES8五座行政豪华版
+  trim: 五座行政豪华版
+  powertrain: 纯电
+  price: 382800
+  list_price: 382800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 640
+  battery: 长续航102kWh
+  level: 全场景科技旗舰SUV
+  body: null
+  seats: 5
+  size_mm:
+    length: 5280
+    width: 2010
+    height: 1800
+  wheelbase_mm: 3130
+  curb_kg: null
+  trunk: 1334L（含隐藏式储物格）
+  launch: null
+  battery_kwh: 102.0
+  platform: 全域900V高压架构
+  drive: 双电机智能四驱 · 520kW
+  charge: 4C快充
+  accel_s: 3.9
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 382800
+    list_price: 382800
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 274800
+    list_price: 274800
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  extra_specs:
+    选装: 智能高清投影大灯HDPL ¥20,000；智能调光隐私车窗 ¥20,000
+- id: nio-es8-six-lingyun
+  model: ES8六座玄金揽月特别版
+  trim: 六座玄金揽月特别版
+  powertrain: 纯电
+  price: 458800
+  list_price: 458800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 635
+  battery: 长续航102kWh
+  level: 全场景科技旗舰SUV
+  body: null
+  seats: 6
+  size_mm:
+    length: 5280
+    width: 2010
+    height: 1800
+  wheelbase_mm: 3130
+  curb_kg: null
+  trunk: 547L（含隐藏式储物格）
+  launch: null
+  battery_kwh: 102.0
+  platform: 全域900V高压架构
+  drive: 双电机智能四驱 · 520kW
+  charge: 4C快充
+  accel_s: 3.97
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 458800
+    list_price: 458800
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 350800
+    list_price: 350800
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+- id: nio-es8-six-signature
+  model: ES8六座行政签名版
+  trim: 六座行政签名版
+  powertrain: 纯电
+  price: 446800
+  list_price: 446800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 635
+  battery: 长续航102kWh
+  level: 全场景科技旗舰SUV
+  body: null
+  seats: 6
+  size_mm:
+    length: 5280
+    width: 2010
+    height: 1800
+  wheelbase_mm: 3130
+  curb_kg: null
+  trunk: 547L（含隐藏式储物格）
+  launch: null
+  battery_kwh: 102.0
+  platform: 全域900V高压架构
+  drive: 双电机智能四驱 · 520kW
+  charge: 4C快充
+  accel_s: 3.97
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 446800
+    list_price: 446800
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 338800
+    list_price: 338800
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  extra_specs:
+    签名版专属设计套装: 签名版专属尾标、外后视镜迎宾光毯、门板迎宾光毯、迎宾门槛饰条、座椅金属饰条、座椅V型缝线（标配）
+- id: nio-es8-six-luxury
+  model: ES8六座行政豪华版
+  trim: 六座行政豪华版
+  powertrain: 纯电
+  price: 406800
+  list_price: 406800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 635
+  battery: 长续航102kWh
+  level: 全场景科技旗舰SUV
+  body: null
+  seats: 6
+  size_mm:
+    length: 5280
+    width: 2010
+    height: 1800
+  wheelbase_mm: 3130
+  curb_kg: null
+  trunk: 547L（含隐藏式储物格）
+  launch: null
+  battery_kwh: 102.0
+  platform: 全域900V高压架构
+  drive: 双电机智能四驱 · 520kW
+  charge: 4C快充
+  accel_s: 3.97
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 406800
+    list_price: 406800
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 298800
+    list_price: 298800
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+- id: nio-es8-seven-luxury
+  model: ES8七座行政豪华版
+  trim: 七座行政豪华版
+  powertrain: 纯电
+  price: 406800
+  list_price: 406800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 635
+  battery: 长续航102kWh
+  level: 全场景科技旗舰SUV
+  body: null
+  seats: 7
+  size_mm:
+    length: 5280
+    width: 2010
+    height: 1800
+  wheelbase_mm: 3130
+  curb_kg: null
+  trunk: 547L（含隐藏式储物格）
+  launch: null
+  battery_kwh: 102.0
+  platform: 全域900V高压架构
+  drive: 双电机智能四驱 · 520kW
+  charge: 4C快充
+  accel_s: 3.97
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 406800
+    list_price: 406800
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 298800
+    list_price: 298800
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+repair_economy: G
+repair_economy_basis: C-IASI 2025 年测评车型第三次结果发布（2026-03-26 公布）· 被测 2026 款 六座行政豪华版（NAL6533BSEVE1）
+repair_economy_source: https://www.ciasi.org.cn/products/show-1000.html

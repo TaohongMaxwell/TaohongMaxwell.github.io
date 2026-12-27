@@ -1,0 +1,119 @@
+id: ssr
+name: 昊铂SSR
+order: 5
+spec_url: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfc3Ny&force_wap=1
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: null
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: 广汽汇理汽车金融 · 广汽汇理租赁（官网页脚合作机构）
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: hyptec-ssr-base
+  model: 昊铂SSR
+  trim: SSR
+  powertrain: 纯电
+  price: 1286000
+  list_price: 1286000
+  cltc_kwh_100km: 16.7
+  cltc_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfc3Ny&force_wap=1
+  cltc_note: 百公里耗电量[kWh/100km]
+  range_km: 506
+  battery: '三元锂 74.69kWh'
+  level: 超级跑车
+  body: 2门2座
+  seats: 2
+  size_mm:
+    length: 4556
+    width: 1988
+    height: 1230
+  wheelbase_mm: 2650
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 74.69
+  platform: 900V高压平台
+  drive: 电动机总功率 900kW · 总扭矩 1230N·m · 电驱峰值总功率 900kW
+  charge: 外接快充/慢充 · 双向高功率充放电
+  accel_s: 2.3
+  top_speed_kmh: null
+  warranty: null
+  adas: CCS定速巡航 · 360°全景影像 · 电子声浪
+  cockpit: 8.88英寸液晶组合仪表 · 14.6英寸多功能触摸显示屏 · 高端音响（车内8个扬声器 + 车外2个）
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: hyptec-ssr-sprint
+  model: 昊铂SSR Sprint 极速版
+  trim: Sprint 极速版
+  powertrain: 纯电
+  price: 1386000
+  list_price: 1386000
+  cltc_kwh_100km: 16.7
+  cltc_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfc3Ny&force_wap=1
+  cltc_note: 百公里耗电量[kWh/100km]
+  range_km: 506
+  battery: '三元锂 74.69kWh'
+  level: 超级跑车
+  body: 2门2座
+  seats: 2
+  size_mm:
+    length: 4556
+    width: 1988
+    height: 1230
+  wheelbase_mm: 2650
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 74.69
+  platform: 900V高压平台
+  drive: 电动机总功率 900kW · 总扭矩 1230N·m · 电驱峰值总功率 900kW
+  charge: 外接快充/慢充 · 双向高功率充放电
+  accel_s: 1.9
+  top_speed_kmh: null
+  warranty: null
+  adas: CCS定速巡航 · 360°全景影像 · 电子声浪
+  cockpit: 8.88英寸液晶组合仪表 · 14.6英寸多功能触摸显示屏 · 高端音响（车内8个扬声器 + 车外2个）
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: hyptec-ssr-ultimate
+  model: 昊铂SSR Ultimate赛道版
+  trim: Ultimate赛道版
+  powertrain: 纯电
+  price: 1686000
+  list_price: 1686000
+  cltc_kwh_100km: 16.7
+  cltc_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfc3Ny&force_wap=1
+  cltc_note: 百公里耗电量[kWh/100km]
+  range_km: 506
+  battery: '三元锂 74.69kWh'
+  level: 超级跑车
+  body: 2门2座
+  seats: 2
+  size_mm:
+    length: 4556
+    width: 1988
+    height: 1230
+  wheelbase_mm: 2650
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 74.69
+  platform: 900V高压平台
+  drive: 电动机总功率 900kW · 总扭矩 1230N·m · 电驱峰值总功率 900kW
+  charge: 外接快充/慢充 · 双向高功率充放电
+  accel_s: 1.9
+  top_speed_kmh: null
+  warranty: null
+  adas: CCS定速巡航 · 360°全景影像 · 电子声浪
+  cockpit: 8.88英寸液晶组合仪表 · 14.6英寸多功能触摸显示屏 · 高端音响（车内8个扬声器 + 车外2个） · 赛道级定制内饰
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核

@@ -1,0 +1,118 @@
+id: emeya
+name: EMEYA
+order: 1
+spec_url: https://www.lotuscars.com.cn/emeya
+finance_url: https://finance.lotuscars.com.cn/financialCalculator
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: null
+policy_period: 2026-12-27 至 2026-12-31
+policy_deadline: null
+down_rule: 首付 0%–100% 可调（官网金融计算器）
+terms: 融资期限 12/24/36/48/60 期
+benefits: null
+exclusive: null
+banks: 中信银行 / 工商银行 / 吉致汽车金融 / 平安银行 / 微众银行 / 农业银行 / 交通银行
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: lotus-emeya-600
+  model: EMEYA 600
+  trim: '600'
+  powertrain: 纯电
+  price: 558000
+  list_price: 558000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 640
+  battery: 102kWh · 高性能麒麟电池
+  level: 中大型纯电轿车
+  body: 4门5座三厢轿车
+  seats: 5
+  size_mm:
+    length: 5139
+    width: 2005
+    height: 1464
+  wheelbase_mm: 3069
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 102
+  platform: 800V
+  drive: 前后永磁同步双电机 450kW
+  charge: 420kW 超充桩补能
+  accel_s: 4.15
+  top_speed_kmh: 250
+  warranty: null
+  adas: LOTUS 高阶驾驶辅助 · 无图城市路领航
+  cockpit: KEF 音响 · 流媒体外后视镜 · 4颗激光雷达
+  schemes:
+  - id: lotus-emeya-600-s1
+    name: 常规方案 · 平安银行 · 12期
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 47639
+    tail: 0
+    interest: 13671
+    annual_rate: 2.45
+    note: 官方金融计算器试算值（Emeya 600 当期官方总价 ¥558,000、首付 0%、12 期、平安银行——计算器 EMEYA 默认渠道）：官方预估月供 ¥47,639.25（四舍五入 47,639）、总利息 ¥13,671、年化费率 2.45%（原 3.39% 划线作废）、折合年化利率 4.50%（原 6.20% 划线作废）；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31；计算结果仅供参考，以金融机构最终审批为准
+    source: https://finance.lotuscars.com.cn/financialCalculator
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+- id: lotus-emeya-600-se
+  model: EMEYA 600 SE
+  trim: 600 SE
+  powertrain: 纯电
+  price: 628000
+  list_price: 628000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 640
+  battery: 102kWh · 高性能麒麟电池
+  level: 中大型纯电轿车
+  body: 4门5座三厢轿车
+  seats: 5
+  size_mm:
+    length: 5139
+    width: 2005
+    height: 1464
+  wheelbase_mm: 3069
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 102
+  platform: 800V
+  drive: 前后永磁同步双电机 450kW
+  charge: 420kW 超充桩补能
+  accel_s: 4.15
+  top_speed_kmh: 250
+  warranty: null
+  adas: LOTUS 高阶驾驶辅助 · 无图城市路领航
+  cockpit: KEF 音响 · 流媒体外后视镜 · 4颗激光雷达
+  schemes:
+  - id: lotus-emeya-600-se-s1
+    name: 常规方案 · 平安银行 · 12期
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 53616
+    tail: 0
+    interest: 15386
+    annual_rate: 2.45
+    note: 官方金融计算器试算值（Emeya 600 SE 当期官方总价 ¥628,000、首付 0%、12 期、平安银行——计算器 EMEYA 默认渠道）：官方预估月供 ¥53,615.50（四舍五入 53,616）、总利息 ¥15,386、年化费率 2.45%（原 3.39% 划线作废）、折合年化利率 4.50%（原 6.20% 划线作废）；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31；计算结果仅供参考，以金融机构最终审批为准
+    source: https://finance.lotuscars.com.cn/financialCalculator
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null

@@ -6,7 +6,7 @@ finance_url: https://hima.auto/financing-calculator/
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: null
-sales: null
+sales: 1693
 policy_period: 2026-12-01 至 2027-01-04
 policy_deadline: 2027-01-04 前完成大定
 down_rule: 0首付起（限时低息）/ 首付4.99万元起（5免2）
@@ -24,7 +24,7 @@ models:
   powertrain: 纯电
   price: 165800
   list_price: 165800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 13.5
   range_km: 535
   battery: 磷酸铁锂电池（宁德时代）
   level: 中型SUV
@@ -65,13 +65,15 @@ models:
     valid_until: '2027-01-04'
     verify_status: official
   finance_note: null
+  cltc_source: https://www.autohome.com.cn/config/series/8205.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 13.5 kWh/100km
 - id: shangjie-h5-pro-ev-long
   model: 尚界 H5 纯电 Pro 长续航版
   trim: 纯电 Pro 长续航版
   powertrain: 纯电
   price: 179800
   list_price: 179800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 13.4
   range_km: 655
   battery: 三元锂电池（宁德时代）
   level: 中型SUV
@@ -112,13 +114,15 @@ models:
     valid_until: '2027-01-04'
     verify_status: official
   finance_note: null
+  cltc_source: https://www.autohome.com.cn/config/series/8205.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 13.4 kWh/100km
 - id: shangjie-h5-maxplus-ev
   model: 尚界 H5 纯电 Max+
   trim: 纯电 Max+
   powertrain: 纯电
   price: 185800
   list_price: 185800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 13.7
   range_km: 525
   battery: 磷酸铁锂电池（宁德时代）
   level: 中型SUV
@@ -159,13 +163,15 @@ models:
     valid_until: '2027-01-04'
     verify_status: official
   finance_note: null
+  cltc_source: https://www.autohome.com.cn/config/series/8205.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 13.7 kWh/100km
 - id: shangjie-h5-maxplus-ev-long
   model: 尚界 H5 纯电 Max+ 长续航版
   trim: 纯电 Max+ 长续航版
   powertrain: 纯电
   price: 199800
   list_price: 199800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 13.6
   range_km: 640
   battery: 三元锂电池（宁德时代）
   level: 中型SUV
@@ -206,6 +212,8 @@ models:
     valid_until: '2027-01-04'
     verify_status: official
   finance_note: null
+  cltc_source: https://www.autohome.com.cn/config/series/8205.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 13.6 kWh/100km
 - id: shangjie-h5-pro-erev
   model: 尚界 H5 增程 Pro
   trim: 增程 Pro
@@ -300,3 +308,7 @@ models:
     valid_until: '2027-01-04'
     verify_status: official
   finance_note: null
+repair_economy: G
+repair_economy_basis: C-IASI 2025 年测评车型第四次结果发布（2026-05-28 公布）· 被测 2025 款 增程 Pro /
+  增程 Max（CSA6489YFSHEV1）
+repair_economy_source: https://www.ciasi.org.cn/products/show-1009.html

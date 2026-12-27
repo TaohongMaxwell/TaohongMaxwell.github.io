@@ -1,0 +1,66 @@
+id: u8
+name: 仰望U8
+order: 2
+spec_url: https://www.yangwangauto.com/car-detail-u8
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+policy_period: 2026-10-01 至 2026-12-31
+policy_deadline: '2026-12-31'
+terms: 2026年10月1日至2026年12月31日（含）支付仰望U8 2026款定金的用户可享限时权益
+benefits: 仰望U8 2026款限时臻享购车权益：20,000元限时感恩补贴（2026年12月31日含前支付定金且2027年3月31日含前完成交付，抵扣尾款）；闪充畅行礼遇（交付起一年内比亚迪闪充充电桩免费充电，限非营运）；整车包修期6年或15万公里；三电系统终身保修（首任车主）；6年或12次免费无忧保养；6年免费无忧道路救援；终身免费充电桩及安装；终身免费维保上门取送车（12次/年）；3年免费泊车服务（12次/年）；10年免费5G车联网流量（100GB/月）；10年免费紧急救援（E-Call）；10年免费智慧客服（I-Call）；10年免费云服务；终身免费系统OTA升级；1年免费车机App会员权益；金融优选：1年0月供0利息
+  / 3年0利息 / 5年超低息费率低至1.99% / 首付0元起最高享0首付
+down_rule: 金融优选：1年0月供（0月供0利息）· 3年0利息至高3年0利息 · 5年超低息费率低至1.99% · 首付0元起最高享0首付（无逐配置首付/期数官方数字，不入
+  schemes）
+subsidy: 20,000元限时感恩补贴，2026年12月31日（含）前支付仰望U8 2026款定金且2027年3月31日（含）前完成交付，补贴金额直接抵扣尾款；增换购礼遇：仰望车主增换购50,000元、增购10,000元、换购至高15,000元补贴可直接抵扣车款
+charger_benefit: 自交付之日起一年内比亚迪闪充充电桩免费充电权益（限非营运车辆）
+charger_source: https://www.yangwangauto.com/car-detail-u8
+models:
+- id: yangwang-u8-2026
+  model: 仰望U8 2026款
+  trim: 2026款
+  powertrain: 插混
+  price: 1008000
+  list_price: 1008000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 230
+  battery: 比亚迪第二代刀片电池
+  level: null
+  body: 非承载式车身
+  seats: 5
+  size_mm:
+    length: 5319
+    width: 2050
+    height: 1930
+  wheelbase_mm: 3050
+  curb_kg: null
+  trunk: 1031/2050
+  launch: null
+  battery_kwh: 56.58
+  platform: 易四方 · 云辇-P+智能液压车身控制系统
+  drive: 四电机智能四驱（单电机最大功率220kW，整车最大功率880kW）
+  charge: 直流快充 9min28s（10%-97%，最大功率574kW）· 交流慢充 8.4h（10%-100%，7kW）
+  accel_s: 3.5
+  top_speed_kmh: 200
+  warranty: 整车包修期6年或15万公里 · 三电系统终身保修服务（首任车主）
+  adas: 天神之眼A 辅助驾驶三激光版
+  cockpit: DiLink 300 智能座舱（3nm 5G车机芯片 · 12.8英寸OLED星河曲面中控屏 · 23.6英寸仪表屏）
+  extra_specs:
+    动力形式: PHEV 2.0T高功率发动机+易四方
+    CLTC综合工况综合续航: 1205km（参数页与首页菜单均为1205；详情页首屏动画文案另有1000km，官网两处口径不一致）
+    接近角: 标准位31°/高位36.5°
+    离去角: 标准位31°/高位35.4°
+    纵向通过角: 标准位18.5°/高位25.5°
+    最小离地间隙: 标准位205mm/高位285mm
+    最小转弯半径: 5.76m
+    油箱容积: 90L（92号）
+    最大涉水深度: 1m
+  schemes: []
+  finance_note: 官网无公开金融试算器，「金融优选」仅政策措辞（1年0月供/3年0利息/5年超低息费率低至1.99%/首付0元起），无逐配置首付/期数/月供官方数字，2027-01-04
+    刷新时复核
+res_default: null
+sales: 62
+exclusive: null
+banks: null

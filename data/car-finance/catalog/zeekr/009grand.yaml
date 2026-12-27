@@ -4,7 +4,7 @@ order: 4
 spec_url: https://m.zeekrlife.com/config?modelInfoId=6&versionCompare=1
 finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
 spec_verify_status: official
-spec_collected_at: '2026-12-26'
+spec_collected_at: '2026-12-27'
 res_default: null
 sales: null
 policy_period: 官网金融计算器当期政策（2026-12-26 采集）
@@ -25,27 +25,46 @@ models:
   price: 799000
   list_price: 799000
   cltc_kwh_100km: null
-  range_km: null
-  battery: null
+  range_km: 720
+  battery: 115kWh 三元锂电池
   level: 中大型MPV
   body: 4门4座MPV
   seats: 4
   size_mm: null
   wheelbase_mm: null
   curb_kg: null
-  trunk: null
+  trunk: 631L
   launch: null
-  battery_kwh: null
-  platform: null
-  drive: null
-  charge: null
-  accel_s: null
-  top_speed_kmh: null
+  battery_kwh: 115
+  platform: 全栈900V
+  drive: 双电机四驱 680kW
+  charge: SoC 10–80% 约10min
+  accel_s: 3.9
+  top_speed_kmh: 220
   warranty: null
-  adas: null
-  cockpit: null
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  adas: 千里浩瀚 H7 · 激光雷达
+  cockpit: 双8295智能座舱计算平台
+  schemes:
+  - id: zeekr-009grand-grand-s1
+    name: 限时特惠 5免2
+    down: 159800
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 10653
+    - from: 25
+      to: 60
+      m: 12246
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价799,000、首付20%即159,800、融资639,200；前24期月供10653、后36期月供12246；官网未公示活动截止日（2026-12-27 采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  cltc_source: null
+  cltc_note: null
 - id: zeekr-009grand-collection
   model: 焕新极氪009光辉 典藏版
   trim: 极氪009光辉 典藏版
@@ -53,27 +72,46 @@ models:
   price: 899000
   list_price: 899000
   cltc_kwh_100km: null
-  range_km: null
-  battery: null
+  range_km: 720
+  battery: 115kWh 三元锂电池
   level: 中大型MPV
   body: 4门4座MPV
   seats: 4
   size_mm: null
   wheelbase_mm: null
   curb_kg: null
-  trunk: null
+  trunk: 631L
   launch: null
-  battery_kwh: null
-  platform: null
-  drive: null
-  charge: null
-  accel_s: null
-  top_speed_kmh: null
+  battery_kwh: 115
+  platform: 全栈900V
+  drive: 双电机四驱 680kW
+  charge: SoC 10–80% 约10min
+  accel_s: 3.9
+  top_speed_kmh: 220
   warranty: null
-  adas: null
-  cockpit: null
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  adas: 千里浩瀚 H7 · 激光雷达
+  cockpit: 双8295智能座舱计算平台
+  schemes:
+  - id: zeekr-009grand-collection-s1
+    name: 限时特惠 5免2
+    down: 179800
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 11987
+    - from: 25
+      to: 60
+      m: 13779
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价899,000、首付20%即179,800、融资719,200；前24期月供11987、后36期月供13779；官网未公示活动截止日（2026-12-27 采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  cltc_source: null
+  cltc_note: null
 - id: zeekr-009grand-dunhuang
   model: 焕新极氪009光辉 敦煌限定版
   trim: 极氪009光辉 敦煌限定版
@@ -100,5 +138,24 @@ models:
   warranty: null
   adas: null
   cockpit: null
-  finance_note: 全球限量 99 台，官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  schemes:
+  - id: zeekr-009grand-dunhuang-s1
+    name: 限时特惠 5免2
+    down: 279800
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 18653
+    - from: 25
+      to: 60
+      m: 21442
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价1,399,000、首付20%即279,800、融资1,119,200；前24期月供18653、后36期月供21442；官网未公示活动截止日（2026-12-27 采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  cltc_source: null
+  cltc_note: null

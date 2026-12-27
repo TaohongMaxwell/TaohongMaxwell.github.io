@@ -1,0 +1,173 @@
+id: et5
+name: ET5
+order: 0
+spec_url: https://www.nio.cn/configurator/ET5
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 348
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: nio-et5-base
+  model: ET5
+  trim: ET5
+  powertrain: 纯电
+  price: 298000
+  list_price: 298000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 740
+  battery: 100kWh
+  level: 中型轿跑
+  body: null
+  seats: 5
+  size_mm:
+    length: 4790
+    width: 1960
+    height: 1499
+  wheelbase_mm: 2888
+  curb_kg: null
+  trunk: 475L
+  launch: null
+  battery_kwh: 100.0
+  platform: null
+  drive: 双电机智能四驱 · 360kW
+  charge: null
+  accel_s: 4.0
+  top_speed_kmh: null
+  warranty: null
+  adas: 神玑NX9031智能驾驶芯片
+  cockpit: 23扬声器7.1.4杜比全景声
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 298000
+    list_price: 298000
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 190000
+    list_price: 190000
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+- id: nio-et5-nature
+  model: ET5 自然奇境版
+  trim: 自然奇境版
+  powertrain: 纯电
+  price: 310000
+  list_price: 310000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 740
+  battery: 100kWh
+  level: 中型轿跑
+  body: null
+  seats: 5
+  size_mm:
+    length: 4790
+    width: 1960
+    height: 1499
+  wheelbase_mm: 2888
+  curb_kg: null
+  trunk: 475L
+  launch: null
+  battery_kwh: 100.0
+  platform: null
+  drive: 双电机智能四驱 · 360kW
+  charge: null
+  accel_s: 4.0
+  top_speed_kmh: null
+  warranty: null
+  adas: 神玑NX9031智能驾驶芯片
+  cockpit: 23扬声器7.1.4杜比全景声
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 310000
+    list_price: 310000
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 202000
+    list_price: 202000
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  extra_specs:
+    专属配置: 云白/星辰绿专属配色/20英寸风竞轮圈/霜锋银卡钳/专属尾标
+- id: nio-et5-champion
+  model: ET5 冠军纪念版
+  trim: 冠军纪念版
+  powertrain: 纯电
+  price: 313000
+  list_price: 313000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 740
+  battery: 100kWh
+  level: 中型轿跑
+  body: null
+  seats: 5
+  size_mm:
+    length: 4790
+    width: 1960
+    height: 1499
+  wheelbase_mm: 2888
+  curb_kg: null
+  trunk: 475L
+  launch: null
+  battery_kwh: 100.0
+  platform: null
+  drive: 双电机智能四驱 · 360kW
+  charge: null
+  accel_s: 4.0
+  top_speed_kmh: null
+  warranty: null
+  adas: 神玑NX9031智能驾驶芯片
+  cockpit: 23扬声器7.1.4杜比全景声
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 313000
+    list_price: 313000
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 205000
+    list_price: 205000
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  extra_specs:
+    专属配置: 深空黑/月辉银专属配色/竞速绿卡钳/掠影主题车身拉花/Moon主题外观套件/20英寸风竞曜黑轮圈/Alcantara仿麂皮方向盘/Microfiber超纤绒座椅/竞速绿撞色缝线与安全带/冠军赛车数字视界主题/EP
+      Mode模式
+    CLTC续航口径: 冠军纪念版配置表为655～740km（随轮圈），配置器默认轮圈口径740km
+repair_economy: A
+repair_economy_basis: C-IASI 2022 年测评车型第二次结果发布（2023-04-24 公布）· 被测 2022 款 75kWh（HFC7003CSEV1-W）
+repair_economy_source: https://www.ciasi.org.cn/products/show-753.html

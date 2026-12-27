@@ -1,0 +1,218 @@
+id: v9
+name: 问道V9
+order: 0
+spec_url: https://www.arcfox.com.cn/deployment-V9.html
+finance_url: https://www.arcfox.com.cn/calculator.html
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 102
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: 下定先享限时好礼：定金5000元即享价值43000元限时专属权益（7重专属礼遇：价值10000元购置税补贴、价值10000元限时消费券、价值5000元置换补贴）
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: arcfox-v9-1250-max
+  model: 问道V9 1250 Max
+  trim: 1250 Max
+  powertrain: 增程
+  price: 194800
+  list_price: 214800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 216
+  battery: 宁德时代-磷酸铁锂电池
+  level: 大型MPV
+  body: 5门5座MPV
+  seats: 5
+  size_mm:
+    length: 5300
+    width: 1980
+    height: 1850
+  wheelbase_mm: 3200
+  curb_kg: null
+  trunk: 450-2750
+  launch: null
+  battery_kwh: null
+  platform: 泰岳超级智慧技术平台
+  drive: 后驱
+  charge: 15min · 慢充5h
+  accel_s: 7.9
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: 高通骁龙8155车规级座舱芯片
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-v9-1250-max-plus
+  model: 问道V9 1250 Max+
+  trim: 1250 Max+
+  powertrain: 增程
+  price: 206800
+  list_price: 226800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 216
+  battery: 宁德时代-磷酸铁锂电池
+  level: 大型MPV
+  body: 5门5座MPV
+  seats: 5
+  size_mm:
+    length: 5300
+    width: 1980
+    height: 1850
+  wheelbase_mm: 3200
+  curb_kg: null
+  trunk: 450-2750
+  launch: null
+  battery_kwh: null
+  platform: 泰岳超级智慧技术平台
+  drive: 后驱
+  charge: 15min · 慢充5h
+  accel_s: 7.9
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: 高通骁龙8155车规级座舱芯片
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-v9-1250-ultra
+  model: 问道V9 1250 Ultra
+  trim: 1250 Ultra
+  powertrain: 增程
+  price: 227800
+  list_price: 247800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 216
+  battery: 宁德时代-磷酸铁锂电池
+  level: 大型MPV
+  body: 5门5座MPV
+  seats: 5
+  size_mm:
+    length: 5300
+    width: 1980
+    height: 1850
+  wheelbase_mm: 3200
+  curb_kg: null
+  trunk: 450-2750
+  launch: null
+  battery_kwh: null
+  platform: 泰岳超级智慧技术平台
+  drive: 后驱
+  charge: 15min · 慢充5h
+  accel_s: 7.9
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: 高通骁龙8775车规级座舱芯片
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-v9-1330-ultra
+  model: 问道V9 1330 Ultra
+  trim: 1330 Ultra
+  powertrain: 增程
+  price: 239800
+  list_price: 259800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 310
+  battery: 宁德时代-三元锂电池
+  level: 大型MPV
+  body: 5门5座MPV
+  seats: 5
+  size_mm:
+    length: 5300
+    width: 1980
+    height: 1850
+  wheelbase_mm: 3200
+  curb_kg: null
+  trunk: 450-2750
+  launch: null
+  battery_kwh: null
+  platform: 泰岳超级智慧技术平台
+  drive: 后驱
+  charge: 15min · 慢充6.5h
+  accel_s: 8.4
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: 高通骁龙8775车规级座舱芯片
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-v9-1330-ultra-plus
+  model: 问道V9 1330 Ultra+
+  trim: 1330 Ultra+
+  powertrain: 增程
+  price: 249800
+  list_price: 269800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 310
+  battery: 宁德时代-三元锂电池
+  level: 大型MPV
+  body: 5门5座MPV
+  seats: 5
+  size_mm:
+    length: 5300
+    width: 1980
+    height: 1850
+  wheelbase_mm: 3200
+  curb_kg: null
+  trunk: 450-2750
+  launch: null
+  battery_kwh: null
+  platform: 泰岳超级智慧技术平台
+  drive: 后驱
+  charge: 15min · 慢充6.5h
+  accel_s: 8.4
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: 高通骁龙8775车规级座舱芯片
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+- id: arcfox-v9-max-ev
+  model: 问道V9 Max EV 荣誉版
+  trim: Max EV 荣誉版
+  powertrain: 纯电
+  price: 269800
+  list_price: 269800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 708
+  battery: 宁德时代-三元锂电池
+  level: 大型MPV
+  body: 5门5座MPV
+  seats: 5
+  size_mm:
+    length: 5300
+    width: 1980
+    height: 1850
+  wheelbase_mm: 3200
+  curb_kg: null
+  trunk: 450-2750
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 后驱
+  charge: 慢充17.5h（官网未公布该版快充时间）
+  accel_s: 7.9
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: 高通骁龙8155车规级座舱芯片
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核

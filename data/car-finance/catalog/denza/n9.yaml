@@ -1,0 +1,189 @@
+id: n9
+name: 腾势N9 闪充版
+order: 7
+spec_url: https://www.tengshiauto.com/care-compare?goodsId=35
+finance_url: https://www.tengshiauto.com/financial
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 572
+policy_period: 2026-12-27 至 2026-12-31
+policy_deadline: null
+down_rule: 低息(12期）/低息(13-60期）0 首付；尾款(20%首付30%尾款) 20% 起；零息(12期，30%首付起)/低息(36期，30%首付起)
+  30% 起；尾款（12期，50首付50尾款）50%
+terms: 零息 / 低息 / 尾款方案（以官网金融计算器当期可选方案为准）
+benefits: 低息(12期）、低息(13-60期）、尾款（12期，50首付50尾款）、尾款(20%首付30%尾款)、零息(12期，30%首付起)、低息(36期，30%首付起)
+exclusive: null
+banks: 比亚迪汽金 / 比亚迪融资租赁
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: denza-n9-n9-base
+  model: 腾势N9 闪充版 尊荣型
+  trim: 尊荣型
+  powertrain: 插混
+  price: 409800
+  list_price: 409800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 420
+  battery: 第二代刀片电池 · 75.3kWh
+  level: null
+  body: null
+  seats: 6
+  size_mm:
+    length: 5258
+    width: 2030
+    height: 1830
+  wheelbase_mm: 3125
+  curb_kg: null
+  trunk: 351-1140
+  launch: null
+  battery_kwh: 75.3
+  platform: null
+  drive: 三电机四驱
+  charge: 闪充技术，10%-70% 快充 5 分钟，10%-97% 快充 9 分钟
+  accel_s: 3.7
+  top_speed_kmh: null
+  warranty: 非营运车辆“三电”系统终身保修（首任车主），整车包修期6年或15万公里（详见备注说明*及售后保修手册）
+  adas: 天神之眼 B - 辅助驾驶激光版（DiPilot 300）
+  cockpit: DiLink 300
+  schemes:
+  - id: denza-n9-n9-base-s1
+    name: 低息(12期）
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 34943
+    tail: 0
+    interest: 9512.04
+    note: 官网金融计算器（低息(12期），比亚迪汽金）：首付 0、融资 409,800、12 期、月供 34942.67、总利息 9512.04、尾款 0；月供按官方原值四舍五入到整数元；官网未公示活动截止日，按
+      2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.tengshiauto.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  extra_specs:
+    轮胎规格: '●前：275/45 R22
+
+      ●后：275/45 R22'
+    最小转弯半径（m）: '4.65'
+    空气悬架质保: 非营运车辆空悬包修期8年或16万公里（详见备注说明*及售后保修手册）
+- id: denza-n9-n9-elite
+  model: 腾势N9 闪充版 尊越型
+  trim: 尊越型
+  powertrain: 插混
+  price: 439800
+  list_price: 439800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 420
+  battery: 第二代刀片电池 · 75.3kWh
+  level: null
+  body: null
+  seats: 6
+  size_mm:
+    length: 5258
+    width: 2030
+    height: 1830
+  wheelbase_mm: 3125
+  curb_kg: null
+  trunk: 351-1140
+  launch: null
+  battery_kwh: 75.3
+  platform: null
+  drive: 三电机四驱
+  charge: 闪充技术，10%-70% 快充 5 分钟，10%-97% 快充 9 分钟
+  accel_s: 3.7
+  top_speed_kmh: null
+  warranty: 非营运车辆“三电”系统终身保修（首任车主），整车包修期6年或15万公里（详见备注说明*及售后保修手册）
+  adas: 天神之眼 B - 辅助驾驶激光版（DiPilot 300）
+  cockpit: DiLink 300
+  schemes:
+  - id: denza-n9-n9-elite-s1
+    name: 低息(12期）
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 37552
+    tail: 0
+    interest: 10819.44
+    note: 官网金融计算器（低息(12期），比亚迪汽金）：首付 0、融资 439,800、12 期、月供 37551.62、总利息 10819.44、尾款
+      0；月供按官方原值四舍五入到整数元；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.tengshiauto.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  extra_specs:
+    轮胎规格: '●前：275/45 R22
+
+      ●后：275/45 R22 ○后：305/40 R22'
+    最小转弯半径（m）: '4.65'
+    空气悬架质保: 非营运车辆空悬包修期8年或16万公里（详见备注说明*及售后保修手册）
+- id: denza-n9-n9-flagship
+  model: 腾势N9 闪充版 旗舰型
+  trim: 旗舰型
+  powertrain: 插混
+  price: 469800
+  list_price: 469800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 420
+  battery: 第二代刀片电池 · 75.3kWh
+  level: null
+  body: null
+  seats: 6
+  size_mm:
+    length: 5258
+    width: 2030
+    height: 1830
+  wheelbase_mm: 3125
+  curb_kg: null
+  trunk: 351-1140
+  launch: null
+  battery_kwh: 75.3
+  platform: null
+  drive: 三电机四驱
+  charge: 闪充技术，10%-70% 快充 5 分钟，10%-97% 快充 9 分钟
+  accel_s: 3.7
+  top_speed_kmh: null
+  warranty: 非营运车辆“三电”系统终身保修（首任车主），整车包修期6年或15万公里（详见备注说明*及售后保修手册）
+  adas: 天神之眼 B - 辅助驾驶激光版（DiPilot 300）
+  cockpit: DiLink 300
+  schemes:
+  - id: denza-n9-n9-flagship-s1
+    name: 低息(12期）
+    down: 0
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 40161
+    tail: 0
+    interest: 12126.96
+    note: 官网金融计算器（低息(12期），比亚迪汽金）：首付 0、融资 469,800、12 期、月供 40160.58、总利息 12126.96、尾款
+      0；月供按官方原值四舍五入到整数元；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.tengshiauto.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  extra_specs:
+    轮胎规格: '●前：275/45 R22
+
+      ●后：275/45 R22 ○后：305/40 R22'
+    最小转弯半径（m）: '4.65'
+    空气悬架质保: 非营运车辆空悬包修期8年或16万公里（详见备注说明*及售后保修手册）
+repair_economy: G+
+repair_economy_basis: C-IASI 2025 年测评车型第二次结果发布（2026-01-21 公布）· 被测 2025 款 尊荣型 / 旗舰型（QCJ6530ABHEV1）
+repair_economy_source: https://www.ciasi.org.cn/products/show-993.html

@@ -1,12 +1,12 @@
-id: 'x'
+id: x
 name: 极氪X
 order: 8
 spec_url: https://m.zeekrlife.com/config?modelInfoId=3&versionCompare=1
 finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
 spec_verify_status: official
-spec_collected_at: '2026-12-26'
+spec_collected_at: '2026-12-27'
 res_default: null
-sales: null
+sales: 167
 policy_period: 官网金融计算器当期政策（2026-12-26 采集）
 policy_deadline: null
 down_rule: 首付20%起（0%–80%可调）
@@ -26,7 +26,7 @@ models:
   list_price: 155800
   cltc_kwh_100km: null
   range_km: 530
-  battery: 61kWh 磷酸铁锂（神盾金砖电池）
+  battery: 61.47kWh 磷酸铁锂电池
   level: 紧凑型SUV
   body: 5门5座SUV
   seats: 5
@@ -38,17 +38,37 @@ models:
   curb_kg: null
   trunk: null
   launch: null
-  battery_kwh: 61
+  battery_kwh: 61.47
   platform: null
-  drive: 后置后驱 365kW
+  drive: 单电机后驱 250kW
   charge: SoC 10–80% 约15min
-  accel_s: 3.69
+  accel_s: 5.6
   top_speed_kmh: null
   warranty: null
   adas: null
   cockpit: null
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  schemes:
+  - id: zeekr-x-max-5-seat-s1
+    name: 限时特惠 5免2
+    down: 31160
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 2077
+    - from: 25
+      to: 60
+      m: 2388
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价155,800、首付20%即31,160、融资124,640；前24期月供2077、后36期月供2388；官网未公示活动截止日（2026-12-27
+      采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  cltc_source: null
+  cltc_note: null
 - id: zeekr-x-max-4-seat
   model: 焕新极氪X Max四座版
   trim: Max四座版
@@ -57,7 +77,7 @@ models:
   list_price: 159800
   cltc_kwh_100km: null
   range_km: 530
-  battery: 61kWh 磷酸铁锂（神盾金砖电池）
+  battery: 61.47kWh 磷酸铁锂电池
   level: 紧凑型SUV
   body: 5门4座SUV
   seats: 4
@@ -69,17 +89,37 @@ models:
   curb_kg: null
   trunk: null
   launch: null
-  battery_kwh: 61
+  battery_kwh: 61.47
   platform: null
-  drive: 后置后驱 365kW
+  drive: 单电机后驱 250kW
   charge: SoC 10–80% 约15min
-  accel_s: 3.69
+  accel_s: 5.6
   top_speed_kmh: null
   warranty: null
   adas: null
   cockpit: null
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  schemes:
+  - id: zeekr-x-max-4-seat-s1
+    name: 限时特惠 5免2
+    down: 31960
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 2131
+    - from: 25
+      to: 60
+      m: 2449
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价159,800、首付20%即31,960、融资127,840；前24期月供2131、后36期月供2449；官网未公示活动截止日（2026-12-27
+      采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  cltc_source: null
+  cltc_note: null
 - id: zeekr-x-ultra-5-seat
   model: 焕新极氪X Ultra五座版
   trim: Ultra五座版
@@ -87,8 +127,8 @@ models:
   price: 175800
   list_price: 175800
   cltc_kwh_100km: null
-  range_km: 530
-  battery: 61kWh 磷酸铁锂（神盾金砖电池）
+  range_km: 512
+  battery: 66kWh 三元锂电池
   level: 紧凑型SUV
   body: 5门5座SUV
   seats: 5
@@ -100,14 +140,34 @@ models:
   curb_kg: null
   trunk: null
   launch: null
-  battery_kwh: 61
+  battery_kwh: 66
   platform: null
   drive: 双电机四驱
-  charge: SoC 10–80% 约15min
+  charge: SoC 10–80% 约30min
   accel_s: 3.69
   top_speed_kmh: null
   warranty: null
   adas: null
   cockpit: null
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  schemes:
+  - id: zeekr-x-ultra-5-seat-s1
+    name: 限时特惠 5免2
+    down: 35160
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 2344
+    - from: 25
+      to: 60
+      m: 2694
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价175,800、首付20%即35,160、融资140,640；前24期月供2344、后36期月供2694；官网未公示活动截止日（2026-12-27
+      采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  cltc_source: null
+  cltc_note: null

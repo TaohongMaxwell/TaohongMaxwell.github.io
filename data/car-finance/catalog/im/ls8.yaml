@@ -1,0 +1,158 @@
+id: ls8
+name: LS8
+order: 1
+spec_url: https://www.immotors.com/website/vehicle_config/ls8
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 2310
+policy_period: 2026-12-14 至 2026-12-31
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: 限时购车权益（12月14日-12月31日）：现金礼 限时立减金（超级增程12,000元 + 超级置换金10,000元；NEO纯电10,000元）；现车礼
+  3,800元（NEO指定现车12月31日前提车）；升级礼 价值53,000元；智行礼 IM AD 终身免费（价值36,800元）；词元礼 IM Claw AI
+  Token 终身免费（权益接口 equityContent 原文，22 个 partNum 同文）
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: IM AD 高级辅助驾驶全功能包 五年免费使用权（官网配置订购页「限时免费升级」）
+charger_source: null
+models:
+- id: im-ls8-52-maxplus
+  model: LS8 52 Max+
+  trim: 52 Max+
+  powertrain: 增程
+  price: 239800
+  list_price: 261800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 355
+  battery: 52kWh · 磷酸铁锂
+  level: null
+  body: null
+  seats: 5
+  size_mm:
+    length: 5085
+    width: 2000
+    height: 1807
+  wheelbase_mm: 3060
+  curb_kg: 2540
+  trunk: 938~2576L
+  launch: null
+  battery_kwh: 52
+  platform: 800V超快充平台
+  drive: 超级后驱 后230kW
+  charge: 10%-80% 19分钟 · 15分钟充电 230km
+  accel_s: 7.3
+  top_speed_kmh: 190
+  warranty: null
+  adas: IM AD 辅助驾驶系统 · 辅助驾驶标准包 + 高级辅助驾驶全功能包
+  cockpit: 高通骁龙8295P · IM AIOS 智能座舱
+  spec_url: https://www.immotors.com/website/vehicle_config/ls8
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核
+- id: im-ls8-66-ultra
+  model: LS8 66 Ultra
+  trim: 66 Ultra
+  powertrain: 增程
+  price: 269800
+  list_price: 291800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 430
+  battery: 66kWh · 三元锂
+  level: null
+  body: null
+  seats: 5
+  size_mm:
+    length: 5085
+    width: 2000
+    height: 1807
+  wheelbase_mm: 3060
+  curb_kg: 2620
+  trunk: 938~2576L
+  launch: null
+  battery_kwh: 66
+  platform: 800V超快充平台
+  drive: 矢量四驱 前160/后230kW
+  charge: 10%-80% 16.5分钟 · 15分钟充电 292km
+  accel_s: 4.7
+  top_speed_kmh: 220
+  warranty: null
+  adas: IM AD 辅助驾驶系统 · 辅助驾驶标准包 + 高级辅助驾驶全功能包
+  cockpit: 高通骁龙8295P · IM AIOS 智能座舱
+  spec_url: https://www.immotors.com/website/vehicle_config/ls8
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核
+- id: im-ls8t1-93-maxplus
+  model: LS8 NEO纯电 93 Max+
+  trim: 93 Max+
+  powertrain: 纯电
+  price: 239800
+  list_price: 249800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 684
+  battery: 93kWh · 磷酸铁锂
+  level: null
+  body: null
+  seats: 5
+  size_mm:
+    length: 5085
+    width: 2000
+    height: 1807
+  wheelbase_mm: 3060
+  curb_kg: null
+  trunk: 938~2576L
+  launch: null
+  battery_kwh: 93
+  platform: 全域800V高压平台
+  drive: 超级后驱 后300kW
+  charge: 10%-80% 20.3分钟 · 15分钟充电 440km
+  accel_s: 6.7
+  top_speed_kmh: 200
+  warranty: null
+  adas: IM AD 辅助驾驶系统 · 辅助驾驶标准包 + 高级辅助驾驶全功能包
+  cockpit: 高通骁龙8295P · IM AIOS 智能座舱
+  spec_url: https://www.immotors.com/website/vehicle_config/ls8t1
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核
+- id: im-ls8t1-103-maxplus
+  model: LS8 NEO纯电 103 Max+
+  trim: 103 Max+
+  powertrain: 纯电
+  price: 259800
+  list_price: 269800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 752
+  battery: 103kWh · 三元锂
+  level: null
+  body: null
+  seats: 5
+  size_mm:
+    length: 5085
+    width: 2000
+    height: 1807
+  wheelbase_mm: 3060
+  curb_kg: null
+  trunk: 938~2576L
+  launch: null
+  battery_kwh: 103
+  platform: 全域800V高压平台
+  drive: 超级后驱 后300kW
+  charge: 10%-80% 16.8分钟 · 15分钟充电 529km
+  accel_s: 6.6
+  top_speed_kmh: 200
+  warranty: null
+  adas: IM AD 辅助驾驶系统 · 辅助驾驶标准包 + 高级辅助驾驶全功能包
+  cockpit: 高通骁龙8295P · IM AIOS 智能座舱
+  spec_url: https://www.immotors.com/website/vehicle_config/ls8t1
+  schemes: []
+  finance_note: 官网仅公布金融方案文字与现金/配置权益（无逐配置月供数字、无公开网页试算器，不推算月供），2027-01-04 刷新时复核

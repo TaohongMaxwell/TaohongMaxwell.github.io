@@ -1,0 +1,269 @@
+id: l60
+name: L60
+order: 0
+spec_url: https://configuration.onvo.cn/index?model_code=L60&scene=office
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 3158
+policy_period: null
+policy_deadline: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+benefits: 12月购车礼遇：零首付起三年免息金融方案 · 两年免费换电（即96张换电券） · 专属黑骑士车载附件 · 后排舒享娱乐套装限时5折 · 乐道智能辅助驾驶5年免费使用权
+  · 3,000提车积分
+down_rule: 零首付起三年免息金融方案
+terms: 即日起支付定金可享以上权益，具体政策与活动规则详询乐道销售顾问（官网未公示活动截止日，不记 policy_period）
+models:
+- id: onvo-l60-pro
+  model: L60 Pro
+  trim: Pro
+  powertrain: 纯电
+  price: 192800
+  list_price: 192800
+  cltc_kwh_100km: 11.9
+  cltc_source: https://configuration.onvo.cn/index?model_code=L60&scene=office
+  cltc_note: 能耗（kWh/百公里）
+  extra_specs:
+    电池升级: 85kWh +¥29,000（CLTC 740km）
+  range_km: 560
+  battery: 60kWh
+  level: 中型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4828
+    width: 1930
+    height: 1616
+  wheelbase_mm: 2950
+  curb_kg: null
+  trunk: 763-2060L
+  launch: null
+  battery_kwh: 60
+  platform: 900V
+  drive: 后驱 240kW
+  charge: 10–80%快充 25分钟 · 换电 3分钟
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: 整车4年/10万公里 · 三电8年/16万公里
+  adas: 英伟达Orin-X智驾芯片+4D成像毫米波雷达 · 全场景领航辅助（NOA）（订阅，￥320/月）
+  cockpit: 17.2英寸3K高清中控沉浸大屏 · 13英寸HUD
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 192800
+    list_price: 192800
+    monthly_fee: 0
+    recommended: true
+  - id: baas
+    name: 电池租用服务（BaaS）
+    price: 135800
+    list_price: 135800
+    monthly_fee: 599
+    note: 官方电池租用服务：车价立减 5.7 万元，月租 599 元；60kWh 续航 560km、85kWh 加 29000 元后 740km
+- id: onvo-l60-maxplus
+  model: L60 Max+
+  trim: Max+
+  powertrain: 纯电
+  price: 202800
+  list_price: 202800
+  cltc_kwh_100km: 12.1
+  cltc_source: https://configuration.onvo.cn/index?model_code=L60&scene=office
+  cltc_note: 能耗（kWh/百公里）
+  extra_specs:
+    电池升级: 85kWh +¥29,000（CLTC 730km）
+  range_km: 555
+  battery: 60kWh
+  level: 中型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4828
+    width: 1930
+    height: 1616
+  wheelbase_mm: 2950
+  curb_kg: null
+  trunk: 763-2060L
+  launch: null
+  battery_kwh: 60
+  platform: 900V
+  drive: 后驱 240kW
+  charge: 10–80%快充 25分钟 · 换电 3分钟
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: 整车4年/10万公里 · 三电8年/16万公里
+  adas: 神玑NX9031智驾芯片+高精度激光雷达 · 全域领航辅助（NOP+）（订阅，￥380/月）
+  cockpit: 17.2英寸3K高清中控沉浸大屏 · 13英寸HUD
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 202800
+    list_price: 202800
+    monthly_fee: 0
+    recommended: true
+  - id: baas
+    name: 电池租用服务（BaaS）
+    price: 145800
+    list_price: 145800
+    monthly_fee: 599
+    note: 官方电池租用服务：车价立减 5.7 万元，月租 599 元；60kWh 续航 555km、85kWh 加 29000 元后 730km
+- id: onvo-l60-maxplus-black
+  model: L60 Max+ 黑骑士
+  trim: Max+ 黑骑士
+  powertrain: 纯电
+  price: 210800
+  list_price: 210800
+  cltc_kwh_100km: 12.1
+  cltc_source: https://configuration.onvo.cn/index?model_code=L60&scene=office
+  cltc_note: 能耗（kWh/百公里）
+  extra_specs:
+    电池升级: 85kWh +¥29,000（CLTC 707km）
+  range_km: 530
+  battery: 60kWh
+  level: 中型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4828
+    width: 1930
+    height: 1616
+  wheelbase_mm: 2950
+  curb_kg: null
+  trunk: 763-2060L
+  launch: null
+  battery_kwh: 60
+  platform: 900V
+  drive: 后驱 240kW
+  charge: 10–80%快充 25分钟 · 换电 3分钟
+  accel_s: 5.9
+  top_speed_kmh: 200
+  warranty: 整车4年/10万公里 · 三电8年/16万公里
+  adas: 神玑NX9031智驾芯片+高精度激光雷达 · 全域领航辅助（NOP+）（订阅，￥380/月）
+  cockpit: 17.2英寸3K高清中控沉浸大屏 · 13英寸HUD · 黑骑士豪华内饰套装
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 210800
+    list_price: 210800
+    monthly_fee: 0
+    recommended: true
+  - id: baas
+    name: 电池租用服务（BaaS）
+    price: 153800
+    list_price: 153800
+    monthly_fee: 599
+    note: 官方电池租用服务：车价立减 5.7 万元，月租 599 元；60kWh 续航 530km、85kWh 加 29000 元后 707km
+- id: onvo-l60-ultraplus
+  model: L60 Ultra+
+  trim: Ultra+
+  powertrain: 纯电
+  price: 222800
+  list_price: 222800
+  cltc_kwh_100km: 12.7
+  cltc_source: https://configuration.onvo.cn/index?model_code=L60&scene=office
+  cltc_note: 能耗（kWh/百公里）
+  extra_specs:
+    电池升级: 85kWh +¥29,000（CLTC 700km）
+  range_km: 525
+  battery: 60kWh
+  level: 中型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4828
+    width: 1930
+    height: 1616
+  wheelbase_mm: 2950
+  curb_kg: null
+  trunk: 763-2060L
+  launch: null
+  battery_kwh: 60
+  platform: 900V
+  drive: 四驱 340kW
+  charge: 10–80%快充 25分钟 · 换电 3分钟
+  accel_s: 4.6
+  top_speed_kmh: 203
+  warranty: 整车4年/10万公里 · 三电8年/16万公里
+  adas: 神玑NX9031智驾芯片+高精度激光雷达 · 全域领航辅助（NOP+）（订阅，￥380/月）
+  cockpit: 17.2英寸3K高清中控沉浸大屏 · 13英寸HUD
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 222800
+    list_price: 222800
+    monthly_fee: 0
+    recommended: true
+  - id: baas
+    name: 电池租用服务（BaaS）
+    price: 165800
+    list_price: 165800
+    monthly_fee: 599
+    note: 官方电池租用服务：车价立减 5.7 万元，月租 599 元；60kWh 续航 525km、85kWh 加 29000 元后 700km
+- id: onvo-l60-ultraplus-black
+  model: L60 Ultra+ 黑骑士
+  trim: Ultra+ 黑骑士
+  powertrain: 纯电
+  price: 225800
+  list_price: 225800
+  cltc_kwh_100km: 12.7
+  cltc_source: https://configuration.onvo.cn/index?model_code=L60&scene=office
+  cltc_note: 能耗（kWh/百公里）
+  extra_specs:
+    电池升级: 85kWh +¥29,000（CLTC 668km）
+  range_km: 501
+  battery: 60kWh
+  level: 中型SUV
+  body: 5门5座
+  seats: 5
+  size_mm:
+    length: 4828
+    width: 1930
+    height: 1616
+  wheelbase_mm: 2950
+  curb_kg: null
+  trunk: 763-2060L
+  launch: null
+  battery_kwh: 60
+  platform: 900V
+  drive: 四驱 340kW
+  charge: 10–80%快充 25分钟 · 换电 3分钟
+  accel_s: 4.6
+  top_speed_kmh: 203
+  warranty: 整车4年/10万公里 · 三电8年/16万公里
+  adas: 神玑NX9031智驾芯片+高精度激光雷达 · 全域领航辅助（NOP+）（订阅，￥380/月）
+  cockpit: 17.2英寸3K高清中控沉浸大屏 · 13英寸HUD · 黑骑士豪华内饰套装
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 225800
+    list_price: 225800
+    monthly_fee: 0
+    recommended: true
+  - id: baas
+    name: 电池租用服务（BaaS）
+    price: 168800
+    list_price: 168800
+    monthly_fee: 599
+    note: 官方电池租用服务：车价立减 5.7 万元，月租 599 元；60kWh 续航 501km、85kWh 加 29000 元后 668km
+repair_economy: G
+repair_economy_basis: C-IASI 2024 年测评车型第三次结果发布（2025-07-29 公布）· 被测 2024 款 60kWh 后驱版（NAL6483BSEVZ1）
+repair_economy_source: https://www.ciasi.org.cn/products/show-980.html

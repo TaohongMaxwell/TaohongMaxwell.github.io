@@ -11,7 +11,7 @@ policy_period: 2026-12-01 至 2026-12-31
 charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）
 charger_source: https://www.xiaomiev.com/charge
 repair_economy: A
-repair_economy_basis: C-IASI 2024 年测评车型第一次结果发布（2024-09-05 公布）· 被测 2024 款 标准版
+repair_economy_basis: C-IASI 2024 年测评车型第一次结果发布（2024-09-05 公布）· 被测 2024 款 标准版（BJ7000MBEVR2）
 repair_economy_source: https://www.ciasi.org.cn/products/show-881.html
 models:
 - id: xiaomi-su7-std
@@ -79,7 +79,8 @@ models:
       m: 3889
     tail: 0
     interest: 0
-    note: 36期；另有现车限时金融（前2年0息月供1500起、尾款5万），后段月供未公布故不单列；本方案为媒体转述，2026-12-24 复核仍无法从公开渠道查证，以小米汽车 APP 与官方门店为准
+    note: 36期；另有现车限时金融（前2年0息月供1500起、尾款5万），后段月供未公布故不单列；本方案为媒体转述，2026-12-24 复核仍无法从公开渠道查证，以小米汽车
+      APP 与官方门店为准
     source: https://www.12365auto.com/xcdg/20261202/580218.shtml
     collected_at: '2026-12-24'
     valid_until: '2026-12-31'

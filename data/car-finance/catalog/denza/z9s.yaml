@@ -1,0 +1,194 @@
+id: z9s
+name: 腾势Z9S
+order: 2
+spec_url: https://www.tengshiauto.com/care-compare?goodsId=38
+finance_url: https://www.tengshiauto.com/financial
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 564
+policy_period: 2026-12-27 至 2026-12-31
+policy_deadline: null
+down_rule: 仅尾款（12期，50首付50尾款）：首付 50%（页面默认）
+terms: 零息 / 低息 / 尾款方案（以官网金融计算器当期可选方案为准）
+benefits: 尾款（12期，50首付50尾款）
+exclusive: null
+banks: 比亚迪汽金 / 比亚迪融资租赁
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: denza-z9s-flash-base
+  model: 腾势Z9S 闪充尊荣型
+  trim: 闪充尊荣型
+  powertrain: 纯电
+  price: 255800
+  list_price: 255800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 920
+  battery: 第二代刀片电池 · 102.3kWh
+  level: null
+  body: null
+  seats: 5
+  size_mm:
+    length: 5090
+    width: 1980
+    height: 1490
+  wheelbase_mm: 3025
+  curb_kg: null
+  trunk: 470-1691
+  launch: null
+  battery_kwh: 102.3
+  platform: 全域1000V平台
+  drive: 后轮驱动
+  charge: “593”闪充技术，10%-70% 快充 5 分钟，10%-97% 快充 9 分钟
+  accel_s: 5.2
+  top_speed_kmh: 250
+  warranty: 非营运车辆“三电”系统终身保修（首任车主），整车包修期6年或15万公里（详见备注说明*及售后保修手册）
+  adas: 天神之眼 5.0 辅助驾驶系统（DiPilot 300）
+  cockpit: DiLink300
+  schemes:
+  - id: denza-z9s-flash-base-s1
+    name: 尾款（12期，50首付50尾款）
+    down: 127900
+    term: 12
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 0
+    tail: 127900
+    interest: 0.0
+    note: 官网金融计算器（尾款（12期，50首付50尾款），比亚迪汽金）：首付 127,900、融资 127,900、12 期、月供 0.0、总利息 0.0、尾款
+      127,900（第 12 期支付尾款）；月供按官方原值四舍五入到整数元；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.tengshiauto.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  extra_specs:
+    轮胎规格: '前 245/45 R20
+
+      后 275/40 R20'
+    最小转弯半径（m）: '5.05'
+    空气悬架质保: 非营运车辆空悬包修期8年或16万公里（详见备注说明*及售后保修手册），搭载云辇-A智能空气车身控制系统（双腔）车型享受空气悬架质保
+- id: denza-z9s-flash-flagship
+  model: 腾势Z9S 闪充旗舰型
+  trim: 闪充旗舰型
+  powertrain: 纯电
+  price: 275800
+  list_price: 275800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 1100
+  battery: 第二代刀片电池 · 122.5kWh
+  level: null
+  body: null
+  seats: 5
+  size_mm:
+    length: 5090
+    width: 1980
+    height: 1490
+  wheelbase_mm: 3025
+  curb_kg: null
+  trunk: 470-1691
+  launch: null
+  battery_kwh: 122.5
+  platform: 全域1000V平台
+  drive: 后轮驱动
+  charge: “593”闪充技术，10%-70% 快充 5 分钟，10%-97% 快充 9 分钟
+  accel_s: 5.3
+  top_speed_kmh: 250
+  warranty: 非营运车辆“三电”系统终身保修（首任车主），整车包修期6年或15万公里（详见备注说明*及售后保修手册）
+  adas: 天神之眼 5.0 辅助驾驶系统（DiPilot 300）
+  cockpit: DiLink300
+  schemes:
+  - id: denza-z9s-flash-flagship-s1
+    name: 尾款（12期，50首付50尾款）
+    down: 137900
+    term: 12
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 0
+    tail: 137900
+    interest: 0.0
+    note: 官网金融计算器（尾款（12期，50首付50尾款），比亚迪汽金）：首付 137,900、融资 137,900、12 期、月供 0.0、总利息 0.0、尾款
+      137,900（第 12 期支付尾款）；月供按官方原值四舍五入到整数元；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.tengshiauto.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  extra_specs:
+    轮胎规格: '前 245/45 R20
+
+      后 275/40 R20'
+    最小转弯半径（m）: '5.05'
+    空气悬架质保: 非营运车辆空悬包修期8年或16万公里（详见备注说明*及售后保修手册），搭载云辇-A智能空气车身控制系统（双腔）车型享受空气悬架质保
+- id: denza-z9s-yisanfang-performance
+  model: 腾势Z9S 易三方闪充性能型
+  trim: 易三方闪充性能型
+  powertrain: 纯电
+  price: 325800
+  list_price: 325800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 780
+  battery: 第二代刀片电池 · 102.3kWh
+  level: null
+  body: null
+  seats: 5
+  size_mm:
+    length: 5090
+    width: 1980
+    height: 1490
+  wheelbase_mm: 3025
+  curb_kg: null
+  trunk: 470-1691
+  launch: null
+  battery_kwh: 102.3
+  platform: 全域1000V平台
+  drive: 四轮驱动
+  charge: “593”闪充技术，10%-70% 快充 5 分钟，10%-97% 快充 9 分钟
+  accel_s: 2.68
+  top_speed_kmh: 270
+  warranty: 非营运车辆“三电”系统终身保修（首任车主），整车包修期6年或15万公里（详见备注说明*及售后保修手册）
+  adas: 天神之眼 5.0 辅助驾驶系统（DiPilot 300）
+  cockpit: DiLink300
+  schemes:
+  - id: denza-z9s-yisanfang-performance-s1
+    name: 尾款（12期，50首付50尾款）
+    down: 162900
+    term: 12
+    phases:
+    - from: 1
+      to: 11
+      m: 0
+    - from: 12
+      to: 12
+      m: 0
+    tail: 162900
+    interest: 0.0
+    note: 官网金融计算器（尾款（12期，50首付50尾款），比亚迪汽金）：首付 162,900、融资 162,900、12 期、月供 0.0、总利息 0.0、尾款
+      162,900（第 12 期支付尾款）；月供按官方原值四舍五入到整数元；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.tengshiauto.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  extra_specs:
+    轮胎规格: '前 245/45 R20
+
+      后 275/40 R20'
+    最小转弯半径（m）: '4.75'
+    空气悬架质保: 非营运车辆空悬包修期8年或16万公里（详见备注说明*及售后保修手册），搭载云辇-A智能空气车身控制系统（双腔）车型享受空气悬架质保

@@ -1,0 +1,57 @@
+id: titan-27
+name: 27款岚图泰山
+order: 8
+spec_url: https://www.voyah.com.cn/configuration-detail/titan27.html
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: null
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: voyah-titan-27-2027
+  model: 2027款岚图泰山
+  trim: 2027款
+  powertrain: 纯电
+  price: 429900
+  list_price: 429900
+  cltc_kwh_100km: 17.7
+  cltc_source: https://www.voyah.com.cn/configuration-detail/titan27.html
+  cltc_note: null
+  range_km: 705
+  curb_kg: 2920
+  battery: null
+  level: null
+  body: 5门6座SUV
+  seats: 6
+  size_mm:
+    length: 5230
+    width: 2025
+    height: 1817
+  wheelbase_mm: 3120
+  trunk: null
+  launch: null
+  battery_kwh: 120
+  platform: null
+  drive: 智能四驱
+  charge: null
+  accel_s: 5.5
+  top_speed_kmh: 200
+  warranty: 5年或10万公里
+  adas: 激光×4 · 4D毫米波×5 · 高清摄像头×11 · 超声波×12
+  cockpit: null
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+  extra_specs:
+    Voyah Sound 全景环绕殿堂音响: 32个
+    下沉式后备箱空间: 75L
+    智能电动前备箱: 108L

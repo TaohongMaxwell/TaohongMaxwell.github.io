@@ -4,7 +4,7 @@ order: 10
 spec_url: https://m.zeekrlife.com/config?modelInfoId=4&versionCompare=1
 finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
 spec_verify_status: official
-spec_collected_at: '2026-12-26'
+spec_collected_at: '2026-12-27'
 res_default: null
 sales: null
 policy_period: 官网金融计算器当期政策（2026-12-26 采集）
@@ -25,8 +25,8 @@ models:
   price: 769000
   list_price: 769000
   cltc_kwh_100km: null
-  range_km: null
-  battery: null
+  range_km: 550
+  battery: 100kWh 三元锂电池
   level: 中大型车
   body: 5门5座掀背车
   seats: 5
@@ -35,14 +35,33 @@ models:
   curb_kg: null
   trunk: null
   launch: null
-  battery_kwh: null
-  platform: null
+  battery_kwh: 100
+  platform: 全栈 800V
   drive: 分布式四电机 1265Ps
   charge: null
   accel_s: 2.02
   top_speed_kmh: 280
   warranty: null
-  adas: null
-  cockpit: null
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  adas: 千里浩瀚 H7 · 激光雷达
+  cockpit: 8295智能座舱计算平台
+  schemes:
+  - id: zeekr-001fr-s1
+    name: 限时特惠 5免2
+    down: 153800
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 10253
+    - from: 25
+      to: 60
+      m: 11786
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价769,000、首付20%即153,800、融资615,200；前24期月供10253、后36期月供11786；官网未公示活动截止日（2026-12-27 采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  cltc_source: null
+  cltc_note: null

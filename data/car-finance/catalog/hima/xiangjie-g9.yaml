@@ -6,7 +6,7 @@ finance_url: https://hima.auto/financing-calculator/
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: null
-sales: null
+sales: 6084
 policy_period: 2026-12-01 至 2027-01-04
 policy_deadline: 2027-01-04 前完成大定（定金）
 down_rule: 0首付起
@@ -168,7 +168,7 @@ models:
   powertrain: 纯电
   price: 499800
   list_price: 499800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 18.8
   range_km: 701
   battery: 三元锂电池
   level: 大型SUV
@@ -210,13 +210,15 @@ models:
     collected_at: '2026-12-26'
     valid_until: '2027-01-04'
     verify_status: official
+  cltc_source: https://www.autohome.com.cn/config/series/8537.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 18.8 kWh/100km
 - id: hima-xiangjie-g9-g9-ev-ultra-plus-6
   model: 享界 G9 六座版 纯电 Ultra+
   trim: 六座版 纯电 Ultra+
   powertrain: 纯电
   price: 549800
   list_price: 549800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 18.8
   range_km: 701
   battery: 三元锂电池
   level: 大型SUV
@@ -258,6 +260,8 @@ models:
     collected_at: '2026-12-26'
     valid_until: '2027-01-04'
     verify_status: official
+  cltc_source: https://www.autohome.com.cn/config/series/8537.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 18.8 kWh/100km
 - id: hima-xiangjie-g9-g9-rev-maxplus-5
   model: 享界 G9 五座版 增程 Max+
   trim: 五座版 增程 Max+
@@ -408,7 +412,7 @@ models:
   powertrain: 纯电
   price: 479800
   list_price: 479800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 18.1
   range_km: 728
   battery: 三元锂电池
   level: 大型SUV
@@ -450,13 +454,15 @@ models:
     collected_at: '2026-12-26'
     valid_until: '2027-01-04'
     verify_status: official
+  cltc_source: https://www.autohome.com.cn/config/series/8537.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 18.1 kWh/100km
 - id: hima-xiangjie-g9-g9-ev-ultra-plus-5
   model: 享界 G9 五座版 纯电 Ultra+
   trim: 五座版 纯电 Ultra+
   powertrain: 纯电
   price: 529800
   list_price: 529800
-  cltc_kwh_100km: null
+  cltc_kwh_100km: 18.8
   range_km: 701
   battery: 三元锂电池
   level: 大型SUV
@@ -498,3 +504,5 @@ models:
     collected_at: '2026-12-26'
     valid_until: '2027-01-04'
     verify_status: official
+  cltc_source: https://www.autohome.com.cn/config/series/8537.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 18.8 kWh/100km

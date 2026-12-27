@@ -1,0 +1,152 @@
+id: a800
+name: 昊铂A800
+order: 1
+spec_url: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfYTg=&force_wap=1
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 29
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: 广汽汇理汽车金融 · 广汽汇理租赁（官网页脚合作机构）
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: hyptec-a800-smart-luxury
+  model: A800 智能豪华版
+  trim: 智能豪华版
+  powertrain: 增程
+  price: 189800
+  list_price: 189800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 220
+  battery: 磷酸铁锂 35kWh（弹匣电池 2.0）
+  level: 中大型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 5130
+    width: 1966
+    height: 1500
+  wheelbase_mm: 3020
+  curb_kg: null
+  trunk: 410L
+  launch: null
+  battery_kwh: 35
+  platform: 400V
+  drive: 后驱 · 200kW/305N·m
+  charge: 18min (30%-80%)
+  accel_s: 7.4
+  top_speed_kmh: null
+  warranty: null
+  adas: ACC/ICA（L2） · 高精毫米波雷达×3 · 超声波雷达×8 · 智能驾驶摄像头×5
+  cockpit: 鸿蒙座舱 HarmonySpace 5 · 8.8英寸液晶仪表 · 15.6英寸中控屏
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: hyptec-a800-smart-luxury-plus
+  model: A800 智慧豪华版
+  trim: 智慧豪华版
+  powertrain: 增程
+  price: 229800
+  list_price: 229800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 220
+  battery: 磷酸铁锂 35kWh（弹匣电池 2.0）
+  level: 中大型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 5130
+    width: 1966
+    height: 1500
+  wheelbase_mm: 3020
+  curb_kg: null
+  trunk: 410L
+  launch: null
+  battery_kwh: 35
+  platform: 400V
+  drive: 后驱 · 200kW/305N·m
+  charge: 18min (30%-80%)
+  accel_s: 7.4
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 4 超阶版（L2++） · 激光雷达×1 · 高速/城区领航 · 智能泊车辅助
+  cockpit: 鸿蒙座舱 HarmonySpace 5 · 8.8英寸液晶仪表 · 15.6英寸中控屏 · W-HUD
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: hyptec-a800-smart-prestige
+  model: A800 智慧尊贵版
+  trim: 智慧尊贵版
+  powertrain: 增程
+  price: 249800
+  list_price: 249800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 220
+  battery: 磷酸铁锂 35kWh（弹匣电池 2.0）
+  level: 中大型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 5130
+    width: 1966
+    height: 1492
+  wheelbase_mm: 3020
+  curb_kg: null
+  trunk: 410L
+  launch: null
+  battery_kwh: 35
+  platform: 400V
+  drive: 后驱 · 200kW/305N·m
+  charge: 18min (30%-80%)
+  accel_s: 7.4
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 4 超阶版（L2++） · 激光雷达×1 · 高速/城区领航 · 智能泊车辅助
+  cockpit: 鸿蒙座舱 HarmonySpace 5 · 8.8英寸液晶仪表 · 15.6英寸中控屏 · W-HUD
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: hyptec-a800-smart-flagship
+  model: A800 智慧旗舰版
+  trim: 智慧旗舰版
+  powertrain: 增程
+  price: 299800
+  list_price: 299800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 200
+  battery: 磷酸铁锂 35kWh（弹匣电池 2.0）
+  level: 中大型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 5130
+    width: 1998
+    height: 1500
+  wheelbase_mm: 3020
+  curb_kg: null
+  trunk: 350L
+  launch: null
+  battery_kwh: 35
+  platform: 400V
+  drive: 分布式四驱 · 440kW/650N·m
+  charge: 18min (30%-80%)
+  accel_s: 4.4
+  top_speed_kmh: null
+  warranty: null
+  adas: 华为乾崑智驾 ADS 4 旗舰版（L2++） · 激光雷达×4 · 高速/城区领航 · 智能泊车辅助
+  cockpit: 鸿蒙座舱 HarmonySpace 5 · 8.8英寸液晶仪表 · 15.6英寸中控屏 · W-HUD
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核

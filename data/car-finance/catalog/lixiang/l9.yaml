@@ -6,7 +6,7 @@ finance_url: https://www.lixiang.com/mall/one/calc.html
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: null
-sales: null
+sales: 1289
 policy_period: 2026-12-01 至 2026-12-31
 policy_deadline: 2026-12-31 24:00 前支付定金
 down_rule: 首付 79,800 元起（随心还）
@@ -18,7 +18,7 @@ subsidy: 理想不收取金融服务费；以金融机构审批为准
 charger_benefit: 以当期购车政策为准：购车权益含家用充电桩时赠 7kW 交流桩及 30 米内基础安装；否则可在官方商城购买 7kW / 20kW 充电桩套包
 charger_source: https://www.lixiang.com/help/detail/65.html
 repair_economy: G
-repair_economy_basis: C-IASI 2026 年测评车型第一次结果发布（2026-11-26 公布）· 被测 2026 款 Ultra
+repair_economy_basis: C-IASI 2026 年测评车型第一次结果发布（2026-11-26 公布）· 被测 2026 款 Ultra（LXA6530REEVX11）
 repair_economy_source: https://www.ciasi.org.cn/products/show-1018.html
 models:
 - id: li-l9-livis

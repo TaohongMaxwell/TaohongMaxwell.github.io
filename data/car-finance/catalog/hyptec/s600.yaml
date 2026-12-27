@@ -1,0 +1,152 @@
+id: s600
+name: 昊铂S600
+order: 0
+spec_url: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfUzYwMA==&force_wap=1
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 146
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+exclusive: null
+banks: 广汽汇理汽车金融 · 广汽汇理租赁（官网页脚合作机构）
+subsidy: null
+benefits: 安心流量：基础流量终身免费，车载娱乐流量前5年免费赠送15GB/月（限首任车主，自车主认证之日起算）
+charger_benefit: 免费为昊铂S600车主提供家用智能充电桩及上门安装服务（仅限首任车主本人报装，不可转卖，安装服务永久有效，全国范围内均可安装（港澳台地区除外））
+charger_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfUzYwMA==&force_wap=1
+models:
+- id: hyptec-s600-660-max
+  model: S600 660 Max
+  trim: 660 Max
+  powertrain: 纯电
+  price: 199900
+  list_price: 199900
+  cltc_kwh_100km: 13.4
+  cltc_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfUzYwMA==&force_wap=1
+  cltc_note: 综合工况电耗(kWh/100km)
+  range_km: 660
+  battery: 磷酸铁锂 · 弹匣电池
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5015
+    width: 1933
+    height: 1700
+  wheelbase_mm: 2936
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 83.3
+  platform: AEP3.0 · 全域800V
+  drive: 单电机后驱 · 后250kW
+  charge: 15分钟 30%-80%
+  accel_s: 6.5
+  top_speed_kmh: null
+  warranty: 三电终身质保（限首任非营运车主，每自然年行驶≤5万公里） · 6年或15万公里超长整车质保
+  adas: ADiGO GSD 3.0 · 激光雷达×1 · 高速领航HNDA · 城市领航CNDA
+  cockpit: 高通骁龙8295P · 17.3英寸3K中控屏 · 27英寸W-HUD
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: hyptec-s600-660-max-plus
+  model: S600 660 Max+
+  trim: 660 Max+
+  powertrain: 纯电
+  price: 209900
+  list_price: 209900
+  cltc_kwh_100km: 13.4
+  cltc_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfUzYwMA==&force_wap=1
+  cltc_note: 综合工况电耗(kWh/100km)
+  range_km: 660
+  battery: 磷酸铁锂 · 弹匣电池
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5015
+    width: 1933
+    height: 1700
+  wheelbase_mm: 2936
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 83.3
+  platform: AEP3.0 · 全域800V
+  drive: 单电机后驱 · 后250kW
+  charge: 15分钟 30%-80%
+  accel_s: 6.5
+  top_speed_kmh: null
+  warranty: 三电终身质保（限首任非营运车主，每自然年行驶≤5万公里） · 6年或15万公里超长整车质保
+  adas: ADiGO GSD 3.0 · 激光雷达×1 · 高速领航HNDA · 城市领航CNDA
+  cockpit: 高通骁龙8295P · 17.3英寸3K中控屏 · 27英寸W-HUD
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: hyptec-s600-230-max
+  model: S600 230 Max
+  trim: 230 Max
+  powertrain: 增程
+  price: 199900
+  list_price: 199900
+  cltc_kwh_100km: 18.4
+  cltc_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfUzYwMA==&force_wap=1
+  cltc_note: 综合工况电耗(kWh/100km)
+  range_km: 230
+  battery: 磷酸铁锂 · 弹匣电池
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5015
+    width: 1933
+    height: 1700
+  wheelbase_mm: 2936
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 36
+  platform: AEP3.0
+  drive: 单电机后驱 · 后230kW
+  charge: 15分钟 30%-80%
+  accel_s: 6.4
+  top_speed_kmh: null
+  warranty: 三电终身质保（限首任非营运车主，每自然年行驶≤5万公里） · 6年或15万公里超长整车质保 · 8年或16万公里增程器质保
+  adas: ADiGO GSD 3.0 · 激光雷达×1 · 高速领航HNDA · 城市领航CNDA
+  cockpit: 高通骁龙8295P · 17.3英寸3K中控屏 · 27英寸W-HUD
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核
+- id: hyptec-s600-215-ultra-plus
+  model: S600 215 四驱Ultra+
+  trim: 215 四驱Ultra+
+  powertrain: 增程
+  price: 219900
+  list_price: 219900
+  cltc_kwh_100km: 20.4
+  cltc_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfUzYwMA==&force_wap=1
+  cltc_note: 综合工况电耗(kWh/100km)
+  range_km: 215
+  battery: 磷酸铁锂 · 弹匣电池
+  level: null
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 5015
+    width: 1933
+    height: 1685
+  wheelbase_mm: 2936
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 36
+  platform: AEP3.0
+  drive: 双电机四驱 · 总370kW（前140/后230）
+  charge: 15分钟 30%-80%
+  accel_s: 4.3
+  top_speed_kmh: null
+  warranty: 三电终身质保（限首任非营运车主，每自然年行驶≤5万公里） · 6年或15万公里超长整车质保 · 8年或16万公里增程器质保
+  adas: ADiGO GSD 3.0 · 激光雷达×1 · 高速领航HNDA · 城市领航CNDA
+  cockpit: 高通骁龙8295P · 17.3英寸3K中控屏 · 27英寸W-HUD
+  schemes: []
+  finance_note: 官网未公开逐配置金融方案数字（无公开网页试算器），2027-01-04 刷新时复核

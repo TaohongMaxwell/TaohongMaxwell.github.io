@@ -1,0 +1,280 @@
+id: forest-s
+name: 阿尔法S 森林版
+order: 13
+spec_url: 'https://www.arcfox.com.cn/deployment-forestS.html'
+finance_url: 'https://www.arcfox.com.cn/calculator.html'
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: 森系综合权益：购车优享4项专属权益用车权益；新春限时2重礼：购车即赠新春礼包 · 推荐购车享至高500吉福值；权益有效期截止至2026-12-31
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+-
+  id: arcfox-forest-s-525
+  model: 阿尔法S 森林版 525
+  trim: '525'
+  powertrain: 纯电
+  price: 189800
+  list_price: 189800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 525
+  battery: 智能恒温电池包（IP68级防尘防水）
+  level: 中大型轿车
+  body: 4门5座掀背轿车
+  seats: 5
+  size_mm:
+    length: 4930
+    width: 1940
+    height: 1599
+  wheelbase_mm: 2915
+  curb_kg: null
+  trunk: 560/1300
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 两驱
+  charge: 0.43h · 慢充11.4h
+  accel_s: 7.7
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-forest-s-525-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 8541
+    tail: 0
+    interest: 15182
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=189800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-forest-s-525-e
+  model: 阿尔法S 森林版 525E
+  trim: 525E
+  powertrain: 纯电
+  price: 209800
+  list_price: 209800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 525
+  battery: 智能恒温电池包（IP68级防尘防水）
+  level: 中大型轿车
+  body: 4门5座掀背轿车
+  seats: 5
+  size_mm:
+    length: 4930
+    width: 1940
+    height: 1599
+  wheelbase_mm: 2915
+  curb_kg: null
+  trunk: 560/1300
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 两驱
+  charge: 0.43h · 慢充11.5h
+  accel_s: 7.7
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-forest-s-525-e-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 9441
+    tail: 0
+    interest: 16782
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=209800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-forest-s-735-e
+  model: 阿尔法S 森林版 735E
+  trim: 735E
+  powertrain: 纯电
+  price: 249800
+  list_price: 249800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 735
+  battery: 智能恒温电池包（IP68级防尘防水）
+  level: 中大型轿车
+  body: 4门5座掀背轿车
+  seats: 5
+  size_mm:
+    length: 4930
+    width: 1940
+    height: 1599
+  wheelbase_mm: 2915
+  curb_kg: null
+  trunk: 560/1300
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 两驱
+  charge: 0.5h · 慢充15.2h
+  accel_s: 8.3
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-forest-s-735-e-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 11241
+    tail: 0
+    interest: 19982
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=249800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-forest-s-735-e-plus
+  model: 阿尔法S 森林版 735E+
+  trim: 735E+
+  powertrain: 纯电
+  price: 263800
+  list_price: 263800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 735
+  battery: 智能恒温电池包（IP68级防尘防水）
+  level: 中大型轿车
+  body: 4门5座掀背轿车
+  seats: 5
+  size_mm:
+    length: 4930
+    width: 1940
+    height: 1599
+  wheelbase_mm: 2915
+  curb_kg: null
+  trunk: 560/1300
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 两驱
+  charge: 0.5h · 慢充15.2h
+  accel_s: 8.3
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-forest-s-735-e-plus-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 11871
+    tail: 0
+    interest: 21101
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=263800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）
+-
+  id: arcfox-forest-s-603-d
+  model: 阿尔法S 森林版 603D
+  trim: 603D
+  powertrain: 纯电
+  price: 289800
+  list_price: 289800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 603
+  battery: 智能恒温电池包（IP68级防尘防水）
+  level: 中大型轿车
+  body: 4门5座掀背轿车
+  seats: 5
+  size_mm:
+    length: 4930
+    width: 1940
+    height: 1599
+  wheelbase_mm: 2915
+  curb_kg: null
+  trunk: 560/1300
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 四驱
+  charge: 0.55h · 慢充15.2h
+  accel_s: 4.2
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes:
+  -
+    id: arcfox-forest-s-603-d-s1
+    name: 0首付产品 · 北汽汽金 · 24期
+    down: 0
+    term: 24
+    phases:
+    -
+      from: 1
+      to: 24
+      m: 13041
+    tail: 0
+    interest: 23181
+    annual_rate: 4.0
+    note: 官网金融试算器（calculator.html）官方方案：0首付产品 · 北汽汽金 24期；月供与总利息为官方试算器原值（试算按指导价口径 car_price=289800 元）
+    source: 'https://www.arcfox.com.cn/calculator.html'
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: 官网试算器（calculator.html）当期官方方案已录 0首付产品 · 北汽汽金 24期（按指导价口径试算）

@@ -4,14 +4,14 @@ order: 6
 spec_url: https://m.zeekrlife.com/config?modelInfoId=11&versionCompare=1
 finance_url: https://zeekrlife-h5.zeekrlife.com/finance/
 spec_verify_status: official
-spec_collected_at: '2026-12-26'
+spec_collected_at: '2026-12-27'
 res_default: null
-sales: null
-policy_period: null
+sales: 1883
+policy_period: 官网金融计算器当期政策（2026-12-27 采集）
 policy_deadline: null
-down_rule: 官网金融计算器未提供该车系（2026-12-26 采集时金融试算器未返回 8X 版本）
-terms: null
-benefits: null
+down_rule: 首付20%起（0%–80%可调）
+terms: 限时特惠 / 常规分期 / 尾款产品 / 直租方案
+benefits: 详见官网金融计算器当期政策
 exclusive: null
 banks: null
 subsidy: null
@@ -26,26 +26,51 @@ models:
   list_price: 356800
   cltc_kwh_100km: null
   range_km: null
-  battery: null
+  battery: 55/70kWh 三元锂电池（混动专属电池包）
   level: 中大型SUV
   body: 5门5座SUV
   seats: 5
-  size_mm: null
-  wheelbase_mm: null
+  size_mm: &id001
+    length: 5100
+    width: 1998
+    height: 1780
+  wheelbase_mm: 3069
   curb_kg: null
-  trunk: null
+  trunk: 1133L
   launch: null
   battery_kwh: null
   platform: 900V
-  drive: null
-  charge: null
-  accel_s: null
-  top_speed_kmh: null
+  drive: 双电机四驱 660kW
+  charge: SoC 20–80% 约9min
+  accel_s: 3.7
+  top_speed_kmh: 220
   warranty: null
-  adas: null
-  cockpit: null
-  finance_note: 官网参数接口（modelVersion/finance/list）未返回 8X 版本，价格来自车型页金融选择器展示；官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  adas: 千里浩瀚 H7 · NVIDIA DRIVE Thor-U · 长距激光雷达×1
+  cockpit: 8295智能座舱计算平台
+  schemes:
+  - id: zeekr-8x-max-s1
+    name: 限时特惠 5免2
+    down: 71360
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 4757
+    - from: 25
+      to: 60
+      m: 5469
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价356,800、首付20%即71,360、融资285,440；前24期月供4757、后36期月供5469；官网未公示活动截止日（2026-12-27
+      采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  extra_specs:
+    官网配置表: CLTC纯电续航 320/410km · CLTC综合续航 1362/1416km（55/70kWh 两档）
+  cltc_source: null
+  cltc_note: null
 - id: zeekr-8x-ultra
   model: 极氪8X Ultra版
   trim: Ultra版
@@ -54,26 +79,48 @@ models:
   list_price: 376800
   cltc_kwh_100km: null
   range_km: null
-  battery: null
+  battery: 55/70kWh 三元锂电池（混动专属电池包）
   level: 中大型SUV
   body: 5门5座SUV
   seats: 5
-  size_mm: null
-  wheelbase_mm: null
+  size_mm: *id001
+  wheelbase_mm: 3069
   curb_kg: null
-  trunk: null
+  trunk: 1133L
   launch: null
   battery_kwh: null
   platform: 900V
-  drive: null
-  charge: null
-  accel_s: null
-  top_speed_kmh: null
+  drive: 双电机四驱 660kW
+  charge: SoC 20–80% 约9min
+  accel_s: 3.7
+  top_speed_kmh: 220
   warranty: null
-  adas: null
-  cockpit: null
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  adas: 千里浩瀚 H7 · NVIDIA DRIVE Thor-U · 长距激光雷达×1
+  cockpit: 双8295智能座舱计算平台
+  schemes:
+  - id: zeekr-8x-ultra-s1
+    name: 限时特惠 5免2
+    down: 75360
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 5024
+    - from: 25
+      to: 60
+      m: 5775
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价376,800、首付20%即75,360、融资301,440；前24期月供5024、后36期月供5775；官网未公示活动截止日（2026-12-27
+      采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  extra_specs:
+    官网配置表: CLTC纯电续航 318/410km · CLTC综合续航 1357/1416km（55/70kWh 两档）
+  cltc_source: null
+  cltc_note: null
 - id: zeekr-8x-ultra-plus
   model: 极氪8X Ultra+版
   trim: Ultra+版
@@ -82,26 +129,48 @@ models:
   list_price: 426800
   cltc_kwh_100km: null
   range_km: null
-  battery: null
+  battery: 55/70kWh 三元锂电池（混动专属电池包）
   level: 中大型SUV
   body: 5门5座SUV
   seats: 5
-  size_mm: null
-  wheelbase_mm: null
+  size_mm: *id001
+  wheelbase_mm: 3069
   curb_kg: null
-  trunk: null
+  trunk: 1133L
   launch: null
   battery_kwh: null
   platform: 900V
-  drive: null
-  charge: null
-  accel_s: null
-  top_speed_kmh: null
+  drive: 双电机四驱 660kW
+  charge: SoC 20–80% 约9min
+  accel_s: 3.7
+  top_speed_kmh: 220
   warranty: null
-  adas: null
-  cockpit: null
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  adas: 千里浩瀚 H7 · NVIDIA DRIVE Thor-U · 长距激光雷达×1
+  cockpit: 双8295智能座舱计算平台
+  schemes:
+  - id: zeekr-8x-ultra-plus-s1
+    name: 限时特惠 5免2
+    down: 85360
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 5691
+    - from: 25
+      to: 60
+      m: 6541
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价426,800、首付20%即85,360、融资341,440；前24期月供5691、后36期月供6541；官网未公示活动截止日（2026-12-27
+      采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  extra_specs:
+    官网配置表: CLTC纯电续航 318/410km · CLTC综合续航 1357/1416km（55/70kWh 两档）
+  cltc_source: null
+  cltc_note: null
 - id: zeekr-8x-yaoying
   model: 极氪8X 曜影
   trim: 曜影
@@ -110,23 +179,48 @@ models:
   list_price: 500800
   cltc_kwh_100km: null
   range_km: null
-  battery: null
+  battery: 70kWh 三元锂电池（混动专属电池包）
   level: 中大型SUV
   body: 5门5座SUV
   seats: 5
-  size_mm: null
-  wheelbase_mm: null
+  size_mm:
+    length: 5108
+    width: 2026
+    height: 1780
+  wheelbase_mm: 3069
   curb_kg: null
-  trunk: null
+  trunk: 1133L
   launch: null
-  battery_kwh: null
+  battery_kwh: 70
   platform: 900V
-  drive: null
-  charge: null
-  accel_s: null
-  top_speed_kmh: null
+  drive: 三电机四驱 1030kW
+  charge: SoC 20–80% 约9min
+  accel_s: 2.96
+  top_speed_kmh: 230
   warranty: null
-  adas: null
-  cockpit: null
-  finance_note: 官网金融计算器未逐配置公布官方月供（2026-12-26 采集）；2027-01-04 刷新时复核
-  schemes: []
+  adas: 千里浩瀚 H9 · 双Thor-U 1400TOPS
+  cockpit: 双8295智能座舱计算平台
+  schemes:
+  - id: zeekr-8x-yaoying-s1
+    name: 限时特惠 5免2
+    down: 100160
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 6677
+    - from: 25
+      to: 60
+      m: 7676
+    tail: 0
+    interest: null
+    note: 官网金融计算器：整车价500,800、首付20%即100,160、融资400,640；前24期月供6677、后36期月供7676；官网未公示活动截止日（2026-12-27
+      采集当日口径）
+    source: https://zeekrlife-h5.zeekrlife.com/finance/
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  extra_specs:
+    官网配置表: CLTC纯电续航 330km · CLTC综合续航 1210km
+  cltc_source: null
+  cltc_note: null

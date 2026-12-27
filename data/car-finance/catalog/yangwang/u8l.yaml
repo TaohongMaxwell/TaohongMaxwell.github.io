@@ -1,0 +1,111 @@
+id: u8l
+name: 仰望U8L
+order: 0
+spec_url: https://www.yangwangauto.com/car-detail-u8l.html
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+policy_period: 2026-10-01 至 2026-12-31
+policy_deadline: '2026-12-31'
+terms: 2026年10月1日至2026年12月31日（含）支付仰望U8L 2026款定金的用户可享限时权益
+benefits: 限时尊享购车权益：整车包修期6年或15万公里、三电系统终身保修（首任车主）、6年或12次免费无忧保养、6年免费无忧道路救援、终身免费充电桩及安装、终身免费维保上门取送车（12次/年）、3年免费泊车服务（12次/年）、自交付之日起一年内比亚迪闪充充电桩免费充电（限非营运）；金融优选：首付低至0元、超低月供、超低费率年化2.99%起、尾款10%-50%可选
+down_rule: 金融优选：首付低至0元 · 月供每月低至3,343元（鼎世版）/ 3,749元（鼎藏版）· 年化费率2.99%起 · 尾款10%-50%可选（无逐配置首付/期数官方数字，不入
+  schemes）
+subsidy: 增换购礼遇：仰望车主增换购50,000元、增购10,000元、换购至高15,000元补贴可直接抵扣车款（2026年12月31日（含）前支付仰望U8L
+  2026款定金的增换购用户）
+charger_benefit: 自交付之日起一年内比亚迪闪充充电桩免费充电权益（限非营运车辆）
+charger_source: https://www.yangwangauto.com/car-detail-u8l.html
+models:
+- id: yangwang-u8l-dingcang
+  model: 仰望U8L鼎藏版
+  trim: 鼎藏版
+  spec_url: https://www.yangwangauto.com/car-detail-u8l-dingcang.html
+  powertrain: 插混
+  price: 1458000
+  list_price: 1458000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 230
+  battery: 比亚迪第二代刀片电池
+  level: null
+  body: 非承载式车身（全铝大车架）
+  seats: 4
+  size_mm:
+    length: 5400
+    width: 2049
+    height: 1921
+  wheelbase_mm: 3250
+  curb_kg: null
+  trunk: 512L（官网仅公布此值，无放倒容积）
+  launch: null
+  battery_kwh: 56.58
+  platform: 易四方 · 云辇-P+智能液压车身控制系统
+  drive: 四电机智能四驱（单电机最大功率220kW，整车最大功率880kW）
+  charge: 直流快充 9min28s（10%-97%，最大功率574kW）· 交流慢充 8.4h（10%-100%，7kW）
+  accel_s: 3.5
+  top_speed_kmh: 200
+  warranty: 整车包修期6年或15万公里 · 三电系统终身保修服务（首任车主）
+  adas: 天神之眼A 辅助驾驶三激光版
+  cockpit: DiLink 300 智能座舱（3nm 5G车机芯片 · 12.8英寸OLED星河曲面中控屏 · 23.6英寸仪表屏 · 21.4英寸电动折叠吸顶屏）
+  extra_specs:
+    动力形式: PHEV 2.0T高功率发动机+易四方
+    CLTC综合工况综合续航: 1205km
+    接近角: 标准位27°/高位31°
+    离去角: 标准位24°/高位28°
+    纵向通过角: 标准位18.5°/高位23°
+    最小离地间隙: 标准位205mm/高位285mm
+    最小转弯半径: 5.45m
+    油箱容积: 90L（92号）
+  schemes: []
+  finance_note: 官网无公开金融试算器，「金融优选」仅政策措辞（首付低至0元/月供低至3,749元/费率2.99%起/尾款10%-50%可选），无逐配置首付/期数/月供官方数字，2027-01-04
+    刷新时复核
+- id: yangwang-u8l-dingshi
+  model: 仰望U8L鼎世版 2026款
+  trim: 鼎世版 2026款
+  spec_url: https://www.yangwangauto.com/car-detail-u8l.html
+  powertrain: 插混
+  price: 1300000
+  list_price: 1300000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 230
+  battery: 比亚迪第二代刀片电池
+  level: null
+  body: 非承载式车身（全铝大车架）
+  seats: 6
+  size_mm:
+    length: 5400
+    width: 2049
+    height: 1921
+  wheelbase_mm: 3250
+  curb_kg: null
+  trunk: 386/1115
+  launch: null
+  battery_kwh: 56.58
+  platform: 易四方 · 云辇-P+智能液压车身控制系统
+  drive: 四电机智能四驱（单电机最大功率220kW，整车最大功率880kW）
+  charge: 直流快充 9min28s（10%-97%，最大功率574kW）· 交流慢充 8.4h（10%-100%，7kW）
+  accel_s: 3.5
+  top_speed_kmh: 200
+  warranty: 整车包修期6年或15万公里 · 三电系统终身保修服务（首任车主）
+  adas: 天神之眼A 辅助驾驶三激光版
+  cockpit: DiLink 300 智能座舱（3nm 5G车机芯片 · 12.8英寸OLED星河曲面中控屏 · 23.6英寸仪表屏 · 21.4英寸电动折叠吸顶屏）
+  extra_specs:
+    动力形式: PHEV 2.0T高功率发动机+易四方
+    座椅分布形式: 2+2+2
+    CLTC综合工况综合续航: 1205km
+    接近角: 标准位27°/高位31°
+    离去角: 标准位24°/高位28°
+    纵向通过角: 标准位18.5°/高位23°
+    最小离地间隙: 标准位205mm/高位285mm
+    最小转弯半径: 5.45m
+    油箱容积: 90L（92号）
+  schemes: []
+  finance_note: 官网无公开金融试算器，「金融优选」仅政策措辞（首付低至0元/月供低至3,343元/费率2.99%起/尾款10%-50%可选），无逐配置首付/期数/月供官方数字，2027-01-04
+    刷新时复核
+res_default: null
+sales: 95
+exclusive: null
+banks: null

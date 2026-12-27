@@ -6,7 +6,7 @@ finance_url: https://afs.airstarfinance.net/af-installments/
 spec_verify_status: media
 spec_collected_at: '2026-12-26'
 res_default: null
-sales: null
+sales: 10506
 policy_period: null
 policy_deadline: null
 down_rule: null
@@ -52,8 +52,25 @@ models:
     combined_range_km: null
     fuel_tank_l: 60
     ext_battery_loss_l_100km: null
-  schemes: []
-  finance_note: 官网金融试算器（afs.airstarfinance.net）限时优惠方案试算当前车型列表仅提供澎程 N90 系列（N90 Max / N90 Max 探索版），N70 系列未在试算器中，官网未公开 N70 逐配置官方月供；2027-01-04 刷新时复核
+  schemes:
+  - id: xiaomi-n70-pro-s1
+    name: 限时5免3
+    down: 79900
+    term: 60
+    phases:
+    - from: 1
+      to: 36
+      m: 2167
+    - from: 37
+      to: 60
+      m: 2382
+    tail: 0
+    interest: null
+    note: 小米汽车金融试算器（#/cal-mul?serialCode=700，N70）：首付79,900、融资130,000；前36期月供2,167（年化费率0%）、后24期月供2,382（年化费率1.99%，近似折算年化利率3.80%）；60期等额无尾款；官方未单独公布总利息（隐含利息约5,180）
+    source: https://afs.airstarfinance.net/af-installments/#/cal-mul?serialCode=700
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
 - id: xiaomi-n70-max
   model: 澎程N70 Max
   trim: Max
@@ -87,5 +104,24 @@ models:
     cltc_range_km: 505（媒体口径，官网参数页未公布）
     combined_range_km: 1461（媒体口径）
     fuel_tank_l: 60
-  schemes: []
-  finance_note: 官网金融试算器（afs.airstarfinance.net）限时优惠方案试算当前车型列表仅提供澎程 N90 系列（N90 Max / N90 Max 探索版），N70 系列未在试算器中，官网未公开 N70 逐配置官方月供；2027-01-04 刷新时复核
+  schemes:
+  - id: xiaomi-n70-max-s1
+    name: 限时5免3
+    down: 79900
+    term: 60
+    phases:
+    - from: 1
+      to: 36
+      m: 2667
+    - from: 37
+      to: 60
+      m: 2932
+    tail: 0
+    interest: null
+    note: 小米汽车金融试算器（#/cal-mul?serialCode=700，N70 Max）：首付79,900、融资160,000；前36期月供2,667（年化费率0%）、后24期月供2,932（年化费率1.99%，近似折算年化利率3.80%）；60期等额无尾款；官方未单独公布总利息（隐含利息约6,380）
+    source: https://afs.airstarfinance.net/af-installments/#/cal-mul?serialCode=700
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: N70 现车专享方案（限时5免3/5免2低月供/3年0息）与轻松还、限时5年低息（可叠加保险补贴）以官网金融试算器当期页面为准；本车录官方主推「限时5免3」1
+    条；2027-01-04 刷新时复核其余方案

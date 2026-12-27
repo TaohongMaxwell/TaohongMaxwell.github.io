@@ -1,0 +1,258 @@
+id: s5-new
+name: 全新阿尔法S5
+order: 2
+spec_url: 'https://www.arcfox.com.cn/deployment-ARCFOXS5.html'
+finance_url: 'https://www.arcfox.com.cn/calculator.html'
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: 限时专属权益至高价值31688元；赠送价值5000元特殊外观色（幻影绿/熔岩灰/瓦纳蓝）；3年期整车非三电延保「质保无忧LIGHT」限时特惠立省800元；权益有效期截止至2026-12-31
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+-
+  id: arcfox-s5-new-1450-yuexiang
+  model: 全新阿尔法S5 1450 悦享版
+  trim: 1450 悦享版
+  powertrain: 增程
+  price: 99800
+  list_price: 104800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 230
+  battery: 磷酸铁锂
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4886
+    width: 1930
+    height: 1480
+  wheelbase_mm: 2900
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 后驱
+  charge: 15min · 慢充4h
+  accel_s: 6.5
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+-
+  id: arcfox-s5-new-1450-ruixiang
+  model: 全新阿尔法S5 1450 睿享版
+  trim: 1450 睿享版
+  powertrain: 增程
+  price: 106800
+  list_price: 111800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 230
+  battery: 磷酸铁锂
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4886
+    width: 1930
+    height: 1480
+  wheelbase_mm: 2900
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 后驱
+  charge: 15min · 慢充4h
+  accel_s: 6.5
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+-
+  id: arcfox-s5-new-1450-yuanjing-zhixing
+  model: 全新阿尔法S5 1450 元境智行版
+  trim: 1450 元境智行版
+  powertrain: 增程
+  price: 119800
+  list_price: 124800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 230
+  battery: 磷酸铁锂
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4886
+    width: 1930
+    height: 1480
+  wheelbase_mm: 2900
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 后驱
+  charge: 15min · 慢充4h
+  accel_s: 6.5
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+-
+  id: arcfox-s5-new-630-yuanjing-ruixing
+  model: 全新阿尔法S5 630 元境睿行版
+  trim: 630 元境睿行版
+  powertrain: 纯电
+  price: 111800
+  list_price: 116800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 630
+  battery: 智能恒温电池包（IP68级防尘防水） · 3.2C超充电池包
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4886
+    width: 1930
+    height: 1480
+  wheelbase_mm: 2900
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 两驱
+  charge: ≤15min · 慢充11.3h
+  accel_s: 7.0
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+-
+  id: arcfox-s5-new-630-yuanjing-zhixing
+  model: 全新阿尔法S5 630 元境智行版
+  trim: 630 元境智行版
+  powertrain: 纯电
+  price: 123800
+  list_price: 128800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 630
+  battery: 智能恒温电池包（IP68级防尘防水） · 3.2C超充电池包
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4886
+    width: 1930
+    height: 1480
+  wheelbase_mm: 2900
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 两驱
+  charge: ≤15min · 慢充11.3h
+  accel_s: 7.0
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+-
+  id: arcfox-s5-new-720-yuanjing-shenxing
+  model: 全新阿尔法S5 720 元境神行版
+  trim: 720 元境神行版
+  powertrain: 纯电
+  price: 139800
+  list_price: 141800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 720
+  battery: 智能恒温电池包（IP68级防尘防水） · 5C超充电池包
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4886
+    width: 1930
+    height: 1480
+  wheelbase_mm: 2900
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: 800V碳化硅平台
+  drive: 两驱
+  charge: ≤8.9min · 慢充12.2h
+  accel_s: 6.8
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+-
+  id: arcfox-s5-new-650-quanzhi
+  model: 全新阿尔法S5 650 元境四驱版
+  trim: 650 元境四驱版
+  powertrain: 纯电
+  price: 168800
+  list_price: 173800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 650
+  battery: 智能恒温电池包（IP68级防尘防水） · 5C超充电池包
+  level: 中型轿车
+  body: 4门5座轿车
+  seats: 5
+  size_mm:
+    length: 4886
+    width: 1930
+    height: 1480
+  wheelbase_mm: 2900
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: null
+  platform: 800V碳化硅平台
+  drive: 四驱
+  charge: ≤8.9min · 慢充12.2h
+  accel_s: 3.7
+  top_speed_kmh: null
+  warranty: null
+  adas: null
+  cockpit: null
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核

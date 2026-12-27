@@ -5,7 +5,7 @@ finance_url: https://hima.auto/wenjie/financing-calculator/
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: null
-sales: null
+sales: 4707
 policy_period: 2026-12-01 至 2027-01-04
 policy_deadline: 2027-01-04 前完成大定（定金）
 down_rule: 0首付起（0首付起：在应付购车尾款金额内最低首付金额为0元，不含已付定金及尾款权益）
@@ -16,7 +16,8 @@ banks: 工商银行/农业银行/中国银行/浦发银行/平安银行/广发�
 subsidy: 指定金融机构办理个人汽车消费贷款及信用卡专项分期，最高享5000元消费贴息（财金〔2026〕1号、财金〔2026〕71号；财政贴息政策期限2025-09-01至2026-12-31）
 charger_benefit: 充电桩为选装配置（官网配置页「充电桩」行标 ○），需单独购买 7kW 交流充电桩或 11kW 直流充电桩
 repair_economy: G
-repair_economy_basis: C-IASI 2025 年测评车型第四次结果发布（2026-05-28 公布）· 被测 2025 款 增程 Max 版 37kWh 6 座版
+repair_economy_basis: C-IASI 2025 年测评车型第四次结果发布（2026-05-28 公布）· 被测 2025 款 增程 Max 版
+  37kWh 6 座版（SKE6521SSHEVAS）
 repair_economy_source: https://www.ciasi.org.cn/products/show-1008.html
 spec_url: https://aito.auto/model/m8/configuration/
 charger_source: https://aito.auto/model/m8/configuration/
@@ -177,9 +178,9 @@ models:
   powertrain: 纯电
   price: 419800
   list_price: 419800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 16.4
+  cltc_source: https://www.autohome.com.cn/config/series/8003.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 16.4 kWh/100km
   range_km: 675
   battery: 三元锂电池 · 宁德时代
   level: 大型SUV
@@ -227,9 +228,9 @@ models:
   powertrain: 纯电
   price: 439800
   list_price: 439800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 17.1
+  cltc_source: https://www.autohome.com.cn/config/series/8003.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 17.1 kWh/100km
   range_km: 652
   battery: 三元锂电池 · 宁德时代
   level: 大型SUV
@@ -277,9 +278,9 @@ models:
   powertrain: 纯电
   price: 469800
   list_price: 469800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 16.8
+  cltc_source: https://www.autohome.com.cn/config/series/8003.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 16.8 kWh/100km
   range_km: 800
   battery: 三元锂电池 · 宁德时代
   level: 大型SUV
@@ -327,9 +328,9 @@ models:
   powertrain: 纯电
   price: 489800
   list_price: 489800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 18.1
+  cltc_source: https://www.autohome.com.cn/config/series/8003.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 18.1 kWh/100km
   range_km: 735
   battery: 三元锂电池 · 宁德时代
   level: 大型SUV
@@ -527,9 +528,9 @@ models:
   powertrain: 纯电
   price: 399800
   list_price: 399800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 15.7
+  cltc_source: https://www.autohome.com.cn/config/series/8003.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 15.7 kWh/100km
   range_km: 708
   battery: 三元锂电池 · 宁德时代
   level: 大型SUV
@@ -577,9 +578,9 @@ models:
   powertrain: 纯电
   price: 419800
   list_price: 419800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 17.1
+  cltc_source: https://www.autohome.com.cn/config/series/8003.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 17.1 kWh/100km
   range_km: 652
   battery: 三元锂电池 · 宁德时代
   level: 大型SUV
@@ -627,9 +628,9 @@ models:
   powertrain: 纯电
   price: 449800
   list_price: 449800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 16.8
+  cltc_source: https://www.autohome.com.cn/config/series/8003.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 16.8 kWh/100km
   range_km: 800
   battery: 三元锂电池 · 宁德时代
   level: 大型SUV
@@ -677,9 +678,9 @@ models:
   powertrain: 纯电
   price: 469800
   list_price: 469800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 18.1
+  cltc_source: https://www.autohome.com.cn/config/series/8003.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 18.1 kWh/100km
   range_km: 735
   battery: 三元锂电池 · 宁德时代
   level: 大型SUV

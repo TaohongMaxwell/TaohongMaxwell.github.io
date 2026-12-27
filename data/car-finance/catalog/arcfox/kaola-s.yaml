@@ -1,0 +1,88 @@
+id: kaola-s
+name: 考拉S
+order: 10
+spec_url: 'https://www.arcfox.com.cn/deployment-kaolaS.html'
+finance_url: 'https://www.arcfox.com.cn/calculator.html'
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: null
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: 三重守护承诺：8年或15万公里电池衰减超限值只换不修 · 电池发生自燃烧一赔一 · 三电终身质保
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+-
+  id: arcfox-kaola-s-520-air
+  model: 考拉S 520 AIR
+  trim: 520 AIR
+  powertrain: 纯电
+  price: 99800
+  list_price: 99800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 520
+  battery: 宁德时代磷酸铁锂电池组（IP68级防尘防水）
+  level: 紧凑型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4500
+    width: 1870
+    height: 1675
+  wheelbase_mm: 2820
+  curb_kg: null
+  trunk: 410-1360
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: 26min · 慢充10.5h
+  accel_s: null
+  top_speed_kmh: null
+  warranty: 8年或15万公里电池衰减超限值只换不修 · 电池自燃烧一赔一 · 三电终身质保
+  adas: null
+  cockpit: 高通骁龙8155芯片 · 极净座舱
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核
+-
+  id: arcfox-kaola-s-520-pro
+  model: 考拉S 520 PRO
+  trim: 520 PRO
+  powertrain: 纯电
+  price: 109800
+  list_price: 109800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 520
+  battery: 宁德时代磷酸铁锂电池组（IP68级防尘防水）
+  level: 紧凑型SUV
+  body: 5门5座SUV
+  seats: 5
+  size_mm:
+    length: 4500
+    width: 1870
+    height: 1675
+  wheelbase_mm: 2820
+  curb_kg: null
+  trunk: 410-1360
+  launch: null
+  battery_kwh: null
+  platform: null
+  drive: 前驱
+  charge: 26min · 慢充10.5h
+  accel_s: null
+  top_speed_kmh: null
+  warranty: 8年或15万公里电池衰减超限值只换不修 · 电池自燃烧一赔一 · 三电终身质保
+  adas: null
+  cockpit: 高通骁龙8155芯片 · 极净座舱
+  schemes: []
+  finance_note: 官网试算器（calculator.html）未收录该配置当期方案（试算器数据未更新至当前配置），2027-01-04 刷新时复核

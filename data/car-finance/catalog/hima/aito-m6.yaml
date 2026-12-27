@@ -5,7 +5,7 @@ finance_url: https://hima.auto/wenjie/financing-calculator/
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: null
-sales: null
+sales: 4630
 policy_period: 2026-12-01 至 2027-01-04
 policy_deadline: 2027-01-04 前完成大定（定金）
 down_rule: 限时3年0息或5免3：首付6.98万元起（1-3年期，年费率0%）；5年期前3年年费率0%、后2年年费率2.99%
@@ -220,9 +220,9 @@ models:
   powertrain: 纯电
   price: 229800
   list_price: 229800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 15.4
+  cltc_source: https://www.autohome.com.cn/config/series/8529.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 15.4 kWh/100km
   range_km: 602
   battery: 磷酸铁锂电池
   level: 中大型SUV
@@ -270,9 +270,9 @@ models:
   powertrain: 纯电
   price: 249800
   list_price: 249800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 14.6
+  cltc_source: https://www.autohome.com.cn/config/series/8529.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 14.6 kWh/100km
   range_km: 630
   battery: 磷酸铁锂电池
   level: 中大型SUV
@@ -320,9 +320,9 @@ models:
   powertrain: 纯电
   price: 279800
   list_price: 279800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 14.8
+  cltc_source: https://www.autohome.com.cn/config/series/8529.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 14.8 kWh/100km
   range_km: 760
   battery: 三元锂电池
   level: 中大型SUV
@@ -370,9 +370,9 @@ models:
   powertrain: 纯电
   price: 299800
   list_price: 299800
-  cltc_kwh_100km: null
-  cltc_source: null
-  cltc_note: null
+  cltc_kwh_100km: 15.9
+  cltc_source: https://www.autohome.com.cn/config/series/8529.html
+  cltc_note: 汽车之家车型参数页（第三方）· 百公里耗电量 15.9 kWh/100km
   range_km: 705
   battery: 三元锂电池
   level: 中大型SUV

@@ -1,0 +1,434 @@
+id: bao5
+name: 豹5
+order: 0
+spec_url: https://www.fangchengbao.com/disposition-bao5
+finance_url: https://www.fangchengbao.com/financial
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 1750
+policy_period: 2026-12-27 至 2026-12-31
+policy_deadline: null
+down_rule: 首付比例 1%–90%（计算器默认 15%）
+terms: 贴息贷（比亚迪汽金）/ 弹性贷
+benefits: 官方金融计算器方案：比亚迪汽金·贴息贷（0 利息）或弹性贷；首页静态文本注明金融方案以金融机构系统提单时间为准
+exclusive: null
+banks: 比亚迪汽金 / 比亚迪融资租赁
+subsidy: 以金融机构实际审核为准
+charger_benefit: null
+charger_source: null
+models:
+- id: fangchengbao-bao5-tianshenmax
+  model: 豹5 天神智驾Max版
+  trim: 天神智驾Max版
+  powertrain: 插混
+  price: 239800
+  list_price: 239800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: null
+  body: 非承载式
+  seats: 5
+  size_mm:
+    length: 4890
+    width: 1970
+    height: 1920
+  wheelbase_mm: 2800
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 31.8
+  platform: null
+  drive: 智能电四驱 505kW/760N·m
+  charge: null
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 天神之眼 C - 辅助驾驶三目版（DiPilot 100）
+  cockpit: DiLink 100 · 15.6英寸中控屏 · 帝瓦雷音乐座舱
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字（无官方月供数字），2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-bao5
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao5-tianshenultra
+  model: 豹5 天神智驾Ultra版
+  trim: 天神智驾Ultra版
+  powertrain: 插混
+  price: 259800
+  list_price: 259800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: null
+  body: 非承载式
+  seats: 5
+  size_mm:
+    length: 4890
+    width: 1970
+    height: 1920
+  wheelbase_mm: 2800
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 31.8
+  platform: null
+  drive: 智能电四驱 505kW/760N·m
+  charge: null
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 天神之眼 C - 辅助驾驶三目版（DiPilot 100）
+  cockpit: DiLink 100 · 15.6英寸中控屏 · 帝瓦雷音乐座舱
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字（无官方月供数字），2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-bao5
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao5-qiankunzhijia
+  model: 豹5 激光乾崑智驾版
+  trim: 激光乾崑智驾版
+  powertrain: 插混
+  price: 284800
+  list_price: 284800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: null
+  body: 非承载式
+  seats: 5
+  size_mm:
+    length: 4890
+    width: 1970
+    height: 1920
+  wheelbase_mm: 2800
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 31.8
+  platform: null
+  drive: 智能电四驱 505kW/760N·m
+  charge: null
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 华为乾崑智驾ADS 3.3 · 激光雷达 1个（192线）
+  cockpit: DiLink 100 · 15.6英寸中控屏 · 帝瓦雷音乐座舱
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字（无官方月供数字），2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-bao5
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao5-yunnianqiankun
+  model: 豹5 云辇激光乾崑智驾版
+  trim: 云辇激光乾崑智驾版
+  powertrain: 插混
+  price: 329800
+  list_price: 329800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: null
+  body: 非承载式
+  seats: 5
+  size_mm:
+    length: 4890
+    width: 1970
+    height: 1920
+  wheelbase_mm: 2800
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 31.8
+  platform: null
+  drive: 智能电四驱 505kW/760N·m
+  charge: null
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 华为乾崑智驾ADS 3.3 · 激光雷达 1个（192线）
+  cockpit: DiLink 100 · 15.6英寸中控屏 · 帝瓦雷音乐座舱
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字（无官方月供数字），2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-bao5
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao5-210tianshenmax
+  model: 豹5 210KM 天神Max版
+  trim: 210KM 天神Max版
+  powertrain: 插混
+  price: 259800
+  list_price: 259800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: null
+  body: 非承载式
+  seats: 5
+  size_mm:
+    length: 4890
+    width: 1970
+    height: 1920
+  wheelbase_mm: 2800
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 47.8
+  platform: DMO+电驱越野开创平台
+  drive: 智能电四驱 505kW/760N·m
+  charge: null
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 天神之眼C-辅助驾驶（DiPilot 100）
+  cockpit: DiLink 150 · 15.6英寸中控屏 · 帝瓦雷音乐座舱
+  schemes:
+  - id: fangchengbao-bao5-210tianshenmax-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 38970
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 18403
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 38,970 元），融资 220,830 元，12 期月供 18,403
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/disposition-bao5cxh.html
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao5-210tianshenultra
+  model: 豹5 210KM 天神Ultra版
+  trim: 210KM 天神Ultra版
+  powertrain: 插混
+  price: 269800
+  list_price: 269800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: null
+  body: 非承载式
+  seats: 5
+  size_mm:
+    length: 4890
+    width: 1970
+    height: 1920
+  wheelbase_mm: 2800
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 47.8
+  platform: DMO+电驱越野开创平台
+  drive: 智能电四驱 505kW/760N·m
+  charge: null
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 天神之眼C-辅助驾驶（DiPilot 100）
+  cockpit: DiLink 150 · 15.6英寸中控屏 · 帝瓦雷音乐座舱
+  schemes:
+  - id: fangchengbao-bao5-210tianshenultra-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 40470
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 19111
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 40,470 元），融资 229,330 元，12 期月供 19,111
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/disposition-bao5cxh.html
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao5-210yunnian
+  model: 豹5 210KM 云辇天神Ultra版
+  trim: 210KM 云辇天神Ultra版
+  powertrain: 插混
+  price: 279800
+  list_price: 279800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: null
+  body: 非承载式
+  seats: 5
+  size_mm:
+    length: 4890
+    width: 1970
+    height: 1920
+  wheelbase_mm: 2800
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 47.8
+  platform: DMO+电驱越野开创平台
+  drive: 智能电四驱 505kW/760N·m
+  charge: null
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 天神之眼C-辅助驾驶（DiPilot 100）
+  cockpit: DiLink 150 · 15.6英寸中控屏 · 帝瓦雷音乐座舱
+  schemes:
+  - id: fangchengbao-bao5-210yunnian-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 41970
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 19819
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 41,970 元），融资 237,830 元，12 期月供 19,819
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/disposition-bao5cxh.html
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao5-210qiankun
+  model: 豹5 210KM 乾崑Ultra版
+  trim: 210KM 乾崑Ultra版
+  powertrain: 插混
+  price: 294800
+  list_price: 294800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: null
+  body: 非承载式
+  seats: 5
+  size_mm:
+    length: 4890
+    width: 1970
+    height: 1920
+  wheelbase_mm: 2800
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 47.8
+  platform: DMO+电驱越野开创平台
+  drive: 智能电四驱 505kW/760N·m
+  charge: null
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 华为乾崑智驾ADS 4 · 激光雷达 1个（192线）
+  cockpit: DiLink 150 · 15.6英寸中控屏 · 帝瓦雷音乐座舱
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字，2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-bao5cxh.html
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao5-210yunnianqiankun
+  model: 豹5 210KM 云辇乾崑Ultra+版
+  trim: 210KM 云辇乾崑Ultra+版
+  powertrain: 插混
+  price: 329800
+  list_price: 329800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: null
+  body: 非承载式
+  seats: 5
+  size_mm:
+    length: 4890
+    width: 1970
+    height: 1920
+  wheelbase_mm: 2800
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 47.8
+  platform: DMO+电驱越野开创平台
+  drive: 智能电四驱 505kW/760N·m
+  charge: null
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: 华为乾崑智驾ADS 4 · 激光雷达 1个（192线）
+  cockpit: DiLink 150 · 15.6英寸中控屏 · 帝瓦雷音乐座舱
+  schemes: []
+  finance_note: 官网金融计算器未收录该配置数字，2027-01-04 刷新时复核
+  spec_url: https://www.fangchengbao.com/disposition-bao5cxh.html
+  finance_url: https://www.fangchengbao.com/financial
+- id: fangchengbao-bao5-yunniansc
+  model: 豹5 云辇闪充版
+  trim: 云辇闪充版
+  powertrain: 插混
+  price: 305800
+  list_price: 305800
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: null
+  battery: null
+  level: null
+  body: 非承载式
+  seats: 5
+  size_mm:
+    length: 4880
+    width: 1970
+    height: 1920
+  wheelbase_mm: 2800
+  curb_kg: null
+  trunk: null
+  launch: null
+  battery_kwh: 46.7
+  platform: DMO+电驱越野开创平台
+  drive: 智能电四驱 505kW/760N·m
+  charge: 10%-70% 5分钟 / 10%-97% 9分钟
+  accel_s: 4.8
+  top_speed_kmh: null
+  warranty: 整车包修期6年或15万公里 · 非营运车三电系统终身保修（首任车主）
+  adas: null
+  cockpit: null
+  schemes:
+  - id: fangchengbao-bao5-yunniansc-s1
+    name: 贴息贷（比亚迪汽金）
+    down: 45870
+    term: 12
+    phases:
+    - from: 1
+      to: 12
+      m: 21661
+    tail: 0
+    interest: 0
+    note: 官方金融计算器默认主推方案：比亚迪汽金·贴息贷，首付比例 15%（首付 45,870 元），融资 259,930 元，12 期月供 21,661
+      元，0 利息；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.fangchengbao.com/financial
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official
+  finance_note: null
+  spec_url: https://www.fangchengbao.com/disposition-bao5
+  finance_url: https://www.fangchengbao.com/financial

@@ -1,0 +1,168 @@
+id: et9
+name: ET9
+order: 3
+spec_url: https://www.nio.cn/configurator/ET9
+finance_url: null
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 65
+policy_period: null
+policy_deadline: null
+down_rule: null
+terms: null
+benefits: null
+exclusive: null
+banks: null
+subsidy: null
+charger_benefit: null
+charger_source: null
+models:
+- id: nio-et9-horizon
+  model: ET9 地平线特别版
+  trim: 地平线特别版
+  powertrain: 纯电
+  price: 818000
+  list_price: 818000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 650
+  battery: 长续航102kWh
+  level: 行政旗舰轿车
+  body: null
+  seats: 4
+  size_mm:
+    length: 5325
+    width: 2017
+    height: 1621
+  wheelbase_mm: 3250
+  curb_kg: null
+  trunk: 544L（含隐藏式储物格；前备箱105L）
+  launch: null
+  battery_kwh: 102.0
+  platform: 全域900V高压架构
+  drive: 双电机智能四驱 · 前180kW + 后340kW · 最大输出总功率520kW
+  charge: null
+  accel_s: 4.1
+  top_speed_kmh: 220
+  warranty: 6年或15万公里整车质保 · 10年不限里程三电质保
+  adas: null
+  cockpit: 九霄天琴沉浸声系统
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 818000
+    list_price: 818000
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 710000
+    list_price: 710000
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  extra_specs:
+    专属配置: 曙光金+星辰绿撞色/北极燕鸥专属纹样/24K镀金标识/22寸锻造耀月轮圈
+- id: nio-et9-signature
+  model: ET9 签名版
+  trim: 签名版
+  powertrain: 纯电
+  price: 788000
+  list_price: 788000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 620
+  battery: 长续航102kWh
+  level: 行政旗舰轿车
+  body: null
+  seats: 4
+  size_mm:
+    length: 5325
+    width: 2017
+    height: 1621
+  wheelbase_mm: 3250
+  curb_kg: null
+  trunk: 544L（含隐藏式储物格；前备箱105L）
+  launch: null
+  battery_kwh: 102.0
+  platform: 全域900V高压架构
+  drive: 双电机智能四驱 · 前180kW + 后340kW · 最大输出总功率520kW
+  charge: null
+  accel_s: 4.1
+  top_speed_kmh: 220
+  warranty: 6年或15万公里整车质保 · 10年不限里程三电质保
+  adas: null
+  cockpit: 九霄天琴沉浸声系统
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 788000
+    list_price: 788000
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 680000
+    list_price: 680000
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+- id: nio-et9-base
+  model: ET9
+  trim: ET9
+  powertrain: 纯电
+  price: 768000
+  list_price: 768000
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 650
+  battery: 长续航102kWh
+  level: 行政旗舰轿车
+  body: null
+  seats: 4
+  size_mm:
+    length: 5325
+    width: 2017
+    height: 1621
+  wheelbase_mm: 3250
+  curb_kg: null
+  trunk: 544L（含隐藏式储物格；前备箱105L）
+  launch: null
+  battery_kwh: 102.0
+  platform: 全域900V高压架构
+  drive: 双电机智能四驱 · 前180kW + 后340kW · 最大输出总功率520kW
+  charge: null
+  accel_s: 4.1
+  top_speed_kmh: 220
+  warranty: 6年或15万公里整车质保 · 10年不限里程三电质保
+  adas: null
+  cockpit: 九霄天琴沉浸声系统
+  battery_modes:
+  - id: buyout
+    name: 整车购买
+    price: 768000
+    list_price: 768000
+    monthly_fee: 0
+    recommended: true
+    note: 整车购买车价（官网配置器默认模式）
+  - id: baas
+    name: 电池租用（BaaS）
+    price: 660000
+    list_price: 660000
+    monthly_fee: 1128
+    note: 官方电池租用服务：车价立减108,000元，月租1,128元/月（配置器「电池租用服务」口径）
+  schemes: []
+  finance_note: 官网未公开逐配置金融贷款方案数字（无公开网页试算器；BaaS 电池租用月费见 battery_modes，非贷款月供），2027-01-04
+    刷新时复核
+  extra_specs:
+    车型页文案差异: 车型页营销文案写「180kW前感应异步电机 + 300kW后碳化硅永磁同步电机」，与详细配置表「前180kW / 后340kW」不一致，以配置表为准

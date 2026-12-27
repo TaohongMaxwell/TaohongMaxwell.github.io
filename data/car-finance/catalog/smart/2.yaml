@@ -1,0 +1,74 @@
+id: '2'
+name: 'smart #2'
+order: 1
+spec_url: https://www.smart.cn/zh-cn/configuration/smart-2
+finance_url: https://www.smart.cn/zh-cn/calculate
+spec_verify_status: official
+spec_collected_at: '2026-12-27'
+res_default: null
+sales: 2359
+policy_period: 2026-12-27 至 2026-12-31
+policy_deadline: null
+down_rule: null
+terms: 官方金融方案说明页：奔驰汽车金融/奔驰租赁最低贷款/融资额度 50,000 元、招商银行最低融资额度 30,000 元；支持个人/企业购车，可提前还款（各机构要求为准）
+benefits: smart汽车不收取任何形式的金融服务相关费用；合作机构年化利率均采用单利方法计算，利率详情以近似折算年化利率为准
+exclusive: null
+banks: 吉致汽车金融、奔驰汽车金融、奔驰租赁、招商银行、微众银行、交通银行、中国农业银行、中国银行、邮储银行、浙商银行、天下达融租（官方金融方案说明页列明的
+  11 家合作金融机构）
+subsidy: 2025-09-01《个人消费贷款财政贴息政策实施方案》、2026-01-01《关于优化实施个人消费贷款财政贴息政策有关事项的通知》、2026-08-21《关于进一步做好财政金融协同促内需政策有关工作的通知》三份官方文件（适用微众/交行/邮储/吉致/农行/中行/招行/浙商等机构）
+charger_benefit: null
+charger_source: null
+models:
+- id: smart-2-premium
+  model: '#2 Premium豪华版'
+  trim: Premium豪华版
+  powertrain: 纯电
+  price: 99900
+  list_price: 102900
+  cltc_kwh_100km: null
+  cltc_source: null
+  cltc_note: null
+  range_km: 410
+  battery: 磷酸铁锂 · 宁德时代电芯 · 35.8kWh
+  level: null
+  body: 2门2座（官网未标门数，两座微型城市车，按官网「两座」文案编辑）
+  seats: 2
+  size_mm:
+    length: 2751
+    width: 1669
+    height: 1555
+  wheelbase_mm: 1875
+  curb_kg: null
+  trunk: 305L/527L（后备厢分体式天地尾门）
+  launch: null
+  battery_kwh: 35.8
+  platform: null
+  drive: 后驱 60kW（永磁同步电驱，峰值扭矩 130N·m）
+  charge: 直流超速充电 ≤20min（SOC 10%~80%）
+  accel_s: null
+  top_speed_kmh: null
+  warranty: null
+  adas: 智能驾驶辅助系统功能（ACC-Stop&Go/LCA/LKA/LDW/ELKA Plus/AEB/LDP/FCMS/RCTA/RCMS/DOW/BSD/TSR/SLIF/360°全景影像/透明底盘/APA/RPA
+    等）
+  cockpit: 新一代smart OS车机系统 · 12.8英寸高清中控屏 · 8.8英寸全彩液晶仪表 · smart LINK · 森海塞尔主动式三分频音响7扬声器
+  schemes:
+  - id: smart-2-premium-s1
+    name: 限时前2年免息（前2年0息）
+    down: 0
+    term: 60
+    phases:
+    - from: 1
+      to: 24
+      m: 1665
+    - from: 25
+      to: 60
+      m: 1914
+    tail: 0
+    interest: 8961
+    annual_rate: 2.99
+    note: 官网金融计算器（限时前2年免息 · 中国农业银行 · 首付0% · 60期）：分段月供 1–24月 ¥1,665.00、25–60月 ¥1,913.92；总利息
+      ¥8,961.03；年化费率 2.99%；官网未公示活动截止日，按 2026-12-27 采集当期口径记 2026-12-31
+    source: https://www.smart.cn/zh-cn/calculate
+    collected_at: '2026-12-27'
+    valid_until: '2026-12-31'
+    verify_status: official

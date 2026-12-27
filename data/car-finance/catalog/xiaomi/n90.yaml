@@ -6,7 +6,7 @@ finance_url: https://afs.airstarfinance.net/af-installments/
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: null
-sales: null
+sales: 20038
 policy_period: 2026-12-01 至 2026-12-31
 policy_deadline: 2026-12-31 24:00 前下定
 down_rule: 首付 4.99 万元起（限时5年低息）

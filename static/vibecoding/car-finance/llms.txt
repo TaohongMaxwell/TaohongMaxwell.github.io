@@ -17,7 +17,7 @@
   - `schemes[]` 金融方案：`id`、`name`、`down`（首付元）、`term`（期数）、`phases[{from,to,m}]`（连续覆盖第 1..term 期，`m` 为该段月供元）、`tail`（尾款元）、`interest`（官方总利息元，可为 null 表示未公布）、`note`、`source`（官方来源 URL）、`collected_at`、`valid_until`、`verify_status`（`official` 官方 / `media` 媒体转述；`schemes` 可为空数组，此时用 `finance_note` 说明，页面可通过本机手动方案对比）。
   - 缺失值统一为 `null`（页面显示「未核实」）；价格与金融数字以数据更新日期为准，实际以品牌官网为准。
 - `policies[]`：与购车相关的国标与政策（`order`、`short` 紧凑标签、`title`、`code`、`compliance` 是否可判定车型符合情况的国标、`status`、`when`、`what`、`impact`、`sources[]`）。`compliance: true` 的国标才计入页面的「国标符合数量」与政策表「已选车型」列；购置税政策为 `compliance: false`。
-- 国标符合（2026-12-27 新增）：车型对象上的 `policy_compliance` 为 `{<policy id>: {status: "met" | "not_met" | "unverified", basis, source, verified_at}}`；`met` 符合 = 厂商公开宣称达标或公开配置已具备（不等于第三方认证），`not_met` 不符合（可能仍在存量车过渡期内合法销售），`unverified` 未核实或未到强制节点；缺失记录按未核实处理。首批只录入 8 个已调研配置（每个 11 项，`energy-consumption` 未评估按未核实）；页面第 5 区顶部卡片按已选车型显示「符合 X / 12 项 · 不符合 Y · 未核实 Z」（只写数量不写百分比），政策表按每项国标列出已选车型的符合 / 不符合 / 未核实胶囊，成本明细弹窗有「国标符合」逐项依据。复核具体车型时请以 `policy_compliance` 的 basis 与 source 为准，并以机动车整车出厂合格证与工信部公告批次为最终依据。
+- 国标符合（2026-12-27 新增）：车型对象上的 `policy_compliance` 为 `{<policy id>: {status: "met" | "not_met" | "unverified", basis, source, verified_at}}`；`met` 符合 = 厂商公开宣称达标或公开配置已具备（不等于第三方认证），`not_met` 不符合（可能仍在存量车过渡期内合法销售），`unverified` 未核实或未到强制节点；缺失记录按未核实处理。首批只录入 8 个已调研配置（每个 11 项，`energy-consumption` 未评估按未核实）；页面第 5 区顶部卡片按已选车型显示「符合 X / 12 项 · 不符合 Y · 未核实 Z」，政策表按每项国标列出已选车型的符合 / 不符合 / 未核实胶囊，「查看明细」弹窗有「国标符合」逐项依据；弹窗与保存图片显示数据更新日期与查询日期（只写日期 YYYY-MM-DD，不写时刻）。复核具体车型时请以 `policy_compliance` 的 basis 与 source 为准，并以机动车整车出厂合格证与工信部公告批次为最终依据。
 
 ## 页面计算口径（复核数字时使用）
 

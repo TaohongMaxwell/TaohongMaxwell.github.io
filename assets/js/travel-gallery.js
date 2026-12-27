@@ -45,13 +45,46 @@
   var folderBody = document.getElementById('folder-body');
   var closeBtn = document.getElementById('folder-close');
 
-  // 遮罩上拦截滚轮/触摸，但放行模态框内部滚动
+  // 遮罩空白处拦截滚轮/触摸，只放行卡片内部（.folder-body）滚动
   overlay.addEventListener('wheel', function (e) {
     if (!modal.contains(e.target)) e.preventDefault();
   }, { passive: false });
   overlay.addEventListener('touchmove', function (e) {
     if (!modal.contains(e.target)) e.preventDefault();
   }, { passive: false });
+
+  // 弹层滚动锁：固定 body 并保留原滚动位置（比单独 overflow:hidden 更稳，iOS 触摸也不会滚动背后页面）
+  var pageLock = null;
+  function lockPageScroll() {
+    if (pageLock) return;
+    var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+    var sbw = window.innerWidth - document.documentElement.clientWidth;
+    var body = document.body;
+    var prev = {
+      position: body.style.position, top: body.style.top, left: body.style.left,
+      right: body.style.right, width: body.style.width,
+      boxSizing: body.style.boxSizing, paddingRight: body.style.paddingRight
+    };
+    if (sbw > 0) body.style.paddingRight = sbw + 'px';
+    body.style.position = 'fixed';
+    body.style.top = '-' + y + 'px';
+    body.style.left = '0';
+    body.style.right = '0';
+    body.style.width = '100%';
+    body.style.boxSizing = 'border-box';
+    document.body.classList.add('folder-locked');
+    document.documentElement.classList.add('folder-locked');
+    pageLock = { y: y, prev: prev };
+  }
+  function unlockPageScroll() {
+    if (!pageLock) return;
+    var y = pageLock.y, prev = pageLock.prev, body = document.body;
+    pageLock = null;
+    body.classList.remove('folder-locked');
+    document.documentElement.classList.remove('folder-locked');
+    Object.keys(prev).forEach(function (k) { body.style[k] = prev[k]; });
+    window.scrollTo(0, y);
+  }
 
   function openFolder(folder) {
     var route = folder.getAttribute('data-route');
@@ -71,14 +104,13 @@
       folderBody.appendChild(clone);
     });
     overlay.classList.add('open');
-    document.body.classList.add('folder-locked');
-    document.documentElement.classList.add('folder-locked');
+    folderBody.scrollTop = 0; // 每次打开从卡片顶部开始查看（须在 overlay 显示后设置才生效）
+    lockPageScroll();
   }
 
   function closeFolder() {
     overlay.classList.remove('open');
-    document.body.classList.remove('folder-locked');
-    document.documentElement.classList.remove('folder-locked');
+    unlockPageScroll();
   }
 
   closeBtn.addEventListener('click', closeFolder);

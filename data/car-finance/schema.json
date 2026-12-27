@@ -160,7 +160,7 @@
       "fields": {
         "id": {"type": "slug", "required": true},
         "order": {"type": "integer", "required": true},
-        "short": {"type": "string", "required": true, "nonempty": true, "desc": "页面紧凑标签（成本明细弹窗的国标胶囊用，如「电池安全」「门把手」）"},
+        "short": {"type": "string", "required": true, "nonempty": true, "desc": "页面紧凑标签（查看明细弹窗的国标胶囊用，如「电池安全」「门把手」）"},
         "title": {"type": "string", "required": true, "nonempty": true},
         "code": {"type": "string", "required": true},
         "compliance": {"type": "boolean", "required": true, "desc": "是否属于可判定车型符合情况的国家标准：true 计入「国标符合数量」与政策表「已选车型」列；购置税等政策为 false（不参与符合判定）"},

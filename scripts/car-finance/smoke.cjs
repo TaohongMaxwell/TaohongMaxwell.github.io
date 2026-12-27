@@ -3,7 +3,7 @@
 //   - 本地：NODE_PATH="$(npm root -g)/@playwright/mcp/node_modules" node scripts/car-finance/smoke.cjs
 //   - 可设 PLAYWRIGHT_CHROMIUM_EXECUTABLE 指定浏览器可执行文件
 // 检查：页面可加载且无 console / page 报错；数据更新日期；默认 5 款；表 1 28 行 / 表 2 24 行含 C-IASI 行；
-// 对比视图「每月最低需要构成」5 行；车型卡片「查看成本明细」按钮 + 三段式弹窗（开/关/Esc/遮罩/焦点/inert）；
+// 对比视图「每月最低需要构成」5 行；车型卡片「查看明细」按钮 + 三段式弹窗（开/关/Esc/遮罩/焦点/inert）；
 // 双口径推荐随预算重算；导出数据可下载为合法 JSON（三件事字段之和 = 每月最低需要）+ ?s= 复核链接还原；
 // 本机记忆只保存与默认不同的方案；无官方方案车型可选中并手动填写方案；无 TXT 导出按钮；点击步骤导航立即高亮目标；
 // 系列面板默认最多 3 行 + 上一页 / 下一页 / 展开全部 / 收起；图表不绘制逐月圆点；标尺浮窗实线实心点 / 虚线空心点；
@@ -74,6 +74,7 @@ function startServer() {
       hasRequiredRow: !!Array.from(tbody('#financeTable')).find((tr) => tr.textContent.includes('每月最低需要')),
       partsRows: document.querySelectorAll('#partsView .parts-row').length,
       detailBtns: document.querySelectorAll('#picks [data-detail]').length,
+      detailText: (q('#picks [data-detail]') || {}).textContent || '',
     };
   });
 
@@ -95,7 +96,7 @@ function startServer() {
     return { ok: same(caps) && same(exps) && same(bars) && caps.length === exps.length && caps.length === bars.length && /期望月供/.test(legend) && /建议上限/.test(legend), detail: `caps=${[...new Set(caps)].join('/')} exps=${[...new Set(exps)].join('/')} bars=${[...new Set(bars)].join('/')}` };
   });
   check('构成图两条月供参考线（期望月供设置值 / 建议上限算出值）且各行对齐', lineInfo.ok, lineInfo.detail);
-  check('车型卡片有「查看成本明细」按钮', info.detailBtns === 5, `detailBtns=${info.detailBtns}`);
+  check('车型卡片有「查看明细」按钮', info.detailBtns === 5 && info.detailText.trim() === '查看明细', `detailBtns=${info.detailBtns} text=${info.detailText.trim()}`);
   check('存在「导出数据」且无 TXT 导出', info.exportBtn && !info.exportTxt, `exportData=${info.exportBtn} exportTxt=${info.exportTxt}`);
   check('存在「隐藏期望月供」按钮', info.toggleExpect, '');
   check('浮窗步骤导航 6 项', info.navLinks === 6, `links=${info.navLinks}`);
@@ -103,7 +104,7 @@ function startServer() {
   // 国标符合：第 5 区顶部卡片（数量口径，不写百分比）+ 政策表「已选车型」列（7 列，符合 / 不符合 / 未核实三组胶囊）
   const compPolicyCount = (api.policies || []).filter((p) => p.compliance === true).length;
   const compCard = await page.evaluate((n) => {
-    const rows = [...document.querySelectorAll('#policySummary .polsum-row')];
+    const rows = [...document.querySelectorAll('#policySummary .polpick')];
     const sums = rows.map((r) => r.textContent.replace(/\s+/g, ' ').trim());
     const heads = [...document.querySelectorAll('.poltable thead th')].map((x) => x.textContent.trim());
     const trs = [...document.querySelectorAll('#policyBody tr')];
@@ -116,19 +117,23 @@ function startServer() {
       notMet: pills.filter((p) => p.classList.contains('not_met')).length,
       unverified: pills.filter((p) => p.classList.contains('unverified')).length,
       nonStd: cells.filter((c) => c && /不适用（政策）/.test(c.textContent)).length,
+      neutralBadge: document.querySelectorAll('#policySummary .polpick .pick-badge.gate-neutral').length,
+      overBadge: document.querySelectorAll('#policySummary .polpick .pick-badge.gate-over').length,
       count: (document.getElementById('policyCount') || {}).textContent,
       noPct: !/%/.test(sumTxt),
     };
   }, compPolicyCount);
-  const compCountRe = new RegExp('符合 \\d+ / ' + compPolicyCount + ' 项');
+  const compCountRe = new RegExp('符合 \\d+ ?/ ?' + compPolicyCount + ' 项');
   check('国标政策顶部卡片按已选车型列符合数量（无百分比）+ 政策表「已选车型」列 7 列胶囊',
     compCard.rows === info.picks && compCard.sums.some((s) => compCountRe.test(s)) && compCard.noPct
-      && compCard.heads.length === 7 && compCard.heads[1] === '已选车型' && compCard.trs === api.policies.length
+      && compCard.heads.length === 7 && compCard.heads[4] === '对普通人购车的影响' && compCard.heads[5] === '已选车型' && compCard.heads[6] === '来源'
+      && compCard.trs === api.policies.length
       && compCard.cellsOk && compCard.pills > 0 && compCard.met > 0 && compCard.notMet > 0 && compCard.unverified > 0
-      && compCard.nonStd === 1 && compCard.count === String(api.policies.length),
-    `rows=${compCard.rows} sum=${compCard.sums[2] || ''} heads=${compCard.heads.length} trs=${compCard.trs} pills=${compCard.pills}(met=${compCard.met},not_met=${compCard.notMet},un=${compCard.unverified}) nonStd=${compCard.nonStd}`);
+      && compCard.nonStd === 1 && compCard.count === String(api.policies.length)
+      && compCard.neutralBadge > 0 && compCard.overBadge > 0,
+    `rows=${compCard.rows} sum=${compCard.sums[2] || ''} heads=${compCard.heads.length} trs=${compCard.trs} pills=${compCard.pills}(met=${compCard.met},not_met=${compCard.notMet},un=${compCard.unverified}) nonStd=${compCard.nonStd} badges=${compCard.neutralBadge}/${compCard.overBadge}`);
 
-  // 成本明细弹窗「4 国标符合」段：数量 + 12 项国标胶囊 + 可展开逐项依据
+  // 查看明细弹窗「4 国标符合」段：数量 + 12 项国标胶囊 + 可展开逐项依据
   const compModal = await page.evaluate((n) => {
     const btn = document.querySelector('#picks .pick[data-id="li-i6-rwd"] [data-detail]');
     if (!btn) return { ok: false, detail: 'li-i6-rwd not in default picks' };
@@ -144,25 +149,50 @@ function startServer() {
     const sumRe = new RegExp('符合 \\d+ / ' + n + ' 项');
     return { ok: open && closed && hasSec && pills === n && items === n && sumRe.test(sum), detail: `open=${open} closed=${closed} sec=${hasSec} pills=${pills}/${n} items=${items}/${n} sum=${sum.slice(0, 40)}` };
   }, compPolicyCount);
-  check('成本明细弹窗含「国标符合」段（数量 + 国标胶囊 + 逐项依据）', compModal.ok, compModal.detail);
+  check('查看明细弹窗含「国标符合」段（数量 + 国标胶囊 + 逐项依据）', compModal.ok, compModal.detail);
 
   // 国标符合卡片与政策表胶囊随已选车型实时联动（删一款后同步，再点「默认」恢复 5 款）
   const compSync = await page.evaluate(() => {
     const beforePicks = document.querySelectorAll('#picks .pick').length;
-    const beforeRows = document.querySelectorAll('#policySummary .polsum-row').length;
+    const beforeRows = document.querySelectorAll('#policySummary .polpick').length;
     const del = document.querySelector('#picks .pick .delbtn');
     if (!del) return { ok: false, detail: 'no delbtn' };
     del.click();
     const afterPicks = document.querySelectorAll('#picks .pick').length;
-    const afterRows = document.querySelectorAll('#policySummary .polsum-row').length;
+    const afterRows = document.querySelectorAll('#policySummary .polpick').length;
     const def = document.getElementById('defaultSelected'); if (def) def.click();
     const restored = document.querySelectorAll('#picks .pick').length;
-    const restoredRows = document.querySelectorAll('#policySummary .polsum-row').length;
+    const restoredRows = document.querySelectorAll('#policySummary .polpick').length;
     return { ok: beforeRows === beforePicks && afterPicks === beforePicks - 1 && afterRows === afterPicks && restored === 5 && restoredRows === 5, detail: `before=${beforePicks}/${beforeRows} after=${afterPicks}/${afterRows} restored=${restored}/${restoredRows}` };
   });
   check('国标符合卡片与政策表胶囊随已选车型实时联动', compSync.ok, compSync.detail);
 
-  // 成本明细弹窗「保存为图片」：新增国标符合段不破坏 Canvas 导出
+  // 国标卡片可左右移动：与已选车型卡片、表 1 / 表 2 共用顺序（点国标卡片右移 → 四处一起变，随后移回还原）
+  const compOrder = await page.evaluate(() => {
+    const ids = () => ({
+      picks: [...document.querySelectorAll('#picks .pick')].map((x) => x.dataset.id),
+      polsum: [...document.querySelectorAll('#policySummary .polpick')].map((x) => x.dataset.id),
+      t1: [...document.querySelectorAll('#financeTable thead .tblmove[data-move="-1"]')].map((b) => b.dataset.id),
+      t2: [...document.querySelectorAll('#basicTable thead .tblmove[data-move="-1"]')].map((b) => b.dataset.id),
+    });
+    const before = ids();
+    const row = document.querySelector('#policySummary .polpick');
+    const btn = row && row.querySelector('.sortbtn[data-move="1"]');
+    if (!row || !btn || before.picks.length < 2) return { ok: false, detail: 'no sort button' };
+    btn.click();
+    const mid = ids();
+    const back = document.querySelector(`#policySummary .polpick[data-id="${before.picks[0]}"] .sortbtn[data-move="-1"]`);
+    if (back) back.click();
+    const after = ids();
+    const moved = JSON.stringify(before.picks) !== JSON.stringify(mid.picks)
+      && mid.picks[0] === before.picks[1] && mid.polsum[0] === before.picks[1] && mid.t1[0] === before.picks[1] && mid.t2[0] === before.picks[1]
+      && JSON.stringify(mid.picks) === JSON.stringify(mid.polsum) && JSON.stringify(mid.picks) === JSON.stringify(mid.t1) && JSON.stringify(mid.picks) === JSON.stringify(mid.t2);
+    const restored = JSON.stringify(after.picks) === JSON.stringify(before.picks) && JSON.stringify(after.polsum) === JSON.stringify(before.polsum);
+    return { ok: moved && restored, detail: `before=${before.picks.join(',')} mid=${mid.picks.join(',')} restored=${restored}` };
+  });
+  check('国标卡片左右移动与已选车型卡片、表 1、表 2 绑定同一顺序', compOrder.ok, compOrder.detail);
+
+  // 查看明细弹窗「保存为图片」：新增国标符合段不破坏 Canvas 导出
   await page.evaluate(() => { const b = document.querySelector('#picks .pick[data-id="li-i6-rwd"] [data-detail]'); if (b) b.click(); });
   const [pngDl] = await Promise.all([
     page.waitForEvent('download', { timeout: 10000 }).catch(() => null),
@@ -170,7 +200,7 @@ function startServer() {
   ]);
   const pngName = pngDl ? pngDl.suggestedFilename() : '';
   await page.evaluate(() => { const c = document.querySelector('.pickmodal .pm-close'); if (c) c.click(); });
-  check('成本明细弹窗「保存为图片」仍可输出 PNG（含国标符合段）', !!pngDl && /\.png$/.test(pngName), pngName || 'no download');
+  check('查看明细弹窗「保存为图片」仍可输出 PNG（含国标符合段）', !!pngDl && /\.png$/.test(pngName), pngName || 'no download');
 
   // 导出数据：触发下载并校验 JSON
   let exportJson = null;
@@ -205,7 +235,7 @@ function startServer() {
   });
   check('点击步骤导航立即高亮目标步骤', navOk.ok, navOk.detail);
 
-  // 成本明细弹窗：点击卡片「查看成本明细」打开三段式卡片弹窗（每月三件事 / 提车一次性 / 5 年总账），可关闭
+  // 查看明细弹窗：点击卡片「查看明细」打开三段式卡片弹窗（每月三件事 / 提车一次性 / 5 年总账），可关闭
   const modalOk = await page.evaluate(() => {
     const btn = document.querySelector('#picks [data-detail]');
     if (!btn) return { ok: false, detail: 'no button' };
@@ -216,28 +246,55 @@ function startServer() {
     const tiles = document.querySelectorAll('#pmBody .pm-tile').length;
     const eq = document.querySelectorAll('#pmBody .pm-eq-item').length;
     const hero = !!document.querySelector('#pmBody .pm-big');
+    const dateRe = /数据更新于 \d{4}-\d{2}-\d{2} · 查询日期 \d{4}-\d{2}-\d{2}/;
+    const headTime = (document.querySelector('#pmSub .pm-time') || {}).textContent || '';
+    const footTime = (document.getElementById('pmFootNote') || {}).textContent || '';
+    const dateOnly = !/\d{2}:\d{2}/.test(headTime + footTime);
+    const timeOk = dateRe.test(headTime) && dateRe.test(footTime) && dateOnly;
     if (m) { const c = m.querySelector('.pm-close'); if (c) c.click(); }
     const closed = !m || m.hidden;
-    return { ok: open && closed && hero && parts === 3 && tiles >= 5 && eq === 3, detail: `open=${open} closed=${closed} hero=${hero} parts=${parts} tiles=${tiles} eq=${eq}` };
+    return { ok: open && closed && hero && parts === 3 && tiles >= 5 && eq === 3 && timeOk, detail: `open=${open} closed=${closed} hero=${hero} parts=${parts} tiles=${tiles} eq=${eq} timeOk=${timeOk} head=${headTime.trim()}` };
   });
-  check('点击「查看成本明细」打开三段式卡片弹窗并可关闭', modalOk.ok, modalOk.detail);
+  check('点击「查看明细」打开三段式卡片弹窗（含数据更新日期 + 查询日期，只写日期）并可关闭', modalOk.ok, modalOk.detail);
 
-  // 弹窗交互：打开后焦点进弹窗 + 背景 .wrap inert；Esc 关闭并归还焦点；点击遮罩关闭
+  // 弹窗交互：打开后焦点进弹窗 + 背景 .wrap inert + 页面滚动锁（只有卡片面板可滚动）；Esc 关闭并归还焦点
+  const yBeforeOpen = await page.evaluate(() => window.scrollY);
   await page.click('#picks [data-detail]');
   await page.waitForSelector('.pickmodal:not([hidden])', { timeout: 5000 });
-  const opened = await page.evaluate(() => ({
-    focusInModal: !!(document.activeElement && document.activeElement.closest && document.activeElement.closest('.pickmodal')),
-    wrapInert: !!(document.querySelector('.cfc-page > .wrap') || {}).inert,
-  }));
+  const opened = await page.evaluate(() => {
+    const m = document.querySelector('.pickmodal');
+    const p = m.querySelector('.pickpanel');
+    const evBackdrop = new WheelEvent('wheel', { bubbles: true, cancelable: true });
+    m.dispatchEvent(evBackdrop);
+    const evPanel = new WheelEvent('wheel', { bubbles: true, cancelable: true });
+    p.dispatchEvent(evPanel);
+    return {
+      focusInModal: !!(document.activeElement && document.activeElement.closest && document.activeElement.closest('.pickmodal')),
+      wrapInert: !!(document.querySelector('.cfc-page > .wrap') || {}).inert,
+      bodyFixed: document.body.style.position === 'fixed',
+      htmlLocked: document.documentElement.classList.contains('cfc-scroll-lock'),
+      backdropBlocked: evBackdrop.defaultPrevented,
+      panelAllowed: !evPanel.defaultPrevented,
+      panelScrollable: p.scrollHeight > p.clientHeight,
+    };
+  });
   await page.keyboard.press('Escape');
   const escRes = await page.evaluate(() => {
     const m = document.querySelector('.pickmodal');
     const ae = document.activeElement;
-    return { hidden: !m || m.hidden, focusBack: !!(ae && ae.matches && ae.matches('#picks [data-detail]')), wrapInert: !!(document.querySelector('.cfc-page > .wrap') || {}).inert };
+    return {
+      hidden: !m || m.hidden,
+      focusBack: !!(ae && ae.matches && ae.matches('#picks [data-detail]')),
+      wrapInert: !!(document.querySelector('.cfc-page > .wrap') || {}).inert,
+      bodyRestored: document.body.style.position === '',
+      htmlUnlocked: !document.documentElement.classList.contains('cfc-scroll-lock'),
+      scrollY: window.scrollY,
+    };
   });
-  check('弹窗打开：焦点进弹窗 + 背景 inert；Esc 关闭后焦点回按钮并解除 inert',
-    opened.focusInModal && opened.wrapInert && escRes.hidden && escRes.focusBack && !escRes.wrapInert,
-    `focusIn=${opened.focusInModal} inertOpen=${opened.wrapInert} hidden=${escRes.hidden} focusBack=${escRes.focusBack} inertClosed=${escRes.wrapInert}`);
+  const scrollOk = opened.bodyFixed && opened.htmlLocked && opened.backdropBlocked && opened.panelAllowed && escRes.bodyRestored && escRes.htmlUnlocked && Math.abs(escRes.scrollY - yBeforeOpen) < 2;
+  check('弹窗打开：焦点进弹窗 + 背景 inert + 页面滚动锁（仅卡片内部滚动，遮罩滚轮被拦截）；Esc 关闭后焦点回按钮、解除 inert 并恢复滚动位置',
+    opened.focusInModal && opened.wrapInert && scrollOk && escRes.hidden && escRes.focusBack && !escRes.wrapInert,
+    `focusIn=${opened.focusInModal} inertOpen=${opened.wrapInert} locked=${opened.bodyFixed}/${opened.htmlLocked} backdropBlocked=${opened.backdropBlocked} panelAllowed=${opened.panelAllowed} panelScrollable=${opened.panelScrollable} hidden=${escRes.hidden} focusBack=${escRes.focusBack} restored=${escRes.bodyRestored}/${escRes.htmlUnlocked} scrollY=${yBeforeOpen}->${escRes.scrollY}`);
 
   await page.click('#picks [data-detail]');
   await page.waitForSelector('.pickmodal:not([hidden])', { timeout: 5000 });

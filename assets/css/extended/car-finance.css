@@ -187,6 +187,7 @@ html[data-theme="dark"] .cfc-page .cfc-theme .icon-moon { display: none; }
 .cfc-page .pick-badge.gate-ok { color: var(--cfc-best); background: var(--cfc-chipsel); }
 .cfc-page .pick-badge.gate-tight { color: var(--cfc-warnink); background: var(--cfc-warnbg); border-color: var(--cfc-warnline); }
 .cfc-page .pick-badge.gate-over { color: var(--cfc-limittext); background: var(--cfc-limitbg); border-color: var(--cfc-limitborder); }
+.cfc-page .pick-badge.gate-neutral { color: var(--cfc-ink2); background: var(--cfc-surface); border-color: var(--cfc-line); } /* 国标硬性规定：符合 / 未见不符合不给奖励色，只有存在不符合标红 */
 .cfc-page .pick .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-right: 6px; }
 .cfc-page .pick select { width: 100%; margin: 0; }
 .cfc-page .pick .field { display: flex; flex-direction: column; gap: 4px; margin: 0; }
@@ -223,9 +224,11 @@ html[data-theme="dark"] .cfc-page .cfc-theme .icon-moon { display: none; }
 .cfc-page .zoombtn:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }
 .cfc-page .zoombtn.off { border-style: dashed; color: var(--cfc-ink2); }
 .cfc-page .zoombtn:disabled { opacity: .45; cursor: default; }
-.cfc-page .zoommodal { position: fixed; inset: 0; z-index: 1000; background: rgba(0, 0, 0, .6); display: flex; align-items: center; justify-content: center; padding: 20px; }
+html.cfc-scroll-lock { overflow: hidden; overscroll-behavior: none; }
+html.cfc-scroll-lock body { overscroll-behavior: none; }
+.cfc-page .zoommodal { position: fixed; inset: 0; z-index: 1000; background: rgba(0, 0, 0, .6); display: flex; align-items: center; justify-content: center; padding: 20px; overscroll-behavior: contain; }
 .cfc-page .zoommodal[hidden] { display: none; }
-.cfc-page .zoompanel { width: 96vw; max-height: 94vh; overflow: auto; background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: 12px; padding: 14px 16px; box-shadow: 0 18px 60px rgba(0, 0, 0, .35); }
+.cfc-page .zoompanel { width: 96vw; max-height: 94vh; overflow: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: 12px; padding: 14px 16px; box-shadow: 0 18px 60px rgba(0, 0, 0, .35); }
 .cfc-page .zoomhead { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
 .cfc-page .zoomhead .legend { flex: 1; margin: 0; }
 .cfc-page .zoomchart { background: var(--cfc-chartbg); border: 1px solid var(--cfc-line); border-radius: 10px; padding: 8px; }
@@ -326,13 +329,15 @@ html[data-theme="dark"] .cfc-page .cfc-theme .icon-moon { display: none; }
 .cfc-page .poltable .polsrc a { display: block; color: var(--cfc-link); text-decoration: underline; text-underline-offset: 2px; margin-bottom: 4px; font-size: 11.5px; }
 .cfc-page .poltable .polsrc a:last-child { margin-bottom: 0; }
 /* 国标符合：第 5 区顶部卡片 + 政策表「已选车型」列胶囊（符合绿 / 不符合红 / 未核实灰） */
-.cfc-page .polsum { margin: 10px 0 12px; padding: 11px 14px; border: 1px solid var(--cfc-line); border-radius: 10px; background: var(--cfc-card); }
+.cfc-page .polsum { margin: 10px 0 12px; } /* 与「已选车型」#picks 同级排布：不加内边距 / 边框，卡片网格与所选车型卡片同宽同列 */
 .cfc-page .polsum-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 6px; font-size: 13px; }
 .cfc-page .polsum-head b { font-size: 14px; }
 .cfc-page .polsum-head .muted { font-size: 11.5px; }
-.cfc-page .polsum-row { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 3px 12px; padding: 6px 0; border-top: 1px dashed var(--cfc-line); font-size: 12.5px; line-height: 1.55; }
-.cfc-page .polsum-name { font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
-.cfc-page .polsum-stat { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px; font-variant-numeric: tabular-nums; }
+.cfc-page .polsum-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 12px; }
+/* 国标符合卡片：复用已选车型 .pick 的卡片视觉（圆点标题 / 配置名 / 2 列统计 / 底部操作），仅外层用 .polpick 避免混入 .pick 计数 */
+.cfc-page .polpick { display: flex; flex-direction: column; gap: 9px; border: 1px solid var(--cfc-line); border-radius: var(--cfc-radius); padding: 12px 14px; background: var(--cfc-card); min-width: 0; }
+.cfc-page .polpick .head { display: flex; flex-direction: column; gap: 1px; margin: 0; }
+.cfc-page .polpick .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-right: 6px; flex: none; }
 .cfc-page .polsum-met { color: var(--cfc-chipselink); font-weight: 700; }
 .cfc-page .polsum-nm { color: var(--cfc-limittext); font-weight: 600; }
 .cfc-page .polsum-un { color: var(--cfc-ink2); }
@@ -600,15 +605,16 @@ html[data-theme="dark"] .cfc-page { --cfc-p-loan: #60a5fa; --cfc-p-fixed: #34d39
 .cfc-page .pick-expand { padding: 2px 10px; font-size: 12px; }
 .cfc-page .pd-hint { font-size: 11px; }
 /* 车型卡片「成本明细」卡片式弹窗（三段结构化：每月三件事 → 提车一次性 → 5 年总账） */
-.cfc-page .pickmodal { position: fixed; inset: 0; z-index: 1000; background: rgba(0, 0, 0, .6); display: flex; align-items: center; justify-content: center; padding: 18px; }
+.cfc-page .pickmodal { position: fixed; inset: 0; z-index: 1000; background: rgba(0, 0, 0, .6); display: flex; align-items: center; justify-content: center; padding: 18px; overscroll-behavior: contain; }
 .cfc-page .pickmodal[hidden] { display: none; }
-.cfc-page .pickpanel { width: min(780px, 96vw); max-height: 92vh; overflow: auto; background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: 14px; padding: 18px 20px; box-shadow: 0 18px 60px rgba(0, 0, 0, .35); }
+.cfc-page .pickpanel { width: min(780px, 96vw); max-height: 92vh; overflow: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; background: var(--cfc-card); border: 1px solid var(--cfc-line); border-radius: 14px; padding: 18px 20px; box-shadow: 0 18px 60px rgba(0, 0, 0, .35); }
 .cfc-page .pm-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
 .cfc-page .pm-headmain { min-width: 0; }
 .cfc-page .pm-head h3 { margin: 0 0 3px; font-size: 18px; line-height: 1.35; }
 .cfc-page .pm-sub { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 12px; color: var(--cfc-ink2); line-height: 1.5; }
 .cfc-page .pm-sub .pm-price { font-size: 14px; font-weight: 700; color: var(--cfc-ink); font-variant-numeric: tabular-nums; }
 .cfc-page .pm-sub .pm-scheme-txt { flex: 1 1 100%; }
+.cfc-page .pm-sub .pm-time { flex: 1 1 100%; font-size: 11.5px; color: var(--cfc-ink2); font-variant-numeric: tabular-nums; }
 .cfc-page .pm-hero { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 16px; margin: 14px 0 8px; padding: 12px 14px; border-radius: 10px; background: var(--cfc-surface); }
 .cfc-page .pm-kicker { font-size: 12px; color: var(--cfc-ink2); }
 .cfc-page .pm-big { font-size: 30px; font-weight: 750; font-variant-numeric: tabular-nums; line-height: 1.15; }
@@ -675,6 +681,6 @@ html[data-theme="dark"] .cfc-page { --cfc-p-loan: #60a5fa; --cfc-p-fixed: #34d39
     .cfc-page .pickpanel { padding: 14px; width: 97vw; max-height: 94vh; }
     .cfc-page .pm-parts { grid-template-columns: 1fr; }
     .cfc-page .pm-big { font-size: 26px; }
-    .cfc-page .polsum { padding: 9px 10px; }
-    .cfc-page .polsum-row { flex-direction: column; align-items: flex-start; gap: 2px; }
+    .cfc-page .polsum-list { gap: 8px; }
+    .cfc-page .polpick { padding: 9px 10px; gap: 6px; }
 }

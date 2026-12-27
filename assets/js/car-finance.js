@@ -156,6 +156,40 @@ const lsSet = (key, val) => { try { localStorage.setItem(key, JSON.stringify(val
 const isPlainObj = v => v !== null && typeof v === 'object' && !Array.isArray(v);
 const pad2 = n => String(n).padStart(2, '0');
 const dateStr = (d = new Date()) => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+// 弹层（查看明细 / 放大图表）滚动锁：打开时固定 body 并保留原滚动位置，关闭后恢复；
+// 只有弹窗卡片（.pickpanel / .zoompanel）内部可以上下滑动，背后的网页本身不滚动（含 iOS 触摸滚动）。
+let pageScrollLock = null;
+function lockPageScroll() {
+  if (pageScrollLock) return;
+  const y = window.scrollY || window.pageYOffset || 0;
+  const sbw = window.innerWidth - document.documentElement.clientWidth;
+  const body = document.body;
+  const prev = { position: body.style.position, top: body.style.top, left: body.style.left, right: body.style.right, width: body.style.width, boxSizing: body.style.boxSizing, paddingRight: body.style.paddingRight };
+  if (sbw > 0) body.style.paddingRight = sbw + 'px';
+  body.style.position = 'fixed';
+  body.style.top = `-${y}px`;
+  body.style.left = '0';
+  body.style.right = '0';
+  body.style.width = '100%';
+  body.style.boxSizing = 'border-box';
+  document.documentElement.classList.add('cfc-scroll-lock');
+  pageScrollLock = { y, prev };
+}
+function unlockPageScroll() {
+  if (!pageScrollLock) return;
+  const { y, prev } = pageScrollLock;
+  pageScrollLock = null;
+  const body = document.body;
+  Object.keys(prev).forEach(k => { body.style[k] = prev[k]; });
+  document.documentElement.classList.remove('cfc-scroll-lock');
+  try { window.scrollTo({ top: y, left: 0, behavior: 'instant' }); } catch (e) { window.scrollTo(0, y); }
+}
+// 遮罩空白处的滚轮 / 触摸不滚动页面（仅放行卡片面板内部滚动）
+function containModalScroll(overlayEl, panelSel) {
+  const inPanel = ev => ev.target instanceof Element && !!ev.target.closest(panelSel);
+  overlayEl.addEventListener('wheel', ev => { if (!inPanel(ev)) ev.preventDefault(); }, { passive: false });
+  overlayEl.addEventListener('touchmove', ev => { if (!inPanel(ev)) ev.preventDefault(); }, { passive: false });
+}
 function parseIntStrict(v, min, max) {
   if (v === '' || v == null) return null;
   const n = Number(v);
@@ -1031,23 +1065,68 @@ function renderPolicyViews() {
   const meta = complianceMeta();
   const sumEl = document.getElementById('policySummary');
   if (sumEl) {
-    const rows = sel.map(({ m }) => {
+    // 视觉与「已选车型」.pick 卡片一致：网格布局 + 圆点 / 车系 + 右侧数量 / 徽章 + 配置名 + 2 列统计面板 + 底部操作
+    const cards = sel.map(({ id, m }, i) => {
       const co = modelPolicyCompliance(m);
-      return `<div class="polsum-row"><span class="polsum-name">${esc(fullModelName(m))}</span><span class="polsum-stat">${complianceCountHtml(co)}</span></div>`;
+      const seriesName = pickSeriesOf(m), trimName = pickTrimOf(m);
+      const verdict = !co.recorded
+        ? '<span class="pick-badge gate-noscheme">暂无记录</span>'
+        : (co.notMet
+          ? `<span class="pick-badge gate-over" title="不符合 ${co.notMet} 项">存在不符合</span>`
+          : '<span class="pick-badge gate-neutral" title="已核验项中未见不符合；未核验项不等同于符合">未见不符合</span>');
+      const primary = co.recorded
+        ? `<span class="pick-price">符合 ${co.met}/${co.total} 项</span>`
+        : '<span class="pick-price">未核实</span>';
+      const stats = co.recorded
+        ? [
+          ['符合', `${co.met} 项`],
+          ['不符合', `${co.notMet} 项`],
+          ['未核实', `${co.unverified} 项`],
+          ['已核验', `${co.recorded} 项`]
+        ]
+        : [
+          ['符合', '—'],
+          ['不符合', '—'],
+          ['未核实', `${co.total} 项`],
+          ['已核验', '暂无记录']
+        ];
+      const metaTxt = co.recorded
+        ? `口径：公开宣称达标 / 公开配置具备 · 核验 ${meta.verifiedAt || '—'}`
+        : `尚未录入国标符合数据 · 共 ${co.total} 项按未核实处理`;
+      const nm = `${seriesName} ${trimName}`.replace(/\s+/g, ' ').trim();
+      return `<article class="polpick" data-id="${esc(id)}">
+        <div class="head">
+          <div class="pick-h1">
+            <strong><span class="dot" style="background:${COLORS[i] || '#9aa5a1'}"></span>${esc(seriesName)}</strong>
+            <span class="pick-head-r">${primary}${verdict}</span>
+          </div>
+          <div class="pick-h2">${esc(trimName)}</div>
+        </div>
+        <div class="pick-stats">${stats.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('')}</div>
+        <div class="pick-foot">
+          <span class="pick-meta">${esc(metaTxt)}</span>
+          <span class="pick-acts">
+            <button type="button" class="sortbtn" data-move="-1" data-id="${esc(id)}" title="左移（已选车型卡片、表 1、表 2 与国标卡片、政策表同步；图表按价格排序不受影响）" aria-label="左移 ${esc(nm)}" ${i === 0 ? 'disabled' : ''}>←</button>
+            <button type="button" class="sortbtn" data-move="1" data-id="${esc(id)}" title="右移（已选车型卡片、表 1、表 2 与国标卡片、政策表同步；图表按价格排序不受影响）" aria-label="右移 ${esc(nm)}" ${i === sel.length - 1 ? 'disabled' : ''}>→</button>
+          </span>
+        </div>
+      </article>`;
     }).join('');
-    sumEl.innerHTML = `<div class="polsum-head"><b>已选车型国标符合情况</b><span class="muted">共 ${cps.length} 项国标${meta.models ? ` · 已收录 ${meta.models} 款车型` : ''} · 只显示数量，不写百分比</span></div>` +
-      (rows || '<div class="muted">未选择车型</div>') +
+    sumEl.innerHTML = `<div class="polsum-head"><b>已选车型国标符合情况</b><span class="muted">共 ${cps.length} 项国标${meta.models ? ` · 已收录 ${meta.models} 款车型` : ''}</span></div>` +
+      (cards ? `<div class="polsum-list">${cards}</div>` : '<div class="muted">未选择车型</div>') +
       `<div class="polsum-note muted">「符合」按厂商公开宣称达标或公开配置已具备的口径，不等于第三方认证，最终以机动车整车出厂合格证与工信部公告批次为准；未录入的车型显示「暂无记录」，按未核实处理，不计为符合或不符合。${meta.verifiedAt ? `数据核验日 ${esc(meta.verifiedAt)}。` : ''}</div>`;
+    // 左右移动：与已选车型卡片 / 表 1 / 表 2 共用 moveSelected() 与同一 state.selected 顺序
+    sumEl.querySelectorAll('.sortbtn').forEach(btn => btn.onclick = () => moveSelected(btn.dataset.id, Number(btn.dataset.move)));
   }
   const body = document.getElementById('policyBody');
   if (body) {
     body.innerHTML = policies.map(p => `<tr>
       <td><span class="poltag ${esc(p.status_key)}">${esc(p.status)}</span></td>
-      <td class="polmodels">${policyComplianceCellHtml(p, sel)}</td>
       <td class="polcode">${esc(p.code)}</td>
       <td class="poltitle"><b>${esc(p.title)}</b><br><span class="polwhat">${esc(p.what)}</span></td>
       <td>${esc(p.when)}</td>
       <td class="polimpact">${esc(p.impact)}</td>
+      <td class="polmodels">${policyComplianceCellHtml(p, sel)}</td>
       <td class="polsrc">${(p.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join('')}</td>
     </tr>`).join('') || '<tr><td colspan="7" class="muted">暂无政策数据</td></tr>';
   }
@@ -1159,7 +1238,7 @@ function pickModalComplianceHtml(m) {
     return `<li><span class="polpill ${r.status}">${st.mark} ${esc(short)}</span><b>${st.label}</b> <span class="pm-polbasis">${esc(r.basis || '暂无国标核验记录')}${r.source ? ' ' + linkHtml(r.source) : ''}</span></li>`;
   }).join('');
   return `<div class="pm-sec">
-    <div class="pm-sech"><span class="pm-secnum">4</span>国标符合 <span class="muted">共 ${co.total} 项国标 · 只显示数量，不写百分比</span></div>
+    <div class="pm-sech"><span class="pm-secnum">4</span>国标符合 <span class="muted">共 ${co.total} 项国标</span></div>
     <div class="pm-polsum">${complianceCountHtml(co)}<span class="muted">「符合」按厂商公开宣称 / 公开配置已具备口径，最终以合格证与公告为准；悬停胶囊看依据</span></div>
     <div class="pm-polpills">${pills}</div>
     <details class="pm-polfold"><summary>逐项依据（${co.total} 项）</summary><ul class="pm-pollist">${basis}</ul></details>
@@ -1168,6 +1247,7 @@ function pickModalComplianceHtml(m) {
 function closePickModal() {
   if (pickModal && !pickModal.hidden) {
     pickModal.hidden = true;
+    unlockPageScroll();
     const wrap = document.querySelector('.cfc-page > .wrap');
     if (wrap) wrap.inert = false;
     if (pickOpener && pickOpener.focus) pickOpener.focus();
@@ -1189,25 +1269,32 @@ function openPickModal(id, opener) {
     pickModal.hidden = true;
     pickModal.innerHTML = '<div class="pickpanel" role="dialog" aria-modal="true" aria-labelledby="pmTitle">' +
       '<div class="pm-head"><div class="pm-headmain"><h3 id="pmTitle"></h3><div class="pm-sub" id="pmSub"></div></div>' +
-      '<button type="button" class="zoomclose pm-close" aria-label="关闭成本明细">×</button></div>' +
+      '<button type="button" class="zoomclose pm-close" aria-label="关闭明细">×</button></div>' +
       '<div class="pm-body" id="pmBody"></div>' +
       '<div class="pm-foot"><button type="button" class="pinbtn pm-png" id="pmPng">保存为图片</button>' +
       '<button type="button" class="pinbtn" id="pmCloseBtn">关闭</button>' +
-      '<span class="muted pm-foot-note">数据更新于 ' + esc(DATA.snapshot_date || '—') + ' · 估算口径：保险按车价估算、能源费按 CLTC 电耗与续航达成率估算、残值 = 裸车价 × 残值率；实际价格与金融方案以品牌官方为准。</span></div></div>';
+      '<span class="muted pm-foot-note" id="pmFootNote"></span></div></div>';
     pageEl.appendChild(pickModal);
     pickModal.addEventListener('click', ev => { if (ev.target === pickModal) closePickModal(); });
+    containModalScroll(pickModal, '.pickpanel');
     pickModal.querySelector('.pm-close').onclick = closePickModal;
     pickModal.querySelector('#pmCloseBtn').onclick = closePickModal;
   }
+  const queriedAt = dateStr();
+  const dataAt = DATA.snapshot_date || '—';
   document.getElementById('pmTitle').textContent = `${pickSeriesOf(m)} ${pickTrimOf(m)}`.replace(/\s+/g, ' ').trim();
   document.getElementById('pmSub').innerHTML =
     `<span class="pm-price">${yuan(m.price)}</span><span>权益后裸车价${m.list_price && m.list_price !== m.price ? '（指导价 ' + yuan(m.list_price) + '）' : ''}</span>` +
     `<span class="pick-badge ${aff.cls}">${aff.status}</span>` +
+    `<span class="pm-time" title="截图传播或留存时请保留本行日期信息">数据更新于 ${esc(dataAt)} · 查询日期 ${esc(queriedAt)}</span>` +
     `<span class="pm-scheme-txt">方案：${esc(sc.name)} · ${sc.term} 期 · 首付 ${yuan(sc.down)} · 月供（首期）${yuan(monthlyLoan(sc, 1))} · 尾款 ${sc.tail ? yuan(sc.tail) : '无'} · 总利息 ${sc.interest == null ? '未公布' : yuan(sc.interest)}</span>`;
+  const footNote = document.getElementById('pmFootNote');
+  if (footNote) footNote.textContent = `数据更新于 ${dataAt} · 查询日期 ${queriedAt} · 估算口径：保险按车价估算、能源费按 CLTC 电耗与续航达成率估算、残值 = 裸车价 × 残值率；实际价格与金融方案以品牌官方为准。`;
   document.getElementById('pmBody').innerHTML = pickModalBody(m, sc, { c, bs, aff, sx });
   const pngBtn = document.getElementById('pmPng');
   if (pngBtn) pngBtn.onclick = () => savePickPng(id);
   pickModal.hidden = false;
+  lockPageScroll();
   // 模态期间把背景内容设为 inert：键盘/读屏不可操作背景，弹窗内容不会因背景状态变化而过期
   const wrap = pageEl.querySelector('.wrap');
   if (wrap) wrap.inert = true;
@@ -1283,8 +1370,11 @@ function savePickPng(id) {
   };
   const park = c.parkHome + c.parkWork + c.parkTemp;
   const phaseTxt = phaseTxtOf(sc);
+  const exportedAt = dateStr();
+  const dataAt = DATA.snapshot_date || '—';
 
   addText(`${m.brand} ${m.series} ${pickTrimOf(m)}`.replace(/\s+/g, ' ').trim(), { font: `700 22px ${FONT}`, lh: 30, gap: 2 });
+  addText(`数据更新于 ${dataAt} · 查询日期 ${exportedAt}`, { font: `12px ${FONT}`, color: MUTED, lh: 17, gap: 2 });
   addText(`权益后裸车价 ${yuan(m.price)}${m.list_price && m.list_price !== m.price ? `（指导价 ${yuan(m.list_price)}）` : ''} · 预算判断：${aff.status}（建议上限 ${yuan(bs.cap)}/月，${aff.diff}）`, { font: `13px ${FONT}`, color: MUTED, lh: 19, gap: 2 });
   addText(`方案：${sc.name} · ${sc.term} 期 · 首付 ${yuan(sc.down)} · 月供（首期）${yuan(monthlyLoan(sc, 1))} · 尾款 ${sc.tail ? yuan(sc.tail) : '无'} · 总利息 ${sc.interest == null ? '未公布' : yuan(sc.interest)}`, { font: `13px ${FONT}`, lh: 19, gap: 8 });
   addSep();
@@ -1314,7 +1404,7 @@ function savePickPng(id) {
   }
   addText('口径：厂商公开宣称或公开配置已具备，不等于第三方认证；最终以合格证与工信部公告批次为准。', { font: `11px ${FONT}`, color: MUTED, lh: 16 });
   addSep();
-  addText(`数据更新于 ${DATA.snapshot_date || '—'} · Hong's Site · 新能源车成本预算`, { font: `12px ${FONT}`, color: MUTED, lh: 17 });
+  addText(`数据更新于 ${dataAt} · 查询日期 ${exportedAt} · Hong's Site · 新能源车成本预算`, { font: `12px ${FONT}`, color: MUTED, lh: 17 });
   addText('估算口径：保险按车价估算；能源费按 CLTC 电耗与续航达成率估算；残值 = 裸车价 × 残值率（估算）；实际价格与金融方案以品牌官方为准。', { font: `11px ${FONT}`, color: MUTED, lh: 16 });
 
   const H = Math.ceil(y + PAD);
@@ -1425,8 +1515,8 @@ function renderPicks() {
       ${manualExtras}
       <div class="pick-stats">${stats.map(([k, v]) => `<div><span>${k}</span><b>${v}</b></div>`).join('')}</div>
       <div class="pick-expandrow">
-        <button type="button" class="pinbtn pick-expand" data-detail="${esc(id)}" aria-haspopup="dialog" aria-controls="pickModal">查看成本明细</button>
-        <span class="muted pd-hint">每月三件事 + 提车一次性 + 5 年总账（弹窗）</span>
+        <button type="button" class="pinbtn pick-expand" data-detail="${esc(id)}" aria-haspopup="dialog" aria-controls="pickModal">查看明细</button>
+        <span class="muted pd-hint">每月三件事 + 提车一次性 + 5 年总账 + 国标符合（弹窗）</span>
       </div>
       <div class="pick-foot">
         <span class="pick-meta"><span class="pick-tag ${tagCls}">${tagTxt}</span>${financeHtml} · ${srcHtml} · ${until}</span>
@@ -1850,7 +1940,7 @@ function renderParts() {
       ${bs.cap > 0 ? `<span class="pcap-legend" title="建议上限 = 月稳定结余 × (1 − 余量)，由「预算承受」区算出">┆ 建议上限 ${yuan(bs.cap)}/月（算出）</span>` : ''}
     </div>
     <div class="parts-rows">${rowsHtml}</div>
-    <div class="muted parts-note">按已选方案的月供峰值 + 当前固定开销与随车型的能源费 / 续保月均 / 电池租用估算；首付、购置税与上牌、首年保险、家充桩（提车一次性）和尾款不计入本图，见车型卡片「查看成本明细」（弹窗）与表 1。</div>`;
+    <div class="muted parts-note">按已选方案的月供峰值 + 当前固定开销与随车型的能源费 / 续保月均 / 电池租用估算；首付、购置税与上牌、首年保险、家充桩（提车一次性）和尾款不计入本图，见车型卡片「查看明细」（弹窗）与表 1。</div>`;
 }
 function renderChart() {
   // series() 按「已选车型」自定义顺序返回（颜色、卡片与表 1/表 2 列都与它一致）；
@@ -2461,7 +2551,7 @@ CFG_KEYS.forEach(k => {
 const zoomBtn = document.getElementById('zoomChart');
 let zoomModal = null;
 let zoomOpener = null;
-const closeZoom = () => { if (zoomModal && !zoomModal.hidden) { zoomModal.hidden = true; if (zoomOpener && zoomOpener.focus) zoomOpener.focus(); } };
+const closeZoom = () => { if (zoomModal && !zoomModal.hidden) { zoomModal.hidden = true; unlockPageScroll(); if (zoomOpener && zoomOpener.focus) zoomOpener.focus(); } };
 if (zoomBtn) zoomBtn.onclick = e => {
   e.stopPropagation();
   const pageEl = document.querySelector('.cfc-page');
@@ -2477,6 +2567,7 @@ if (zoomBtn) zoomBtn.onclick = e => {
       ev.stopPropagation();
       if (ev.target === zoomModal) closeZoom();
     });
+    containModalScroll(zoomModal, '.zoompanel');
     zoomModal.querySelector('.zoomclose').onclick = closeZoom;
   }
   document.getElementById('zoomLegend').innerHTML = document.getElementById('legend').innerHTML;
@@ -2491,6 +2582,7 @@ if (zoomBtn) zoomBtn.onclick = e => {
   box.innerHTML = '';
   box.appendChild(clone);
   zoomModal.hidden = false;
+  lockPageScroll();
   zoomOpener = zoomBtn;
   const closeBtn = zoomModal.querySelector('.zoomclose');
   if (closeBtn) closeBtn.focus();

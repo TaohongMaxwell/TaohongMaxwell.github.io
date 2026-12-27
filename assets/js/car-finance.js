@@ -687,9 +687,28 @@ function moveSelected(id, dir) {
   [state.selected[i], state.selected[j]] = [state.selected[j], state.selected[i]];
   renderAll();
 }
+// 中文/字母混合排序（zh-Hans-CN：中文按拼音，字母按字符序列）
+function collateZh(a, b) { return String(a).localeCompare(String(b), 'zh-Hans-CN'); }
+// 系列名的排序键：去掉开头的品牌名（「理想L6」→「L6」、「极氪001」→「001」；鸿蒙智行的「问界 …」等子品牌前缀保留）
+function seriesSortKey(m) {
+  const s = String((m && m.series) || '').trim(), b = String((m && m.brand) || '').trim();
+  return (b && s.startsWith(b)) ? (s.slice(b.length).trim() || s) : s;
+}
 function renderFilters() {
   const models = DATA.models;
-  const brands = ['全部', ...new Set(models.map(m => m.brand))];
+  // 厂商按销量合计降序排序（销量 = 各车系 sales 之和，同车系只计一次；无销量的品牌保持品牌注册表原顺序）；「全部」恒在首位
+  const brandSales = new Map();
+  { const seen = new Set();
+    models.forEach(m => {
+      const k = m.brand_id + '|' + m.series_id;
+      if (seen.has(k)) return;
+      seen.add(k);
+      brandSales.set(m.brand, (brandSales.get(m.brand) || 0) + (m.sales || 0));
+    });
+  }
+  const brandNames = [...new Set(models.map(m => m.brand))];
+  const brands = ['全部', ...brandNames.slice().sort((a, b) => (brandSales.get(b) || 0) - (brandSales.get(a) || 0))];
+  const brandRank = new Map(brands.map((b, i) => [b, i]));
   // 价位：多选（并集），再点一次取消；未选任何项时「全部」高亮
   document.getElementById('priceRow').innerHTML = PRICE_RANGES.map(r => {
     const on = r.key === '全部' ? state.priceFilters.length === 0 : state.priceFilters.includes(r.key);
@@ -752,10 +771,12 @@ function renderFilters() {
     seriesListEl.innerHTML = `<div class="muted">没有符合条件的车型（${esc(brandWho)} · ${esc(priceWho)}，收录车型价格 ${(lo / 10000).toFixed(2)}–${(hi / 10000).toFixed(2)} 万元）${only6 ? '；已按「6 人以上」只显示 6/7 座车型' : ''}，换组条件试试。</div>`;
     if (trimRowsEl) trimRowsEl.innerHTML = '';
   } else {
-    // 系列按起售价升序（同价按名称），避免按数据文件顺序排得看似随机
+    // 系列排序：先按厂商（销量降序，同厂商相邻），同厂商内按系列名首字母升序（中文按拼音，比较前去掉品牌前缀）
     const seriesEntries = [...groups.entries()].sort((a, b) => {
-      const pa = Math.min(...a[1].map(priceOf)), pb = Math.min(...b[1].map(priceOf));
-      return pa - pb || String(a[0]).localeCompare(String(b[0]));
+      const ma = a[1][0], mb = b[1][0];
+      return (brandRank.get(ma.brand) ?? 999) - (brandRank.get(mb.brand) ?? 999)
+        || collateZh(seriesSortKey(ma), seriesSortKey(mb))
+        || String(a[0]).localeCompare(String(b[0]));
     });
     seriesListEl.innerHTML = `<div class="chips">${seriesEntries.map(([key, items]) => {
       const on = state.seriesPick === key;
@@ -772,7 +793,8 @@ function renderFilters() {
     });
     if (trimRowsEl) {
       if (state.seriesPick && groups.has(state.seriesPick)) {
-        const items = groups.get(state.seriesPick);
+        // 配置按售价升序，同价按配置名
+        const items = groups.get(state.seriesPick).slice().sort((a, b) => priceOf(a) - priceOf(b) || collateZh(pickTrimOf(a), pickTrimOf(b)));
         trimRowsEl.innerHTML = `<div class="chips">${items.map(chipHtml).join('')}</div>`;
       } else {
         trimRowsEl.innerHTML = '';

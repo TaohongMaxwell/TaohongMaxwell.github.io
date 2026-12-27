@@ -260,6 +260,38 @@ function startServer() {
     }
   }
 
+  // 排序：厂商按销量合计降序；系列按首字母（同厂商相邻）；配置按价格升序
+  const brandChips = await page.evaluate(() => [...document.querySelectorAll('#brandRow .chip')].filter((c) => c.dataset.brand && c.dataset.brand !== '全部').map((c) => c.dataset.brand));
+  const brandTotals = new Map();
+  for (const b of api.brands || []) brandTotals.set(b.name, 0);
+  for (const bid of Object.keys(api.catalog || {})) {
+    const brand = (api.brands || []).find((b) => b.id === bid);
+    if (!brand) continue;
+    let sum = 0;
+    for (const sid of Object.keys(api.catalog[bid] || {})) sum += Number((api.catalog[bid][sid] || {}).sales) || 0;
+    brandTotals.set(brand.name, sum);
+  }
+  const expectedBrands = (api.brands || []).map((b) => b.name).slice().sort((a, b) => (brandTotals.get(b) || 0) - (brandTotals.get(a) || 0));
+  check('厂商按销量合计降序排序', JSON.stringify(brandChips) === JSON.stringify(expectedBrands), `got=${brandChips.join(',')}`);
+
+  const sortCheck = await page.evaluate(() => {
+    const bchip = document.querySelector('#brandRow .chip[data-brand="小米"]');
+    if (bchip) bchip.click();
+    const series = [...document.querySelectorAll('#seriesList .chip')].map((c) => c.textContent.split(' · ')[0].trim());
+    const su7 = [...document.querySelectorAll('#seriesList .chip')].find((c) => c.textContent.split(' · ')[0].trim() === 'SU7');
+    if (su7) su7.click();
+    const trims = [...document.querySelectorAll('#trimRows .chip')].map((c) => c.textContent);
+    const allChip = document.querySelector('#brandRow .chip[data-brand="全部"]');
+    if (allChip) allChip.click();
+    return { series, trims };
+  });
+  const zhCmp = (a, b) => a.localeCompare(b, 'zh-Hans-CN');
+  const expectedSeries = ['SU7', 'SU7 Ultra', 'YU7', '澎程N70', '澎程N90'].slice().sort(zhCmp);
+  const seriesOk = JSON.stringify(sortCheck.series) === JSON.stringify(expectedSeries);
+  const trimPrices = sortCheck.trims.map((t) => { const m = t.match(/·\s*([0-9.]+)万/); return m ? Number(m[1]) : NaN; });
+  const trimOk = trimPrices.length > 0 && trimPrices.every((v, i) => i === 0 || trimPrices[i - 1] <= v);
+  check('系列按首字母（拼音）排序、配置按价格升序', seriesOk && trimOk, `series=${sortCheck.series.join('|')} trimPrices=${trimPrices.join(',')}`);
+
   await browser.close();
   srv.close();
 

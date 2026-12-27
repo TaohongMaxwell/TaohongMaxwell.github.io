@@ -236,7 +236,8 @@ let manualDraft = null; // 手动方案表单状态 { modelId, editId, name, dow
 let pickModal = null;   // 车型卡片「成本明细」卡片式弹窗（首次打开时创建，单例复用）
 let pickOpener = null;  // 打开弹窗的按钮，关闭后恢复焦点
 
-const state = { selected: defaultIds(), scheme: {}, battery: {}, resRate: DEFAULT_RES_RATE, view: 'monthly', scale: 'seg', insMode: 'annual', budget: DEFAULT_MONTHLY_BUDGET, monthlyBudget: DEFAULT_MONTHLY_BUDGET, totalBudget: DEFAULT_TOTAL_BUDGET, showExpect: true, pinMonth: null, brandFilters: [], priceFilters: [], seriesPick: null };
+const state = { selected: defaultIds(), scheme: {}, battery: {}, resRate: DEFAULT_RES_RATE, view: 'monthly', scale: 'seg', insMode: 'annual', budget: DEFAULT_MONTHLY_BUDGET, monthlyBudget: DEFAULT_MONTHLY_BUDGET, totalBudget: DEFAULT_TOTAL_BUDGET, showExpect: true, pinMonth: null, brandFilters: [], priceFilters: [], seriesPick: null, seriesPage: 0, seriesExpanded: false };
+let seriesSig = ''; // 「系列」面板当前可选系列集合的签名：筛选条件变化时重置翻页 / 展开状态
 // 本机记忆：视图 / 刻度 / 预算 / 参考线开关（cfc-view）；保险缴费方式沿用 cfc-insMode，残值率沿用 cfc-resRate
 (function restoreViewState() {
   try {
@@ -769,6 +770,9 @@ function renderFilters() {
     const brandWho = brandSel.length ? brandSel.join(' / ') : '全部厂商';
     const priceWho = priceSel.length ? priceSel.map(r => r.key).join(' / ') : '全部价位';
     seriesListEl.innerHTML = `<div class="muted">没有符合条件的车型（${esc(brandWho)} · ${esc(priceWho)}，收录车型价格 ${(lo / 10000).toFixed(2)}–${(hi / 10000).toFixed(2)} 万元）${only6 ? '；已按「6 人以上」只显示 6/7 座车型' : ''}，换组条件试试。</div>`;
+    seriesSig = '';
+    state.seriesPage = 0;
+    state.seriesExpanded = false;
     if (trimRowsEl) trimRowsEl.innerHTML = '';
   } else {
     // 系列排序：先按厂商（销量降序，同厂商相邻），同厂商内按系列名首字母升序（中文按拼音，比较前去掉品牌前缀）
@@ -784,13 +788,17 @@ function renderFilters() {
       const lo = Math.min(...ps) / 10000, hi = Math.max(...ps) / 10000;
       const range = lo === hi ? `${lo.toFixed(2)}万` : `${lo.toFixed(2)}–${hi.toFixed(2)}万`;
       return `<button type="button" class="chip ${on ? 'on' : ''}" data-series="${esc(key)}" aria-pressed="${on}">${esc(seriesLabelOf(items))} · ${items.length} 款 · ${range}</button>`;
-    }).join('')}</div>`;
+    }).join('')}</div><div class="seriespager" id="seriesPager"></div>`;
+    // 筛选条件变化（可选系列集合变化）时回到第 1 页并收起「展开全部」
+    const sig = seriesEntries.map(([k]) => k).join('\u0001');
+    if (sig !== seriesSig) { seriesSig = sig; state.seriesPage = 0; state.seriesExpanded = false; }
     seriesListEl.querySelectorAll('.chip').forEach(b => b.onclick = () => {
       const k = b.dataset.series;
       state.seriesPick = state.seriesPick === k ? null : k;
       if (state.seriesPick) showModelPane('trim');
       renderFilters();
     });
+    applySeriesPager();
     if (trimRowsEl) {
       if (state.seriesPick && groups.has(state.seriesPick)) {
         // 配置按售价升序，同价按配置名
@@ -813,12 +821,84 @@ function renderFilters() {
   const dims = { dimFilterSub: filterCount ? `已选 ${filterCount} 项` : '全部', dimSeriesSub: `${groups.size} 个系列`, dimTrimSub: trimSub };
   Object.entries(dims).forEach(([id, txt]) => { const el = document.getElementById(id); if (el) el.textContent = txt; });
 }
+// 「系列」面板翻页：默认最多显示 3 行芯片；底部提供 上一页 / 下一页 与「展开全部」（展开后为「收起」）。
+// 行数按实际布局测量（不同屏宽每行芯片数不同），仅在面板可见时折叠；面板隐藏时保持全部芯片，切入「系列」时再计算。
+function applySeriesPager() {
+  const wrap = document.getElementById('seriesList');
+  if (!wrap) return;
+  const chips = [...wrap.querySelectorAll('.chip')];
+  const pager = wrap.querySelector('#seriesPager');
+  if (!chips.length || !pager) return;
+  const measurable = wrap.clientWidth > 0 && wrap.offsetParent !== null; // 用容器判断可见性（首枚芯片可能正处于上一页的隐藏态）
+  let pages = null;
+  if (measurable) {
+    pages = [];
+    let start = 0;
+    while (start < chips.length) {
+      for (let i = 0; i < start; i++) chips[i].classList.add('pg-hide');
+      for (let i = start; i < chips.length; i++) chips[i].classList.remove('pg-hide');
+      let rows = 0, prevTop = null, end = chips.length;
+      for (let i = start; i < chips.length; i++) {
+        const top = chips[i].offsetTop;
+        if (prevTop === null || Math.abs(top - prevTop) > 1) {
+          rows++;
+          prevTop = top;
+          if (rows > 3) { end = i; break; }
+        }
+      }
+      if (end <= start) end = start + 1; // 兜底：至少前进 1 个芯片，避免死循环
+      pages.push([start, end]);
+      start = end;
+    }
+  }
+  const total = chips.length;
+  if (!pages) {
+    chips.forEach(c => c.classList.remove('pg-hide'));
+    pager.innerHTML = '';
+    return;
+  }
+  const totalPages = pages.length;
+  if (totalPages <= 1) {
+    chips.forEach(c => c.classList.remove('pg-hide'));
+    pager.innerHTML = '';
+    return;
+  }
+  if (state.seriesPage >= totalPages) state.seriesPage = totalPages - 1;
+  if (state.seriesPage < 0) state.seriesPage = 0;
+  if (state.seriesExpanded) {
+    chips.forEach(c => c.classList.remove('pg-hide'));
+    pager.innerHTML = `<span class="pginfo" aria-live="polite">全部 ${total} 个系列</span><span class="spacer"></span><button type="button" class="pinbtn pgbtn" data-pg="collapse">收起</button>`;
+  } else {
+    const [s, e] = pages[state.seriesPage];
+    chips.forEach((c, i) => c.classList.toggle('pg-hide', i < s || i >= e));
+    pager.innerHTML = `<span class="pginfo" aria-live="polite">第 ${state.seriesPage + 1} / ${totalPages} 页 · 共 ${total} 个系列</span><span class="spacer"></span>`
+      + `<button type="button" class="pinbtn pgbtn" data-pg="prev" ${state.seriesPage === 0 ? 'disabled' : ''}>上一页</button>`
+      + `<button type="button" class="pinbtn pgbtn" data-pg="next" ${state.seriesPage === totalPages - 1 ? 'disabled' : ''}>下一页</button>`
+      + `<button type="button" class="pinbtn pgbtn" data-pg="expand">展开全部</button>`;
+  }
+  pager.querySelectorAll('[data-pg]').forEach(btn => {
+    btn.onclick = () => {
+      const act = btn.dataset.pg;
+      if (act === 'prev') state.seriesPage = Math.max(0, state.seriesPage - 1);
+      else if (act === 'next') state.seriesPage = Math.min(totalPages - 1, state.seriesPage + 1);
+      else if (act === 'expand') state.seriesExpanded = true;
+      else if (act === 'collapse') state.seriesExpanded = false;
+      applySeriesPager();
+    };
+  });
+}
+let seriesPagerResizeT = null;
+window.addEventListener('resize', () => {
+  clearTimeout(seriesPagerResizeT);
+  seriesPagerResizeT = setTimeout(applySeriesPager, 120);
+});
 // 车型筛选抽屉：左侧维度导航（筛选 / 系列 / 配置）切换右侧选项面板
 function showModelPane(dim) {
   const tabs = [...document.querySelectorAll('#modelDrawer .mdtab')];
   const panes = [...document.querySelectorAll('#modelDrawer .mdpane')];
   tabs.forEach(t => { const on = t.dataset.dim === dim; t.classList.toggle('on', on); t.setAttribute('aria-expanded', on ? 'true' : 'false'); });
   panes.forEach(p => { const on = p.dataset.pane === dim; p.classList.toggle('on', on); });
+  if (dim === 'series') applySeriesPager();
 }
 (function initModelDrawer() {
   const tabs = [...document.querySelectorAll('#modelDrawer .mdtab')];

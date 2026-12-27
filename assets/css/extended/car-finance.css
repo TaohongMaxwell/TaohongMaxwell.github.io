@@ -156,6 +156,10 @@ html[data-theme="dark"] .cfc-page .cfc-theme .icon-moon { display: none; }
 .cfc-page .mfgroup > .chips, .cfc-page .mfgroup > #seriesList, .cfc-page .mfgroup > #trimRows { flex: 1 1 0; min-width: 0; }
 .cfc-page #seriesList, .cfc-page #trimRows { min-width: 0; }
 .cfc-page #seriesList .chip, .cfc-page #trimRows .chip { white-space: normal; max-width: 100%; text-align: left; overflow-wrap: anywhere; } /* 长系列名 / 车型名（如问界新M8）在窄屏抽屉内换行，不撑出横向滚动 */
+.cfc-page #seriesList .chip.pg-hide { display: none; } /* 系列面板翻页：当前页之外的芯片隐藏 */
+.cfc-page .seriespager { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px; margin-top: 10px; padding-top: 9px; border-top: 1px dashed var(--cfc-line); }
+.cfc-page .seriespager .pginfo { font-size: 12px; color: var(--cfc-ink2); font-variant-numeric: tabular-nums; }
+.cfc-page .seriespager .spacer { flex: 1 1 auto; }
 .cfc-page .selectedline { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--cfc-line); }
 .cfc-page .selectedline .selectedcount { font-size: 12px; color: var(--cfc-ink2); white-space: nowrap; }
 .cfc-page .selectedline .spacer { flex: 1 1 auto; }
@@ -248,6 +252,7 @@ html[data-theme="dark"] .cfc-page .cfc-theme .icon-moon { display: none; }
 .cfc-page #tip .tipnote { color: #cbd5e1; font-size: 11px; }
 .cfc-page .pinbtn { border: 1px solid var(--cfc-line); background: var(--cfc-card); color: var(--cfc-ink2); border-radius: 999px; padding: 3px 12px; font: inherit; font-size: 11px; cursor: pointer; white-space: nowrap; flex: none; }
 .cfc-page .pinbtn:hover { border-color: var(--cfc-accent); color: var(--cfc-accent); }
+.cfc-page .pinbtn:disabled { opacity: .45; cursor: default; pointer-events: none; }
 .cfc-page .pinbtn.danger { border-color: var(--cfc-stalebg); color: var(--cfc-stalebg); }
 .cfc-page .pinbtn.danger:hover { border-color: var(--cfc-stalebg); background: var(--cfc-stalebg); color: var(--cfc-staleink); }
 .cfc-page .howto-top { margin: 0 0 10px; }

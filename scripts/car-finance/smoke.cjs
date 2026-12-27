@@ -5,7 +5,8 @@
 // 检查：页面可加载且无 console / page 报错；数据更新日期；默认 5 款；表 1 28 行 / 表 2 24 行含 C-IASI 行；
 // 对比视图「每月最低需要构成」5 行；车型卡片「查看成本明细」按钮 + 三段式弹窗（开/关/Esc/遮罩/焦点/inert）；
 // 双口径推荐随预算重算；导出数据可下载为合法 JSON（三件事字段之和 = 每月最低需要）+ ?s= 复核链接还原；
-// 本机记忆只保存与默认不同的方案；无官方方案车型可选中并手动填写方案；无 TXT 导出按钮；点击步骤导航立即高亮目标。
+// 本机记忆只保存与默认不同的方案；无官方方案车型可选中并手动填写方案；无 TXT 导出按钮；点击步骤导航立即高亮目标；
+// 系列面板默认最多 3 行 + 上一页 / 下一页 / 展开全部 / 收起。
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
@@ -303,6 +304,42 @@ function startServer() {
   const trimPrices = sortCheck.trims.map((t) => { const m = t.match(/·\s*([0-9.]+)万/); return m ? Number(m[1]) : NaN; });
   const trimOk = trimPrices.length > 0 && trimPrices.every((v, i) => i === 0 || trimPrices[i - 1] <= v);
   check('系列按首字母（拼音）排序、配置按价格升序', seriesOk && trimOk, `series=${sortCheck.series.join('|')} trimPrices=${trimPrices.join(',')}`);
+
+  // 系列面板：默认最多 3 行 + 上一页 / 下一页翻页 + 展开全部 / 收起
+  const pagerCheck = await page.evaluate(() => {
+    const stat = () => {
+      const chips = [...document.querySelectorAll('#seriesList .chip')];
+      const vis = chips.filter((c) => !c.classList.contains('pg-hide'));
+      const rows = new Set(vis.map((c) => Math.round(c.offsetTop))).size;
+      const pg = document.querySelector('#seriesPager');
+      return {
+        total: chips.length, visible: vis.length, rows,
+        first: vis[0] ? vis[0].dataset.series : null,
+        text: pg ? pg.textContent : '',
+        next: !!pg && !!pg.querySelector('[data-pg="next"]:not([disabled])'),
+        prevDisabled: !!pg && !!pg.querySelector('[data-pg="prev"][disabled]'),
+        expand: !!pg && !!pg.querySelector('[data-pg="expand"]'),
+      };
+    };
+    const s0 = stat();
+    const nextBtn = document.querySelector('#seriesPager [data-pg="next"]');
+    if (nextBtn) nextBtn.click();
+    const s1 = stat();
+    const expandBtn = document.querySelector('#seriesPager [data-pg="expand"]');
+    if (expandBtn) expandBtn.click();
+    const s2 = stat();
+    const collapseBtn = document.querySelector('#seriesPager [data-pg="collapse"]');
+    if (collapseBtn) collapseBtn.click();
+    const s3 = stat();
+    return { s0, s1, s2, s3 };
+  });
+  const pagerOk = pagerCheck.s0.rows > 0 && pagerCheck.s0.rows <= 3 && pagerCheck.s0.visible < pagerCheck.s0.total
+    && pagerCheck.s0.next && pagerCheck.s0.prevDisabled && pagerCheck.s0.expand && /第 1 \/ \d+ 页/.test(pagerCheck.s0.text)
+    && pagerCheck.s1.first !== pagerCheck.s0.first && pagerCheck.s1.rows > 0 && pagerCheck.s1.rows <= 3 && /第 2 \/ \d+ 页/.test(pagerCheck.s1.text)
+    && pagerCheck.s2.visible === pagerCheck.s2.total && /收起/.test(pagerCheck.s2.text)
+    && pagerCheck.s3.rows > 0 && pagerCheck.s3.rows <= 3 && pagerCheck.s3.visible < pagerCheck.s3.total;
+  check('系列面板默认最多 3 行 + 下一页 / 展开全部 / 收起', pagerOk,
+    `rows=${pagerCheck.s0.rows} vis=${pagerCheck.s0.visible}/${pagerCheck.s0.total} p2=${pagerCheck.s1.first}(${pagerCheck.s1.rows}行) expanded=${pagerCheck.s2.visible}/${pagerCheck.s2.total} collapsed=${pagerCheck.s3.rows}行`);
 
   await browser.close();
   srv.close();

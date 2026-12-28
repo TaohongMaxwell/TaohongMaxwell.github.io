@@ -322,6 +322,13 @@ html.cfc-scroll-lock body { overscroll-behavior: none; }
 .cfc-page .ciras-gplus, .cfc-page .ciras-g { background: var(--cfc-chipsel); color: var(--cfc-chipselink); border-color: transparent; }
 .cfc-page .ciras-m { background: var(--cfc-warnbg); color: var(--cfc-warnink); border-color: var(--cfc-warnline); }
 .cfc-page .ciras-p { background: var(--cfc-stalebg); color: var(--cfc-staleink); border-color: transparent; }
+.cfc-page .ciras-a { border-color: var(--cfc-line); }
+.cfc-page .ciras-cncap { background: var(--cfc-chipsel); color: var(--cfc-chipselink); border-color: transparent; }
+.cfc-page .ciras-low { background: var(--cfc-warnbg); color: var(--cfc-warnink); border-color: var(--cfc-warnline); }
+.cfc-page .ciras-none { background: var(--cfc-surface); color: var(--cfc-ink2); border: 1px dashed var(--cfc-line); }
+.cfc-page .pm-safety { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 2px; margin-top: 8px; }
+.cfc-page .pm-safety-h { font-weight: 600; font-size: 12px; margin-right: 4px; }
+.cfc-page .pm-safety-org { font-size: 10.5px; color: var(--cfc-ink2); margin-right: 2px; }
 .cfc-page .poltable .polcode { font-weight: 600; color: var(--cfc-ink); font-variant-numeric: tabular-nums; }
 .cfc-page .poltable .poltitle b { display: block; margin-bottom: 4px; font-size: 12.5px; font-weight: 600; color: var(--cfc-ink); line-height: 1.55; }
 .cfc-page .poltable .polwhat { color: var(--cfc-ink2); font-size: 11.5px; }

@@ -17,6 +17,7 @@ banks: null
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: voyah-passion-s-rd-max
   model: 岚图追光S 四激光后驱Max

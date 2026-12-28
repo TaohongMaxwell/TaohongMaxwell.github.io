@@ -17,6 +17,7 @@ banks: 广汽汇理汽车金融 · 广汽汇理租赁（官网页脚合作机构
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: hyptec-a800-smart-luxury
   model: A800 智能豪华版

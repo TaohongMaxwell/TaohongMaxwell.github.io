@@ -18,6 +18,7 @@ banks: null
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: nio-et5t-luxury
   model: ET5T 长续航豪华版

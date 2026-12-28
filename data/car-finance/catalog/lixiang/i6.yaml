@@ -20,6 +20,15 @@ charger_source: https://www.lixiang.com/help/detail/65.html
 repair_economy: G
 repair_economy_basis: C-IASI 2025 年测评车型第三次结果发布（2026-03-26 公布）· 被测 2025 款 理想 i6（LXA6503BEVW02）
 repair_economy_source: https://www.ciasi.org.cn/products/show-1006.html
+cncap: 五星
+cncap_basis: C-NCAP（2024 年版规程）2025 测试年份 · 被测配置：两驱标准版
+cncap_source: https://www.c-ncap.org.cn/evaluation/638e3f9f6ababeed8afcc51217dd0c22
+cias_occupant: G+
+cias_pedestrian: G+
+cias_assist: G+
+cias_basis: C-IASI 2025 年测评车型第三次结果发布（2026-03-26 公布）· 被测 2025 款 理想 i6（LXA6503BEVW02）
+cias_source: https://www.ciasi.org.cn/products/show-1006.html
+
 models:
 - id: li-i6-rwd
   model: i6 后轮驱动版

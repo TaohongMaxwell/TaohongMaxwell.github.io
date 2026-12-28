@@ -17,6 +17,7 @@ banks: 比亚迪汽金 / 比亚迪融资租赁
 subsidy: 以金融机构实际审核为准
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: fangchengbao-tai3-pro
   model: 钛3 501KM后驱Pro版

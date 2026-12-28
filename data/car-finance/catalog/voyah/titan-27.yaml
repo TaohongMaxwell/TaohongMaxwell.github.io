@@ -17,6 +17,7 @@ banks: null
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: voyah-titan-27-2027
   model: 2027款岚图泰山

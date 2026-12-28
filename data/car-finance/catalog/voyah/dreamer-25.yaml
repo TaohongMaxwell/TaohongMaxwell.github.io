@@ -17,6 +17,7 @@ banks: null
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: voyah-dreamer-25-zhuoyue-kunpeng-phev
   model: 25款岚图梦想家 四驱卓越鲲鹏版 PHEV

@@ -17,6 +17,7 @@ policy_period: 2026-12-27 至 2027-01-31
 policy_deadline: '2027-01-31'
 charger_benefit: 免费为昊铂HL车主提供家用智能充电桩及上门安装服务（仅限首任车主本人报装，不可转卖，安装服务永久有效，全国范围内均可安装（港澳台地区除外））
 charger_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfaGw=&force_wap=1
+cias_checked: true
 models:
 - id: hyptec-hl-750-max-5-seat
   model: HL 750 Max五座激光雷达版

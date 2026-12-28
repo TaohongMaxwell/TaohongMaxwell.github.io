@@ -14,6 +14,12 @@ charger_source: https://shop.tesla.cn/category/charging
 repair_economy: M
 repair_economy_basis: C-IASI 2025 年测评车型第六次结果发布（2026-09-29 公布）· 被测 2025 款 后轮驱动版（TSL6480BEVAR5）
 repair_economy_source: https://www.ciasi.org.cn/products/show-1013.html
+cias_occupant: G+
+cias_pedestrian: G+
+cias_assist: G
+cias_basis: C-IASI 2025 年测评车型第六次结果发布（2026-09-29 公布）· 被测 2025 款 后轮驱动版（TSL6480BEVAR5）
+cias_source: https://www.ciasi.org.cn/products/show-1013.html
+
 models:
 - id: tesla-model-y-rwd
   model: Model Y 后轮驱动版

@@ -17,6 +17,9 @@ subsidy: 指定金融机构办理个人汽车消费贷款及信用卡专项分�
 charger_benefit: 充电桩为选装配置（官网配置页「充电桩」行标 ○），需单独购买 7kW 交流充电桩或 11kW 直流充电桩
 spec_url: https://aito.auto/model/m7-new/configuration/
 charger_source: https://aito.auto/model/m7-new/configuration/
+cncap: 五星PLUS
+cncap_basis: C-NCAP（2024 年版规程）2025 测试年份 · 被测配置：纯电Max 五座 长续航版
+cncap_source: https://www.c-ncap.org.cn/evaluation/8795ca2fcbefe8facddb468bfca8ddb6
 models:
 - id: aito-m7-re-max-rwd
   model: 问界 新M7 增程 Max 后驱版 五座版

@@ -17,6 +17,7 @@ banks: null
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 -
   id: arcfox-s6-735-max

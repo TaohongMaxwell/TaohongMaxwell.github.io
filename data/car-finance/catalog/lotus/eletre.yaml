@@ -17,6 +17,7 @@ banks: 中信银行 / 工商银行 / 吉致汽车金融 / 平安银行 / 微众�
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: lotus-eletre-600-se
   model: ELETRE 600 SE

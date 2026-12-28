@@ -17,6 +17,7 @@ banks: null
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: voyah-dreamriver-shanhe-4
   model: 岚图梦想家山河 四座

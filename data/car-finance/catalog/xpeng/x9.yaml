@@ -20,6 +20,12 @@ charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
 repair_economy: M
 repair_economy_basis: C-IASI 2024 年测评车型第二次结果发布（2025-03-20 公布）· 被测 2024 款 610 长续航 Pro（NHQ6530BEVHA）
 repair_economy_source: https://www.ciasi.org.cn/products/show-976.html
+cias_occupant: G
+cias_pedestrian: G+
+cias_assist: G+
+cias_basis: C-IASI 2024 年测评车型第二次结果发布（2025-03-20 公布）· 被测 2024 款 610 长续航 Pro（NHQ6530BEVHA）
+cias_source: https://www.ciasi.org.cn/products/show-976.html
+
 models:
 - id: xpeng-x9-1602-max
   model: X9 1602 Max

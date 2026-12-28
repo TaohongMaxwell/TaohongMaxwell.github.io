@@ -13,6 +13,12 @@ charger_source: https://shop.tesla.cn/category/charging
 repair_economy: M
 repair_economy_basis: C-IASI 2024 年测评车型第三次结果发布（2025-07-29 公布）· 被测 2023 款 后轮驱动版（TSL7000BEVAR7）
 repair_economy_source: https://www.ciasi.org.cn/products/show-925.html
+cias_occupant: G
+cias_pedestrian: G
+cias_assist: G
+cias_basis: C-IASI 2024 年测评车型第三次结果发布（2025-07-29 公布）· 被测 2023 款 后轮驱动版（TSL7000BEVAR7）
+cias_source: https://www.ciasi.org.cn/products/show-925.html
+
 models:
 - id: tesla-model-3-rwd
   model: Model 3 后轮驱动版

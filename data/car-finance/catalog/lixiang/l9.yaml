@@ -20,6 +20,12 @@ charger_source: https://www.lixiang.com/help/detail/65.html
 repair_economy: G
 repair_economy_basis: C-IASI 2026 年测评车型第一次结果发布（2026-11-26 公布）· 被测 2026 款 Ultra（LXA6530REEVX11）
 repair_economy_source: https://www.ciasi.org.cn/products/show-1018.html
+cias_occupant: G+
+cias_pedestrian: G+
+cias_assist: G+
+cias_basis: C-IASI 2026 年测评车型第一次结果发布（2026-11-26 公布）· 被测 2026 款 Ultra（LXA6530REEVX11）
+cias_source: https://www.ciasi.org.cn/products/show-1018.html
+
 models:
 - id: li-l9-livis
   model: 全新理想L9 Livis版

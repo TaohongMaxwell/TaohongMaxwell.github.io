@@ -17,6 +17,7 @@ banks: 中国银行/招商银行/交通银行/浦发银行/平安银行/微众�
 subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
 charger_benefit: 非标配，需单独购买 7 kW 交流充电桩
 charger_source: https://hima.auto/zunjie/s800/configuration/
+cias_checked: true
 models:
 - id: zunjie-s800-ev-zunxiang
   model: 尊界 S800 纯电星辉尊享版

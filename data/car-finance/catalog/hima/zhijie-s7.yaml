@@ -17,6 +17,7 @@ banks: 中国银行/招商银行/交通银行/浦发银行/平安银行/广发�
 subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
 charger_benefit: 充电桩为选装（官网配置表「充电桩 ○」），需单独购买
 charger_source: https://hima.auto/zhijie/s7/configuration/
+cias_checked: true
 models:
 - id: hima-zhijie-s7-s7-max
   model: 智界 新S7 Max

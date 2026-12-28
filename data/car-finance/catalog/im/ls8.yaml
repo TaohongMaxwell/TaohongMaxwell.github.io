@@ -19,6 +19,7 @@ banks: null
 subsidy: null
 charger_benefit: IM AD 高级辅助驾驶全功能包 五年免费使用权（官网配置订购页「限时免费升级」）
 charger_source: null
+cias_checked: true
 models:
 - id: im-ls8-52-maxplus
   model: LS8 52 Max+

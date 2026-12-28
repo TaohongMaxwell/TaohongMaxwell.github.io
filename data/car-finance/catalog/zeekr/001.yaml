@@ -21,6 +21,12 @@ repair_economy: A
 repair_economy_basis: C-IASI 2022 年测评车型第二次结果发布（2023-04-24 公布）· 被测 2022 款 超长续航单电机 WE
   版（MR7001BEV08）
 repair_economy_source: https://www.ciasi.org.cn/products/show-767.html
+cias_occupant: G
+cias_pedestrian: G
+cias_assist: G
+cias_basis: C-IASI 2022 年测评车型第二次结果发布（2023-04-24 公布）· 被测 2022 款 超长续航单电机 WE
+cias_source: https://www.ciasi.org.cn/products/show-767.html
+
 models:
 - id: zeekr-001-max
   model: 焕新极氪001 Max版

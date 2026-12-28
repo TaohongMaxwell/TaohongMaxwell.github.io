@@ -17,6 +17,7 @@ banks: null
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: arcfox-s3-535-plus-baas
   model: 极狐贝塔S3 535PLUS换电版（电池租用）

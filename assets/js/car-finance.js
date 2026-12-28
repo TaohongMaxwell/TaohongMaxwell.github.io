@@ -1224,7 +1224,54 @@ function pickModalBody(m, sc, ctx) {
   </div>
   ${pickModalComplianceHtml(m)}`;
 }
-// 成本明细弹窗「4 国标符合」段：数量式达成情况 + 12 项国标胶囊 + 可展开的逐项依据
+// 碰撞安全与维修性胶囊行（C-IASI 四指数 + C-NCAP 星级）：批次与来源进 tooltip，无记录不渲染胶囊
+const CIRAS_LABEL = { 'G+': '优秀+', G: '优秀', A: '良好', M: '一般', P: '较差' };
+function cirasTip(prefix, g, basis, source) {
+  return `${prefix}${esc(CIRAS_LABEL[g] || g)}（相对评级，非维修报价）${basis ? ' · ' + esc(basis) : ''}${source ? ' · 来源 ' + esc(source) : ''}`;
+}
+function cirasChip(g, label, basis, source) {
+  if (!g) return '';
+  const cls = g === 'G+' ? 'gplus' : String(g).toLowerCase();
+  return `<span class="ciras ciras-${cls}" title="${esc(cirasTip(`C-IASI ${label}分指数：`, g, basis, source))}">${esc(label)}-${esc(g)}</span>`;
+}
+function safetyLineOf(m) {
+  // 保存图片用单行文本版（与 safetyCapsulesHtml 同数据同口径）：固定列全部测评项目
+  const miss = (checked) => (checked ? '暂无测试' : '待核实');
+  const iasiItems = [
+    ['乘员安全', m.cias_occupant], ['行人安全', m.cias_pedestrian],
+    ['辅助安全', m.cias_assist], ['耐撞与维修经济性', m.repair_economy],
+  ].map(([label, g]) => g ? `${label}-${g}` : `${label}-${miss(m.cias_checked)}`).join(' · ');
+  const cncap = m.cncap
+    ? `星级-${m.cncap}${m.cncap_basis ? `（${m.cncap_basis}）` : ''}`
+    : `星级-${miss(m.cncap_checked)}`;
+  return [`中保研 C-IASI：${iasiItems}`, `中汽中心：${cncap}`];
+}
+// 无测评数据时的空态：已核查官网无记录 → 「暂无测试」；未核查 → 「待核实」
+function safetyMissingTxt(m, checkedKey) {
+  return m[checkedKey] ? '暂无测试' : '待核实';
+}
+// 固定显示全部测评项目（中保研四指数 + 中汽中心星级），无数据的项目显示「暂无测试 / 待核实」
+function safetyCapsulesHtml(m) {
+  const iasiSlots = [
+    ['乘员', m.cias_occupant, 'cias_basis', 'cias_source'],
+    ['行人', m.cias_pedestrian, 'cias_basis', 'cias_source'],
+    ['辅助', m.cias_assist, 'cias_basis', 'cias_source'],
+    ['耐撞', m.repair_economy, 'repair_economy_basis', 'repair_economy_source'],
+  ].map(([label, g, basisKey, srcKey]) =>
+    g
+      ? cirasChip(g, label, m[basisKey], m[srcKey])
+      : `<span class="ciras ciras-none" title="${esc(`中保研 ${label}分指数：${safetyMissingTxt(m, 'cias_checked')}（官网已核查无记录为「暂无测试」，本站未核查为「待核实」）`)}">${esc(label)}-${esc(safetyMissingTxt(m, 'cias_checked'))}</span>`
+  );
+  const cncapSlot = m.cncap
+    ? `<span class="ciras ciras-cncap${m.cncap === '五星PLUS' || m.cncap === '五星' ? '' : ' ciras-low'}" title="${esc(`中汽中心 C-NCAP 碰撞测试星级：${m.cncap}${m.cncap_basis ? ' · ' + esc(m.cncap_basis) : ''}${m.cncap_source ? ' · 来源 ' + esc(m.cncap_source) : ''}`)}">${esc('星级-' + m.cncap)}</span>`
+    : `<span class="ciras ciras-none" title="${esc(`中汽中心 C-NCAP 碰撞测试：暂无测试（官网已核查无记录）或待核实（本站未核查）`)}">${esc('星级-' + safetyMissingTxt(m, 'cncap_checked'))}</span>`;
+  return `<div class="pm-safety">
+    <span class="pm-safety-h">碰撞安全与维修性</span>
+    <span class="pm-safety-org">中保研</span>${iasiSlots.join('')}
+    <span class="pm-safety-org">中汽中心</span>${cncapSlot}
+  </div>`;
+}
+// 成本明细弹窗「4 国标符合」段：数量式达成情况 + 12 项国标胶囊 + 可展开的逐项依据 + 碰撞安全与维修性胶囊行
 function pickModalComplianceHtml(m) {
   const co = modelPolicyCompliance(m);
   const pills = co.rows.map(r => {
@@ -1242,6 +1289,7 @@ function pickModalComplianceHtml(m) {
     <div class="pm-polsum">${complianceCountHtml(co)}<span class="muted">「符合」按厂商公开宣称 / 公开配置已具备口径，最终以合格证与公告为准；悬停胶囊看依据</span></div>
     <div class="pm-polpills">${pills}</div>
     <details class="pm-polfold"><summary>逐项依据（${co.total} 项）</summary><ul class="pm-pollist">${basis}</ul></details>
+    ${safetyCapsulesHtml(m)}
   </div>`;
 }
 function closePickModal() {
@@ -1403,6 +1451,13 @@ function savePickPng(id) {
     addText(`暂无国标符合记录（${co.total} 项国标均未核实）`, { font: `13px ${FONT}`, color: MUTED, lh: 19 });
   }
   addText('口径：厂商公开宣称或公开配置已具备，不等于第三方认证；最终以合格证与工信部公告批次为准。', { font: `11px ${FONT}`, color: MUTED, lh: 16 });
+  const scn = safetyLineOf(m);
+  if (scn) {
+    addSep();
+    addText('碰撞安全与维修性', { font: `700 15px ${FONT}`, lh: 22, gap: 4 });
+    scn.forEach(t => addText(t, { font: `13px ${FONT}`, lh: 19 }));
+    addText('口径：相对评级（第三方测评，非维修报价）；星级为 2023 版规程。', { font: `11px ${FONT}`, color: MUTED, lh: 16 });
+  }
   addSep();
   addText(`数据更新于 ${dataAt} · 查询日期 ${exportedAt} · Hong's Site · 新能源车成本预算`, { font: `12px ${FONT}`, color: MUTED, lh: 17 });
   addText('估算口径：保险按车价估算；能源费按 CLTC 电耗与续航达成率估算；残值 = 裸车价 × 残值率（估算）；实际价格与金融方案以品牌官方为准。', { font: `11px ${FONT}`, color: MUTED, lh: 16 });
@@ -2388,14 +2443,20 @@ function renderTables() {
     ['0–100km/h 加速', r => m(r).accel_s != null ? m(r).accel_s + 's' : '未核实', null],
     ['最高车速', r => m(r).top_speed_kmh != null ? m(r).top_speed_kmh + 'km/h' : '未核实', null],
     ['整车与三电质保', r => v(m(r), 'warranty'), null],
-    ['耐撞性与维修经济性（C-IASI）', r => {
-      const g = m(r).repair_economy;
-      if (!g) return '<span class="muted">暂无 C-IASI 记录</span>';
-      const cls = g === 'G+' ? 'gplus' : String(g).toLowerCase();
-      const label = { 'G+': '优秀+', G: '优秀', A: '良好', M: '一般', P: '较差' }[g] || '';
-      const basis = m(r).repair_economy_basis ? `<br><span class="muted">${esc(m(r).repair_economy_basis)}</span>` : '';
-      const src = m(r).repair_economy_source ? `<br><span class="muted">来源：${linkify(m(r).repair_economy_source)}</span>` : '';
-      return `<span class="ciras ciras-${cls}" title="中保研 C-IASI 耐撞性与维修经济性分指数：${esc(label || g)}（相对评级，非维修报价）">${esc(g)}${label ? ' · ' + esc(label) : ''}</span>${basis}${src}`;
+    ['碰撞安全（C-IASI 分指数）', r => {
+      const m0 = m(r);
+      const slots = [['乘员', m0.cias_occupant], ['行人', m0.cias_pedestrian], ['辅助', m0.cias_assist], ['耐撞与维修经济性', m0.repair_economy]]
+        .map(([label, g]) => g
+          ? `<span class="ciras" title="${esc(`C-IASI ${label === '耐撞与维修经济性' ? '耐撞性与维修经济性' : label}分指数：${CIRAS_LABEL[g] || g}（相对评级，非维修报价）`)}">${esc(label)}-${esc(g)}${CIRAS_LABEL[g] ? ` · ${esc(CIRAS_LABEL[g])}` : ''}</span>`
+          : `<span class="muted">${esc(label)}-${safetyMissingTxt(m0, 'cias_checked')}</span>`)
+        .join(' ');
+      return slots;
+    }, null],
+    ['碰撞安全（C-NCAP 星级）', r => {
+      const m0 = m(r);
+      return m0.cncap
+        ? `<span class="ciras ciras-cncap${m0.cncap === '五星PLUS' || m0.cncap === '五星' ? '' : ' ciras-low'}" title="${esc(`中汽中心 C-NCAP 碰撞测试星级：${m0.cncap}${m0.cncap_basis ? ' · ' + esc(m0.cncap_basis) : ''}${m0.cncap_source ? ' · 来源 ' + esc(m0.cncap_source) : ''}`)}">${esc('星级-' + m0.cncap)}</span>`
+        : `<span class="muted">星级-${safetyMissingTxt(m0, 'cncap_checked')}</span>`;
     }, null],
     ['辅助驾驶系统与芯片算力', r => v(m(r), 'adas'), null],
     ['座舱芯片与中控屏', r => v(m(r), 'cockpit'), null],

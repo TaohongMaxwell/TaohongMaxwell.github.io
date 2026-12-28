@@ -46,7 +46,9 @@
       "overridable": [
         "spec_url", "finance_url", "res_default", "policy_period", "policy_deadline", "down_rule",
         "terms", "benefits", "exclusive", "banks", "subsidy", "charger_benefit", "charger_source",
-        "repair_economy", "repair_economy_basis", "repair_economy_source", "policy_compliance"
+        "repair_economy", "repair_economy_basis", "repair_economy_source", "policy_compliance",
+        "cncap", "cncap_basis", "cncap_source", "cncap_checked", "cias_occupant", "cias_pedestrian", "cias_assist",
+        "cias_basis", "cias_source", "cias_checked"
       ],
       "fields": {
         "id": {"type": "slug", "required": true, "desc": "品牌内唯一、永不复用；= 文件名"},
@@ -71,6 +73,18 @@
         "repair_economy": {"type": "enum", "required": false, "nullable": true, "enum": ["G+", "G", "A", "M", "P"], "desc": "C-IASI 耐撞性与维修经济性分指数评级（G+ 优秀+ / G 优秀 / A 良好 / M 一般 / P 较差）；未检索到官方测评记录为 null"},
         "repair_economy_basis": {"type": "string", "required": false, "nullable": true, "desc": "C-IASI 测评批次与被测年款（如 C-IASI 2025 年第三次测评（2026-03 公布）· 2025 款）"},
         "repair_economy_source": {"type": "https_url", "required": false, "nullable": true, "desc": "评级来源 URL（优先 ciasi.org.cn 官方页面）"},
+        "cias_basis": {"type": "string", "required": false, "nullable": true, "desc": "C-IASI 测评批次与被测年款（四指数同批公布，与 `repair_economy_basis` 同批时保持一致）"},
+        "cias_source": {"type": "https_url", "required": false, "nullable": true, "desc": "四指数来源 URL（优先 ciasi.org.cn 官方页面）"},
+        "cias_checked": {"type": "boolean", "required": false, "nullable": true, "desc": "是否已核查 C-IASI 官网全部测评记录：true = 已核查且官网无该车系记录（前端显示「暂无记录」）；缺省 = 未核查（前端显示「待核实」）"},
+        "cncap": {"type": "enum", "required": false, "nullable": true, "enum": ["五星PLUS", "五星", "四星", "三星", "二星", "一星"], "desc": "中汽中心 C-NCAP（2023 版规程起）综合碰撞测试星级；未参加或未检索到官方测评为 null"},
+        "cncap_basis": {"type": "string", "required": false, "nullable": true, "desc": "C-NCAP 测评批次与被测年款（如 C-NCAP 2025 款 碰撞试验结果 · 2026-06 公布）"},
+        "cncap_source": {"type": "https_url", "required": false, "nullable": true, "desc": "星级来源 URL（优先 cncap.org.cn 官方页面）"},
+        "cncap_checked": {"type": "boolean", "required": false, "nullable": true, "desc": "是否已核查 C-NCAP 官网对应规程全部测评记录：true = 已核查且官网无该车系记录（前端显示「暂无记录」）；缺省 = 未核查（前端显示「待核实」）"},
+        "cias_occupant": {"type": "enum", "required": false, "nullable": true, "enum": ["G+", "G", "A", "M", "P"], "desc": "C-IASI 车内乘员安全分指数评级；未检索到官方测评记录为 null"},
+        "cias_pedestrian": {"type": "enum", "required": false, "nullable": true, "enum": ["G+", "G", "A", "M", "P"], "desc": "C-IASI 车外行人安全分指数评级；未检索到官方测评记录为 null"},
+        "cias_assist": {"type": "enum", "required": false, "nullable": true, "enum": ["G+", "G", "A", "M", "P"], "desc": "C-IASI 车辆辅助安全分指数评级；未检索到官方测评记录为 null"},
+        "cias_basis": {"type": "string", "required": false, "nullable": true, "desc": "C-IASI 测评批次与被测年款（四指数同批公布，与 repair_economy_basis 同批时保持一致）"},
+        "cias_source": {"type": "https_url", "required": false, "nullable": true, "desc": "四指数来源 URL（优先 ciasi.org.cn 官方页面）"},
         "policy_compliance": {"type": "policy_compliance", "required": false, "desc": "车型 × 国标/政策符合状态映射：{<policy id>: {status: met 符合 / not_met 不符合 / unverified 未核实, basis, source, verified_at}}；键必须是 policies.yaml 中 compliance: true 的 id；缺省（未收录）按未核实处理，不在数据里写 null 占位"}
       }
     },

@@ -18,6 +18,7 @@ banks: 阿维塔官方合作金融机构（官网未公布具体名单）
 subsidy: ¥10,000 购置税补贴；至高¥15,000 定金膨胀礼遇
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: avatr-11-max-reev
   model: 阿维塔 11 Max 增程版

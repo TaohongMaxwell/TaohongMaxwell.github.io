@@ -17,6 +17,7 @@ banks: null
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: voyah-courage-27-qiankun-896
   model: 27款岚图知音 896线乾崑版

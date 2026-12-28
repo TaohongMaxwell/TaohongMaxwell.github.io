@@ -14,6 +14,7 @@ down_rule: 金融优选：超低首付低至0元 · 超低月供每月低至4,62
 subsidy: 增换购礼遇：仰望车主增换购50,000元、增购30,000元、换购至高30,000元补贴可直接抵扣车款（2026年12月31日（含）前支付仰望U9定金的增换购用户）
 charger_benefit: 终身免费充电桩及安装服务
 charger_source: https://www.yangwangauto.com/car-u9-detail
+cias_checked: true
 models:
 - id: yangwang-u9-2026
   model: 仰望U9

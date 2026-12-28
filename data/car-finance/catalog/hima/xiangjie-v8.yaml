@@ -17,6 +17,7 @@ banks: 中国银行/浦发银行/平安银行/广发银行
 subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
 charger_benefit: 充电桩为选装（官网配置表「充电桩 ○」），需单独购买
 charger_source: https://hima.auto/xiangjie/v8/configuration/
+cias_checked: true
 models:
 - id: hima-xiangjie-v8-v8-rev-max
   model: 享界 V8 增程 Max

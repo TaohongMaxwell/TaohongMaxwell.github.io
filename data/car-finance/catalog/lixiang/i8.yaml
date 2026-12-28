@@ -20,6 +20,12 @@ charger_source: https://www.lixiang.com/help/detail/65.html
 repair_economy: G
 repair_economy_basis: C-IASI 2025 年测评车型第二次结果发布（2026-01-21 公布）· 被测 2025 款 理想 i8（LXA6511BEVW04）
 repair_economy_source: https://www.ciasi.org.cn/products/show-996.html
+cias_occupant: G+
+cias_pedestrian: G+
+cias_assist: G+
+cias_basis: C-IASI 2025 年测评车型第二次结果发布（2026-01-21 公布）· 被测 2025 款 理想 i8（LXA6511BEVW04）
+cias_source: https://www.ciasi.org.cn/products/show-996.html
+
 models:
 - id: li-i8-awd
   model: 理想i8 四驱高性能版

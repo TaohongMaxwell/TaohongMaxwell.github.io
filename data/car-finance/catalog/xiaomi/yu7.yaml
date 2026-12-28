@@ -13,6 +13,12 @@ charger_source: https://www.xiaomiev.com/charge
 repair_economy: A
 repair_economy_basis: C-IASI 2025 年测评车型第五次结果发布（2026-08-27 公布）· 被测 2025 款 长续航版（XMA6500LBEVR6）
 repair_economy_source: https://www.ciasi.org.cn/products/show-1012.html
+cias_occupant: G+
+cias_pedestrian: G+
+cias_assist: G+
+cias_basis: C-IASI 2025 年测评车型第五次结果发布（2026-08-27 公布）· 被测 2025 款 长续航版（XMA6500LBEVR6）
+cias_source: https://www.ciasi.org.cn/products/show-1012.html
+
 models:
 - id: xiaomi-yu7-std
   model: YU7 标准版

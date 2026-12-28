@@ -15,6 +15,7 @@ down_rule: 金融优选：1年0月供（0月供0利息）· 3年0利息至高3�
 subsidy: 20,000元限时感恩补贴，2026年12月31日（含）前支付仰望U8 2026款定金且2027年3月31日（含）前完成交付，补贴金额直接抵扣尾款；增换购礼遇：仰望车主增换购50,000元、增购10,000元、换购至高15,000元补贴可直接抵扣车款
 charger_benefit: 自交付之日起一年内比亚迪闪充充电桩免费充电权益（限非营运车辆）
 charger_source: https://www.yangwangauto.com/car-detail-u8
+cias_checked: true
 models:
 - id: yangwang-u8-2026
   model: 仰望U8 2026款

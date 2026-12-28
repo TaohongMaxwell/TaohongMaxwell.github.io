@@ -20,6 +20,12 @@ charger_source: https://www.lixiang.com/help/detail/65.html
 repair_economy: A
 repair_economy_basis: C-IASI 2024 年测评车型第一次结果发布（2024-09-05 公布）· 被测 2024 款 Ultra（LXA6540BEVW01）
 repair_economy_source: https://www.ciasi.org.cn/products/show-971.html
+cias_occupant: G+
+cias_pedestrian: G+
+cias_assist: G+
+cias_basis: C-IASI 2024 年测评车型第一次结果发布（2024-09-05 公布）· 被测 2024 款 Ultra（LXA6540BEVW01）
+cias_source: https://www.ciasi.org.cn/products/show-971.html
+
 models:
 - id: li-mega-home
   model: 新一代理想MEGA Home版

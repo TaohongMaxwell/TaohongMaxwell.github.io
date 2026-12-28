@@ -17,6 +17,9 @@ banks: 中国银行/招商银行/交通银行/浦发银行/平安银行/广发�
 subsidy: 指定金融机构办理个人汽车消费贷款最高享5000元财政贴息（财金〔2026〕1号，至2026-12-31）
 charger_benefit: 非标配，需单独购买 7 kW 交流充电桩或者 11 kW 直流充电桩
 charger_source: https://hima.auto/shangjie/h5/configuration/
+cncap: 五星PLUS
+cncap_basis: C-NCAP（2024 年版规程）2025 测试年份 · 被测配置：纯电 MAX 长续航版
+cncap_source: https://www.c-ncap.org.cn/evaluation/d1eb736a0a70b881bfadbe3253d89f93
 models:
 - id: shangjie-h5-pro-ev
   model: 尚界 H5 纯电 Pro

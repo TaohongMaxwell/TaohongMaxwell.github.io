@@ -17,6 +17,7 @@ banks: 比亚迪汽金 / 比亚迪融资租赁
 subsidy: 以金融机构实际审核为准
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: fangchengbao-fangchengsgt-850a
   model: 方程S GT 850KM云辇A后驱版

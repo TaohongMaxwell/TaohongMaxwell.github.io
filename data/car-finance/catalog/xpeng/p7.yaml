@@ -20,6 +20,12 @@ charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
 repair_economy: M
 repair_economy_basis: C-IASI 2025 年测评车型第三次结果发布（2026-03-26 公布）· 被测 2025 款 702 长续航 Ultra（NHQ7002BEVEA）
 repair_economy_source: https://www.ciasi.org.cn/products/show-1005.html
+cias_occupant: G+
+cias_pedestrian: G+
+cias_assist: G+
+cias_basis: C-IASI 2025 年测评车型第三次结果发布（2026-03-26 公布）· 被测 2025 款 702 长续航 Ultra（NHQ7002BEVEA）
+cias_source: https://www.ciasi.org.cn/products/show-1005.html
+
 models:
 - id: xpeng-p7-702-max
   model: P7 702 Max

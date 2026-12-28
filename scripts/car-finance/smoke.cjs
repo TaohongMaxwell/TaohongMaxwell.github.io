@@ -2,7 +2,7 @@
 // 需要 Playwright 的 chromium：
 //   - 本地：NODE_PATH="$(npm root -g)/@playwright/mcp/node_modules" node scripts/car-finance/smoke.cjs
 //   - 可设 PLAYWRIGHT_CHROMIUM_EXECUTABLE 指定浏览器可执行文件
-// 检查：页面可加载且无 console / page 报错；数据更新日期；默认 5 款；表 1 28 行 / 表 2 24 行含 C-IASI 行；
+// 检查：页面可加载且无 console / page 报错；数据更新日期；默认 5 款；表 1 28 行 / 表 2 25 行含 C-IASI 与 C-NCAP 行；
 // 对比视图「每月最低需要构成」5 行；车型卡片「查看明细」按钮 + 三段式弹窗（开/关/Esc/遮罩/焦点/inert）；
 // 双口径推荐随预算重算；导出数据可下载为合法 JSON（三件事字段之和 = 每月最低需要）+ ?s= 复核链接还原；
 // 本机记忆只保存与默认不同的方案；无官方方案车型可选中并手动填写方案；无 TXT 导出按钮；点击步骤导航立即高亮目标；
@@ -66,7 +66,8 @@ function startServer() {
       picks: document.querySelectorAll('.pick').length,
       table1: dataRows('#financeTable'),
       table2: dataRows('#basicTable'),
-      hasCiasi: !!Array.from(tbody('#basicTable')).find((tr) => tr.textContent.includes('耐撞性与维修经济性')),
+      hasCiasi: !!Array.from(tbody('#basicTable')).find((tr) => tr.textContent.includes('碰撞安全（C-IASI 分指数）')),
+      hasCncap: !!Array.from(tbody('#basicTable')).find((tr) => tr.textContent.includes('碰撞安全（C-NCAP 星级）')),
       exportBtn: !!q('#exportData'),
       exportTxt: !!q('#exportTxt'),
       toggleExpect: !!q('#toggleExpect'),
@@ -82,7 +83,7 @@ function startServer() {
   check('数据更新日期 = ' + api.snapshot_date, info.meta === `数据更新于 ${api.snapshot_date}`, info.meta);
   check('默认 5 款已选车型', info.picks === 5, `picks=${info.picks}`);
   check('表 1 有 28 行数据且含「每月最低需要」行', info.table1 === 28 && info.hasRequiredRow, `rows=${info.table1} required=${info.hasRequiredRow}`);
-  check('表 2 有 24 行数据且含 C-IASI 行', info.table2 === 24 && info.hasCiasi, `rows=${info.table2} ciasi=${info.hasCiasi}`);
+  check('表 2 有 25 行数据且含 C-IASI / C-NCAP 行', info.table2 === 25 && info.hasCiasi && info.hasCncap, `rows=${info.table2} ciasi=${info.hasCiasi} cncap=${info.hasCncap}`);
   check('对比视图「每月最低需要构成」有 5 行堆叠条', info.partsRows === 5, `partsRows=${info.partsRows}`);
 
   // 构成图两条月供参考线：期望月供（设置值，取 state.monthlyBudget）与建议上限（算出值），各行同一 x 坐标（固定列宽对齐）

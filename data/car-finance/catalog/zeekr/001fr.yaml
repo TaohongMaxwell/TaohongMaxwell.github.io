@@ -17,6 +17,7 @@ banks: 工行/中行/建行/交行/邮储/招行/兴业/中信/浦发/广发/上
 subsidy: 以金融机构实际审核为准
 charger_benefit: 官方购车权益未含家用充电桩，充电桩需选装
 charger_source: https://www.zeekrlife.com/
+cias_checked: true
 models:
 - id: zeekr-001fr
   model: 极氪001 FR

@@ -5,6 +5,7 @@ spec_url: https://cn.leapmotor.com/parameter-pk-web.html?carTypeId=10
 finance_url: https://cn.leapmotor.com/
 spec_verify_status: official
 spec_collected_at: '2026-12-26'
+cias_checked: true
 models:
 - id: leapmotor-c10-660
   model: C10 660智享版

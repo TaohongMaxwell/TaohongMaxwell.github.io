@@ -17,6 +17,7 @@ banks: null
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: voyah-free-318-rd-touring
   model: 岚图FREE 318 后驱环游版

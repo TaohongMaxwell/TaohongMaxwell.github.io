@@ -17,6 +17,7 @@ banks: null
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: voyah-dreamer9-ultra-phev
   model: 岚图梦想家9 Ultra PHEV

@@ -17,6 +17,7 @@ banks: 比亚迪汽金 / 比亚迪融资租赁
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: denza-n8l-ev-flash-base
   model: 腾势N8L闪充纯电版 闪充尊荣型

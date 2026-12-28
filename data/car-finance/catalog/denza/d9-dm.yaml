@@ -17,6 +17,7 @@ banks: 比亚迪汽金 / 比亚迪融资租赁
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: denza-d9-dm-flash-luxury
   model: 第二代腾势D9插混 闪充豪华型

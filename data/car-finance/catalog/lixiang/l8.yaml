@@ -20,6 +20,12 @@ charger_source: https://www.lixiang.com/help/detail/65.html
 repair_economy: M
 repair_economy_basis: C-IASI 2022 年测评车型第二次结果发布（2023-04-24 公布）· 被测 2023 款 Pro（LXA6511SHEVX1）
 repair_economy_source: https://www.ciasi.org.cn/products/show-766.html
+cias_occupant: G
+cias_pedestrian: G
+cias_assist: G
+cias_basis: C-IASI 2022 年测评车型第二次结果发布（2023-04-24 公布）· 被测 2023 款 Pro（LXA6511SHEVX1）
+cias_source: https://www.ciasi.org.cn/products/show-766.html
+
 models:
 - id: li-l8-ultra
   model: 全新理想L8 Ultra版

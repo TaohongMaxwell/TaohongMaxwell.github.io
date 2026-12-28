@@ -17,6 +17,7 @@ banks: null
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: arcfox-s5-650-plus
   model: 27款阿尔法S5 650 PLUS激光版

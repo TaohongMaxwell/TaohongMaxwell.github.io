@@ -15,6 +15,7 @@ subsidy: 增换购礼遇：仰望车主增换购50,000元、增购10,000元、�
   2026款定金的增换购用户）
 charger_benefit: 自交付之日起一年内比亚迪闪充充电桩免费充电权益（限非营运车辆）
 charger_source: https://www.yangwangauto.com/car-detail-u8l.html
+cias_checked: true
 models:
 - id: yangwang-u8l-dingcang
   model: 仰望U8L鼎藏版

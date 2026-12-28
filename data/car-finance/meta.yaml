@@ -22,6 +22,10 @@ source_sites:
   - ciasi.org.cn
   label: 中保研 C-IASI 官网
 - domains:
+  - c-ncap.org.cn
+  - cncap.org.cn
+  label: 中汽中心 C-NCAP 官网
+- domains:
   - configuration.onvo.cn
   label: 乐道配置表
 - domains:

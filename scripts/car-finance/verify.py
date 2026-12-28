@@ -548,7 +548,7 @@ def main():
                     domains.add(d)
     urls = set()
     for _, _, _, r in resolved_models:
-        for k in ("spec_url", "finance_url", "charger_source", "cltc_source", "repair_economy_source"):
+        for k in ("spec_url", "finance_url", "charger_source", "cltc_source", "repair_economy_source", "cncap_source", "cias_source"):
             if r.get(k):
                 urls.add(r[k])
         for s in r.get("schemes") or []:

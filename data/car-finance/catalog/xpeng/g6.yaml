@@ -17,6 +17,7 @@ banks: 小鹏融资租赁/中国银行/平安银行/建设银行/中信银行/�
 subsidy: 低息方案（客户实际承担利率＞0%）指定银行可享国家贴息（财金〔2026〕1号）：平安银行、中信银行、民生银行、交通银行、上海银行、浦发银行；0 息方案所有机构均不适用国家贴息
 charger_benefit: 官方购车权益未含家用充电桩；提供家用桩安装服务（详见《小鹏汽车家充桩服务方案》）
 charger_source: https://www.xiaopeng.com/charging.html?forcePlat=pc
+cias_checked: true
 models:
 - id: xpeng-g6-1704-max
   model: G6 1704 Max

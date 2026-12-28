@@ -17,6 +17,9 @@ banks: null
 subsidy: null
 charger_benefit: null
 charger_source: null
+cncap: 五星
+cncap_basis: C-NCAP（2024 年版规程）2026 测试年份 · 被测配置：720智尊版 六座
+cncap_source: https://www.c-ncap.org.cn/evaluation/2127583428906844162
 models:
 - id: leapmotor-d19-620ze-6
   model: D19 620智尊版 六座

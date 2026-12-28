@@ -17,6 +17,7 @@ banks: null
 subsidy: null
 charger_benefit: null
 charger_source: https://www.zeekrlife.com/
+cias_checked: true
 models:
 - id: zeekr-8x-max
   model: 极氪8X Max版

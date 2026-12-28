@@ -19,6 +19,7 @@ banks: null
 subsidy: null
 charger_benefit: IM AD 高级辅助驾驶全功能包 终身免费使用（首任非营运车主）
 charger_source: null
+cias_checked: true
 models:
 - id: im-ls9-52-ultra-hangdun
   model: LS9 52 Ultra 航盾

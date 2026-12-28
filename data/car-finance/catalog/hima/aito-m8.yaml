@@ -19,6 +19,12 @@ repair_economy: G
 repair_economy_basis: C-IASI 2025 年测评车型第四次结果发布（2026-05-28 公布）· 被测 2025 款 增程 Max 版
   37kWh 6 座版（SKE6521SSHEVAS）
 repair_economy_source: https://www.ciasi.org.cn/products/show-1008.html
+cias_occupant: G+
+cias_pedestrian: G+
+cias_assist: G+
+cias_basis: C-IASI 2025 年测评车型第四次结果发布（2026-05-28 公布）· 被测 2025 款 增程 Max 版
+cias_source: https://www.ciasi.org.cn/products/show-1008.html
+
 spec_url: https://aito.auto/model/m8/configuration/
 charger_source: https://aito.auto/model/m8/configuration/
 models:

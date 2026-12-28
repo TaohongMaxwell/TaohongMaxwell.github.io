@@ -17,6 +17,7 @@ subsidy: null
 benefits: 安心流量：基础流量终身免费，车载娱乐流量前5年免费赠送15GB/月（限首任车主，自车主认证之日起算）
 charger_benefit: 免费为昊铂S600车主提供家用智能充电桩及上门安装服务（仅限首任车主本人报装，不可转卖，安装服务永久有效，全国范围内均可安装（港澳台地区除外））
 charger_source: https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfUzYwMA==&force_wap=1
+cias_checked: true
 models:
 - id: hyptec-s600-660-max
   model: S600 660 Max

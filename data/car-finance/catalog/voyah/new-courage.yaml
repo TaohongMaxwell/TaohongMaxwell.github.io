@@ -17,6 +17,7 @@ banks: null
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: voyah-new-courage-4wd-qiankun
   model: 全新岚图知音 四驱乾崑版

@@ -13,6 +13,15 @@ charger_source: https://www.xiaomiev.com/charge
 repair_economy: A
 repair_economy_basis: C-IASI 2024 年测评车型第一次结果发布（2024-09-05 公布）· 被测 2024 款 标准版（BJ7000MBEVR2）
 repair_economy_source: https://www.ciasi.org.cn/products/show-881.html
+cncap: 五星
+cncap_basis: C-NCAP（2024 年版规程）2024 测试年份 · 被测配置：SU7 Max
+cncap_source: https://www.c-ncap.org.cn/evaluation/dd1ed8cc231d34f7265e089fd4d5aceb
+cias_occupant: G+
+cias_pedestrian: G+
+cias_assist: G+
+cias_basis: C-IASI 2024 年测评车型第一次结果发布（2024-09-05 公布）· 被测 2024 款 标准版（BJ7000MBEVR2）
+cias_source: https://www.ciasi.org.cn/products/show-881.html
+
 models:
 - id: xiaomi-su7-std
   model: SU7 标准版

@@ -17,6 +17,7 @@ banks: null
 subsidy: null
 charger_benefit: null
 charger_source: null
+cias_checked: true
 models:
 - id: voyah-dreamer-26-kunpeng-pro-phev
   model: 26款岚图梦想家 鲲鹏Pro PHEV

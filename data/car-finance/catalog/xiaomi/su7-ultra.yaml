@@ -17,6 +17,7 @@ banks: 建行/交行/工行/邮储/农行/中行/招行/平安/中信/微众等
 subsidy: 以金融机构审核为准
 charger_benefit: 不含，需在小米汽车 APP 商城单独购买（7kW / 11kW 家充桩赠送基础安装服务）
 charger_source: https://www.xiaomiev.com/charge
+cias_checked: true
 models:
 - id: xiaomi-su7-ultra
   model: SU7 Ultra

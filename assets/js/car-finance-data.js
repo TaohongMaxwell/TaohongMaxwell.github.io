@@ -62,7 +62,13 @@ function flattenModels(brands, catalog) {
       Object.keys(s || {}).forEach(k => { if (!['id', 'name', 'order', 'models'].includes(k)) shared[k] = s[k]; });
       (s.models || []).forEach(m => {
         models.push(Object.assign({}, shared, m, {
-          brand: b.name, brand_id: b.id, series: s.name, series_id: s.id, _brandRank: brandRank, _seriesOrder: si
+          brand: b.name, brand_id: b.id, series: s.name, series_id: s.id, _brandRank: brandRank, _seriesOrder: si,
+          // 品牌级销售渠道 / 价格口径 / 门店赠品标注（来自 brands.yaml，见 index.json brands[]）
+          brand_channel: b.channel || null,
+          brand_unified_price: typeof b.unified_price === 'boolean' ? b.unified_price : null,
+          brand_dealer_gifts: typeof b.dealer_gifts === 'boolean' ? b.dealer_gifts : null,
+          brand_channel_basis: b.channel_basis || '',
+          brand_channel_verified_at: b.channel_verified_at || ''
         }));
       });
     });

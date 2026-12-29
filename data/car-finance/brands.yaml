@@ -3,6 +3,11 @@ brands:
   name: 特斯拉
   status: active
   direct_sale: true
+  channel: direct
+  unified_price: true
+  dealer_gifts: null
+  channel_basis: "官网直营下单、全国统一售价；行业渠道分析归入厂家直营（腾讯新闻 2026-10，中国汽车流通协会专家文章）"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.tesla.cn/
   domains:
@@ -16,7 +21,12 @@ brands:
 - id: xiaomi
   name: 小米
   status: active
-  direct_sale: true
+  direct_sale: false
+  channel: mixed
+  unified_price: true
+  dealer_gifts: null
+  channel_basis: "1+N 渠道：自营交付中心 + 代理销售/授权服务门店；线上下单全国统一价（证券时报报道）；中国汽车流通协会专家称渠道策略接近代理制"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.xiaomiev.com/
   domains:
@@ -32,6 +42,11 @@ brands:
   name: 理想
   status: active
   direct_sale: true
+  channel: direct
+  unified_price: true
+  dealer_gifts: null
+  channel_basis: "国内直营零售中心/展厅为主，下沉市场引入门店合伙人/合作店；海外授权经销（腾讯新闻 2026-10；行业渠道报道 2025-12）"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.lixiang.com/
   domains:
@@ -45,7 +60,12 @@ brands:
 - id: xpeng
   name: 小鹏
   status: active
-  direct_sale: true
+  direct_sale: false
+  channel: mixed
+  unified_price: true
+  dealer_gifts: true
+  channel_basis: "直营+授权经销混合：2025-06 门店 677 家（经销约 474 / 直营约 203，经济参考报 2025-09-24 引中期报告）；官方统一终端零售价并禁止价格竞争，授权店赠品多为门店营销（红星资本局调查）"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.xiaopeng.com/
   domains:
@@ -59,7 +79,12 @@ brands:
 - id: leapmotor
   name: 零跑
   status: active
-  direct_sale: true
+  direct_sale: false
+  channel: dealer
+  unified_price: false
+  dealer_gifts: null
+  channel_basis: "经销商模式为主（行业渠道报道 2025-12；腾讯新闻 2026-10 归入传统批售：经销商买断、决定终端成交价）"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://cn.leapmotor.com/
   domains:
@@ -75,6 +100,11 @@ brands:
   name: 极氪
   status: active
   direct_sale: true
+  channel: direct
+  unified_price: true
+  dealer_gifts: null
+  channel_basis: "门店由极氪运营、员工由极氪招聘，经销商投资人仅提供物业，渠道分析归入直营（腾讯新闻 2026-10 专家文章）"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.zeekrlife.com/
   domains:
@@ -90,7 +120,12 @@ brands:
 - id: hima
   name: 鸿蒙智行
   status: active
-  direct_sale: true
+  direct_sale: false
+  channel: mixed
+  unified_price: true
+  dealer_gifts: false
+  channel_basis: "合作渠道：商超直营 + 经销商用户中心；2025-2026 多地直营转经销、计划 2026 年底完成（雷峰网《新智驾》）；曾统一禁止经销商私自降价、赠礼；2026-09 起问界零售由赛力斯主导（腾讯新闻 2026-10）"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://hima.auto/
   domains:
@@ -105,7 +140,12 @@ brands:
 - id: nio
   name: 蔚来
   status: active
-  direct_sale: true
+  direct_sale: false
+  channel: mixed
+  unified_price: true
+  dealer_gifts: null
+  channel_basis: "核心直营 + 下沉合作：SKY 三品牌综合店引入原豪华品牌经销商，2026-12 已开业 80+ 家（中国汽车报 2026-12-22）；App 下单统一价"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.nio.cn/
   domains:
@@ -120,7 +160,12 @@ brands:
 - id: onvo
   name: 乐道
   status: active
-  direct_sale: true
+  direct_sale: false
+  channel: mixed
+  unified_price: true
+  dealer_gifts: null
+  channel_basis: "核心直营 + 下沉合作：SKY 三品牌综合店（蔚来/乐道/firefly）引入原豪华品牌经销商，2026-12 已开业 80+ 家（中国汽车报 2026-12-22）；App 下单统一价"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.onvo.cn/
   domains:
@@ -133,8 +178,13 @@ brands:
     万/月租 899）；官网无公开贷款试算器 → schemes 空 + finance_note；权益摘要取自配置器 discount_desc（12 月购车礼遇）。
 - id: firefly
   name: 萤火虫
-  status: active
-  direct_sale: true
+  status: excluded
+  direct_sale: false
+  channel: mixed
+  unified_price: true
+  dealer_gifts: null
+  channel_basis: "核心直营 + 下沉合作：SKY 三品牌综合店（蔚来/乐道/firefly）引入原豪华品牌经销商，2026-12 已开业 80+ 家（中国汽车报 2026-12-22）；App 下单统一价"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.firefly.com.cn/
   domains:
@@ -143,12 +193,17 @@ brands:
   expected_configs: 3
   expected_configs_basis: exact
   audited_at: '2026-12-27'
-  note: 官网配置器 SPA（Playwright）；主车型 3 版本（halo 寻光系列并入配置）；battery_modes（立减 4 万；42.1kWh
+  note: 【2026-12-29 按固定 15 品牌名单退出 active（小众品牌收束）；数据保留在 git 历史】官网配置器 SPA（Playwright）；主车型 3 版本（halo 寻光系列并入配置）；battery_modes（立减 4 万；42.1kWh
     月租 399 / 60kWh 月租 599）；无公开贷款试算器 → schemes 空 + finance_note；权益取自配置器限时购车礼遇。
 - id: avatr
   name: 阿维塔
   status: active
-  direct_sale: true
+  direct_sale: false
+  channel: mixed
+  unified_price: false
+  dealer_gifts: null
+  channel_basis: "原直营+授权混合，2024-2026 退回经销商体系，二手研报称约 90% 门店转经销、仅核心城市保留少量直营（腾讯新闻 2026-10；研报 2026）；官方指导价统一，但门店权益 / 地方补贴存在差异（03-expansion-analysis 2026-12-24）"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.avatr.com/
   domains:
@@ -163,7 +218,12 @@ brands:
 - id: im
   name: 智己
   status: active
-  direct_sale: true
+  direct_sale: false
+  channel: mixed
+  unified_price: false
+  dealer_gifts: null
+  channel_basis: "直营+授权混合、有地区报价差异（03-expansion-analysis 2026-12-24）；2024-2026 退回经销商体系（腾讯新闻 2026-10）"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.immotors.com/
   domains:
@@ -177,7 +237,12 @@ brands:
 - id: voyah
   name: 岚图
   status: active
-  direct_sale: true
+  direct_sale: false
+  channel: mixed
+  unified_price: null
+  dealer_gifts: null
+  channel_basis: "直营+授权混合（03-expansion-analysis 2026-12-24）；全国统一成交价与门店赠品公开口径未见官方明确说明"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.voyah.com.cn/
   domains:
@@ -192,7 +257,12 @@ brands:
 - id: denza
   name: 腾势
   status: active
-  direct_sale: true
+  direct_sale: false
+  channel: mixed
+  unified_price: true
+  dealer_gifts: null
+  channel_basis: "2023-06 起由纯直营改为「直营+经销商伙伴」混合渠道，官方称采用全国建议零售价（腾势销售总经理微博 / 汽车圈报道）"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.tengshiauto.com/
   domains:
@@ -207,7 +277,12 @@ brands:
 - id: fangchengbao
   name: 方程豹
   status: active
-  direct_sale: true
+  direct_sale: false
+  channel: mixed
+  unified_price: null
+  dealer_gifts: null
+  channel_basis: "2023-06 与腾势同步由纯直营转为自营+经销商混合渠道（汽车圈报道）；全国统一价与门店赠品口径未见官方明确说明"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.fangchengbao.com/
   domains:
@@ -220,8 +295,13 @@ brands:
     车系 53 款（含方程S / 方程S GT / 鲨鱼 / 钛9 / 豹8闪充六座）；官网无 CLTC 电耗行（null）。
 - id: yangwang
   name: 仰望
-  status: active
+  status: excluded
   direct_sale: true
+  channel: direct
+  unified_price: true
+  dealer_gifts: null
+  channel_basis: "直营为主（03-expansion-analysis 2026-12-24）；第三方经销商目录列有到店礼 / 置换补贴活动，是否门店自主权益待核实"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.yangwangauto.com/
   domains:
@@ -230,12 +310,17 @@ brands:
   expected_configs: 5
   expected_configs_basis: exact
   audited_at: '2026-12-27'
-  note: 官网 car-detail-* 参数页（curl + 内嵌 data-json）；4 车系 5 款（鼎曜未上市、U9 Xtreme 无价格未录）；U7
+  note: 【2026-12-29 按固定 15 品牌名单退出 active（小众品牌收束）；数据保留在 git 历史】官网 car-detail-* 参数页（curl + 内嵌 data-json）；4 车系 5 款（鼎曜未上市、U9 Xtreme 无价格未录）；U7
     单 model 取官方默认列 EV 五座豪华版（五版差异入 extra_specs）；无公开金融 → schemes 空 + finance_note。
 - id: smart
   name: smart
-  status: active
-  direct_sale: true
+  status: excluded
+  direct_sale: false
+  channel: mixed
+  unified_price: true
+  dealer_gifts: null
+  channel_basis: "代理制（腾讯新闻 2026-10 渠道分析：采用代理制）；官网配置表统一价与官方金融计算器"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.smart.cn/
   domains:
@@ -244,12 +329,17 @@ brands:
   expected_configs: 20
   expected_configs_basis: exact
   audited_at: '2026-12-27'
-  note: 官网配置表 SPA（Playwright，含 BRABUS 独立配置页）；6 车系 20 款（丛林之境限量版已售罄、鎏金高定版官网未展示未录）；price
+  note: 【2026-12-29 按固定 15 品牌名单退出 active（小众品牌收束）；数据保留在 git 历史】官网配置表 SPA（Playwright，含 BRABUS 独立配置页）；6 车系 20 款（丛林之境限量版已售罄、鎏金高定版官网未展示未录）；price
     = 配置表当前价、list_price = 划线原价；官方金融计算器 18 版本录官方方案（1 条/配置），未收录 2 版本 schemes 空 + finance_note。
 - id: lotus
   name: 路特斯
-  status: active
-  direct_sale: true
+  status: excluded
+  direct_sale: false
+  channel: mixed
+  unified_price: true
+  dealer_gifts: null
+  channel_basis: "直营或代理混合（03-expansion-analysis 2026-12-24）；官网配置器统一价与官方金融计算器"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.lotuscars.com.cn/
   domains:
@@ -258,12 +348,17 @@ brands:
   expected_configs: 5
   expected_configs_basis: exact
   audited_at: '2026-12-27'
-  note: 官网配置器 FilterListLd/v2 + 官方金融计算器（平安/农业银行常规方案 12 期，取 1 条/配置；年化费率 2.45%）；3 车系
+  note: 【2026-12-29 按固定 15 品牌名单退出 active（小众品牌收束）；数据保留在 git 历史】官网配置器 FilterListLd/v2 + 官方金融计算器（平安/农业银行常规方案 12 期，取 1 条/配置；年化费率 2.45%）；3 车系
     5 款（FOR ME / EMEYA / ELETRE）；Emira 燃油车不纳入、EVIJA 无价格不录、900 GOLD 当期无官方价格未录。
 - id: arcfox
   name: 极狐
   status: active
-  direct_sale: true
+  direct_sale: false
+  channel: mixed
+  unified_price: false
+  dealer_gifts: null
+  channel_basis: "直营或代理/授权混合、地区差异大（03-expansion-analysis 2026-12-24）；price 取官网限时补贴价，终端价以门店为准"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.arcfox.com.cn/
   domains:
@@ -276,8 +371,13 @@ brands:
     fapi/finance 能取则取（1 条/配置，未覆盖配置 schemes 空 + finance_note）。
 - id: hyptec
   name: 昊铂
-  status: active
-  direct_sale: true
+  status: excluded
+  direct_sale: false
+  channel: mixed
+  unified_price: true
+  dealer_gifts: null
+  channel_basis: "代理/合伙人模式（腾讯新闻 2026-10 渠道分析：厂家库存指数 7.48，属代理/合伙人模式）；官网统一零售价"
+  channel_verified_at: '2026-12-29'
   crawlable: true
   official_url: https://www.hyptec.com/
   domains:
@@ -286,7 +386,7 @@ brands:
   expected_configs: 29
   expected_configs_basis: exact
   audited_at: '2026-12-27'
-  note: 官网配置表 SPA（Playwright）+ 在线购车配置器 API；6 车系 29 款（含 GT 2024款 710 激光雷达版、HT 670 Pro
+  note: 【2026-12-29 按固定 15 品牌名单退出 active（小众品牌收束）；数据保留在 git 历史】官网配置表 SPA（Playwright）+ 在线购车配置器 API；6 车系 29 款（含 GT 2024款 710 激光雷达版、HT 670 Pro
     城市合伙人版）；统一零售价；官网无公开金融 → schemes 空 + finance_note。
 - id: rox
   name: 极石

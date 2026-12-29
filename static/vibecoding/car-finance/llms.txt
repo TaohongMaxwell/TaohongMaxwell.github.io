@@ -1,6 +1,6 @@
 # 新能源车成本预算 · AI / Agent 使用说明
 
-> 这是 Hong's Site 站内「新能源车成本预算」板块（/vibecoding/car-finance/）的 AI 使用说明，仅供该板块使用，不是全站指引。页面用于对比中国市场上直销新能源乘用车的官方价格、金融方案与 5 年用车成本（官方数据 + 公式估算 + 本机假设）。本文件不展示在页面可视区域，页面页脚只有指向它的链接。
+> 这是 Hong's Site 站内「新能源车成本预算」板块（/vibecoding/car-finance/）的 AI 使用说明，仅供该板块使用，不是全站指引。页面用于对比中国市场新能源乘用车的官方价格、金融方案与 5 年用车成本（官方数据 + 公式估算 + 本机假设）；每款车型按品牌标注销售渠道（直营 / 直营+经销混合 / 经销）、是否全国统一价，以及混合渠道且全国统一价时 4S 店是否存在门店自主赠品（仅作公开信息标注）。本文件不展示在页面可视区域，页面页脚只有指向它的链接。
 
 ## 数据与接口
 
@@ -10,7 +10,7 @@
 
 ### index.json 结构速查
 
-- `brands[]`：仅 `status: active` 的品牌（`status` 字段恒为 `active`），数组顺序即页面厂商顺序。字段：`id`、`name`、`status`、`direct_sale`、`crawlable`、`domains`、`link_label`、`official_url`、`expected_configs`、`expected_configs_basis`（`exact` / `approx`）、`audited_at`、`note`。
+- `brands[]`：仅 `status: active` 的品牌（`status` 字段恒为 `active`），数组顺序即页面厂商顺序。字段：`id`、`name`、`status`、`direct_sale`（是否直营，等价于 `channel=direct`）、`channel`（`direct` 直营 / `mixed` 直营+经销混合 / `dealer` 经销为主）、`unified_price`（是否全国统一价，可为 null）、`dealer_gifts`（混合且统一价时 4S 店是否有门店自主赠品，可为 null）、`channel_basis`（公开依据）、`channel_verified_at`（核验日）、`crawlable`、`domains`、`link_label`、`official_url`、`expected_configs`、`expected_configs_basis`（`exact` / `approx`）、`audited_at`、`note`。渠道与价格口径为公开信息整理（2026-12-29 核验），仅作信息标注，具体以品牌官方与门店为准。
 - `catalog[brandId][seriesId]`：一个车系一个对象（车系共享字段 + `models[]`）：
   - 车系级：`id`、`name`、`order`、`spec_url`、`finance_url`、`spec_verify_status`、`spec_collected_at`、`res_default`（5 年残值率 %）、`sales`（车系月零售销量，可为 null）、`policy_period`、`policy_deadline`、`down_rule`、`terms`、`benefits`、`exclusive`、`banks`、`subsidy`、`charger_benefit`、`charger_source`、`repair_economy`（C-IASI 耐撞性与维修经济性评级 G+/G/A/M/P，可为 null）、`repair_economy_basis`、`repair_economy_source`、`policy_compliance`（车型 × 国标符合状态，见下）；
   - `models[]` 配置级：`id`（全库唯一）、`model`、`powertrain`（`纯电` / `增程` / `插混`）、`price`（权益后裸车价，元）、`list_price`（官方指导价，元）、`cltc_kwh_100km`（CLTC 电耗，kWh/100km，可为 null）、`range_km`、`battery`、`level`、`body`、`seats`、`size_mm{length,width,height}`、`wheelbase_mm`、`curb_kg`（整数或 `{min,max}`）、`trunk`、`launch`、`battery_kwh`、`platform`、`drive`、`charge`、`accel_s`、`top_speed_kmh`、`warranty`、`adas`、`cockpit`、`cltc_source`、`cltc_note`、`extra_specs`、`finance_note`（无官方金融方案时的说明）、`schemes[]`、`policy_compliance`（可选，车系级可覆盖）；可选 `battery_modes[]`（蔚来 / 乐道 / 萤火虫的整车购买 / 电池租用双方案：`id`、`name`、`price`、`list_price`、`monthly_fee`、`note`，第一项为默认，`monthly_fee` 计入月度浮动开销），某配置与车系级同名字段不同时，配置级字段覆盖车系级。

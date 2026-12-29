@@ -420,6 +420,41 @@ function linkify(text) {
   return String(text == null ? '' : text).split(/(https?:\/\/[^\s|｜]+)/g)
     .map((part, i) => (i % 2 ? linkHtml(part) : esc(part))).join('');
 }
+// 销售渠道 / 全国统一价 / 4S 店赠品（品牌级公开信息整理；字段见 brands.yaml channel_*，仅作信息标注）
+const CHANNEL_LABEL = { direct: '直营', mixed: '直营 + 授权经销', dealer: '授权经销' };
+function channelInfoOf(m) {
+  return {
+    channel: m.brand_channel || null,
+    unified: typeof m.brand_unified_price === 'boolean' ? m.brand_unified_price : null,
+    gifts: typeof m.brand_dealer_gifts === 'boolean' ? m.brand_dealer_gifts : null,
+    basis: m.brand_channel_basis || '',
+    verifiedAt: m.brand_channel_verified_at || ''
+  };
+}
+function channelBadgeItems(m) {
+  const c = channelInfoOf(m);
+  const items = [];
+  if (c.channel && CHANNEL_LABEL[c.channel]) items.push({ cls: 'ch-' + c.channel, txt: CHANNEL_LABEL[c.channel] });
+  if (c.unified === true) items.push({ cls: 'ch-unified', txt: '全国统一价' });
+  else if (c.unified === false) items.push({ cls: 'ch-nonunified', txt: '门店价可能有差异' });
+  else items.push({ cls: 'ch-unknown', txt: '价格是否统一待确认' });
+  if (c.channel === 'mixed' && c.unified === true) {
+    if (c.gifts === true) items.push({ cls: 'ch-gift', txt: '门店可谈赠品' });
+    else if (c.gifts === false) items.push({ cls: 'ch-nogift', txt: '门店无额外赠品' });
+    else items.push({ cls: 'ch-gift', txt: '门店赠品暂无记录' });
+  }
+  return items;
+}
+function channelTip(m) {
+  const c = channelInfoOf(m);
+  return '渠道 / 价格口径为公开信息整理' + (c.verifiedAt ? '（核验日 ' + c.verifiedAt + '）' : '') + (c.basis ? '：' + c.basis : '') + '；具体以品牌官方与门店为准';
+}
+function channelBadgesHtml(m) {
+  return channelBadgeItems(m).map(b => `<span class="chtag ${b.cls}" title="${esc(channelTip(m))}">${esc(b.txt)}</span>`).join('');
+}
+function channelCellHtml(m) {
+  return `<span class="chcell" title="${esc(channelTip(m))}">${channelBadgeItems(m).map(b => `<span class="chtag ${b.cls}">${esc(b.txt)}</span>`).join(' ')}</span>`;
+}
 const saveCfg = () => { try { CFG_KEYS.forEach(k => {
   const el = document.getElementById(k);
   localStorage.setItem('cfc-' + k, el.type === 'checkbox' ? el.checked : el.value);
@@ -1334,6 +1369,7 @@ function openPickModal(id, opener) {
   document.getElementById('pmSub').innerHTML =
     `<span class="pm-price">${yuan(m.price)}</span><span>权益后裸车价${m.list_price && m.list_price !== m.price ? '（指导价 ' + yuan(m.list_price) + '）' : ''}</span>` +
     `<span class="pick-badge ${aff.cls}">${aff.status}</span>` +
+    `<span class="pm-channel">${channelBadgesHtml(m)}</span>` +
     `<span class="pm-time" title="截图传播或留存时请保留本行日期信息">数据更新于 ${esc(dataAt)} · 查询日期 ${esc(queriedAt)}</span>` +
     `<span class="pm-scheme-txt">方案：${esc(sc.name)} · ${sc.term} 期 · 首付 ${yuan(sc.down)} · 月供（首期）${yuan(monthlyLoan(sc, 1))} · 尾款 ${sc.tail ? yuan(sc.tail) : '无'} · 总利息 ${sc.interest == null ? '未公布' : yuan(sc.interest)}</span>`;
   const footNote = document.getElementById('pmFootNote');
@@ -1513,6 +1549,7 @@ function renderPicks() {
           </div>
           <div class="pick-h2">${esc(pickTrimOf(m))}</div>
         </div>
+        <div class="pick-channel">${channelBadgesHtml(m)}</div>
         ${batteryHtml}
         <div class="pick-noscheme-tip">暂无官方金融方案${note ? '（' + note + '）' : ''}。可点「＋ 手动方案」填写本机方案，保存后即可参与图表与对比表。</div>
         <div class="pick-scheme-row"><span class="pick-noscheme-label">暂无官方方案</span>${manualToggle}</div>
@@ -1562,6 +1599,7 @@ function renderPicks() {
         </div>
         <div class="pick-h2">${esc(pickTrimOf(m))}</div>
       </div>
+      <div class="pick-channel">${channelBadgesHtml(m)}</div>
       ${batteryHtml}
       <div class="pick-scheme-row">
         <select data-id="${esc(id)}" aria-label="${esc(m.brand)} ${esc(m.model)} 金融方案">${options}</select>
@@ -2423,7 +2461,7 @@ function renderTables() {
     ['方案来源与核验', r => `${esc(r.note || '')}${r.src ? '｜' + linkify(r.src) : '｜无官方来源（本机填写）'} · ${esc(r.status)}${r.collected ? ' · ' + esc(r.collected) : ''}`, null, true]
   ], ['down', 'monthly', 'interest', 'peak', 'required', 'upfront', 'total', 'net', 'avgCash', 'avgNet']);
   buildTable('basicTable', rows, [
-    ['销售渠道', r => '直销', null],
+    ['销售渠道 / 价格 / 赠品', r => channelCellHtml(m(r)), null],
     ['级别', r => v(m(r), 'level'), null],
     ['车身结构 / 座位数', r => v(m(r), 'body'), null],
     ['长×宽×高 mm', r => fmtSizeMm(m(r).size_mm), null],

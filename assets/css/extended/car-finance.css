@@ -691,3 +691,16 @@ html[data-theme="dark"] .cfc-page { --cfc-p-loan: #60a5fa; --cfc-p-fixed: #34d39
     .cfc-page .polsum-list { gap: 8px; }
     .cfc-page .polpick { padding: 9px 10px; gap: 6px; }
 }
+
+/* 销售渠道 / 全国统一价 / 4S 店赠品 信息标签（品牌级公开信息整理，字段见 brands.yaml channel_*） */
+.cfc-page .chtag { display: inline-block; padding: 0 7px; border-radius: 999px; font-size: 10.5px; font-weight: 600; line-height: 1.75; border: 1px solid var(--cfc-line); background: var(--cfc-surface); color: var(--cfc-ink2); white-space: nowrap; cursor: help; }
+.cfc-page .ch-direct { background: var(--cfc-chipsel); color: var(--cfc-chipselink); border-color: transparent; }
+.cfc-page .ch-mixed { background: var(--cfc-warnbg); color: var(--cfc-warnink); border-color: var(--cfc-warnline); }
+.cfc-page .ch-dealer { background: var(--cfc-surface2); color: var(--cfc-ink); }
+.cfc-page .ch-unified { background: var(--cfc-chipsel); color: var(--cfc-chipselink); border-color: transparent; }
+.cfc-page .ch-nonunified { background: var(--cfc-warnbg); color: var(--cfc-warnink); border-color: var(--cfc-warnline); }
+.cfc-page .ch-gift, .cfc-page .ch-nogift, .cfc-page .ch-unknown { background: var(--cfc-surface2); color: var(--cfc-ink2); }
+.cfc-page .pick-channel { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
+.cfc-page .pick-channel:empty { display: none; }
+.cfc-page .chcell { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 3px 4px; cursor: help; }
+.cfc-page .pm-channel { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; flex: 1 1 100%; }

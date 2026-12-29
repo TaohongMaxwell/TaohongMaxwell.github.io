@@ -68,6 +68,7 @@ function startServer() {
       table2: dataRows('#basicTable'),
       hasCiasi: !!Array.from(tbody('#basicTable')).find((tr) => tr.textContent.includes('碰撞安全（C-IASI 分指数）')),
       hasCncap: !!Array.from(tbody('#basicTable')).find((tr) => tr.textContent.includes('碰撞安全（C-NCAP 星级）')),
+      hasChannel: !!Array.from(tbody('#basicTable')).find((tr) => tr.textContent.includes('销售渠道 / 价格 / 赠品') && tr.textContent.includes('直营 + 授权经销') && tr.textContent.includes('全国统一价')),
       exportBtn: !!q('#exportData'),
       exportTxt: !!q('#exportTxt'),
       toggleExpect: !!q('#toggleExpect'),
@@ -84,6 +85,7 @@ function startServer() {
   check('默认 5 款已选车型', info.picks === 5, `picks=${info.picks}`);
   check('表 1 有 28 行数据且含「每月最低需要」行', info.table1 === 28 && info.hasRequiredRow, `rows=${info.table1} required=${info.hasRequiredRow}`);
   check('表 2 有 25 行数据且含 C-IASI / C-NCAP 行', info.table2 === 25 && info.hasCiasi && info.hasCncap, `rows=${info.table2} ciasi=${info.hasCiasi} cncap=${info.hasCncap}`);
+  check('表 2 第 1 行显示销售渠道 / 价格 / 赠品标签', info.hasChannel, `hasChannel=${info.hasChannel}`);
   check('对比视图「每月最低需要构成」有 5 行堆叠条', info.partsRows === 5, `partsRows=${info.partsRows}`);
 
   // 构成图两条月供参考线：期望月供（设置值，取 state.monthlyBudget）与建议上限（算出值），各行同一 x 坐标（固定列宽对齐）

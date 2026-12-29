@@ -268,6 +268,11 @@ def main():
     active_ids = [b["id"] for b in active_brands]
     if not active_brands:
         fail("brands.yaml 没有 status=active 的品牌")
+    for b in active_brands:
+        if b.get("channel") not in ("direct", "mixed", "dealer"):
+            fail(f"brands.yaml {b.get('id')}: active 品牌必须填 channel（direct / mixed / dealer）")
+        if b.get("channel") == "direct" and b.get("unified_price") is not True:
+            fail(f"brands.yaml {b.get('id')}: channel=direct 的品牌 unified_price 应为 true（官网统一售价）")
 
     # ---------- policies ----------
     pdata = load_yaml(POLICIES)

@@ -4,7 +4,7 @@ date: 2026-11-01
 layout: "opc"
 url: "/opc/"
 aliases: ["/OPC/"]
-summary: "OPC同行社·广州：社区介绍、供需公告板与加入方式。"
+summary: "OPC同行社·广州：社区介绍、供需在线文档与加入方式。"
 description: "OPC同行社·广州（One-Person Company 一人公司社区）：面向独立创始人、独立开发者与 AI 创作者，提供同行者网络、AI 工具与方法论、广州线下活动与供需对接。"
 keywords: ["OPC同行社", "OPC 广州", "一人公司", "One-Person Company", "独立开发者", "超级个体", "AI 智能体", "广州创业社区", "线下活动"]
 ---
@@ -25,11 +25,11 @@ OPC同行社是连接一人公司、超级个体与 AI 创作者的社区，口�
 
 ## 供需公告板
 
-| 类型 | 标题 | 简介 | 领域 | 状态 | 更新时间 |
-|------|------|------|------|------|----------|
-| 需求 | Agent 定制 | 一款能够实现小团队内部协同 Agent 产品 | 团队管理 | 开放 | 2026年11月01日 |
+供需信息持续更新在腾讯文档（只读，含最新需求与供给），请直接查看：
 
-公告板每 1-2 周更新一次；已解决信息公示约两周后下架，对接请联系主理人。更多信息请参考[供给需求在线文档](https://docs.qq.com/smartsheet/DSGpFaHdjZXF6RWNa?tab=sc_hXbNjf)。
+<div class="opc-board-cta">
+  <a href="https://docs.qq.com/smartsheet/DSGpFaHdjZXF6RWNa?tab=sc_hXbNjf" target="_blank" rel="noopener">打开 OPC 同行社供需在线文档 →</a>
+</div>
 
 > 信息由社区成员或合作方提供，仅作展示不构成担保；交易双方自行签约、自行履约。
 

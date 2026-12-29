@@ -1,4 +1,4 @@
-/* OPC 社区页：头图 + 二维码三卡 + 供需表 */
+/* OPC 社区页：头图 + 二维码三卡 + 供需腾讯文档入口 */
 
 .opc-hero {
     margin: 0 0 1.5rem;
@@ -64,15 +64,21 @@
     }
 }
 
-.opc-page table {
-    display: block;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
+.opc-page .opc-board-cta {
+    margin: 1rem 0 1.25rem;
 }
 
-.opc-page table th,
-.opc-page table td {
-    min-width: 88px;
-    vertical-align: top;
-    white-space: normal;
+.opc-page .opc-board-cta a {
+    display: inline-block;
+    padding: 0.65rem 1.4rem;
+    border: 1px solid var(--primary);
+    border-radius: 999px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.15s, color 0.15s;
+}
+
+.opc-page .opc-board-cta a:hover {
+    background: var(--primary);
+    color: var(--theme);
 }

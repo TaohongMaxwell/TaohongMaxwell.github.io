@@ -1,3 +1,13 @@
+{{- /* PWA：仅生产构建注册 Service Worker（hugo server 开发模式不注册，避免本地缓存干扰） */ -}}
+{{ if hugo.IsProduction }}
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('/sw.js').catch(function () {});
+    });
+  }
+</script>
+{{ end }}
 {{ if eq .Layout "car-finance" }}
 {{ $carFinanceData := resources.Get "js/car-finance-data.js" | minify | fingerprint }}
 <script src="{{ $carFinanceData.RelPermalink }}" integrity="{{ $carFinanceData.Data.Integrity }}" defer></script>

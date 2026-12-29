@@ -6,6 +6,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
 -->
+{{- /* PWA manifest：同一路径沿用旧站 /pwa/manifest.json，iPhone 上已安装的旧 PWA 可读到新清单 */ -}}
+<link rel="manifest" href="/pwa/manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
 {{- /* SEO keywords：优先页面 keywords，其次站点 keywords */ -}}
 {{- $kws := slice -}}
 {{- with .Keywords -}}{{- if reflect.IsSlice . -}}{{- range . -}}{{- $kws = $kws | append . -}}{{- end -}}{{- else -}}{{- $kws = $kws | append . -}}{{- end -}}{{- end -}}

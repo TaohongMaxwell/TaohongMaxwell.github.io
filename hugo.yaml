@@ -140,10 +140,11 @@ params:
   # 设置网站的标签页的图标，即 favicon
   assets:
       favicon: "favicon.ico"
-      favicon16x16: "favicon.ico"
-      favicon32x32: "favicon.ico"
-      apple_touch_icon: "favicon.ico"
+      favicon16x16: "pwa/icons/favicon-16x16.png"
+      favicon32x32: "pwa/icons/favicon-32x32.png"
+      apple_touch_icon: "apple-touch-icon.png"
       safari_pinned_tab: "favicon.ico"
+      theme_color: "#000000"
       disableHLJS: true
 
   # 评论的设置

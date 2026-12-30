@@ -132,7 +132,7 @@ models:
     valid_until: '2026-12-31'
     verify_status: official
   - id: yu7-3y
-    name: 3年0息
+    name: 限时3年0息
     down: 79900
     term: 36
     phases:
@@ -141,12 +141,11 @@ models:
       m: 4267
     tail: 0
     interest: 0
-    note: 36期；另有现车限时金融（前2年0息月供1727起、尾款5万），后段月供未公布故不单列；本方案为媒体转述，2026-12-24 复核仍无法从公开渠道查证，以小米汽车
-      APP 与官方门店为准
-    source: https://www.12365auto.com/xcdg/20261202/580218.shtml
-    collected_at: '2026-12-24'
+    note: 小米汽车金融试算器：首付79,900、融资153,600、36期0息、月供4,267（年化费率0%、近似折算年化利率0%）；与限时5免3等同为现车专享金融方案，不可同享
+    source: https://afs.airstarfinance.net/af-installments/#/cal-mul?serialCode=300
+    collected_at: '2026-12-30'
     valid_until: '2026-12-31'
-    verify_status: media
+    verify_status: official
 - id: xiaomi-yu7-lr
   model: YU7 长续航版
   trim: 长续航版
@@ -365,7 +364,7 @@ models:
       m: 6231
     tail: 0
     interest: null
-    note: 小米汽车金融试算器：首付49,900、融资340,000、60期、月供6,231、年化费率1.99%（近似年化利率3.8%）；官方未单独公布总利息
+    note: 小米汽车金融试算器：首付49,900、融资340,000、60期、月供6,231、年化费率1.99%（近似年化利率3.8%）；本方案为 2026-12 月方案（有效期至 2026-12-31，2026-12-31 24:00 前下定仍按售价 389,900 起，官方公众号 2026-12-01）；2027-01-01 0:00 起 YU7 GT 售价上调至 409,900，2027-01 官方金融方案截至 2026-12-30 未发布
     source: https://afs.airstarfinance.net/af-installments/
     collected_at: '2026-12-24'
     valid_until: '2026-12-31'

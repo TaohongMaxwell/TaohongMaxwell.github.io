@@ -135,7 +135,7 @@ models:
     valid_until: '2026-12-31'
     verify_status: official
   - id: su7-3y
-    name: 3年0息
+    name: 限时3年0息
     down: 79900
     term: 36
     phases:
@@ -144,12 +144,11 @@ models:
       m: 3889
     tail: 0
     interest: 0
-    note: 36期；另有现车限时金融（前2年0息月供1500起、尾款5万），后段月供未公布故不单列；本方案为媒体转述，2026-12-24 复核仍无法从公开渠道查证，以小米汽车
-      APP 与官方门店为准
-    source: https://www.12365auto.com/xcdg/20261202/580218.shtml
-    collected_at: '2026-12-24'
+    note: 小米汽车金融试算器：首付79,900、融资140,000、36期0息、月供3,889（年化费率0%、近似折算年化利率0%）；与限时5免3等同为现车专享金融方案，不可同享
+    source: https://afs.airstarfinance.net/af-installments/#/cal-mul?serialCode=100
+    collected_at: '2026-12-30'
     valid_until: '2026-12-31'
-    verify_status: media
+    verify_status: official
 - id: xiaomi-su7-pro
   model: SU7 Pro
   trim: Pro

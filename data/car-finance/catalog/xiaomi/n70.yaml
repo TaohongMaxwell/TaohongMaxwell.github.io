@@ -7,12 +7,12 @@ spec_verify_status: media
 spec_collected_at: '2026-12-26'
 res_default: null
 sales: 10506
-policy_period: null
-policy_deadline: null
-down_rule: null
-terms: null
-benefits: null
-exclusive: null
+policy_period: 2026-12-01 至 2026-12-31
+policy_deadline: 2026-12-31 24:00 前下定
+down_rule: 首付 7.99 万元起（限时5免3）
+terms: 60期（限时5免3）
+benefits: 限时5免3 前3年0息、后2年年化费率1.99%（近似年化利率3.80%）
+exclusive: 现车专享金融方案或保险补贴二选一，不可叠加同享
 banks: 小米官方合作金融机构（以 APP 为准）
 subsidy: 以小米汽车 APP 与金融机构审核为准
 charger_benefit: null

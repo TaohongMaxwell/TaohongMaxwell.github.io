@@ -106,6 +106,7 @@ function startServer() {
 
   // 国标符合：第 5 区顶部卡片（数量口径，不写百分比）+ 政策表「已选车型」列（7 列，符合 / 不符合 / 未核实三组胶囊）
   const compPolicyCount = (api.policies || []).filter((p) => p.compliance === true).length;
+  const nonStdPolicyCount = (api.policies || []).filter((p) => p.compliance !== true).length;
   const compCard = await page.evaluate((n) => {
     const rows = [...document.querySelectorAll('#policySummary .polpick')];
     const sums = rows.map((r) => r.textContent.replace(/\s+/g, ' ').trim());
@@ -132,7 +133,7 @@ function startServer() {
       && compCard.heads.length === 7 && compCard.heads[4] === '对普通人购车的影响' && compCard.heads[5] === '已选车型' && compCard.heads[6] === '来源'
       && compCard.trs === api.policies.length
       && compCard.cellsOk && compCard.pills > 0 && compCard.met > 0 && compCard.notMet > 0 && compCard.unverified > 0
-      && compCard.nonStd === 1 && compCard.count === String(api.policies.length)
+      && compCard.nonStd === nonStdPolicyCount && compCard.count === String(api.policies.length)
       && compCard.neutralBadge > 0 && compCard.overBadge > 0,
     `rows=${compCard.rows} sum=${compCard.sums[2] || ''} heads=${compCard.heads.length} trs=${compCard.trs} pills=${compCard.pills}(met=${compCard.met},not_met=${compCard.notMet},un=${compCard.unverified}) nonStd=${compCard.nonStd} badges=${compCard.neutralBadge}/${compCard.overBadge}`);
 

@@ -6,8 +6,8 @@ spec_verify_status: official
 spec_collected_at: '2026-12-26'
 res_default: null
 sales: 35339
-policy_period: 2026-10-30 至 2026-12-31
-policy_deadline: 2026-12-31 前下订并提车
+policy_period: 2026-10-30 至 2027-01-31
+policy_deadline: 2027-01-31（含）前下订并提车
 subsidy: 0 息方案不适用国家贴息
 charger_benefit: 不含；需另行购买（官方商城第三代家庭充电桩单相版 ¥2,599 起，40 米安装服务包 ¥4,599 起）
 charger_source: https://shop.tesla.cn/category/charging
@@ -53,8 +53,8 @@ models:
   finance_url: https://www.tesla.cn/support/tesla-financing
   down_rule: 首付 39,900 元起
   terms: 1–5 年 0 息 / 5 年 0 息弹性
-  benefits: 限时尾款立减 4,000 元
-  exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
+  benefits: 限时尾款立减 4,000 元 + 限时车漆选装福利 8,000 元（选装付费车漆时适用）
+  exclusive: 限时尾款立减与 0 息方案仅适用于未上牌车辆（不含试驾车 / 认证二手车）；限时车漆选装福利含试驾车、不含认证二手车
   banks: 招行/平安/微众/建行/交行/中行/中信/浦发/易鑫
   policy_compliance:
     battery-safety:
@@ -125,8 +125,8 @@ models:
     interest: 0
     note: 60期等额，无尾款
     source: https://www.tesla.cn/modely/design?financeModalTab=finance_options&financeProduct=loan
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
+    collected_at: '2026-12-30'
+    valid_until: '2027-01-31'
     verify_status: official
   - id: ty-flex
     name: 5年0息弹性
@@ -140,8 +140,8 @@ models:
     interest: 0
     note: 第60个月尾款39,900
     source: https://www.tesla.cn/modely/design?financeModalTab=finance_options&financeProduct=loan
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
+    collected_at: '2026-12-30'
+    valid_until: '2027-01-31'
     verify_status: official
 - id: tesla-model-y-l
   model: Model Y L 长续航全轮驱动版
@@ -175,8 +175,8 @@ models:
   finance_url: https://www.tesla.cn/support/tesla-financing
   down_rule: 首付 59,900 元起
   terms: 1–5 年 0 息 / 5 年 0 息弹性
-  benefits: 限时尾款立减 4,000 元
-  exclusive: 仅适用于未上牌车辆
+  benefits: 限时尾款立减 4,000 元 + 限时车漆选装福利 8,000 元（选装付费车漆时适用）
+  exclusive: 限时尾款立减与 0 息方案仅适用于未上牌车辆（不含试驾车 / 认证二手车）；限时车漆选装福利含试驾车、不含认证二手车
   banks: 招行/平安/微众/建行/交行/中行/中信/浦发/易鑫
   schemes:
   - id: tyl-norm
@@ -191,8 +191,8 @@ models:
     interest: 0
     note: 60期等额，无尾款
     source: https://www.tesla.cn/support/tesla-financing
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
+    collected_at: '2026-12-30'
+    valid_until: '2027-01-31'
     verify_status: official
   - id: tyl-flex
     name: 5年0息弹性
@@ -206,8 +206,8 @@ models:
     interest: 0
     note: 第60个月尾款39,900
     source: https://www.tesla.cn/support/tesla-financing
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
+    collected_at: '2026-12-30'
+    valid_until: '2027-01-31'
     verify_status: official
 - id: tesla-model-y-lr-rwd
   model: Model Y 长续航后轮驱动版
@@ -241,8 +241,8 @@ models:
   finance_url: https://www.tesla.cn/support/tesla-financing
   down_rule: 首付 39,900 元起
   terms: 1–5 年 0 息 / 5 年 0 息弹性
-  benefits: 限时尾款立减 4,000 元（Model Y）或 10,000 元（Model 3）
-  exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
+  benefits: 限时尾款立减 4,000 元 + 限时车漆选装福利 8,000 元（选装付费车漆时适用）
+  exclusive: 限时尾款立减与 0 息方案仅适用于未上牌车辆（不含试驾车 / 认证二手车）；限时车漆选装福利含试驾车、不含认证二手车
   banks: 招行/平安/微众/建行/交行/中行/浦发/中信/易鑫
   schemes:
   - id: tylr-norm
@@ -257,8 +257,23 @@ models:
     interest: 0
     note: 官网设计页：车辆价格284,500、按首付39,900、60期0息计算
     source: https://www.tesla.cn/modely/design?financeModalTab=finance_options
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
+    collected_at: '2026-12-30'
+    valid_until: '2027-01-31'
+    verify_status: official
+  - id: tylr-flex
+    name: 5年0息弹性
+    down: 39900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3412
+    tail: 39900
+    interest: 0
+    note: 第60个月尾款39,900
+    source: https://www.tesla.cn/financing-calculator/
+    collected_at: '2026-12-30'
+    valid_until: '2027-01-31'
     verify_status: official
 - id: tesla-model-y-lr-awd
   model: Model Y 长续航全轮驱动版
@@ -292,8 +307,8 @@ models:
   finance_url: https://www.tesla.cn/support/tesla-financing
   down_rule: 首付 39,900 元起
   terms: 1–5 年 0 息 / 5 年 0 息弹性
-  benefits: 限时尾款立减 4,000 元（Model Y）或 10,000 元（Model 3）
-  exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
+  benefits: 限时尾款立减 4,000 元 + 限时车漆选装福利 8,000 元（选装付费车漆时适用）
+  exclusive: 限时尾款立减与 0 息方案仅适用于未上牌车辆（不含试驾车 / 认证二手车）；限时车漆选装福利含试驾车、不含认证二手车
   banks: 招行/平安/微众/建行/交行/中行/浦发/中信/易鑫
   schemes:
   - id: tyla-norm
@@ -308,8 +323,23 @@ models:
     interest: 0
     note: 官网设计页：车辆价格309,500、按首付39,900、60期0息计算
     source: https://www.tesla.cn/modely/design?financeModalTab=finance_options
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
+    collected_at: '2026-12-30'
+    valid_until: '2027-01-31'
+    verify_status: official
+  - id: tyla-flex
+    name: 5年0息弹性
+    down: 39900
+    term: 60
+    phases:
+    - from: 1
+      to: 60
+      m: 3829
+    tail: 39900
+    interest: 0
+    note: 第60个月尾款39,900
+    source: https://www.tesla.cn/financing-calculator/
+    collected_at: '2026-12-30'
+    valid_until: '2027-01-31'
     verify_status: official
 - id: tesla-model-y-perf
   model: Model Y 高性能全轮驱动版
@@ -347,8 +377,8 @@ models:
   finance_url: https://tesla.cn/financing-calculator
   down_rule: 首付 55,350 元（15%）
   terms: 标准贷款 60 期（年化费率 2.50%）
-  benefits: 不享限时尾款立减与0息特惠
-  exclusive: 仅适用于未上牌车辆；不含试驾车/认证二手车
+  benefits: 限时车漆选装福利 8,000 元（选装付费车漆时适用）；不享限时尾款立减与 0 息特惠
+  exclusive: 限时车漆选装福利含试驾车、不含认证二手车
   banks: 招行/平安/微众/建行/交行/中行/中信/浦发/易鑫
   schemes:
   - id: typerf-std
@@ -363,7 +393,7 @@ models:
     interest: null
     note: 官网金融计算器：首付15% 55,350、60期、年化费率2.50%（折合年化利率4.73%）；不享受0息特惠；官方未单独公布总利息
     source: https://tesla.cn/financing-calculator
-    collected_at: '2026-12-24'
-    valid_until: '2026-12-31'
+    collected_at: '2026-12-30'
+    valid_until: '2027-01-31'
     verify_status: official
     annual_rate: 2.5

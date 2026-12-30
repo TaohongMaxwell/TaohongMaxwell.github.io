@@ -94,9 +94,9 @@ models:
       verified_at: '2026-12-27'
     vehicle-safety:
       status: unverified
-      basis: 2027-07-01 起新生产车强制，存量不追溯；0–100 km/h 6.1 s；2026-07 后换挡改为实体 + 屏幕双模式为专家口径，待官方确认
+      basis: GB 7258—2026 自 2027-07-01 起对新生产车实施（存量车不追溯），乘用车新增项按第 15 章分批：2028-07-01（eCall / 碰撞断电 / 电池热事件报警 / 前排安全带提醒等）、2029-07-01（ESC / L2 / 默认加速 ≥5 s / 默认动能回收 ≤1 m/s² / 误踩抑制 / BAS）、2030-07-01（AEB）；0–100 km/h 6.1 s；2026-07 后换挡改为实体 + 屏幕双模式为专家口径，待官方确认
       source: https://www.samr.gov.cn/xw/sj/art/2026/art_9b2b3fa425e3461e8dc3bd270b410ceb.html
-      verified_at: '2026-12-27'
+      verified_at: '2026-12-30'
     ecall:
       status: met
       basis: C-IASI 显示 E-call 100% 配备

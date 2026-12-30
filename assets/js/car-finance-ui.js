@@ -1,3 +1,8 @@
+/* car-finance-ui.js — 页面视图层（DOM 绑定 / HTML 渲染 / SVG 图表 / canvas 存图 / 事件）
+ * 计算全部走 car-finance-core.js（纯函数），状态 / 持久化 / 深链 / 导出总装全部走 car-finance-app.js；
+ * 本文件只做：读取 app 状态与核心计算结果 → 拼 HTML / SVG / canvas；监听事件 → 调 app 命令。
+ * 平台适配在 run() 顶部注入：Web Storage、base64url 编解码、日期 / 随机数时钟、Blob 下载。
+ */
 (() => {
 'use strict';
 // HTML 转义：所有来自数据 API 的文本都应视为不可信输入，进 innerHTML / 属性前必须 esc()
@@ -38,22 +43,21 @@ async function loadAndRun() {
 function run(DATA) {
 // —— 纯计算核心（car-finance-core.js）：常量 / 工具 / 格式化 / 精算统一从 CarFinanceCore 取用 ——
 const Core = window.CarFinanceCore;
-const app = window.CarFinanceApp.createApp({
-  raw: DATA,
-  storage: window.localStorage,
-  codec: { encode: text => b64uEncode(text), decode: str => b64uDecode(str) },
-  clock: { today: () => dateStr(), timestamp: () => Date.now(), random: () => Math.random(), isoNow: () => new Date().toISOString() }
-});
+// ---------- 平台适配（Web）：存储 / 深链编解码 / 时钟与随机数（换平台时只替换这三项） ----------
+const webStorage = window.localStorage;
+const webCodec = { encode: text => b64uEncode(text), decode: str => b64uDecode(str) };
+const webClock = { today: () => dateStr(), timestamp: () => Date.now(), random: () => Math.random(), isoNow: () => new Date().toISOString() };
+const app = window.CarFinanceApp.createApp({ raw: DATA, storage: webStorage, codec: webCodec, clock: webClock });
 const catalog = app.catalog;
 const state = app.state;
 // 纯视图状态（不持久化、不进导出）：筛选、系列面板翻页、固定标尺月份、6 座回滚
 const ui = { pinMonth: null, brandFilters: [], priceFilters: [], seriesPick: null, seriesPage: 0, seriesExpanded: false, beforeSeats: null };
 const rawById = id => catalog.rawById(id);
 const {
-  COLORS, BASE_MONTHS, RANGE_TIERS, PROVINCES, DEFAULT_AREA, DEFAULT_PROVINCE,
+  COLORS, BASE_MONTHS, RANGE_TIERS, PROVINCES, DEFAULT_PROVINCE,
   PRICE_TIERS, PRICE_RANGES, DEFAULT_MONTHLY_BUDGET, DEFAULT_TOTAL_BUDGET, DEFAULT_RES_RATE,
-  CFG_KEYS, STALE_KEYS, LS_SELECTION, LS_MANUAL, LS_VIEW, MANUAL_PREFIX,
-  COMPLIANCE_STATUS, AFFORD_LABELS, VIEW_LABELS
+  CFG_KEYS, STALE_KEYS,
+  COMPLIANCE_STATUS, AFFORD_LABELS
 } = Core.constants;
 const {
   isPlainObj, pad2, parseIntStrict, provinceOf, tireMonthly, nonEV, seatOkModel,
@@ -99,8 +103,6 @@ function fillProvinceOptions(areaKey, preferred) {
 // 20–30 万为 20 万以上、不满 30 万；30 万及以上含 30 万。与 defaultIds 的五档无关。
 function defaultIds() { return Core.catalog.defaultIds(catalog, (a, b) => String(a).localeCompare(String(b))); }
 // ---------- 本机记忆 / 深链状态 / 手动金融方案（localStorage，不联网、不进发布数据） ----------
-const lsGet = key => { try { const raw = localStorage.getItem(key); return raw == null ? null : JSON.parse(raw); } catch (e) { return null; } };
-const lsSet = (key, val) => { try { localStorage.setItem(key, JSON.stringify(val)); return true; } catch (e) { return false; } };
 const dateStr = (d = new Date()) => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
 // 弹层（查看明细 / 放大图表）滚动锁：打开时固定 body 并保留原滚动位置，关闭后恢复；
 // 只有弹窗卡片（.pickpanel / .zoompanel）内部可以上下滑动，背后的网页本身不滚动（含 iOS 触摸滚动）。

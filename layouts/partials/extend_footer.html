@@ -15,7 +15,7 @@
 <script src="{{ $carFinanceCore.RelPermalink }}" integrity="{{ $carFinanceCore.Data.Integrity }}" defer></script>
 {{ $carFinanceApp := resources.Get "js/car-finance-app.js" | minify | fingerprint }}
 <script src="{{ $carFinanceApp.RelPermalink }}" integrity="{{ $carFinanceApp.Data.Integrity }}" defer></script>
-{{ $carFinance := resources.Get "js/car-finance.js" | minify | fingerprint }}
+{{ $carFinance := resources.Get "js/car-finance-ui.js" | minify | fingerprint }}
 <script src="{{ $carFinance.RelPermalink }}" integrity="{{ $carFinance.Data.Integrity }}" defer></script>
 {{ end }}
 {{ if eq .Layout "travel" }}

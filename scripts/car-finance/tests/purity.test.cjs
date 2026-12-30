@@ -60,3 +60,17 @@ test('core 可在 Node 无 window/document 环境 require 并暴露完整模块'
   assert.equal(typeof Core.catalog.createCatalog, 'function');
   assert.equal(typeof Core.export.buildExportPayload, 'function');
 });
+
+test('app 源码不直接依赖 DOM / 浏览器存储（平台能力走注入的 adapter）', () => {
+  const appPath = path.resolve(__dirname, '..', '..', '..', 'assets', 'js', 'car-finance-app.js');
+  const code = stripComments(fs.readFileSync(appPath, 'utf8'));
+  const forbidden = [
+    [/\bdocument\b/, 'document'], [/\bwindow\b/, 'window'], [/\blocalStorage\b/, 'localStorage'],
+    [/innerHTML/, 'innerHTML'], [/querySelector/, 'querySelector'], [/getElementById/, 'getElementById'],
+    [/addEventListener/, 'addEventListener'], [/\bnavigator\b/, 'navigator']
+  ];
+  const hits = forbidden.filter(([re]) => re.test(code)).map(([, name]) => name);
+  assert.deepEqual(hits, [], 'app 出现禁止的依赖：' + hits.join(', '));
+  const App = require(appPath);
+  assert.equal(typeof App.createApp, 'function');
+});

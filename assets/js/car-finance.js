@@ -38,7 +38,16 @@ async function loadAndRun() {
 function run(DATA) {
 // —— 纯计算核心（car-finance-core.js）：常量 / 工具 / 格式化 / 精算统一从 CarFinanceCore 取用 ——
 const Core = window.CarFinanceCore;
-const catalog = Core.catalog.createCatalog(DATA);
+const app = window.CarFinanceApp.createApp({
+  raw: DATA,
+  storage: window.localStorage,
+  codec: { encode: text => b64uEncode(text), decode: str => b64uDecode(str) },
+  clock: { today: () => dateStr(), timestamp: () => Date.now(), random: () => Math.random(), isoNow: () => new Date().toISOString() }
+});
+const catalog = app.catalog;
+const state = app.state;
+// 纯视图状态（不持久化、不进导出）：筛选、系列面板翻页、固定标尺月份、6 座回滚
+const ui = { pinMonth: null, brandFilters: [], priceFilters: [], seriesPick: null, seriesPage: 0, seriesExpanded: false, beforeSeats: null };
 const rawById = id => catalog.rawById(id);
 const {
   COLORS, BASE_MONTHS, RANGE_TIERS, PROVINCES, DEFAULT_AREA, DEFAULT_PROVINCE,
@@ -60,7 +69,7 @@ const fixedMonthlyOf = Core.finance.fixedMonthlyOf;
 const monthlyFixedOf = Core.finance.monthlyFixedOf;
 const costParts = Core.finance.costParts;
 const schemeRecs = Core.schemes.schemeRecs;
-const viewOf = m => Core.schemes.resolveModel(m, state.battery && state.battery[m.id], getManualSchemes(m.id));
+const viewOf = m => app.viewOf(m);
 const pickDefaultScheme = m => Core.schemes.pickDefaultScheme(m, cfg(), budgetState());
 let HORIZON = 72;
 // 清理已废弃的旧本地键（口径已改：地区改为 area、达成率由地区×出行习惯自动算、保养/修车/洗车拆分），避免旧值残留被误用
@@ -128,49 +137,18 @@ function containModalScroll(overlayEl, panelSel) {
   overlayEl.addEventListener('touchmove', ev => { if (!inPanel(ev)) ev.preventDefault(); }, { passive: false });
 }
 // 月供分段校验：整数、1..term、无空洞无重叠、从 1 连续覆盖到期数
-const manualOpts = () => ({ today: dateStr(), newId: newManualId });
 const checkPhases = (raw, term) => Core.schemes.checkPhases(raw, term);
 // 手动方案输入 → 标准 scheme 形状（verify_status: 'manual'）；返回 {ok, scheme|error}
-const buildManualScheme = raw => Core.schemes.buildManualScheme(raw, manualOpts());
-const normalizeManualScheme = raw => Core.schemes.normalizeManualScheme(raw, manualOpts());
-const newManualId = () => `${MANUAL_PREFIX}${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 7)}`;
-function loadManualStore() {
-  const saved = lsGet(LS_MANUAL);
-  const out = {};
-  if (isPlainObj(saved) && saved.v === 1 && isPlainObj(saved.byModel)) {
-    Object.keys(saved.byModel).forEach(mid => {
-      const arr = saved.byModel[mid];
-      if (!Array.isArray(arr)) return;
-      const list = arr.map(normalizeManualScheme).filter(Boolean).slice(0, 20);
-      if (list.length) out[mid] = list;
-    });
-  }
-  return out;
-}
-let manualByModel = loadManualStore();
-const saveManualStore = () => lsSet(LS_MANUAL, { v: 1, byModel: manualByModel });
-const getManualSchemes = id => manualByModel[id] || [];
+const buildManualScheme = raw => app.buildManualScheme(raw);
+const normalizeManualScheme = raw => app.normalizeManualScheme(raw);
+const saveManualStore = () => app.saveManualStore();
+const getManualSchemes = id => app.getManualSchemes(id);
 let manualDraft = null; // 手动方案表单状态 { modelId, editId, name, down, term, tail, interest, phases }
 let pickModal = null;   // 车型卡片「成本明细」卡片式弹窗（首次打开时创建，单例复用）
 let pickOpener = null;  // 打开弹窗的按钮，关闭后恢复焦点
 
-const state = { selected: defaultIds(), scheme: {}, battery: {}, resRate: DEFAULT_RES_RATE, view: 'monthly', scale: 'seg', insMode: 'annual', budget: DEFAULT_MONTHLY_BUDGET, monthlyBudget: DEFAULT_MONTHLY_BUDGET, totalBudget: DEFAULT_TOTAL_BUDGET, showExpect: true, pinMonth: null, brandFilters: [], priceFilters: [], seriesPick: null, seriesPage: 0, seriesExpanded: false };
 let seriesSig = ''; // 「系列」面板当前可选系列集合的签名：筛选条件变化时重置翻页 / 展开状态
-// 本机记忆：视图 / 刻度 / 预算 / 参考线开关（cfc-view）；保险缴费方式沿用 cfc-insMode，残值率沿用 cfc-resRate
-(function restoreViewState() {
-  try {
-    const savedInsMode = localStorage.getItem('cfc-insMode');
-    if (savedInsMode === 'annual' || savedInsMode === 'monthly') state.insMode = savedInsMode;
-  } catch (e) {}
-  const saved = lsGet(LS_VIEW);
-  if (!isPlainObj(saved) || saved.v !== 1) return;
-  if (['monthly', 'cumulative', 'net'].includes(saved.view)) state.view = saved.view;
-  if (['linear', 'seg', 'log'].includes(saved.scale)) state.scale = saved.scale;
-  ['monthlyBudget', 'totalBudget'].forEach(k => { const x = Number(saved[k]); if (Number.isFinite(x) && x >= 0) state[k] = Math.round(x); });
-  if (typeof saved.showExpect === 'boolean') state.showExpect = saved.showExpect;
-  state.budget = state.view === 'monthly' ? state.monthlyBudget : state.totalBudget;
-})();
-const saveViewState = () => lsSet(LS_VIEW, { v: 1, view: state.view, scale: state.scale, monthlyBudget: state.monthlyBudget, totalBudget: state.totalBudget, showExpect: state.showExpect });
+const saveViewState = () => app.saveViewState();
 // 方案推荐（2026-12-27 起，两个推荐口径）：
 // - 「钱最少」= 总支出最低（首付 + 各期月供合计 + 尾款，即总利息最少），并列取月供峰值最低；
 // - 「月供压力最小」= 月供峰值（各期月供最大值，不含尾款）最低，并列取总支出最低；
@@ -178,47 +156,14 @@ const saveViewState = () => lsSet(LS_VIEW, { v: 1, view: state.view, scale: stat
 // 方案下拉：两者为同一方案标「（推荐方案）」，不同时分别标「（推荐·钱最少）」「（推荐·月供压力最小）」。
 // 默认选中：若「钱最少」方案可承受（月供峰值 + 月均养车 ≤ 建议上限）→ 选它，否则选「月供压力最小」；
 // 默认方案依赖固定开销 / 预算输入，用户手动选过的方案不跟随默认重算。
-const DEFAULT_SCHEME = {};
 // 换电车型（YAML 可选 battery_modes）按当前选择生成车型视图；并追加本机手动方案。
 // 默认方案初始化依赖已加载的固定开销 / 预算输入，在 loadCfg() 与 restoreResRate 之后调用（见下方 initDefaultSchemes() 调用处）
-function initDefaultSchemes() {
-  DATA.models.forEach(m => {
-    const ds = pickDefaultScheme(viewOf(m));
-    DEFAULT_SCHEME[m.id] = ds ? ds.id : null;
-    state.scheme[m.id] = DEFAULT_SCHEME[m.id];
-  });
-}
-const byId = id => { const m = rawById(id); return m ? viewOf(m) : undefined; };
-const schemeOf = (m, id) => {
-  const list = (m && m.schemes) || [];
-  if (!list.length) return null;
-  return list.find(s => s.id === state.scheme[id]) || list.find(s => s.id === DEFAULT_SCHEME[id]) || list[0] || null;
-};
-function refreshDefaultScheme(id) {
-  const raw = rawById(id);
-  const ds = raw ? pickDefaultScheme(viewOf(raw)) : null;
-  DEFAULT_SCHEME[id] = ds ? ds.id : null;
-  return DEFAULT_SCHEME[id];
-}
+const initDefaultSchemes = () => app.initDefaultSchemes();
+const byId = id => app.byId(id);
+const schemeOf = (m, id) => app.schemeOf(m, id);
+const refreshDefaultScheme = id => app.refreshDefaultScheme(id);
 // 预算 / 固定开销等输入变化后重算默认方案：当前方案等于旧默认（用户没手动改过）的车型跟随新默认
-function recomputeDefaultSchemes() {
-  let selectedChanged = false;
-  DATA.models.forEach(m => {
-    const v = viewOf(m);
-    const ds = v.schemes && v.schemes.length ? pickDefaultScheme(v) : null;
-    const next = ds ? ds.id : null;
-    const prev = DEFAULT_SCHEME[m.id];
-    if (next !== prev) {
-      const cur = state.scheme[m.id];
-      if (cur == null || cur === prev) {
-        state.scheme[m.id] = next;
-        if (state.selected.includes(m.id)) selectedChanged = true;
-      }
-      DEFAULT_SCHEME[m.id] = next;
-    }
-  });
-  return selectedChanged;
-}
+const recomputeDefaultSchemes = () => app.recomputeDefaultSchemes();
 // 用 canvas 实测 SVG 文本宽度（SVG 字体与 .cfc-page 一致），供参考线胶囊避让使用
 function measureSvgText(text, size) {
   try {
@@ -227,7 +172,7 @@ function measureSvgText(text, size) {
     return ctx.measureText(String(text)).width;
   } catch (e) { return String(text).length * size; }
 }
-const cfg = () => Core.profile.costInputs(snapshotCfgDom(), state.insMode);
+const cfg = () => app.costInputs();
 // 链接标题函数由数据访问层按域名（hostname 精确 / 子域后缀）构建；品牌 / 来源 / 静态站点表见 car-finance-data.js
 const linkTitle = DATA.linkTitle;
 function linkHtml(url) {
@@ -275,28 +220,21 @@ function channelBadgesHtml(m) {
 function channelCellHtml(m) {
   return `<span class="chcell" title="${esc(channelTip(m))}">${channelBadgeItems(m).map(b => `<span class="chtag ${b.cls}">${esc(b.txt)}</span>`).join(' ')}</span>`;
 }
-const saveCfg = () => { try { CFG_KEYS.forEach(k => {
-  const el = document.getElementById(k);
-  localStorage.setItem('cfc-' + k, el.type === 'checkbox' ? el.checked : el.value);
-}); } catch (e) {} };
-const loadCfg = () => { try { CFG_KEYS.forEach(k => {
-  const v = localStorage.getItem('cfc-' + k);
-  if (v === null) return;
-  const el = document.getElementById(k);
-  if (el.type === 'checkbox') el.checked = v === 'true'; else el.value = v;
-}); } catch (e) {} };
-loadCfg();
-// 用车大区 ↔ 省份联动：本地存了 cfc-province 就以省份为准反推大区；只有旧的大区值时取该大区第一个省份
-(function initAreaProvince() {
-  const areaEl = document.getElementById('area');
-  if (!areaEl || !document.getElementById('province')) return;
-  let savedProv = null;
-  try { savedProv = localStorage.getItem('cfc-province'); } catch (e) {}
-  const p = provinceOf(savedProv);
-  const areaKey = p ? p.area : (PROVINCES.some(x => x.area === areaEl.value) ? areaEl.value : DEFAULT_AREA);
-  areaEl.value = areaKey;
+const saveCfg = () => app.saveCfg();
+// 把 app 初始化（本机记忆 / 深链）后的 profile 与残值率写回页面输入控件
+function syncProfileToDom() {
+  CFG_KEYS.forEach(k => {
+    const el = document.getElementById(k);
+    if (!el) return;
+    if (el.type === 'checkbox') el.checked = !!state.profile[k]; else el.value = state.profile[k];
+  });
+  const p = provinceOf(state.profile.province);
+  const areaKey = p ? p.area : state.profile.area;
+  const areaEl = document.getElementById('area'); if (areaEl) areaEl.value = areaKey;
   fillProvinceOptions(areaKey, p ? p.id : null);
-})();
+  document.getElementById('resRate').value = String(state.prefs.resRate);
+  document.querySelectorAll('select[data-preset]').forEach(sel => syncPreset(sel.dataset.preset));
+}
 // 固定开销预设：选择预设值即写入输入框；手动改成非预设值时下拉显示「自定义」
 function syncPreset(k) {
   const input = document.getElementById(k), sel = document.querySelector(`select[data-preset="${k}"]`);
@@ -316,102 +254,17 @@ function initPresets() {
     };
   });
 }
+// 由 app 恢复本机记忆 / 深链状态并算好默认方案，再把状态写回页面控件
+const initialSource = app.init(location.search);
+syncProfileToDom();
 initPresets();
-// 残值率只有一个全局输入框，作用于全部车型；仅存 cfc-resRate（用户改过才写入）
-(function restoreResRate() {
-  let v = null;
-  try { v = localStorage.getItem('cfc-resRate'); } catch (e) {}
-  if (v === null || v === '') return;
-  const r = Number(v);
-  if (Number.isNaN(r) || r < 0 || r > 100) return;
-  state.resRate = r;
-  document.getElementById('resRate').value = v;
-})();
-// 此时固定开销 / 预算输入已从本机记忆恢复（loadCfg + restoreResRate），再按输入算默认方案
-initDefaultSchemes();
 
 // ---------- 状态持久化 / 深链（?s=base64url(JSON)） ----------
-function snapshotCfgDom() {
-  const out = {};
-  CFG_KEYS.forEach(k => { const el = document.getElementById(k); if (!el) return; out[k] = el.type === 'checkbox' ? !!el.checked : el.value; });
-  return out;
-}
+const snapshotCfgDom = () => app.snapshotProfile();
 // includeDefaults=false：本机记忆只保存用户明确选过的方案（与当前默认不同），默认方案每次按推荐规则 / 预算重算；
 // includeDefaults=true：?s= 复核链接保存全部当前方案，保证打开即精确复现
-function snapshotSelection(includeDefaults) {
-  const schemes = {}, battery = {};
-  state.selected.forEach(id => {
-    const sid = state.scheme[id];
-    if (sid != null && (includeDefaults || sid !== DEFAULT_SCHEME[id])) schemes[id] = sid;
-    if (state.battery[id] != null) battery[id] = state.battery[id];
-  });
-  return { v: 1, selected: state.selected.slice(), schemes, battery };
-}
-const saveSelectionState = () => lsSet(LS_SELECTION, snapshotSelection(false));
-function restoreSelection(saved) {
-  if (!isPlainObj(saved) || saved.v !== 1 || !Array.isArray(saved.selected)) return false;
-  const ids = [];
-  saved.selected.forEach(id => { if (typeof id === 'string' && rawById(id) && !ids.includes(id) && ids.length < 10) ids.push(id); });
-  if (saved.selected.length && !ids.length) return false; // 旧车型全部失效 → 回退默认
-  state.battery = {};
-  if (isPlainObj(saved.battery)) ids.forEach(id => {
-    const raw = rawById(id);
-    const modes = (raw && raw.battery_modes) || [];
-    const b = saved.battery[id];
-    if (modes.length && modes.some(x => x.id === b)) state.battery[id] = b;
-  });
-  state.selected = ids;
-  state.scheme = {};
-  ids.forEach(id => {
-    const v = viewOf(rawById(id));
-    const avail = v.schemes || [];
-    const wanted = isPlainObj(saved.schemes) ? saved.schemes[id] : null;
-    const pick = avail.find(s => s.id === wanted) || avail.find(s => s.id === DEFAULT_SCHEME[id]) || avail[0] || null;
-    state.scheme[id] = pick ? pick.id : null;
-  });
-  return true;
-}
-function applyViewFields(v) {
-  if (!isPlainObj(v)) return;
-  if (['monthly', 'cumulative', 'net'].includes(v.view)) state.view = v.view;
-  if (['linear', 'seg', 'log'].includes(v.scale)) state.scale = v.scale;
-  if (v.insMode === 'annual' || v.insMode === 'monthly') {
-    state.insMode = v.insMode;
-    try { localStorage.setItem('cfc-insMode', state.insMode); } catch (e) {}
-  }
-  ['monthlyBudget', 'totalBudget'].forEach(k => { const x = Number(v[k]); if (Number.isFinite(x) && x >= 0) state[k] = Math.round(x); });
-  if (typeof v.showExpect === 'boolean') state.showExpect = v.showExpect;
-  if (v.resRate != null) {
-    const r = Number(v.resRate);
-    if (Number.isFinite(r) && r >= 0 && r <= 100) {
-      state.resRate = r;
-      const el = document.getElementById('resRate'); if (el) el.value = String(r);
-      try { localStorage.setItem('cfc-resRate', String(r)); } catch (e) {}
-    }
-  }
-  state.budget = state.view === 'monthly' ? state.monthlyBudget : state.totalBudget;
-}
-function applyCfgSnapshot(cfgObj) {
-  if (!isPlainObj(cfgObj)) return;
-  CFG_KEYS.forEach(k => {
-    if (!(k in cfgObj) || k === 'province') return;
-    const el = document.getElementById(k);
-    if (!el) return;
-    if (el.type === 'checkbox') el.checked = !!cfgObj[k];
-    else el.value = String(cfgObj[k]).slice(0, 32);
-    try { localStorage.setItem('cfc-' + k, el.type === 'checkbox' ? el.checked : el.value); } catch (e) {}
-  });
-  const areaEl = document.getElementById('area');
-  const provEl = document.getElementById('province');
-  if (areaEl && provEl) {
-    const p = provinceOf(String(cfgObj.province || ''));
-    const areaKey = p ? p.area : (PROVINCES.some(x => x.area === String(cfgObj.area)) ? String(cfgObj.area) : (PROVINCES.some(x => x.area === areaEl.value) ? areaEl.value : DEFAULT_AREA));
-    areaEl.value = areaKey;
-    fillProvinceOptions(areaKey, p ? p.id : null);
-    try { localStorage.setItem('cfc-province', provEl.value); } catch (e) {}
-  }
-  document.querySelectorAll('select[data-preset]').forEach(sel => syncPreset(sel.dataset.preset));
-}
+const snapshotSelection = includeDefaults => app.snapshotSelection(includeDefaults);
+const saveSelectionState = () => app.saveSelectionState();
 const b64uEncode = text => {
   const bytes = new TextEncoder().encode(text);
   let bin = '';
@@ -423,60 +276,20 @@ function b64uDecode(str) {
   const bin = atob(s + '='.repeat((4 - (s.length % 4)) % 4));
   return new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0)));
 }
-function currentFullState() {
-  const sel = snapshotSelection(true);
-  return Core.deeplink.buildFullState(sel, manualByModel, snapshotCfgDom(), {
-    view: state.view, scale: state.scale, insMode: state.insMode,
-    monthlyBudget: state.monthlyBudget, totalBudget: state.totalBudget, showExpect: state.showExpect, resRate: state.resRate
-  });
-}
-const encodeStateParam = () => b64uEncode(JSON.stringify(currentFullState()));
-function decodeStateParam(str) {
-  try { const obj = JSON.parse(b64uDecode(str)); return Core.deeplink.isValid(obj) ? obj : null; } catch (e) { return null; }
-}
+const currentFullState = () => app.currentFullState();
+const encodeStateParam = () => app.encodeStateParam();
 // 恢复顺序：URL ?s= 深链状态优先，其次本机 localStorage；非法项丢弃 / 回退默认
-let initialSource = 'default';
-(function restoreInitialState() {
-  const sParam = new URLSearchParams(location.search).get('s');
-  const urlState = sParam ? decodeStateParam(sParam) : null;
-  if (urlState) {
-    if (isPlainObj(urlState.manualByModel)) {
-      Object.keys(urlState.manualByModel).forEach(mid => {
-        const arr = Array.isArray(urlState.manualByModel[mid]) ? urlState.manualByModel[mid].map(normalizeManualScheme).filter(Boolean).slice(0, 20) : [];
-        if (arr.length) manualByModel[mid] = arr;
-      });
-    }
-    applyCfgSnapshot(urlState.cfg);
-    // 深链的固定开销 / 预算输入已覆盖 DOM：按深链输入重算默认方案，避免之后的输入变化把深链默认方案误判为手动选择
-    initDefaultSchemes();
-    applyViewFields(urlState.view);
-    if (restoreSelection(urlState)) initialSource = 'url';
-    // 深链状态落地到本机记忆，刷新后仍保留
-    saveManualStore();
-    saveSelectionState();
-    saveViewState();
-  } else {
-    const savedSel = lsGet(LS_SELECTION);
-    if (savedSel && restoreSelection(savedSel)) initialSource = 'saved';
-  }
-})();
 
 // 若在第 m 月卖车，需要结清的剩余月供与尾款（按剩余各期月供合计，不考虑提前还款减免利息）
 // 第 m 月卖车残值估算：0 月裸车价 → 60 月「裸车价 × 残值率」匀速折旧，60 月后沿用同斜率，最低为 0
 // 购置税口径（2026–2027 年新能源汽车减半征收）：全额税额 T = 车价 ÷ 1.13 × 10%，应纳税额 = T − min(T/2, 15000) + 上牌费；
 // 未计入购置税时返回 0。cashflow / costParts / 第 1 区汇总共用此函数，避免口径复制。
 function series() {
-  // 已选（有可用方案的）车型序列由纯核心计算；HORIZON 与 pinMonth 越界回退属于视图状态，留在这一层
-  const c = cfg();
-  const entries = state.selected.map((id, i) => {
-    const m = byId(id);
-    const sc = m ? schemeOf(m, id) : null;
-    return (m && sc) ? { model: m, scheme: sc, color: COLORS[i] } : null;
-  }).filter(Boolean);
-  const out = Core.finance.computeSeries(entries, c, state.resRate, COLORS);
-  HORIZON = out.horizon;
-  if (state.pinMonth !== null && state.pinMonth > HORIZON) state.pinMonth = null;
-  return out.rows;
+  // 已选（有可用方案的）车型序列由 app 组合纯核心计算；HORIZON 与 pinMonth 越界回退属于视图状态，留在这一层
+  const rows = app.series();
+  HORIZON = app.horizon();
+  if (ui.pinMonth !== null && ui.pinMonth > HORIZON) ui.pinMonth = null;
+  return rows;
 }
 
 // 排序由数据访问层完成：品牌顺序 = brands 数组顺序 → 车系文件 order → 配置价格升序
@@ -486,7 +299,7 @@ function series() {
 function updateStaleNotice() {
   const d = new Date(), pad = n => String(n).padStart(2, '0');
   const today = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
-  const expiredSel = state.selected.map(id => {
+  const expiredSel = state.selection.selected.map(id => {
     const m = byId(id); const sc = m ? schemeOf(m, id) : null;
     return sc && sc.valid_until && sc.valid_until < today ? sc.valid_until : '';
   }).filter(Boolean).sort();
@@ -506,21 +319,13 @@ function updateStaleNotice() {
 }
 
 function toggleModel(id) {
-  if (state.selected.includes(id)) {
-    if (state.selected.length <= 1) return;
-    state.selected = state.selected.filter(x => x !== id);
-  } else {
-    if (state.selected.length >= 10) return;
-    state.selected.push(id);
-  }
-  state._beforeSeats = null; // 手动改选后不再用「6 人以上」之前的旧选择回滚覆盖
+  if (!app.toggleModel(id)) return;
+  ui.beforeSeats = null; // 手动改选后不再用「6 人以上」之前的旧选择回滚覆盖
   renderAll();
 }
 // 调整已选车型顺序（卡片左右按钮与表头左右按钮共用）：卡片、表 1 / 表 2 列序同步；图表仍按裸车价排序
 function moveSelected(id, dir) {
-  const i = state.selected.indexOf(id), j = i + dir;
-  if (i < 0 || j < 0 || j >= state.selected.length) return;
-  [state.selected[i], state.selected[j]] = [state.selected[j], state.selected[i]];
+  if (!app.moveSelected(id, dir)) return;
   renderAll();
 }
 // 中文/字母混合排序（zh-Hans-CN：中文按拼音，字母按字符序列）
@@ -547,28 +352,28 @@ function renderFilters() {
   const brandRank = new Map(brands.map((b, i) => [b, i]));
   // 价位：多选（并集），再点一次取消；未选任何项时「全部」高亮
   document.getElementById('priceRow').innerHTML = PRICE_RANGES.map(r => {
-    const on = r.key === '全部' ? state.priceFilters.length === 0 : state.priceFilters.includes(r.key);
+    const on = r.key === '全部' ? ui.priceFilters.length === 0 : ui.priceFilters.includes(r.key);
     return `<button type="button" class="chip ${on ? 'on' : ''}" data-range="${r.key}" aria-pressed="${on}">${r.key}</button>`;
   }).join('');
   document.querySelectorAll('#priceRow .chip').forEach(b => b.onclick = () => {
     const k = b.dataset.range;
-    if (k === '全部') state.priceFilters = [];
-    else state.priceFilters = state.priceFilters.includes(k) ? state.priceFilters.filter(x => x !== k) : [...state.priceFilters, k];
+    if (k === '全部') ui.priceFilters = [];
+    else ui.priceFilters = ui.priceFilters.includes(k) ? ui.priceFilters.filter(x => x !== k) : [...ui.priceFilters, k];
     renderFilters();
   });
   // 厂商：同样多选（并集），再点一次取消
   document.getElementById('brandRow').innerHTML = brands.map(b => {
-    const on = b === '全部' ? state.brandFilters.length === 0 : state.brandFilters.includes(b);
+    const on = b === '全部' ? ui.brandFilters.length === 0 : ui.brandFilters.includes(b);
     return `<button type="button" class="chip ${on ? 'on' : ''}" data-brand="${esc(b)}" aria-pressed="${on}">${esc(b)}</button>`;
   }).join('');
   document.querySelectorAll('#brandRow .chip').forEach(b => b.onclick = () => {
     const k = b.dataset.brand;
-    if (k === '全部') state.brandFilters = [];
-    else state.brandFilters = state.brandFilters.includes(k) ? state.brandFilters.filter(x => x !== k) : [...state.brandFilters, k];
+    if (k === '全部') ui.brandFilters = [];
+    else ui.brandFilters = ui.brandFilters.includes(k) ? ui.brandFilters.filter(x => x !== k) : [...ui.brandFilters, k];
     renderFilters();
   });
-  const priceSel = PRICE_RANGES.filter(r => r.key !== '全部' && state.priceFilters.includes(r.key));
-  const brandSel = state.brandFilters;
+  const priceSel = PRICE_RANGES.filter(r => r.key !== '全部' && ui.priceFilters.includes(r.key));
+  const brandSel = ui.brandFilters;
   const priceOf = m => byId(m.id).price;
   // 价位内部多选取并集、厂商内部多选取并集，两者之间同时满足（AND）；价位按当前显示的裸车价判断（换电车型随所选电池方案联动）
   const brandPool = models.filter(m => !brandSel.length || brandSel.includes(m.brand));
@@ -578,7 +383,7 @@ function renderFilters() {
   const only6 = seatsEl && seatsEl.value === '6';
   const visible = brandPool.filter(m => priceOk(m) && (!only6 || seatOkModel(m)));
   const chipHtml = m => {
-    const sel = state.selected.includes(m.id);
+    const sel = state.selection.selected.includes(m.id);
     const noSc = !((m.schemes || []).length);
     return `<button type="button" class="chip ${sel ? 'selected' : ''}${noSc ? ' chip-noscheme' : ''}" data-id="${esc(m.id)}" aria-pressed="${sel}"${noSc ? ' title="暂无官方金融方案，选中后可手动填写方案"' : ''}>${esc(m.model)} · ${(priceOf(m)/10000).toFixed(2)}万${noSc ? ' · 暂无方案' : ''}</button>`;
   };
@@ -590,7 +395,7 @@ function renderFilters() {
     groups.get(key).push(m);
   });
   // 当前选中的系列若被筛选条件排除，就清掉选中态
-  if (state.seriesPick && !groups.has(state.seriesPick)) state.seriesPick = null;
+  if (ui.seriesPick && !groups.has(ui.seriesPick)) ui.seriesPick = null;
   const seriesLabelOf = items => {
     const m = items[0];
     if (brandSel.length === 1) return m.series;
@@ -606,8 +411,8 @@ function renderFilters() {
     const priceWho = priceSel.length ? priceSel.map(r => r.key).join(' / ') : '全部价位';
     seriesListEl.innerHTML = `<div class="muted">没有符合条件的车型（${esc(brandWho)} · ${esc(priceWho)}，收录车型价格 ${(lo / 10000).toFixed(2)}–${(hi / 10000).toFixed(2)} 万元）${only6 ? '；已按「6 人以上」只显示 6/7 座车型' : ''}，换组条件试试。</div>`;
     seriesSig = '';
-    state.seriesPage = 0;
-    state.seriesExpanded = false;
+    ui.seriesPage = 0;
+    ui.seriesExpanded = false;
     if (trimRowsEl) trimRowsEl.innerHTML = '';
   } else {
     // 系列排序：先按厂商（销量降序，同厂商相邻），同厂商内按系列名首字母升序（中文按拼音，比较前去掉品牌前缀）
@@ -618,7 +423,7 @@ function renderFilters() {
         || String(a[0]).localeCompare(String(b[0]));
     });
     seriesListEl.innerHTML = `<div class="chips">${seriesEntries.map(([key, items]) => {
-      const on = state.seriesPick === key;
+      const on = ui.seriesPick === key;
       const ps = items.map(priceOf);
       const lo = Math.min(...ps) / 10000, hi = Math.max(...ps) / 10000;
       const range = lo === hi ? `${lo.toFixed(2)}万` : `${lo.toFixed(2)}–${hi.toFixed(2)}万`;
@@ -626,18 +431,18 @@ function renderFilters() {
     }).join('')}</div><div class="seriespager" id="seriesPager"></div>`;
     // 筛选条件变化（可选系列集合变化）时回到第 1 页并收起「展开全部」
     const sig = seriesEntries.map(([k]) => k).join('\u0001');
-    if (sig !== seriesSig) { seriesSig = sig; state.seriesPage = 0; state.seriesExpanded = false; }
+    if (sig !== seriesSig) { seriesSig = sig; ui.seriesPage = 0; ui.seriesExpanded = false; }
     seriesListEl.querySelectorAll('.chip').forEach(b => b.onclick = () => {
       const k = b.dataset.series;
-      state.seriesPick = state.seriesPick === k ? null : k;
-      if (state.seriesPick) showModelPane('trim');
+      ui.seriesPick = ui.seriesPick === k ? null : k;
+      if (ui.seriesPick) showModelPane('trim');
       renderFilters();
     });
     applySeriesPager();
     if (trimRowsEl) {
-      if (state.seriesPick && groups.has(state.seriesPick)) {
+      if (ui.seriesPick && groups.has(ui.seriesPick)) {
         // 配置按售价升序，同价按配置名
-        const items = groups.get(state.seriesPick).slice().sort((a, b) => priceOf(a) - priceOf(b) || collateZh(pickTrimOf(a), pickTrimOf(b)));
+        const items = groups.get(ui.seriesPick).slice().sort((a, b) => priceOf(a) - priceOf(b) || collateZh(pickTrimOf(a), pickTrimOf(b)));
         trimRowsEl.innerHTML = `<div class="chips">${items.map(chipHtml).join('')}</div>`;
       } else {
         trimRowsEl.innerHTML = '';
@@ -645,12 +450,12 @@ function renderFilters() {
       trimRowsEl.querySelectorAll('.chip').forEach(b => b.onclick = () => toggleModel(b.dataset.id));
     }
   }
-  document.getElementById('selectedCount').textContent = `已选 ${state.selected.length} / 10 款`;
+  document.getElementById('selectedCount').textContent = `已选 ${state.selection.selected.length} / 10 款`;
   // 抽屉左侧导航小字摘要：「筛选」显示已选条件数，「系列」显示可选系列数，「配置」显示当前系列与配置数
-  const filterCount = state.priceFilters.length + state.brandFilters.length;
+  const filterCount = ui.priceFilters.length + ui.brandFilters.length;
   let trimSub = '未选系列';
-  if (state.seriesPick && groups.has(state.seriesPick)) {
-    const it = groups.get(state.seriesPick);
+  if (ui.seriesPick && groups.has(ui.seriesPick)) {
+    const it = groups.get(ui.seriesPick);
     trimSub = `${it[0].series} · ${it.length} 款`;
   }
   const dims = { dimFilterSub: filterCount ? `已选 ${filterCount} 项` : '全部', dimSeriesSub: `${groups.size} 个系列`, dimTrimSub: trimSub };
@@ -698,26 +503,26 @@ function applySeriesPager() {
     pager.innerHTML = '';
     return;
   }
-  if (state.seriesPage >= totalPages) state.seriesPage = totalPages - 1;
-  if (state.seriesPage < 0) state.seriesPage = 0;
-  if (state.seriesExpanded) {
+  if (ui.seriesPage >= totalPages) ui.seriesPage = totalPages - 1;
+  if (ui.seriesPage < 0) ui.seriesPage = 0;
+  if (ui.seriesExpanded) {
     chips.forEach(c => c.classList.remove('pg-hide'));
     pager.innerHTML = `<span class="pginfo" aria-live="polite">全部 ${total} 个系列</span><span class="spacer"></span><button type="button" class="pinbtn pgbtn" data-pg="collapse">收起</button>`;
   } else {
-    const [s, e] = pages[state.seriesPage];
+    const [s, e] = pages[ui.seriesPage];
     chips.forEach((c, i) => c.classList.toggle('pg-hide', i < s || i >= e));
-    pager.innerHTML = `<span class="pginfo" aria-live="polite">第 ${state.seriesPage + 1} / ${totalPages} 页 · 共 ${total} 个系列</span><span class="spacer"></span>`
-      + `<button type="button" class="pinbtn pgbtn" data-pg="prev" ${state.seriesPage === 0 ? 'disabled' : ''}>上一页</button>`
-      + `<button type="button" class="pinbtn pgbtn" data-pg="next" ${state.seriesPage === totalPages - 1 ? 'disabled' : ''}>下一页</button>`
+    pager.innerHTML = `<span class="pginfo" aria-live="polite">第 ${ui.seriesPage + 1} / ${totalPages} 页 · 共 ${total} 个系列</span><span class="spacer"></span>`
+      + `<button type="button" class="pinbtn pgbtn" data-pg="prev" ${ui.seriesPage === 0 ? 'disabled' : ''}>上一页</button>`
+      + `<button type="button" class="pinbtn pgbtn" data-pg="next" ${ui.seriesPage === totalPages - 1 ? 'disabled' : ''}>下一页</button>`
       + `<button type="button" class="pinbtn pgbtn" data-pg="expand">展开全部</button>`;
   }
   pager.querySelectorAll('[data-pg]').forEach(btn => {
     btn.onclick = () => {
       const act = btn.dataset.pg;
-      if (act === 'prev') state.seriesPage = Math.max(0, state.seriesPage - 1);
-      else if (act === 'next') state.seriesPage = Math.min(totalPages - 1, state.seriesPage + 1);
-      else if (act === 'expand') state.seriesExpanded = true;
-      else if (act === 'collapse') state.seriesExpanded = false;
+      if (act === 'prev') ui.seriesPage = Math.max(0, ui.seriesPage - 1);
+      else if (act === 'next') ui.seriesPage = Math.min(totalPages - 1, ui.seriesPage + 1);
+      else if (act === 'expand') ui.seriesExpanded = true;
+      else if (act === 'collapse') ui.seriesExpanded = false;
       applySeriesPager();
     };
   });
@@ -807,7 +612,7 @@ function policyComplianceCellHtml(p, sel) {
 function renderPolicyViews() {
   const policies = DATA.policies || [];
   const cps = compliancePolicies();
-  const sel = state.selected.map(id => ({ id, m: byId(id) })).filter(x => x.m);
+  const sel = state.selection.selected.map(id => ({ id, m: byId(id) })).filter(x => x.m);
   const meta = complianceMeta();
   const sumEl = document.getElementById('policySummary');
   if (sumEl) {
@@ -861,7 +666,7 @@ function renderPolicyViews() {
     sumEl.innerHTML = `<div class="polsum-head"><b>已选车型国标符合情况</b><span class="muted">共 ${cps.length} 项国标${meta.models ? ` · 已收录 ${meta.models} 款车型` : ''}</span></div>` +
       (cards ? `<div class="polsum-list">${cards}</div>` : '<div class="muted">未选择车型</div>') +
       `<div class="polsum-note muted">「符合」按厂商公开宣称达标或公开配置已具备的口径，不等于第三方认证，最终以机动车整车出厂合格证与工信部公告批次为准；未录入的车型显示「暂无记录」，按未核实处理，不计为符合或不符合。${meta.verifiedAt ? `数据核验日 ${esc(meta.verifiedAt)}。` : ''}</div>`;
-    // 左右移动：与已选车型卡片 / 表 1 / 表 2 共用 moveSelected() 与同一 state.selected 顺序
+    // 左右移动：与已选车型卡片 / 表 1 / 表 2 共用 moveSelected() 与同一 state.selection.selected 顺序
     sumEl.querySelectorAll('.sortbtn').forEach(btn => btn.onclick = () => moveSelected(btn.dataset.id, Number(btn.dataset.move)));
   }
   const body = document.getElementById('policyBody');
@@ -888,7 +693,7 @@ function pickModalBody(m, sc, ctx) {
   const phaseTxt = phaseTxtOf(sc);
   const segPct = v => (p.required > 0 ? (v / p.required * 100) : 0).toFixed(2);
   const share = v => p.required > 0 ? Math.round(v / p.required * 100) : 0;
-  const resRate = sx ? sx.resRate : (m.res_default ?? state.resRate);
+  const resRate = sx ? sx.resRate : (m.res_default ?? state.prefs.resRate);
   const resVal = sx ? sx.res : m.price * resRate / 100;
   const total = sx ? sx.cum[BASE_MONTHS] : null;
   const net = sx ? sx.net[BASE_MONTHS] : null;
@@ -1229,7 +1034,7 @@ function savePickPng(id) {
 }
 function renderPicks() {
   const c0 = cfg(), bs0 = budgetState();
-  document.getElementById('picks').innerHTML = state.selected.map((id, i) => {
+  document.getElementById('picks').innerHTML = state.selection.selected.map((id, i) => {
     const raw = rawById(id);
     const m = byId(id), sc = schemeOf(m, id);
     const bm = m.battery_selected;
@@ -1238,8 +1043,8 @@ function renderPicks() {
       ? `<div class="field"><label>电池方案</label><select data-battery="${esc(id)}">${m.battery_modes.map(b => `<option value="${esc(b.id)}" ${b.id === bm.id ? 'selected' : ''}>${esc(b.name)}${b.recommended ? '（推荐）' : ''}</option>`).join('')}</select></div>`
       : '';
     const sortActs = `<button type="button" class="sortbtn" data-move="-1" data-id="${esc(id)}" title="左移（卡片、表 1、表 2 同步；图表按价格排序不受影响）" aria-label="左移 ${esc(m.brand)} ${esc(m.model)}" ${i === 0 ? 'disabled' : ''}>←</button>
-      <button type="button" class="sortbtn" data-move="1" data-id="${esc(id)}" title="右移（卡片、表 1、表 2 同步；图表按价格排序不受影响）" aria-label="右移 ${esc(m.brand)} ${esc(m.model)}" ${i === state.selected.length - 1 ? 'disabled' : ''}>→</button>
-      <button type="button" class="delbtn" data-del="${esc(id)}" title="移除该车型" aria-label="移除 ${esc(m.brand)} ${esc(m.model)}" ${state.selected.length <= 1 ? 'disabled' : ''}>×</button>`;
+      <button type="button" class="sortbtn" data-move="1" data-id="${esc(id)}" title="右移（卡片、表 1、表 2 同步；图表按价格排序不受影响）" aria-label="右移 ${esc(m.brand)} ${esc(m.model)}" ${i === state.selection.selected.length - 1 ? 'disabled' : ''}>→</button>
+      <button type="button" class="delbtn" data-del="${esc(id)}" title="移除该车型" aria-label="移除 ${esc(m.brand)} ${esc(m.model)}" ${state.selection.selected.length <= 1 ? 'disabled' : ''}>×</button>`;
     const toggleLabel = manualDraft && manualDraft.modelId === id ? '收起手动方案' : (manualList.length ? '管理手动方案' : '＋ 手动方案');
     const manualToggle = `<button type="button" class="pinbtn manual-toggle" data-manual-toggle="${esc(id)}">${toggleLabel}</button>`;
     const listHtml = manualList.length
@@ -1330,7 +1135,7 @@ function renderPicks() {
   }).join('');
   // 方案下拉：切换并持久化（renderAll 内写 cfc-selection）
   document.querySelectorAll('#picks select[data-id]').forEach(sel => sel.onchange = () => {
-    state.scheme[sel.dataset.id] = sel.value;
+    state.selection.scheme[sel.dataset.id] = sel.value;
     renderAll();
   });
   document.querySelectorAll('#picks .sortbtn').forEach(btn => btn.onclick = () => moveSelected(btn.dataset.id, Number(btn.dataset.move)));
@@ -1339,13 +1144,13 @@ function renderPicks() {
   document.querySelectorAll('#picks [data-detail]').forEach(btn => btn.onclick = () => openPickModal(btn.dataset.detail, btn));
   document.querySelectorAll('#picks select[data-battery]').forEach(sel => sel.onchange = () => {
     const id = sel.dataset.battery;
-    const cur = state.scheme[id], prevDef = DEFAULT_SCHEME[id];
-    state.battery[id] = sel.value;
+    const cur = state.selection.scheme[id], prevDef = app.defaultSchemeOf(id);
+    state.selection.battery[id] = sel.value;
     refreshDefaultScheme(id); // 按新电池方案的方案列表重算默认
     // 与「用户手动选过的方案不跟随默认」全局规则一致：当前方案为空或仍等于旧默认 → 跟随新默认；
     // 否则保留用户选择（仅当该方案在新电池方案下不存在时才回退新默认）
-    if (cur == null || cur === prevDef) state.scheme[id] = DEFAULT_SCHEME[id];
-    else if (!(((viewOf(rawById(id)) || {}).schemes) || []).some(s => s.id === cur)) state.scheme[id] = DEFAULT_SCHEME[id];
+    if (cur == null || cur === prevDef) state.selection.scheme[id] = app.defaultSchemeOf(id);
+    else if (!(((viewOf(rawById(id)) || {}).schemes) || []).some(s => s.id === cur)) state.selection.scheme[id] = app.defaultSchemeOf(id);
     renderAll();
   });
   // 手动方案：展开 / 收起表单
@@ -1367,13 +1172,13 @@ function renderPicks() {
     const list = getManualSchemes(id);
     const sc = list.find(x => x.id === sid);
     if (!sc || !window.confirm(`删除手动方案「${sc.name}」？`)) return;
-    manualByModel[id] = list.filter(x => x.id !== sid);
-    if (!manualByModel[id].length) delete manualByModel[id];
+    state.selection.manualByModel[id] = list.filter(x => x.id !== sid);
+    if (!state.selection.manualByModel[id].length) delete state.selection.manualByModel[id];
     saveManualStore();
     if (manualDraft && manualDraft.modelId === id && manualDraft.editId === sid) manualDraft = null;
     refreshDefaultScheme(id);
     const avail = (viewOf(rawById(id)).schemes) || [];
-    if (!avail.some(s => s.id === state.scheme[id])) state.scheme[id] = avail.some(s => s.id === DEFAULT_SCHEME[id]) ? DEFAULT_SCHEME[id] : (avail[0] ? avail[0].id : null);
+    if (!avail.some(s => s.id === state.selection.scheme[id])) state.selection.scheme[id] = avail.some(s => s.id === app.defaultSchemeOf(id)) ? app.defaultSchemeOf(id) : (avail[0] ? avail[0].id : null);
     renderAll();
   });
   document.querySelectorAll('#picks [data-mf-cancel]').forEach(btn => btn.onclick = () => { manualDraft = null; renderPicks(); });
@@ -1416,13 +1221,13 @@ function renderPicks() {
       }
       const id = manualDraft ? manualDraft.modelId : null;
       if (!id) return;
-      const list = (manualByModel[id] || []).slice();
+      const list = (state.selection.manualByModel[id] || []).slice();
       const idx = list.findIndex(x => x.id === res.scheme.id);
       if (idx >= 0) list[idx] = res.scheme; else list.push(res.scheme);
-      manualByModel[id] = list;
+      state.selection.manualByModel[id] = list;
       saveManualStore();
       refreshDefaultScheme(id);
-      state.scheme[id] = res.scheme.id;
+      state.selection.scheme[id] = res.scheme.id;
       manualDraft = null;
       renderAll();
     };
@@ -1473,7 +1278,7 @@ function tickLabel(v) {
 // 月均养车成本 = ② 固定开销 + ③ 浮动开销（不含月供；不含首年保险与提车一次性）
 function renderFixedSums(c) {
   const set = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
-  const models = state.selected.map(id => byId(id)).filter(Boolean);
+  const models = state.selection.selected.map(id => byId(id)).filter(Boolean);
   // 卡片展示只保留「类别 + 当前金额」，不再输出拆分明细与解释性小字
   // 停车
   set('sumPark', `约 ${yuan(c.parkHome + c.parkWork + c.parkTemp)}/月`);
@@ -1509,7 +1314,7 @@ function renderFixedSums(c) {
     set('sumUpfront', '选择车型后显示');
     set('sumResale', '选择车型后显示');
   } else {
-    set('sumResale', `约 ${sumRange(models.map(m => m.price * (m.res_default ?? state.resRate) / 100))}`);
+    set('sumResale', `约 ${sumRange(models.map(m => m.price * (m.res_default ?? state.prefs.resRate) / 100))}`);
     const charger = c.chargerFee || 0;
     if (c.incTax || charger > 0) {
       const upfront = models.map(m => taxOf(m.price, c) + charger);
@@ -1528,7 +1333,7 @@ function renderFixedSums(c) {
     set('sumOnceDetail', '');
     set('sumResaleDetail', '');
   } else {
-    const rows = state.selected.map(id => {
+    const rows = state.selection.selected.map(id => {
       const m = byId(id), sc = schemeOf(m, id);
       if (!m || !sc) return null;
       return { m, sc, p: costParts(m, sc, c) };
@@ -1539,7 +1344,7 @@ function renderFixedSums(c) {
       set('sumLoanDetail', '所选车型暂无可用金融方案：请在车型卡片里添加手动方案后查看月供与提车一次性汇总。');
       set('sumVarDetail', '');
       set('sumOnceDetail', '');
-      set('sumResaleDetail', `5 年后卖车可变现（残值）约 ${sumRange(models.map(x => x.price * (x.res_default ?? state.resRate) / 100))}（卖车回血，不是额外收益，不算开支）。`);
+      set('sumResaleDetail', `5 年后卖车可变现（残值）约 ${sumRange(models.map(x => x.price * (x.res_default ?? state.prefs.resRate) / 100))}（卖车回血，不是额外收益，不算开支）。`);
     } else {
       // ① 车本身月供（月供峰值）+ 尾款提示
       set('sumLoan', `约 ${sumRange(rows.map(x => x.p.peak))}/月`);
@@ -1558,11 +1363,11 @@ function renderFixedSums(c) {
       set('sumVarDetail', `浮动开销（随车型）= ${energyTxt} + ${insTxt}${baasTxt}${noEnergyTxt}。`);
       // 提车一次性与残值（不计入每月三件事）
       set('sumOnceDetail', `提车一次性约 ${sumRange(rows.map(x => x.p.upfront))}：首付约 ${sumRange(rows.map(x => x.p.down))} + 首年保险${c.incIns ? '约 ' + sumRange(rows.map(x => x.p.ins1)) : '未计入'} + 购置税与上牌${c.incTax ? '约 ' + sumRange(rows.map(x => x.p.tax)) : '未计入'} + 家充桩 ${yuan(c.chargerFee || 0)}。`);
-      set('sumResaleDetail', `5 年后卖车可变现（残值）约 ${sumRange(rows.map(x => x.m.price * (x.m.res_default ?? state.resRate) / 100))}（卖车回血，不是额外收益，不算开支）。`);
+      set('sumResaleDetail', `5 年后卖车可变现（残值）约 ${sumRange(rows.map(x => x.m.price * (x.m.res_default ?? state.prefs.resRate) / 100))}（卖车回血，不是额外收益，不算开支）。`);
     }
   }
 }
-function budgetState() { return Core.budget.budgetState(snapshotCfgDom()); }
+const budgetState = () => app.budget();
 // 单个车型方案的预算承受判断：每月最低需要（车本身月供峰值 + 固定开销 + 浮动开销）对比建议上限 / 月稳定结余
 // 预算承受的语义判断（ok / tight / over）在 Core.budget.afford；这里只组装页面展示用的文案与样式类
 function affordOf(m, sc, c, bs) {
@@ -1582,10 +1387,10 @@ function renderGate(c) {
   const set = (id, txt) => { const e = document.getElementById(id); if (e) e.textContent = txt; };
   set('sumCap', `${yuan(bs.cap)}/月`);
   // 期望月供（月供视图）/ 全款预期支出（持有、回血视图）随视图切换，避免把全款预算标成「月供」
-  const isCumView = state.view !== 'monthly';
+  const isCumView = state.prefs.view !== 'monthly';
   const budgetLabelEl = document.getElementById('sumBudgetLabel');
   if (budgetLabelEl) budgetLabelEl.textContent = isCumView ? '全款预期支出（图表参考线）' : '期望月供（图表参考线）';
-  set('sumBudget', isCumView ? yuan(state.budget) : `${yuan(state.budget)}/月`);
+  set('sumBudget', isCumView ? yuan(app.currentBudget()) : `${yuan(app.currentBudget())}/月`);
   if (!el) return;
   // 这里只展示与钱有关的结论（车型可承受性标注在车型卡片上）
   el.innerHTML = `<div>可承受 ≤ <b>${yuan(bs.cap)}/月</b> · 偏紧 ≤ <b>${yuan(bs.surplus)}/月</b> · 超预算 &gt; <b>${yuan(bs.surplus)}/月</b></div>`;
@@ -1634,7 +1439,7 @@ function renderSelfCheck() {
   const lines = [];
   if (seats === '6') {
     const compat = DATA.models.filter(seatOkModel).length;
-    const badSel = state.selected.map(id => byId(id)).filter(m => m && !seatOkModel(m));
+    const badSel = state.selection.selected.map(id => byId(id)).filter(m => m && !seatOkModel(m));
     lines.push('<b>6 人以上</b>：下方车型已自动筛选 6/7 座（本页当前收录 ' + compat + ' 款）；' + (badSel.length ? '已选中还有 ' + badSel.length + ' 款非 6/7 座，需移除。' : '已选车型均符合 6/7 座。'));
   }
   else if (seats === '5') lines.push('<b>5 人满载</b>：重点看后排宽度、地台是否全平与后备厢空间。');
@@ -1654,7 +1459,7 @@ function renderParts() {
   const el = document.getElementById('partsView');
   if (!el) return;
   const c = cfg(), bs = budgetState();
-  const rows = state.selected.map((id, i) => {
+  const rows = state.selection.selected.map((id, i) => {
     const m = byId(id), sc = schemeOf(m, id);
     if (!m || !sc) return null;
     const p = costParts(m, sc, c);
@@ -1664,8 +1469,8 @@ function renderParts() {
     el.innerHTML = '<div class="muted parts-empty">暂无可对比车型：请先在「2. 车型选择」中勾选车型。</div>';
     return;
   }
-  // 两条月供参考线：期望月供（用户设置，#budget / state.monthlyBudget）与建议上限（算出 = 月稳定结余 × (1 − 余量)）
-  const expectVal = Number(state.monthlyBudget) || 0;
+  // 两条月供参考线：期望月供（用户设置，#budget / state.prefs.monthlyBudget）与建议上限（算出 = 月稳定结余 × (1 − 余量)）
+  const expectVal = Number(state.prefs.monthlyBudget) || 0;
   const maxV = Math.max(...rows.map(r => r.p.required), bs.cap, expectVal, 1);
   const scaleMax = maxV * 1.05;
   const pct = v => (v / scaleMax * 100).toFixed(2);
@@ -1708,7 +1513,7 @@ function renderParts() {
 function renderChart() {
   // series() 按「已选车型」自定义顺序返回（颜色、卡片与表 1/表 2 列都与它一致）；
   // 图表（曲线与图例）固定按裸车价从低到高排序，不跟随卡片的自定义左右顺序
-  const sSel = series(), isMonthly = state.view === 'monthly', isNet = state.view === 'net';
+  const sSel = series(), isMonthly = state.prefs.view === 'monthly', isNet = state.prefs.view === 'net';
   const s = sSel.slice().sort((a, b) => a.model.price - b.model.price || String(a.model.id).localeCompare(String(b.model.id)));
   const arrs = s.map(x => isMonthly ? x.cf.slice() : isNet ? x.net.slice() : x.cum.slice());
   const c = cfg();
@@ -1728,27 +1533,27 @@ function renderChart() {
   const W = 1000, H = 380, L = 62, R = 16, T = 20, B = 34, plotH = H - T - B;
   const X = m => L + (W - L - R) * m / HORIZON;
 
-  const showBudgetOn = state.showExpect && state.budget > 0;
+  const showBudgetOn = state.prefs.showExpect && app.currentBudget() > 0;
   // 图表附近的参考线开关（取消原「在图表显示」复选框，默认显示；仅此处可隐藏）
   const toggleExpect = document.getElementById('toggleExpect');
   if (toggleExpect) {
-    const noValue = state.budget <= 0;
-    toggleExpect.textContent = noValue ? '参考线未显示' : (isMonthly ? (state.showExpect ? '隐藏期望月供' : '显示期望月供') : (state.showExpect ? '隐藏全款预期支出' : '显示全款预期支出'));
+    const noValue = app.currentBudget() <= 0;
+    toggleExpect.textContent = noValue ? '参考线未显示' : (isMonthly ? (state.prefs.showExpect ? '隐藏期望月供' : '显示期望月供') : (state.prefs.showExpect ? '隐藏全款预期支出' : '显示全款预期支出'));
     toggleExpect.title = isMonthly ? '显示或隐藏图表中的期望月供参考线' : '显示或隐藏图表中的全款预期支出参考线';
-    toggleExpect.setAttribute('aria-pressed', state.showExpect ? 'true' : 'false');
-    toggleExpect.classList.toggle('off', !state.showExpect || noValue);
+    toggleExpect.setAttribute('aria-pressed', state.prefs.showExpect ? 'true' : 'false');
+    toggleExpect.classList.toggle('off', !state.prefs.showExpect || noValue);
     toggleExpect.disabled = noValue;
   }
   // 每月成本含第0月首付：若首付远高于月供，使用断轴，避免压扁月供曲线；隐藏参考线时预算值不参与纵轴范围
-  const maxAll = Math.max(...arrs.flat(), showBudgetOn ? state.budget : 0, 1000);
-  const maxMonthly = Math.max(...arrs.map(a => Math.max(...a.slice(1))), showBudgetOn ? state.budget : 0, 1000);
+  const maxAll = Math.max(...arrs.flat(), showBudgetOn ? app.currentBudget() : 0, 1000);
+  const maxMonthly = Math.max(...arrs.map(a => Math.max(...a.slice(1))), showBudgetOn ? app.currentBudget() : 0, 1000);
   // 纵轴刻度：线性 / 纵轴分段（仅每月成本）/ 对数（全部视图，上限随实际最大值浮动）
   const scaleRow = document.getElementById('scaleRow');
   const segBtn = scaleRow ? scaleRow.querySelector('[data-scale="seg"]') : null;
   if (segBtn) segBtn.style.display = isMonthly ? '' : 'none';
   // 数值过大（如误填上千万）时分段刻度会生成大量网格线并挤爆刻度文字，自动退回线性展示
-  const segMode = isMonthly && state.scale === 'seg' && maxAll <= 1000000;
-  const logMode = state.scale === 'log';
+  const segMode = isMonthly && state.prefs.scale === 'seg' && maxAll <= 1000000;
+  const logMode = state.prefs.scale === 'log';
   // 非每月成本视图不显示「纵轴分段」按钮；此时若之前选的是分段，按线性展示并高亮「线性」
   document.querySelectorAll('[data-scale]').forEach(b => {
     const active = b.dataset.scale === 'log' ? logMode
@@ -1767,7 +1572,7 @@ function renderChart() {
   // 上限取不小于当前数据（含可见的预期支出参考线）最大值的下一个刻度
   const LOG_MIN = 1000, LOG_BREAKS = [];
   for (let e = 3; e <= 8; e++) { LOG_BREAKS.push(Math.pow(10, e)); LOG_BREAKS.push(3 * Math.pow(10, e)); }
-  const logMaxVal = Math.max(...arrs.flat(), showBudgetOn ? state.budget : 0, LOG_MIN);
+  const logMaxVal = Math.max(...arrs.flat(), showBudgetOn ? app.currentBudget() : 0, LOG_MIN);
   let logTop = LOG_BREAKS.find(v => v >= logMaxVal) || LOG_BREAKS[LOG_BREAKS.length - 1];
   if (logTop <= LOG_MIN) logTop = LOG_BREAKS[LOG_BREAKS.indexOf(LOG_MIN) + 1] || 30000;
   const logSpan = Math.log10(logTop) - Math.log10(LOG_MIN);
@@ -1845,7 +1650,7 @@ function renderChart() {
   });
   // 参考线与标签胶囊画在曲线之后（避免被曲线/渐变填充压住）；左右避让用实测文字宽
   if (showBudgetOn) {
-    const y = Y(state.budget), label = `${isMonthly ? '期望月供' : '全款预期支出'} ${yuan(state.budget)}`;
+    const y = Y(app.currentBudget()), label = `${isMonthly ? '期望月供' : '全款预期支出'} ${yuan(app.currentBudget())}`;
     const w = measureSvgText(label, 10.5) + 18;
     const rectTop = Math.max(1, y - 19), rectBottom = y - 2;
     const overlapScore = x0 => {
@@ -1871,8 +1676,8 @@ function renderChart() {
     g += `<rect x="${boxX.toFixed(1)}" y="${rectTop.toFixed(1)}" width="${w.toFixed(1)}" height="17" rx="8.5" class="limbg"/>`;
     g += `<text x="${(useLeft ? boxX + 9 : boxX + w - 9).toFixed(1)}" y="${textY.toFixed(1)}" text-anchor="${useLeft ? 'start' : 'end'}" font-size="10.5" class="limtext">${label}</text>`;
   }
-  if (state.pinMonth !== null) {
-    const pm = state.pinMonth, px = X(pm);
+  if (ui.pinMonth !== null) {
+    const pm = ui.pinMonth, px = X(pm);
     const pinX = Math.max(0, Math.min(px - 24, W - 48 - 2));
     g += `<line x1="${px.toFixed(1)}" y1="${T}" x2="${px.toFixed(1)}" y2="${H-B}" class="pinline" stroke-width="1.3" opacity="0.45"/>`;
     g += `<rect x="${pinX.toFixed(1)}" y="${T-18}" width="48" height="17" rx="8.5" class="pinbg"/>`;
@@ -1893,15 +1698,15 @@ function renderChart() {
     const total = isNet ? x.net[BASE_MONTHS] : x.cum[BASE_MONTHS];
     // 每月成本视图按 5 年 60 个月统计：首月 = 提车一次性（t=0）+ 第 1 个月支出（t=1），其后 t=2..60 各一个月
     const over = isMonthly
-      ? (arrs[i][0] + arrs[i][1] > state.budget ? 1 : 0) + arrs[i].slice(2, BASE_MONTHS + 1).filter(v => v > state.budget).length
-      : arrs[i].slice(1, BASE_MONTHS + 1).filter(v => v > state.budget).length;
+      ? (arrs[i][0] + arrs[i][1] > app.currentBudget() ? 1 : 0) + arrs[i].slice(2, BASE_MONTHS + 1).filter(v => v > app.currentBudget()).length
+      : arrs[i].slice(1, BASE_MONTHS + 1).filter(v => v > app.currentBudget()).length;
     return `<span><i style="background:${x.color}"></i>
       ${esc(x.model.brand)} ${esc(x.model.model)}（${esc(x.scheme.name)}）· ${isNet ? '5 年回血成本（净支出）' : '5 年'} ${yuan(total)}
       ${showBudgetOn ? ` · ${isMonthly ? '超上限' : '超全款预算'} ${over} 月` : ''}</span>`;
   }).join('');
   const styleNote = isNet
     ? '回血成本 = 假设在本月卖车，卖车回血后自己最终承担的养车成本（净支出，不是卖车能拿回的钱）= 截至该月已花出的钱 + 剩余未还月供与尾款 − 该月卖车残值估算（假设卖车时结清剩余月供，不考虑提前还款减免利息；数值越高表示到这个月为止为这台车净掏的钱越多）；残值按 0 月裸车价 → 60 月「裸车价 × 残值率」匀速折旧，60 月后按同斜率继续（最低 0）；残值率统一用上方「残值率 %」（默认 35%，全部车型同一假设；有核实来源的车型残值数据才单独覆盖）。'
-    : (state.view === 'cumulative' ? '持有成本 = 一直用车的实际累计支出，不扣残值（第 60 月与表 1「5 年总支出」一致）。' : '') +
+    : (state.prefs.view === 'cumulative' ? '持有成本 = 一直用车的实际累计支出，不扣残值（第 60 月与表 1「5 年总支出」一致）。' : '') +
       '实线＝贷款期内（含月供）｜虚线＝已还完车贷（不含月供，衔接处同样平滑）；浮窗中实心点＝该月仍在实线（贷款期内），空心点＝虚线（已还完车贷）。';
   const insNote = !c.incIns
     ? '保险未计入（勾选「计入保险费预估」后才计入）。'
@@ -1929,7 +1734,7 @@ function renderChart() {
       const solid = m <= x.scheme.term;
       return { v: arrs[i][m], html: `<span class="tipdot ${solid ? 'solid' : 'hollow'}" style="--c:${x.color}" aria-hidden="true"></span> ${esc(x.model.brand)} ${esc(x.model.model)}：${yuan(arrs[i][m])}` };
     });
-    if (limitOn) rows.push({ v: state.budget, html: `<span class="tipref">┄</span> 参考线（${limitLabel}）：${yuan(state.budget)}` });
+    if (limitOn) rows.push({ v: app.currentBudget(), html: `<span class="tipref">┄</span> 参考线（${limitLabel}）：${yuan(app.currentBudget())}` });
     rows.sort((a, b) => b.v - a.v);
     return `<b>第 ${m} 月${isNet ? ' · 回血成本（净支出）' : ''}</b><br>` + rows.map(r => r.html).join('<br>') +
       (isMonthly && c.incIns && c.insMode === 'annual' && m >= 13 && (m - 13) % 12 === 0 ? '<br><span class="tipnote">本月含当年续保保费</span>' : '') +
@@ -1966,7 +1771,7 @@ function renderChart() {
     const segs = [];
     for (let i = 0; i < s.length; i++) for (let k = 0; k < HORIZON; k++)
       segs.push([X(k), Y(arrs[i][k]), X(k + 1), Y(arrs[i][k + 1])]);
-    const refY = limitOn ? Y(state.budget) : null;
+    const refY = limitOn ? Y(app.currentBudget()) : null;
     const overlap = (a1, a2, b1, b2) => a1 <= b2 && a2 >= b1;
     const penalty = (lx, ly) => {
       const x1 = (lx - r.left) / sx, x2 = (lx + tw - r.left) / sx;
@@ -1997,7 +1802,7 @@ function renderChart() {
     tip.style.top = Math.round(best[1] - pr.top) + 'px';
   };
   document.getElementById('hit').onmousemove = e => {
-    if (state.pinMonth !== null) return; // 固定标尺后浮窗停在标尺线旁，不跟随鼠标
+    if (ui.pinMonth !== null) return; // 固定标尺后浮窗停在标尺线旁，不跟随鼠标
     const m = monthFromEvent(e);
     cross.setAttribute('x1', X(m)); cross.setAttribute('x2', X(m)); cross.setAttribute('visibility','visible');
     tip.innerHTML = tipHtml(m);
@@ -2008,16 +1813,16 @@ function renderChart() {
     tip.style.top = (Math.max(8, Math.min(e.clientY + 14, innerHeight - th - 8)) - pr.top) + 'px';
   };
   document.getElementById('hit').onmouseleave = () => {
-    if (state.pinMonth !== null) return; // 固定标尺的浮窗离开图表后保持显示
+    if (ui.pinMonth !== null) return; // 固定标尺的浮窗离开图表后保持显示
     tip.style.display = 'none';
     cross.setAttribute('visibility', 'hidden');
   };
   document.getElementById('hit').onclick = e => {
     const m = monthFromEvent(e);
-    state.pinMonth = state.pinMonth === m ? null : m;
+    ui.pinMonth = ui.pinMonth === m ? null : m;
     renderChart();
   };
-  if (state.pinMonth !== null) placePinnedTip(state.pinMonth);
+  if (ui.pinMonth !== null) placePinnedTip(ui.pinMonth);
   else tip.style.display = 'none';
   saveViewState();
   renderTables();
@@ -2083,7 +1888,7 @@ function renderTables() {
       peak: p.peak, fixed: p.fixed, variable: p.variable, required: p.required, insMonthly: p.insMonthly, baas: p.baas, energyNote: p.energyNote,
       affStatus: affT.status, affCls: affT.cls, affDiff: affT.diff, cap: bsT.cap,
       avgCash: total / BASE_MONTHS, avgNet: net / BASE_MONTHS,
-      over: (x.cf[0] + x.cf[1] > state.monthlyBudget ? 1 : 0) + x.cf.slice(2, BASE_MONTHS + 1).filter(v => v > state.monthlyBudget).length,
+      over: (x.cf[0] + x.cf[1] > state.prefs.monthlyBudget ? 1 : 0) + x.cf.slice(2, BASE_MONTHS + 1).filter(v => v > state.prefs.monthlyBudget).length,
       src: sc.source, collected: sc.collected_at, until: sc.valid_until,
       status: sc.verify_status === 'official' ? '官方' : sc.verify_status === 'manual' ? '手动填写' : '媒体转述', note: sc.note, isManual: sc.verify_status === 'manual',
       specStatus: x.model.spec_verify_status === 'official' ? '官方' : '媒体转述', specCollected: x.model.spec_collected_at
@@ -2173,17 +1978,15 @@ function renderTables() {
 }
 // 只同步视图相关 DOM 与预算输入值，不触发重绘（首屏初始化与 setView 共用，避免首屏连续重绘两次）
 function syncViewUi(v) {
-  state.view = v;
+  app.applyInitialView(v);
   document.querySelectorAll('[data-view]').forEach(x => x.classList.toggle('on', x.dataset.view === v));
   const isCum = v !== 'monthly';
   document.getElementById('budgetLabel').textContent = isCum ? '全款预期支出 ¥' : '期望月供 ¥';
-  state.budget = isCum ? state.totalBudget : state.monthlyBudget;
-  document.getElementById('budget').value = state.budget;
+  document.getElementById('budget').value = app.currentBudget();
 }
 function setView(v) {
   // 固定默认：期望月供 5000、全款预期支出 250000；月供视图独占月供预算，持有成本与回血成本共用全款预算
-  if (state.view === 'monthly') state.monthlyBudget = state.budget;
-  else state.totalBudget = state.budget;
+  app.setView(v);
   syncViewUi(v);
   renderChart();
   saveViewState();
@@ -2193,44 +1996,39 @@ function renderAll() { renderFilters(); renderPicks(); renderChart(); renderPoli
 document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => { setView(b.dataset.view); saveViewState(); });
 // 纵轴刻度：线性 / 纵轴分段（仅每月成本）/ 对数（全部视图）
 document.querySelectorAll('[data-scale]').forEach(b => b.onclick = () => {
-  state.scale = b.dataset.scale;
-  document.querySelectorAll('[data-scale]').forEach(x => x.classList.toggle('on', x.dataset.scale === state.scale));
+  app.setScale(b.dataset.scale);
+  document.querySelectorAll('[data-scale]').forEach(x => x.classList.toggle('on', x.dataset.scale === state.prefs.scale));
   renderChart();
   saveViewState();
 });
 // 保险缴费方式：按年实缴 / 平摊到每月（写入 cfc-insMode，可持久化）
 document.querySelectorAll('[data-insmode]').forEach(b => {
-  b.classList.toggle('on', b.dataset.insmode === state.insMode);
+  b.classList.toggle('on', b.dataset.insmode === state.prefs.insMode);
   b.onclick = () => {
-    state.insMode = b.dataset.insmode;
-    try { localStorage.setItem('cfc-insMode', state.insMode); } catch (e) {}
-    document.querySelectorAll('[data-insmode]').forEach(x => x.classList.toggle('on', x.dataset.insmode === state.insMode));
+    app.setInsMode(b.dataset.insmode);
+    document.querySelectorAll('[data-insmode]').forEach(x => x.classList.toggle('on', x.dataset.insmode === state.prefs.insMode));
     renderChart();
     saveViewState();
   };
 });
-document.getElementById('budget').oninput = e => { state.budget = Number(e.target.value) || 0; if (state.view === 'monthly') state.monthlyBudget = state.budget; else state.totalBudget = state.budget; renderChart(); saveViewState(); };
+document.getElementById('budget').oninput = e => { app.setBudgetInput(e.target.value); renderChart(); saveViewState(); };
 const toggleExpect = document.getElementById('toggleExpect');
-if (toggleExpect) toggleExpect.onclick = () => { state.showExpect = !state.showExpect; renderChart(); saveViewState(); };
-document.getElementById('clearSelected').onclick = () => { state.selected = []; state.pinMonth = null; state._beforeSeats = null; renderAll(); };
+if (toggleExpect) toggleExpect.onclick = () => { app.toggleShowExpect(); renderChart(); saveViewState(); };
+document.getElementById('clearSelected').onclick = () => { app.clearSelected(); ui.pinMonth = null; ui.beforeSeats = null; renderAll(); };
 document.getElementById('defaultSelected').onclick = () => {
-  state.selected = defaultIds();
-  state.battery = {};
-  DATA.models.forEach(m => { const ds = pickDefaultScheme(viewOf(m)); DEFAULT_SCHEME[m.id] = ds ? ds.id : null; });
-  state.selected.forEach(id => state.scheme[id] = DEFAULT_SCHEME[id]);
-  state.pinMonth = null;
-  state._beforeSeats = null;
-  state.brandFilters = [];
-  state.priceFilters = [];
-  state.seriesPick = null;
+  app.selectDefault();
+  ui.pinMonth = null;
+  ui.beforeSeats = null;
+  ui.brandFilters = [];
+  ui.priceFilters = [];
+  ui.seriesPick = null;
   // 「6 人以上」筛选下点「默认」：默认 5 款多为 5 座，候选会被筛空；重置为 1–2 人再选默认
   const seatsEl = document.getElementById('seats');
-  if (seatsEl && seatsEl.value === '6') seatsEl.value = '1';
+  if (seatsEl && seatsEl.value === '6') { seatsEl.value = '1'; app.setProfileField('seats', '1'); }
   renderAll();
 };
 document.getElementById('resRate').oninput = e => {
-  state.resRate = Number(e.target.value) || 0;
-  try { localStorage.setItem('cfc-resRate', e.target.value); } catch (err) {}
+  app.setResRate(e.target.value);
   renderChart();
 };
 // 选车型自检与固定开销自动联动：不再重复填两遍
@@ -2287,16 +2085,16 @@ document.getElementById('resRate').oninput = e => {
   if (se) se.addEventListener('change', () => {
     if (se.value === '6') {
       const compat = DATA.models.filter(seatOkModel).map(m => m.id);
-      if (compat.length && !state.selected.some(id => compat.includes(id))) {
-        state._beforeSeats = state.selected.slice();
-        state.selected = compat.slice(0, 10);
-        state.pinMonth = null;
+      if (compat.length && !state.selection.selected.some(id => compat.includes(id))) {
+        ui.beforeSeats = state.selection.selected.slice();
+        state.selection.selected = compat.slice(0, 10);
+        ui.pinMonth = null;
         renderAll();
       }
-    } else if (state._beforeSeats) {
-      state.selected = state._beforeSeats.slice();
-      state._beforeSeats = null;
-      state.pinMonth = null;
+    } else if (ui.beforeSeats) {
+      state.selection.selected = ui.beforeSeats.slice();
+      ui.beforeSeats = null;
+      ui.pinMonth = null;
       renderAll();
     }
   });
@@ -2305,8 +2103,9 @@ CFG_KEYS.forEach(k => {
   const el = document.getElementById(k);
   if (!el) return;
   el.oninput = el.onchange = () => {
+    CFG_KEYS.forEach(k2 => { const e2 = document.getElementById(k2); if (e2) app.setProfileField(k2, e2.type === 'checkbox' ? e2.checked : e2.value); });
     // 切换大区时先重填省份下拉（默认该大区第一个省份），再按实际省份重算
-    if (k === 'area') fillProvinceOptions(el.value, null);
+    if (k === 'area') { fillProvinceOptions(el.value, null); app.setArea(el.value); }
     // 固定开销 / 预算变化可能改变「默认推荐方案」（钱最少可承受才选它，否则月供压力最小）；
     // 用户手动改过的方案不跟随；方案变了要重绘卡片（下拉选中项与统计数字）
     const schemeChanged = recomputeDefaultSchemes();
@@ -2381,18 +2180,18 @@ document.addEventListener('click', e => {
   const tipEl = document.getElementById('tip'), crossEl = document.getElementById('cross');
   if (tipEl) tipEl.style.display = 'none';
   if (crossEl) crossEl.setAttribute('visibility', 'hidden');
-  if (state.pinMonth !== null) { state.pinMonth = null; renderChart(); }
+  if (ui.pinMonth !== null) { ui.pinMonth = null; renderChart(); }
 });
 // 页面滚动：固定标尺时浮窗随文档滚动、与标尺线相对静止；未固定时隐藏悬停浮窗
 window.addEventListener('scroll', () => {
-  if (state.pinMonth !== null) return;
+  if (ui.pinMonth !== null) return;
   const tipEl = document.getElementById('tip'), crossEl = document.getElementById('cross');
   if (tipEl) tipEl.style.display = 'none';
   if (crossEl) crossEl.setAttribute('visibility', 'hidden');
 }, { passive: true });
 // 窗口尺寸变化：固定标尺时重绘并重新计算浮窗位置；未固定时隐藏悬停浮窗
 window.addEventListener('resize', () => {
-  if (state.pinMonth !== null) renderChart();
+  if (ui.pinMonth !== null) renderChart();
   else {
     const t = document.getElementById('tip'), c = document.getElementById('cross');
     if (t) t.style.display = 'none';
@@ -2521,34 +2320,13 @@ const qView = new URLSearchParams(location.search).get('view');
   const se = document.getElementById('seats');
   if (initialSource === 'default' && se && se.value === '6') {
     const compat = DATA.models.filter(seatOkModel).map(m => m.id);
-    if (compat.length) state.selected = compat.slice(0, 10);
+    if (compat.length) state.selection.selected = compat.slice(0, 10);
   }
 })();
 // ---------- 导出（核心结果 + 复合链接）与 AI 复核 ----------
 const absHref = rel => { try { return new URL(rel, location.href).href; } catch (e) { return rel; } };
-function buildReproduceUrl() {
-  const u = new URL(location.href);
-  u.search = '';
-  u.hash = '';
-  const s = encodeStateParam();
-  if (s) u.searchParams.set('s', s);
-  return u.href;
-}
-const viewLabelOf = v => VIEW_LABELS[v] || v;
 function buildExportPayload() {
-  const c = cfg(), bs = budgetState();
-  const xs = series();
-  const xMap = new Map(xs.map(x => [x.model.id, x]));
-  const entries = state.selected.map(id => {
-    const rawModel = catalog.rawById(id), m = byId(id), sc = schemeOf(m, id);
-    return { rawModel, model: m, scheme: sc, seriesItem: xMap.get(id) || null };
-  });
-  const header = { api_url: absHref(API_URL), llms_txt_url: absHref('llms.txt'), reproduce_url: buildReproduceUrl() };
-  const settings = Core.export.buildExportSettings(snapshotCfgDom(), {
-    view: state.view, scale: state.scale, insMode: state.insMode,
-    monthlyBudget: state.monthlyBudget, totalBudget: state.totalBudget, showExpect: state.showExpect, resRate: state.resRate
-  }, state.budget, c, bs);
-  return Core.export.buildExportPayload({ catalog, header, generatedAt: new Date().toISOString(), settings, entries, c, bs });
+  return app.buildExportPayload({ api_url: absHref(API_URL), llms_txt_url: absHref('llms.txt'), reproduce_url: app.reproduceUrl(location.href) });
 }
 function downloadFile(filename, content, mime) {
   const blob = new Blob([content], { type: mime });
@@ -2581,7 +2359,7 @@ function renderDataText() {
   if (snap) snap.title = `车型价格与金融方案的数据更新日期：${sd}`;
 }
 renderDataText();
-const initView = (qView === 'cumulative' || qView === 'monthly' || qView === 'net') && initialSource !== 'url' ? qView : state.view;
+const initView = (qView === 'cumulative' || qView === 'monthly' || qView === 'net') && initialSource !== 'url' ? qView : state.prefs.view;
 syncViewUi(initView);
 renderAll();
 // 页面顶部明暗切换（复刻 PaperMod 的 pref-theme 逻辑，与站点顶栏主题偏好共用）

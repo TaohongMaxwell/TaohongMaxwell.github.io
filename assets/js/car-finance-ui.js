@@ -44,7 +44,12 @@ function run(DATA) {
 // —— 纯计算核心（car-finance-core.js）：常量 / 工具 / 格式化 / 精算统一从 CarFinanceCore 取用 ——
 const Core = window.CarFinanceCore;
 // ---------- 平台适配（Web）：存储 / 深链编解码 / 时钟与随机数（换平台时只替换这三项） ----------
-const webStorage = window.localStorage;
+// 存储：用裸 localStorage 标识（站点里是浏览器全局；容器打包时由外层参数替换为平台 Storage shim），逐方法容错
+const webStorage = {
+  getItem: k => { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  setItem: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} },
+  removeItem: k => { try { localStorage.removeItem(k); } catch (e) {} }
+};
 const webCodec = { encode: text => b64uEncode(text), decode: str => b64uDecode(str) };
 const webClock = { today: () => dateStr(), timestamp: () => Date.now(), random: () => Math.random(), isoNow: () => new Date().toISOString() };
 const app = window.CarFinanceApp.createApp({ raw: DATA, storage: webStorage, codec: webCodec, clock: webClock });
@@ -224,6 +229,12 @@ function channelCellHtml(m) {
 }
 const saveCfg = () => app.saveCfg();
 // 把 app 初始化（本机记忆 / 深链）后的 profile 与残值率写回页面输入控件
+function syncProfileFromDom() {
+  CFG_KEYS.forEach(k => {
+    const el = document.getElementById(k);
+    if (el) app.setProfileField(k, el.type === 'checkbox' ? el.checked : el.value);
+  });
+}
 function syncProfileToDom() {
   CFG_KEYS.forEach(k => {
     const el = document.getElementById(k);
@@ -420,7 +431,7 @@ function renderFilters() {
     // 系列排序：先按厂商（销量降序，同厂商相邻），同厂商内按系列名首字母升序（中文按拼音，比较前去掉品牌前缀）
     const seriesEntries = [...groups.entries()].sort((a, b) => {
       const ma = a[1][0], mb = b[1][0];
-      return (brandRank.get(ma.brand) ?? 999) - (brandRank.get(mb.brand) ?? 999)
+      return (brandRank.get(ma.brand) != null ? brandRank.get(ma.brand) : 999) - (brandRank.get(mb.brand) != null ? brandRank.get(mb.brand) : 999)
         || collateZh(seriesSortKey(ma), seriesSortKey(mb))
         || String(a[0]).localeCompare(String(b[0]));
     });
@@ -563,10 +574,10 @@ function manualFormHtml(id) {
     <div class="mf-title">${d.editId ? '编辑手动方案' : '新增手动方案'}（仅保存在本机浏览器，不属官方数据）</div>
     <div class="mf-grid">
       <label>方案名（可选）<input type="text" name="name" maxlength="40" value="${esc(d.name || '')}" placeholder="手动方案"></label>
-      <label>首付 ¥<input type="number" name="down" min="0" step="100" value="${esc(d.down ?? 0)}"></label>
-      <label>期数<input type="number" name="term" min="1" max="360" step="1" value="${esc(d.term ?? 60)}"></label>
-      <label>尾款 ¥<input type="number" name="tail" min="0" step="100" value="${esc(d.tail ?? 0)}"></label>
-      <label>总利息 ¥（可空）<input type="number" name="interest" min="0" step="100" value="${esc(d.interest ?? '')}" placeholder="未公布"></label>
+      <label>首付 ¥<input type="number" name="down" min="0" step="100" value="${esc(d.down != null ? d.down : 0)}"></label>
+      <label>期数<input type="number" name="term" min="1" max="360" step="1" value="${esc(d.term != null ? d.term : 60)}"></label>
+      <label>尾款 ¥<input type="number" name="tail" min="0" step="100" value="${esc(d.tail != null ? d.tail : 0)}"></label>
+      <label>总利息 ¥（可空）<input type="number" name="interest" min="0" step="100" value="${esc(d.interest != null ? d.interest : '')}" placeholder="未公布"></label>
     </div>
     <div class="mf-phases">
       <div class="mf-ptitle">月供分段（第 1 期到最后一期必须连续覆盖，不能有空缺或重叠）：</div>
@@ -695,7 +706,7 @@ function pickModalBody(m, sc, ctx) {
   const phaseTxt = phaseTxtOf(sc);
   const segPct = v => (p.required > 0 ? (v / p.required * 100) : 0).toFixed(2);
   const share = v => p.required > 0 ? Math.round(v / p.required * 100) : 0;
-  const resRate = sx ? sx.resRate : (m.res_default ?? state.prefs.resRate);
+  const resRate = sx ? sx.resRate : (m.res_default != null ? m.res_default : state.prefs.resRate);
   const resVal = sx ? sx.res : m.price * resRate / 100;
   const total = sx ? sx.cum[BASE_MONTHS] : null;
   const net = sx ? sx.net[BASE_MONTHS] : null;
@@ -1166,7 +1177,7 @@ function renderPicks() {
     const id = btn.dataset.mid, sid = btn.dataset.mfEdit;
     const sc = getManualSchemes(id).find(x => x.id === sid);
     if (!sc) return;
-    manualDraft = { modelId: id, editId: sc.id, name: sc.name, down: sc.down, term: sc.term, tail: sc.tail, interest: sc.interest == null ? '' : sc.interest, phases: sc.phases.map(p => ({ ...p })) };
+    manualDraft = { modelId: id, editId: sc.id, name: sc.name, down: sc.down, term: sc.term, tail: sc.tail, interest: sc.interest == null ? '' : sc.interest, phases: sc.phases.map(p => Object.assign({}, p)) };
     renderPicks();
   });
   document.querySelectorAll('#picks [data-mf-del]').forEach(btn => btn.onclick = () => {
@@ -1316,7 +1327,7 @@ function renderFixedSums(c) {
     set('sumUpfront', '选择车型后显示');
     set('sumResale', '选择车型后显示');
   } else {
-    set('sumResale', `约 ${sumRange(models.map(m => m.price * (m.res_default ?? state.prefs.resRate) / 100))}`);
+    set('sumResale', `约 ${sumRange(models.map(m => m.price * (m.res_default != null ? m.res_default : state.prefs.resRate) / 100))}`);
     const charger = c.chargerFee || 0;
     if (c.incTax || charger > 0) {
       const upfront = models.map(m => taxOf(m.price, c) + charger);
@@ -1346,7 +1357,7 @@ function renderFixedSums(c) {
       set('sumLoanDetail', '所选车型暂无可用金融方案：请在车型卡片里添加手动方案后查看月供与提车一次性汇总。');
       set('sumVarDetail', '');
       set('sumOnceDetail', '');
-      set('sumResaleDetail', `5 年后卖车可变现（残值）约 ${sumRange(models.map(x => x.price * (x.res_default ?? state.prefs.resRate) / 100))}（卖车回血，不是额外收益，不算开支）。`);
+      set('sumResaleDetail', `5 年后卖车可变现（残值）约 ${sumRange(models.map(x => x.price * (x.res_default != null ? x.res_default : state.prefs.resRate) / 100))}（卖车回血，不是额外收益，不算开支）。`);
     } else {
       // ① 车本身月供（月供峰值）+ 尾款提示
       set('sumLoan', `约 ${sumRange(rows.map(x => x.p.peak))}/月`);
@@ -1365,7 +1376,7 @@ function renderFixedSums(c) {
       set('sumVarDetail', `浮动开销（随车型）= ${energyTxt} + ${insTxt}${baasTxt}${noEnergyTxt}。`);
       // 提车一次性与残值（不计入每月三件事）
       set('sumOnceDetail', `提车一次性约 ${sumRange(rows.map(x => x.p.upfront))}：首付约 ${sumRange(rows.map(x => x.p.down))} + 首年保险${c.incIns ? '约 ' + sumRange(rows.map(x => x.p.ins1)) : '未计入'} + 购置税与上牌${c.incTax ? '约 ' + sumRange(rows.map(x => x.p.tax)) : '未计入'} + 家充桩 ${yuan(c.chargerFee || 0)}。`);
-      set('sumResaleDetail', `5 年后卖车可变现（残值）约 ${sumRange(rows.map(x => x.m.price * (x.m.res_default ?? state.prefs.resRate) / 100))}（卖车回血，不是额外收益，不算开支）。`);
+      set('sumResaleDetail', `5 年后卖车可变现（残值）约 ${sumRange(rows.map(x => x.m.price * (x.m.res_default != null ? x.m.res_default : state.prefs.resRate) / 100))}（卖车回血，不是额外收益，不算开支）。`);
     }
   }
 }
@@ -1518,6 +1529,7 @@ function renderChart() {
   const sSel = series(), isMonthly = state.prefs.view === 'monthly', isNet = state.prefs.view === 'net';
   const s = sSel.slice().sort((a, b) => a.model.price - b.model.price || String(a.model.id).localeCompare(String(b.model.id)));
   const arrs = s.map(x => isMonthly ? x.cf.slice() : isNet ? x.net.slice() : x.cum.slice());
+  const flatVals = [].concat.apply([], arrs);
   const c = cfg();
   renderFixedSums(c);
   renderParts();
@@ -1547,7 +1559,7 @@ function renderChart() {
     toggleExpect.disabled = noValue;
   }
   // 每月成本含第0月首付：若首付远高于月供，使用断轴，避免压扁月供曲线；隐藏参考线时预算值不参与纵轴范围
-  const maxAll = Math.max(...arrs.flat(), showBudgetOn ? app.currentBudget() : 0, 1000);
+  const maxAll = Math.max(...flatVals, showBudgetOn ? app.currentBudget() : 0, 1000);
   const maxMonthly = Math.max(...arrs.map(a => Math.max(...a.slice(1))), showBudgetOn ? app.currentBudget() : 0, 1000);
   // 纵轴刻度：线性 / 纵轴分段（仅每月成本）/ 对数（全部视图，上限随实际最大值浮动）
   const scaleRow = document.getElementById('scaleRow');
@@ -1574,7 +1586,7 @@ function renderChart() {
   // 上限取不小于当前数据（含可见的预期支出参考线）最大值的下一个刻度
   const LOG_MIN = 1000, LOG_BREAKS = [];
   for (let e = 3; e <= 8; e++) { LOG_BREAKS.push(Math.pow(10, e)); LOG_BREAKS.push(3 * Math.pow(10, e)); }
-  const logMaxVal = Math.max(...arrs.flat(), showBudgetOn ? app.currentBudget() : 0, LOG_MIN);
+  const logMaxVal = Math.max(...flatVals, showBudgetOn ? app.currentBudget() : 0, LOG_MIN);
   let logTop = LOG_BREAKS.find(v => v >= logMaxVal) || LOG_BREAKS[LOG_BREAKS.length - 1];
   if (logTop <= LOG_MIN) logTop = LOG_BREAKS[LOG_BREAKS.indexOf(LOG_MIN) + 1] || 30000;
   const logSpan = Math.log10(logTop) - Math.log10(LOG_MIN);
@@ -2105,7 +2117,7 @@ CFG_KEYS.forEach(k => {
   const el = document.getElementById(k);
   if (!el) return;
   el.oninput = el.onchange = () => {
-    CFG_KEYS.forEach(k2 => { const e2 = document.getElementById(k2); if (e2) app.setProfileField(k2, e2.type === 'checkbox' ? e2.checked : e2.value); });
+    syncProfileFromDom(); // 联动逻辑（车位/电价/大区等）可能改动了其它控件，整组同步回 profile
     // 切换大区时先重填省份下拉（默认该大区第一个省份），再按实际省份重算
     if (k === 'area') { fillProvinceOptions(el.value, null); app.setArea(el.value); }
     // 固定开销 / 预算变化可能改变「默认推荐方案」（钱最少可承受才选它，否则月供压力最小）；

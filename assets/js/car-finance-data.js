@@ -56,7 +56,7 @@ function flattenModels(brands, catalog) {
   const models = [];
   (brands || []).forEach((b, brandRank) => {
     const cat = (catalog && catalog[b.id]) || {};
-    const files = Object.values(cat).sort((a, c) => (a.order ?? 9999) - (c.order ?? 9999));
+    const files = Object.values(cat).sort((a, c) => (a.order != null ? a.order : 9999) - (c.order != null ? c.order : 9999));
     files.forEach((s, si) => {
       const shared = {};
       Object.keys(s || {}).forEach(k => { if (!['id', 'name', 'order', 'models'].includes(k)) shared[k] = s[k]; });
@@ -95,7 +95,7 @@ async function load(apiUrl) {
   }
   const sourceSites = Array.isArray(raw.source_sites) ? raw.source_sites : [];
   const brands = raw.brands.filter(b => b && b.status === 'active');
-  const policies = (Array.isArray(raw.policies) ? raw.policies.slice() : []).sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+  const policies = (Array.isArray(raw.policies) ? raw.policies.slice() : []).sort((a, b) => (a.order != null ? a.order : 0) - (b.order != null ? b.order : 0));
   return {
     schema_version: raw.schema_version,
     snapshot_date: raw.snapshot_date,

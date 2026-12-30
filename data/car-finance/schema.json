@@ -12,7 +12,7 @@
     "meta": {
       "fields": {
         "schema_version": {"type": "integer", "required": true, "enum": [2]},
-        "snapshot_date": {"type": "date", "required": true, "desc": "最近一次全量核验日"},
+        "snapshot_date": {"type": "date", "required": true, "desc": "最近一次数据更新日（每次修改数据，含部分刷新，都更新为修改当日）"},
         "valid_until": {"type": "date", "required": true, "desc": "全部方案 valid_until 的众数（并列取早）"},
         "sales_month": {"type": "string", "required": true, "pattern": "^\\d{4}-\\d{2}$"},
         "sales_source": {"type": "string", "required": true, "nonempty": true},
